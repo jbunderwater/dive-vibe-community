@@ -13,11 +13,11 @@ addedBy: osm_import
 
 ## Columbus Reef
 
-Columbus Reef is a barrier reef site in the southern section of the Belize Barrier Reef, east of Dangriga, in one of the least-visited stretches of the reef system.
+Columbus Reef is a reef site recorded in OpenStreetMap on the southern Belize Barrier Reef, east of Dangriga.
 
 ## Overview
 
-Columbus Reef is located in the central-southern Belize Barrier Reef east of Dangriga. This section of the barrier reef is less frequently dived than the northern cayes, and no site-specific descriptions were found from local dive operators or forums during this QA pass. The reef type and character (spur-and-groove or continuous barrier wall) could not be confirmed from available sources. The 18-metre depth is an OSM default and should be treated as approximate. Researchers and dive operators based in Dangriga, Hopkins, or Placencia are the recommended source for accurate dive conditions at this site.
+No dive operator, forum or dive-database page describing Columbus Reef was found, so its reef structure, depth and conditions are unconfirmed. The site type, depth and difficulty shown here are unverified placeholders from the underlying map data. DAN and general guides note that the middle and southern sections of the barrier reef are reached from towns such as Dangriga and Placencia and see fewer divers than the north; operators there are the best source for site details.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ Columbus Reef is located in the central-southern Belize Barrier Reef east of Dan
 
 ## Marine Life
 
-No site-specific marine life sources were found for Columbus Reef. Marine life typical of the central-southern barrier reef includes spotted eagle rays, turtles, moray eels, southern stingrays, grouper, barracuda, and various reef fish, but these species have not been confirmed at this specific location.
+Belize Barrier Reef regional fauna applies, but no site-specific marine life reports were found for Columbus Reef.
 
 ---
-*Description based on regional diving characteristics. No site-specific sources found despite a renewed search on 2026-07-19 (checked splashbelize.com, theplacencia.com, belizescuba.com, visitdangriga.com — none list this site by name). Last updated 2026-07-19.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-04.*

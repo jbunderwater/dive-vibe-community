@@ -13,13 +13,11 @@ addedBy: osm_import
 
 ## M/V Transfer
 
-M/V Transfer is a British cargo vessel that ran aground on Lighthouse Reef Atoll in 2005, now a developing artificial reef in Belize's most remote offshore atoll.
+M/V Transfer is a roughly 225-foot cargo vessel that ran aground on the eastern wall of Lighthouse Reef Atoll on the night of 6 January 2005 and remained on the reef for years afterward.
 
 ## Overview
 
-The M/V Transfer was a 225-foot British cargo vessel that ran aground on Lighthouse Reef Atoll at around 11:30pm on January 6, 2005 — roughly 4.2 miles south of Sandbore Caye — after a faulty autopilot directed the ship into the reef at night. This account (grounding date, cause, and length) is corroborated independently by both 7 News Belize and AmbergrisCaye.com's photo record of the wreck. When Hurricane Emily subsequently passed through the Caribbean, storm surge pushed additional sections of the hull further onto the shallow reef structure — 7 News Belize reports that only about a third of the vessel's length was initially aground, growing to roughly two-thirds after the hurricane. The owner of the vessel was identified as the Ariane Shipping Company in 7 News Belize reporting; this ownership detail appears in a single source and has not been independently confirmed. Belize's Department of the Environment, Port Authority, and Coast Guard have at various points discussed salvage options, including cutting the hull apart for scrap. No source reviewed for this site describes the specific marine life colonizing the wreck, so no species claims are made here.
-
-The remote location at Lighthouse Reef means fewer divers than mainland Belize sites, offering a quieter exploratory dive in waters with visibility regularly reaching 20–40 metres.
+Channel 5 Belize reported that the Transfer, home-ported in Mobile, Alabama, struck the reef at about 11:30 pm on 6 January 2005, roughly 4.2 miles south of Sandbore Caye, at around seven knots. It gave the length as 225 feet and, in a later report, the vessel's age as 34 years (so built around 1970-71; no builder or exact build date was found). Reports on the cause differ: an early report said the reasons were unknown; a later one said the autopilot was prone to malfunction in heavy seas without confirming that as the cause; and a March 2005 report said a Port Authority harbour master's inquiry found the grounding was caused by negligence on the part of the captain. About half of the hull was reported lodged on top of the reef in January 2005. I-law.com reports that early tug attempts to refloat the ship failed in July 2005 as Hurricane Emily threatened, that the ship later moved further onto the reef causing extensive coral damage, and that insurer-funded removal money and the contracted firm had disappeared; 7 News Belize later reported it still stuck on the reef, with interest in scrapping it. No tonnage, flag or reliable owner name was found. The wreck lies on top of the reef and sources do not give a dive depth.
 
 Penetration diving into any wreck carries risk; interior exploration should only be undertaken by properly trained and equipped divers.
 
@@ -31,5 +29,9 @@ Penetration diving into any wreck carries risk; interior exploration should only
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
 
+## Marine Life
+
+The destination's regional fauna applies, but no site-specific sighting reports were found for this wreck, so no species are listed here.
+
 ---
-*Sources: [7 News Belize - Hulking Wreck on Lighthouse Reef](https://www.7newsbelize.com/sstory.php?nid=25580), [AmbergrisCaye.com - M/V Transfer Photo](https://ambergriscaye.com/photogallery/220516.html). Re-checked 2026-07-19: removed Belize.com as a source — direct review found its shipwrecks page covers only 18th–19th century vessels and does not mention the M/V Transfer. Removed unconfirmed "groupers, snappers, and reef fish" colonization claim, as no reviewed source describes the wreck's marine life. Only 2 independent domains currently confirm this site's facts (below the 3-domain bar); flagged for further sourcing. Last updated 2026-07-19.*
+*Sources: [Channel 5 Belize – January 2005 report](https://archive.channel5belize.com/archives/12211), [Channel 5 Belize – March 2005 report](https://archive.channel5belize.com/archives/11886), [Channel 5 Belize – 10 January 2005 report](https://archive.channel5belize.com/archives/12204), [i-law.com](https://i-law.com/ilaw/doc/view.htm?id=52734), [7 News Belize](https://www.7newsbelize.com/sstory.php?nid=25580). Last updated 2026-12-04.*
