@@ -13,11 +13,11 @@ addedBy: osm_import
 
 # Bahia de Capelas
 
-A bay dive on São Miguel's north coast near the village of Capelas — volcanic rock formations in a former whale-processing town.
+A bay dive site on the north coast of São Miguel near the village of Capelas; few site-specific dive sources are available.
 
 ## Overview
 
-Bahia de Capelas is a bay on the north coast of São Miguel near the village of Capelas, situated between Mosteiros to the west and Ribeira Grande to the east. The north coast features rugged cliffs, volcanic rock formations, and natural pools connected to the sea. The underwater terrain comprises volcanic basalt typical of the Azores, with rocky reef rather than coral structures. North coast conditions can be rougher than the more sheltered south coast, with variable visibility.
+Bahia de Capelas is listed as a dive site on São Miguel's north coast near the village of Capelas. DivePlannerPro describes basalt formations with walls, boulders and sandy corridors at roughly 8–25 m and rates it intermediate, while Zentacle lists it as beginner-level with no ratings; entry type, depth and difficulty therefore remain unconfirmed.
 
 ## Site Information
 
@@ -26,19 +26,18 @@ Bahia de Capelas is a bay on the north coast of São Miguel near the village of 
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
-- **Typical Visibility**: 5–15 meters (variable)
-- **Current**: Variable
-- **Best Time**: June to October
+- **Typical Visibility**: Not confirmed by site-specific sources
+- **Current**: Not confirmed by site-specific sources
+- **Best Time**: Not confirmed by site-specific sources
 
 ## Marine Life
 
-No site-specific marine life records found. Typical north-coast Azorean reef species expected, including groupers, wrasse, parrotfish, octopus, and moray eels. Regional species data should not be attributed specifically to this site.
+The destination's regional Azorean fauna applies, but no site-specific marine life reports were found for this site.
 
 ## Tips and Recommendations
 
-- Volcanic rock formations rather than coral reef
-- North coast — check sea conditions and visibility forecast before diving
-- The village of Capelas has historical connections to whaling industry
+- Confirm depth, entry and conditions with a local São Miguel dive operator before diving
+- North-coast sea conditions can be rougher than the south coast; check the forecast
 
 ---
-*Description based on general north-coast São Miguel diving characteristics. No site-specific dive sources found. Last updated 2026-07-17.*
+*Sources: [DivePlannerPro](https://diveplannerpro.com/spots/pt/sao-miguel/bahia-de-capelas-sao-miguel-xx), [Zentacle – Azores](https://www.zentacle.com/loc/pt/azores). Only generic listings were found; no site-specific operator sources. Last updated 2026-12-04.*

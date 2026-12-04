@@ -29,7 +29,7 @@ Wikipedia lists the bank as a Protected Marine Area of 16.31 km², created in 20
 - **Entry Type**: Boat dive
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 60 meters (average 18 m)
+- **Maximum Depth**: 60 meters
 - **Typical Visibility**: Described as very clear water
 - **Current**: Moderate to strong
 - **Best Time**: Not reported by the sources reviewed

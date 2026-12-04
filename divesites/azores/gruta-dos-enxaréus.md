@@ -13,36 +13,34 @@ addedBy: osm_import
 
 # Gruta dos Enxaréus
 
-Narrow cave corridors on Flores Island where groups of six or more large stingrays regularly shelter — two 30-metre passages barely over a metre wide.
+A volcanic sea cave on Flores' Ponta da Caveira with two long, narrow corridors, where common stingrays are frequently seen.
 
 ## Overview
 
-Gruta dos Enxaréus on Flores Island is a dramatic coastal cave system situated at the base of sea cliffs on the headland of Ponta da Caveira, between Santa Cruz and Caveira. The site features two corridors, each approximately 30 metres long and in places barely over 1 metre wide, with an average depth of 15 metres and a maximum of 23 metres. Access is by boat, 10 minutes from Santa Cruz Quay.
+Gruta dos Enxaréus is a large volcanic cavity at the base of a sea cliff, reachable only by boat, about 1.5 nautical miles from Santa Cruz das Flores harbour (geocaching earthcache listing; All About Portugal). The cave is of volcanic origin in the island's oldest volcanic series; the seabed is mostly rounded cobbles, large basalt blocks and small sandy patches with algae cover (earthcache listing).
 
-The defining feature is common stingrays (*Dasyatis pastinaca*) that regularly use the cave as shelter; divers frequently encounter groups of six or more large stingrays at the wide entrance or inside the corridors. Despite modest depths, the narrow passage exploration restricts the site to Advanced Open Water certified divers.
+dive.visitazores.com describes a wide entrance dividing into two corridors, each about 30 m long, with some sections just over 1 m wide. Average depth is 15 m and maximum depth 23 m. The site is at the edge of a sheltered bay with weak currents, about 10 minutes by boat from Santa Cruz Quay. Exploring the long caves is restricted to experienced divers, and Advanced Open Water is the listed level.
 
 ## Site Information
 
-- **Location**: Ponta da Caveira, Flores Island, Azores
+- **Location**: Ponta da Caveira, near Santa Cruz das Flores, Flores Island, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Cave/cavern
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 23 meters
-- **Typical Visibility**: 15–25 meters
+- **Typical Visibility**: Not reported by the sources reviewed
 - **Current**: Weak
-- **Best Time**: June to September
+- **Best Time**: Not reported by the sources reviewed
 
 ## Marine Life
 
-Common stingrays (*Dasyatis pastinaca*) in groups of six or more inside the cave corridors — the defining feature. Outside in the sheltered bay: grey triggerfish, white trevallies (*Pseudocaranx dentex*), and Almaco jacks (*Seriola rivoliana*).
+dive.visitazores.com reports common stingrays (*Dasyatis pastinaca*), often in groups of more than six, entering and leaving the cave and in the corridors. Outside the cave in a small natural bay it reports schools of grey triggerfish (*Balistes carolinensis*), white trevallies (*Pseudocaranx dentex*) and Almaco jacks (*Seriola rivoliana*). The Azores tourism portal lists the same stingray and bay species.
 
 ## Tips and Recommendations
 
-- Groups of 6+ large stingrays regularly shelter inside the narrow corridors
-- Two 30 m-long corridors barely over 1 m wide — requires controlled buoyancy and a slender profile
-- Advanced certification required; the cave environment is the primary challenge, not depth
-- 10 minutes by boat from Santa Cruz, Flores
-- Flores is one of the most remote Azores islands — plan logistics carefully (ferry or small aircraft from Faial)
+- Advanced Open Water listed; the narrow corridors, rather than the depth, are the main consideration
+- Boat access only
+- Listed as suitable for underwater photography
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/gruta-dos-enxareus), [turismo.azores.gov.pt](https://turismo.azores.gov.pt/en/pin/gruta-dos-enxareus/), [Explore Flores Island](https://www.explorefloresisland.com/en/mapa-interativo/local/gruta-dos-enxareus-2/). Last updated 2026-08-25.*
+*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/node/354), [turismo.azores.gov.pt](https://turismo.azores.gov.pt/en/pin/gruta-dos-enxareus/), [Geocaching earthcache GC5DG1T](https://www.geocaching.com/geocache/GC5DG1T_gruta-dos-enxareus-ec05pm-flores), [All About Portugal](https://www.allaboutportugal.pt/en/santa-cruz-das-flores/natural-resources/gruta-dos-enxareus). Last updated 2026-12-04.*
