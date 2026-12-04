@@ -3,7 +3,7 @@ name: Little Sandy Lane
 lat: 13.172
 lng: -59.647
 difficulty: Intermediate
-maxDepth: 24
+maxDepth: 43
 entryType: boat
 siteType: reef
 ref: null
@@ -13,41 +13,26 @@ addedBy: scubadiving_bb_corroboration
 
 # Little Sandy Lane
 
-A west coast fringing reef named after the landmark Sandy Lane Hotel, known for schooling barracuda, lobsters, and a multilevel depth range ideal for computer divers.
+A reef off Sandy Lane, described as an extension of Dottins reef, with reported depths of about 23-43 m.
 
 ## Overview
 
-Little Sandy Lane is part of a cluster of reef sites south of Holetown on Barbados's west coast, along with Barracuda Junction and Dottin's Reef. It takes its name from the iconic Sandy Lane Hotel directly above. Barbados Blue, which operates at this site, notes the depth range from 70–140 feet (21–43 metres) and lists barracuda and lobsters as key species. Dive Hightide's "Sandy Lane" entry confirms a 70–80 foot typical dive depth, abundant soft corals, barrel sponges, tube sponges, schooling fish, barracudas, turtles, and parrotfish. The multilevel profile makes it well-suited for computer-managed dive planning. Visibility averages 20–30 metres. Water temperature is 26–28°C.
+Little Sandy Lane is a west coast reef just off Sandy Lane, considered an extension of Dottins reef (Barbados Pocket Guide, which gives about 90 ft). Active Caribbean Travel gives 75-140 ft (23-43 m) and a potential drift dive; Reefers and Wreckers calls it an excellent multilevel dive named after the Sandy Lane Hotel and rates it Intermediate to Advanced. Barbados Blue and The Dive Shop Ltd list a "Sandy Lane" reef at 70-140 ft; whether it is the same site is not stated.
 
 ## Site Information
-- **Location**: West coast, offshore from Sandy Lane Hotel south of Holetown
+- **Location**: West coast, off Sandy Lane
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 24 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Light to moderate
-- **Best Time**: December to April (calmest seas)
+- **Maximum Depth**: 43 meters
 
 ## Marine Life
 
-Barbados Blue confirms barracuda and lobsters as reliable species at this site. Dive Hightide's entries for the Sandy Lane area note soft corals, barrel sponges, tube sponges, schooling fish, turtles, and parrotfish. Schools of creole wrasse and blue tangs are typical of the fringing reef community. Moray eels shelter in reef crevices. No site-specific reports of other species beyond these operator sources were found.
+Barbados Pocket Guide reports barracuda, smaller tropical fish and lobsters hiding in crevices; Active Caribbean Travel reports eels, lobsters and sea fans; Reefers and Wreckers reports large schools of tropicals.
 
-## Dive Profile
+## Notes for Divers
 
-The reef ranges from 12 to 24 metres with some sections extending deeper on the outer edge. Multilevel dive planning — work the shallower reef top first, descend along the reef slope, then ascend through the productive mid-reef for the safety stop. The varied topography keeps the dive interesting throughout.
-
-## Entry and Exit
-
-Boat dive from Holetown operators. Part of a cluster with Barracuda Junction, so operators often combine these sites for two-tank trips.
-
-## Tips and Recommendations
-
-The Sandy Lane Hotel is a visible landmark on the boat ride out — useful orientation for the dive. Combine with Barracuda Junction or Dottin's Reef for a varied two-tank experience. Best to monitor depth carefully on the outer reef edge where it drops beyond recreational limits.
-
-## Safety Considerations
-
-Moderate currents possible on the outer reef edge. Monitor depth at the deeper sections. Carry an SMB for boat pickup.
+- Deeper sections exceed recreational limits; plan to your certification.
 
 ---
-*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://www.divebarbadosblue.com/about-us/dive-sites/), [Wikivoyage](https://en.wikivoyage.org/wiki/Diving_in_Barbados), [Barbados.org](https://barbados.org/divesite.htm). Last updated 2026-07-17.*
+*Sources: [Barbados Pocket Guide](https://www.barbadospocketguide.com/barbados-attractions/shipwrecks.html), [Active Caribbean Travel](https://activecaribbeantravel.com/barbados-diving/barbados-diving-west-coast-dive-sites/), [Reefers and Wreckers](https://scubadiving.bb/dive/), [Wikivoyage: Diving in Barbados](https://en.wikivoyage.org/wiki/Diving_in_Barbados), [Barbados Blue (reef diving)](https://divebarbadosblue.com/scuba-diving/barbados-dive-sites/reef-diving), [The Dive Shop Ltd](http://www.divebds.com/divesites.html). Last updated 2026-12-04.*

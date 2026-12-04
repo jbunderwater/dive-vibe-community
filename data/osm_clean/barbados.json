@@ -18,9 +18,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "caribbean-beat.com,scubaverse.com,divehightide.com,barbadosblue.com,caribbeanwarehouse.co.uk,insandoutsbarbados.com,caribdiveguide.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: corrected factual error \u2014 markdown previously attributed the 1978 deliberate sinking to a 'US Navy demolition team'; cross-checked against insandoutsbarbados.com and caribdiveguide.com (both independent of the original source set), which agree the sinking was carried out by the US Army Corps of Engineers using ~200 lbs of explosives from a Puerto Rico-based team. Markdown corrected and sources added."
+      "validation_source": "divehightide.com,divebarbadosblue.com,divernet.com,caribbean-beat.com,insandoutsbarbados.com,divebds.com,scubadivingearth.com,totallybarbados.com,barbados.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 10 sources. Sinking agency conflict (US Navy vs US Army Corps of Engineers), sinking date (21 vs 22 Nov 1978), survivors' drift (3 vs 4 days) and depth figures recorded as conflicts in the description. Unsourced claims removed: Coral Reef Club location, 13-minute sinking time, Puerto Rico explosives team, 'top ten in the world' ranking, bow/stern deck depth split."
     }
   },
   {
@@ -36,9 +36,9 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "barbadossnorkelingtours.org,wanderlusters.com,caribbean-beat.com,caribbeanwarehouse.co.uk,divebds.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: 70ft length and 1919 scuttling date re-confirmed across 4 independent sources (added The Dive Shop Ltd). No corrections needed."
+      "validation_source": "divebarbadosblue.com,divehightide.com,divebds.com,caribbean-beat.com,divernet.com,barbadospocketguide.com,insandoutsbarbados.com,totallybarbados.com",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 8 sources. 1919 scuttling by crew confirmed by 6 sources; length conflict (45/60/69/70 ft) and depth variation recorded in the description. Species list replaced with Caribbean Beat site-specific list."
     }
   },
   {
@@ -54,9 +54,9 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "barbadossnorkelingtours.org,divehightide.com,divebarbadosblue.com,wanderlusters.com,divebds.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: ferro-cement construction, Jan 1986 sinking date, and 12m depth re-confirmed; added The Dive Shop Ltd as a further independent source. No corrections needed."
+      "validation_source": "divebarbadosblue.com,divehightide.com,divebds.com,caribbean-beat.com,divernet.com,barbadospocketguide.com,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 7 sources. Sinking year conflict (Jan 1986 in 5 sources vs 1985 in Caribbean Beat) and size description recorded. Species list replaced with Caribbean Beat site-specific list."
     }
   },
   {
@@ -72,9 +72,9 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "caribbean-beat.com,divehightide.com,scubadivingearth.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: Caribbean Beat and Dive Hightide both give a max depth of 55-60ft (17-18m), deeper than the previously recorded 15m \u2014 depth field widened to 18m max and markdown range updated accordingly. Length re-confirmed at approx. 160-165ft across sources."
+      "validation_source": "caribbean-beat.com,divehightide.com,scubadivingearth.com,totallybarbados.com,barbadospocketguide.com,barbados.org,scubadiving.bb,insandoutsbarbados.com,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 9 sources. Conflicts in sinking date (1985 vs early 1980s), length (160-171 ft) and depth (40 ft to 18 m) recorded in the description. Unsourced claims removed: 'north coast operators', garden eel/hawksbill attribution kept only where sourced."
     }
   },
   {
@@ -90,16 +90,16 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "caribbean-beat.com,divehightide.com,caribbeanwarehouse.co.uk,divebds.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: 170ft length, 2 July 1985 scuttling date, and three-piece hull break-up now confirmed by three independent dive-operator sources (Caribbean Beat, Dive Hightide, The Dive Shop Ltd). Dropped numa.net as a validation source \u2014 it disagrees on length (100ft) and date (1983) and is not corroborated by the more detailed, consistent operator accounts; this is noted as a minor source conflict in the markdown."
+      "validation_source": "caribbean-beat.com,divehightide.com,divebds.com,totallybarbados.com,barbadospocketguide.com,barbados.org,insandoutsbarbados.com,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 8 sources. Conflicts in sinking year (1984 vs 1985), length (100 vs 165-170 ft) and depth (45-60 ft) recorded in the description rather than discarding the minority figures. Unsourced marine life removed (coral shrimp, groupers in holds, anemones, feather dusters, lobsters under overhangs as site claim)."
     }
   },
   {
     "name": "Bright Ledge",
     "lat": 13.16,
     "lon": -59.6,
-    "depth": 20,
+    "depth": 40,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
@@ -108,9 +108,9 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "divehightide.com,scubadivingearth.com,wikivoyage.org",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: found the previously-cited barbados.org page does not actually mention 'Bright Ledge' \u2014 replaced with Wikivoyage's Diving in Barbados article, which independently lists the site under the Speightstown-area reefs. No factual corrections needed otherwise."
+      "validation_source": "divehightide.com,scubadiving.bb,totallybarbados.com,activecaribbeantravel.com,scubadivingearth.com,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 6 sources. Max depth raised from 20 m to 40 m (sources report up to 125-132 ft). Wikivoyage lists the name only; used for existence, not detail. Unsourced species removed."
     }
   },
   {
@@ -126,9 +126,9 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "divehightide.com,divebarbadosblue.com,barbados.org",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: all three sources re-confirmed to independently name 'Dottins.' No corrections needed."
+      "validation_source": "divehightide.com,divebarbadosblue.com,divebds.com,barbados.org,totallybarbados.com,activecaribbeantravel.com,scubadivingearth.com,scubadiving.bb",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 9 sources. Barracuda and turtles confirmed by 5+ sources. Unsourced species removed."
     }
   },
   {
@@ -144,16 +144,16 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "folkestonemarinepark.com,barbados.org,scubaverse.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: no new issues found, sources and factual claims re-confirmed."
+      "validation_source": "folkestonemarinepark.com,barbados.org,scubaverse.com,visitbarbados.org,divernet.com,insandoutsbarbados.com",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 6 sources. Establishment year (1981) taken from the park's own site. Unsourced claims removed: 'only designated marine reserve', museum/facility details, Barbados Marine Trust turtle buffer rule, blue tangs, queen triggerfish, French angelfish, parrotfish, lobster, stingray, garden eel species, depth profile of snorkel trail."
     }
   },
   {
     "name": "Bell Buoy Reef",
     "lat": 13.11,
     "lon": -59.61,
-    "depth": 22,
+    "depth": 21,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
@@ -162,9 +162,9 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "divehightide.com,barbados.org,barbadosblue.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: corrected the Barbados Blue citation URL to the reef-diving subpage that actually lists 'Bell Buoy' (the previously linked about-us page does not). All three sources re-confirmed."
+      "validation_source": "divehightide.com,barbados.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04. Only 2 independent sources found (divehightide.com, barbados.org); the previously cited divebarbadosblue.com reef-diving page does not list Bell Buoy and was removed. Left validated as-is; unresolved for 3-source bar. Depth set to 21 m (70 ft upper range)."
     }
   },
   {
@@ -180,9 +180,9 @@
       "source": "curated",
       "addedBy": "fill_caribbean",
       "validated": "true",
-      "validation_source": "divehightide.com,barbadosblue.com,villasunnysidebarbados.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: corrected the Barbados Blue citation URL to the reef-diving subpage that actually lists 'Shark Bank' (the previously linked about-us page does not). Depth and current character re-confirmed."
+      "validation_source": "divehightide.com,barbados.org,barbadospocketguide.com",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 3 sources. Previously cited divebarbadosblue.com and villasunnysidebarbados.com could not be confirmed and were removed. Unsourced jack/barracuda/eagle-ray claims and boat-run and current details removed."
     }
   },
   {
@@ -199,8 +199,8 @@
       "addedBy": "fill_caribbean",
       "validated": "true",
       "validation_source": "barbados.org",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: found the previously-cited divebarbadosblue.com dive-sites page does not actually mention 'Coconut Court' \u2014 that citation was removed as unsupported (hallucinated attribution from a prior pass). Only one confirmed site-specific source remains (barbados.org). A deeper, boat-accessible south-coast site called 'Carlenes' is advertised as being off Coconut Court but its depth/profile do not match this shallow shore-dive record, so it was not merged in. UNRESOLVED for the 3-source bar \u2014 left validated as-is per instructions, flagged for future research."
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04. Only 1 source (barbados.org) mentions the reef, as a hotel snorkelling listing. Left validated as-is; unresolved for 3-source bar. All species removed."
     }
   },
   {
@@ -222,9 +222,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "barbadossnorkelingtours.org,divehightide.com,divebarbadosblue.com,caribbeanwarehouse.co.uk,divebds.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: 110ft length, 8 June 1996 sinking date, and contraband-seizure cause re-confirmed across 5 sources. One source (Wanderlusters) specifies the contraband as marijuana, but since no second source corroborates the specific drug type, the markdown intentionally keeps the generic 'contraband' wording rather than naming a substance."
+      "validation_source": "divebarbadosblue.com,divehightide.com,divebds.com,caribbean-beat.com,divernet.com,insandoutsbarbados.com,barbadospocketguide.com,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 8 sources. Length, sinking date and history consistent across sources (minor 'spring 1996' vs 8 June 1996 variance noted). Unsourced species removed; Caribbean Beat site-specific sightings used."
     }
   },
   {
@@ -247,9 +247,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "barbadossnorkelingtours.org,divehightide.com,divebarbadosblue.com,caribbeanwarehouse.co.uk,divebds.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: 120ft length independently confirmed via caribbeanwarehouse.co.uk; 19 May 2002 sinking date and 11m depth re-confirmed. No corrections needed."
+      "validation_source": "divebarbadosblue.com,divehightide.com,divebds.com,divernet.com,barbadospocketguide.com,insandoutsbarbados.com,barbados.org,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 8 sources. Pelican origin and 19 May 2002 sinking confirmed across 5 sources. All species names removed because no source names species at this wreck."
     }
   },
   {
@@ -269,16 +269,16 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "divehightide.com,barbadosblue.com,wanderlusters.com,divebds.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: on this pass, Barbados Blue's shipwreck-diving page and The Dive Shop Ltd's site list both group 'Barge' with the other Carlisle Bay Marine Park wrecks (Berwyn, Ce-Trek, Eillon, Bajan Queen, Cornwallis) at a matching ~3-3.6m depth. This conflicts with the recorded coordinates, which sit well north of Carlisle Bay near Holetown/Folkestone. Flagged as an unresolved location conflict in the markdown rather than silently relocating the site \u2014 recommend a coordinate review."
+      "validation_source": "divernet.com,folkestonemarinepark.com,insandoutsbarbados.com,divebarbadosblue.com,divehightide.com,divebds.com",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04. Site identified as the Folkestone barge by coordinates (3 sources: divernet.com, folkestonemarinepark.com, insandoutsbarbados.com). Depth (4 m) comes from Carlisle Bay barge sources and is unconfirmed for the Folkestone barge. Whether Folkestone and Carlisle Bay barges are the same vessel is unresolved."
     }
   },
   {
     "name": "Maycocks Bay",
     "lat": 13.2925,
     "lon": -59.6632,
-    "depth": 38,
+    "depth": 40,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -287,9 +287,9 @@
       "source": "curated",
       "addedBy": "scubadiving_bb_corroboration",
       "validated": "true",
-      "validation_source": "divehightide.com,scubadivingearth.com,barbados.org",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: all three sources re-confirmed to independently name 'Maycocks Bay.' No corrections needed."
+      "validation_source": "divehightide.com,barbados.org,activecaribbeantravel.com,scubadivingearth.com,scubadiving.bb,totallybarbados.com,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 7 sources. Max depth raised from 38 m to 40 m (130 ft per Totally Barbados, 40 m per Scuba Diving Earth)."
     }
   },
   {
@@ -305,9 +305,9 @@
       "source": "curated",
       "addedBy": "scubadiving_bb_corroboration",
       "validated": "true",
-      "validation_source": "divehightide.com,wikivoyage.org,scubadivingearth.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: found the previously-cited barbados.org page does not actually mention 'Spawnee' \u2014 replaced with Wikivoyage's Diving in Barbados article, which independently lists the site under the Speightstown-area reefs. No factual corrections needed otherwise."
+      "validation_source": "divehightide.com,activecaribbeantravel.com,scubadiving.bb,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 4 sources (Wikivoyage lists the name only). Depth value unconfirmed. Unsourced species removed."
     }
   },
   {
@@ -323,9 +323,9 @@
       "source": "curated",
       "addedBy": "scubadiving_bb_corroboration",
       "validated": "true",
-      "validation_source": "divehightide.com,activecaribbeantravel.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: found the previously-cited divebarbadosblue.com dive-sites pages do not actually mention 'Tropicana' \u2014 that citation was removed as unsupported rather than padded. Down to 2 confirmed independent sources; UNRESOLVED for the 3-source bar, left validated as-is per instructions, flagged for future research. Nurse shark sighting claim independently corroborated via web search but no third stable citable source found."
+      "validation_source": "divehightide.com,activecaribbeantravel.com,scubadiving.bb",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 3 sources. Depth 24 m confirmed by Active Caribbean Travel. Unsourced species removed."
     }
   },
   {
@@ -341,9 +341,9 @@
       "source": "curated",
       "addedBy": "scubadiving_bb_corroboration",
       "validated": "true",
-      "validation_source": "divehightide.com,activecaribbeantravel.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: found the previously-cited divebarbadosblue.com dive-sites pages do not actually mention 'Whitegates' \u2014 that citation was removed as unsupported rather than padded. Down to 2 confirmed independent sources; UNRESOLVED for the 3-source bar, left validated as-is per instructions, flagged for future research."
+      "validation_source": "divehightide.com,scubadiving.bb,divemates.app",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 3 sources. The previously cited Active Caribbean Travel page does not list Whitegates and was removed (so the 'aquarium-like' quote and blue tang/sergeant major/creole wrasse claims were unsupported)."
     }
   },
   {
@@ -359,16 +359,16 @@
       "source": "curated",
       "addedBy": "scubadiving_bb_corroboration",
       "validated": "true",
-      "validation_source": "divehightide.com,wikivoyage.org,barbados.org",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: found the previously-cited divebarbadosblue.com dive-sites pages do not actually mention 'Fisherman's' \u2014 replaced with Wikivoyage's Diving in Barbados article, which independently lists the site in the Holetown-area reef group."
+      "validation_source": "activecaribbeantravel.com,scubadiving.bb,visitbarbados.org,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 4 sources. Barbados Blue and Dive Hightide do not list this site; claim removed. Depth unconfirmed."
     }
   },
   {
     "name": "Little Sandy Lane",
     "lat": 13.172,
     "lon": -59.647,
-    "depth": 24,
+    "depth": 43,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
@@ -377,9 +377,9 @@
       "source": "curated",
       "addedBy": "scubadiving_bb_corroboration",
       "validated": "true",
-      "validation_source": "divehightide.com,divebarbadosblue.com,wikivoyage.org,barbados.org",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: re-confirmed Barbados Blue lists 'Sandy Lane' (matching name); added Wikivoyage as a further independent source listing the same site in the Holetown-area reef group."
+      "validation_source": "barbadospocketguide.com,activecaribbeantravel.com,scubadiving.bb,wikivoyage.org",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 4 sources. Max depth raised from 24 m to 43 m (140 ft per Active Caribbean Travel). Unsourced species removed."
     }
   },
   {
@@ -395,9 +395,9 @@
       "source": "curated",
       "addedBy": "scubadiving_bb_corroboration",
       "validated": "true",
-      "validation_source": "divehightide.com,activecaribbeantravel.com,scubadivingearth.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: Dive Hightide lists this site as 'Barracuda Reef' off Needhams Point (fuzzy name match, same description/location) \u2014 noted explicitly in the markdown. No corrections needed."
+      "validation_source": "activecaribbeantravel.com,scubadivingearth.com,scubadiving.bb",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 3 sources. Removed the earlier equation with Dive Hightide's 'Barracuda Reef' (Needhams Point, a different site). Unsourced hawksbill/jack claims removed."
     }
   },
   {
@@ -413,9 +413,9 @@
       "source": "curated",
       "addedBy": "scubadiving_bb_corroboration",
       "validated": "true",
-      "validation_source": "caribbean-beat.com,divehightide.com,insandoutsbarbados.com",
-      "last_qa_date": "2026-07-17",
-      "qa_notes": "Re-audited 2026-07-17: strengthened the sinking-date conflict resolution \u2014 Caribbean Beat and Dive Hightide now both independently confirm 1974 for Lord Combermere, superseding an earlier, unverifiable '1961' reference; Dive Hightide separately dates the sister ship Lord Willoughby's sinking to 1976. Depth (50ft/15m) re-confirmed by Dive Hightide."
+      "validation_source": "caribbean-beat.com,divehightide.com,insandoutsbarbados.com,wikivoyage.org,scubadiving.bb",
+      "last_qa_date": "2026-12-04",
+      "qa_notes": "Re-audited 2026-12-04 against 5 sources. Sinking date conflict (1961 / 1974 / early 1980s) and vessel-type conflict (water carrier vs barge) recorded. Previous statement that Dive Hightide dates the sinking to 1974 was not supported; Dive Hightide says early 1980s. Unsourced marine life and Batt's Rock location removed."
     }
   }
 ]

@@ -13,47 +13,27 @@ addedBy: osm_import
 
 # Shark Bank Barbados
 
-Barbados's deepest accessible reef and the island's closest equivalent to a wall dive — an offshore coral bank at 60–145 feet (18–44 metres) with strong currents, dense gorgonian growth, and the island's best opportunity for open-ocean pelagic encounters.
+A deep reef described by Dive Hightide as the closest thing to a coral wall in Barbados, with reported depths to about 44 m.
 
 ## Overview
 
-Shark Bank is an offshore submerged coral bank lying in 18–44 metres of water off Barbados's west coast. Dive Hightide describes it as "the closest we have to a coral wall" for Barbados, which is a coral island rather than volcanic, and notes reef depths of 60–145 feet with typical dive depths of 80–90 feet. The Villa Sunnyside Barbados dive guide confirms the 135–145 foot (41–44 metre) seabed depth. The bank rises from the surrounding floor to form a concentrated reef structure that draws both resident reef fish and open-ocean species. The exposed offshore position brings clearer, blue water with enhanced visibility. Currents can be strong and variable. This is an advanced site for divers comfortable with depth, open-water conditions, and unpredictable current.
+Shark Bank is a deep reef with reported depths of 60-145 ft and typical dive depths of 80-90 ft; Dive Hightide describes it as a deep, multilevel dive and "the closest we have to a coral wall" in Barbados. Barbados.org and Barbados Pocket Guide give 135-145 ft (41-44 m) and describe it as suited to experienced divers. Dive Hightide attributes the name to sharks once drawn by cruise-ship garbage dumping, which the source says has stopped. Sources do not consistently place the site, and the coordinates in this record have not been confirmed against a chart.
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 18–44 m |
-| Difficulty | Advanced |
-| Entry Type | Boat |
-| Site Type | Reef |
-| Visibility | 25–35 m |
-| Current | Light to strong (variable) |
-| Water Temp | 26–28°C |
+- **Location**: Not consistently placed by sources
+- **Entry Type**: Boat dive
+- **Site Type**: Reef
+- **Difficulty Level**: Advanced
+- **Maximum Depth**: 43 meters
 
 ## Marine Life
 
-Shark Bank draws the largest aggregations of open-ocean pelagic species available in Barbados. Large schools of horse-eye jacks and bar jacks sweep through the site in the current lanes. Barracuda are consistently present. Spotted eagle rays pass at the reef edge. The deep reef sections carry large barrel sponges, gorgonians, and sea fans. Note: while the site is named "Shark Bank," the Barbados.org shark resource notes that sharks are not commonly encountered in Barbados coastal waters overall; any shark sightings here should be treated as exceptional rather than guaranteed.
+Sea turtles and parrotfish are reported by Barbados.org and Barbados Pocket Guide.
 
-## Dive Profile
+## Notes for Divers
 
-Descent to the shallower bank sections at approximately 18–20 metres, then work the deeper sections to 30–35 metres maximum within NDL limits. Plan descent early to maximise bottom time at the deeper sections where pelagic activity is greatest. Deploy DSMB for the open-water ascent. Live-boat pickup may be standard depending on operator and conditions.
-
-## Entry and Exit
-
-Boat dive from west coast Barbados operators — the offshore position requires a 15–25 minute boat run. Entry by backward roll. DSMB required for all open-water ascents.
-
-## Tips and Recommendations
-
-Best dived early morning in calm conditions when the crossing is most comfortable. This site demands advanced diver experience, particularly comfort with open-water ascents and depth management at 30+ metres. Always confirm current state with operators before committing to the site. The deepest sections (40+ metres) exceed standard recreational limits for most certifications.
-
-## Safety Considerations
-
-Maximum depth of 43–44 metres exceeds recreational limits for most standard certifications — 30 metres is the practical recreational maximum for most divers. Do not exceed planned depth. DSMB required for all ascents in open water. The offshore position makes incident response more complex than at inshore sites. Strong currents require drift diving experience. Minimum Advanced Open Water certification recommended.
-
-## Photography
-
-Shark Bank offers open-ocean pelagic photography unavailable at Barbados's shallower inshore sites. Schooling jack formations against open-water blue, eagle ray encounters, and deep-reef barrel sponge compositions are the primary subjects. The exceptional offshore clarity improves colour reproduction at depth.
+- Depths to 44 m exceed recreational limits; plan accordingly.
+- Dive Hightide lists it as Intermediate to Advanced.
 
 ---
-*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://divebarbadosblue.com/scuba-diving/barbados-dive-sites/reef-diving), [Villa Sunnyside Barbados](https://villasunnysidebarbados.com/scuba-diving-in-barbados/). Last updated 2026-07-17. (Corrected the Barbados Blue link on re-audit — the "about-us" dive-sites page does not list Shark Bank; the reef-diving subpage does.)*
+*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados.org dive sites](https://barbados.org/divesite.htm), [Barbados Pocket Guide](https://www.barbadospocketguide.com/barbados-attractions/shipwrecks.html). Last updated 2026-12-04.*

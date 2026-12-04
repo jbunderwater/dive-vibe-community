@@ -13,41 +13,26 @@ addedBy: scubadiving_bb_corroboration
 
 # Fisherman's
 
-A sandy bottom dive with scattered coral heads between Holetown and the Stavronikita area — a different profile from Barbados's typical barrier reef dives, known for stingrays and peacock flounders on the sandy substrate.
+A sandy area with scattered coral heads on the west coast, suited to a wide range of divers.
 
 ## Overview
 
-Fisherman's is located on the west coast between Holetown and the Stavronikita wreck site. It provides a contrast to Barbados's typical barrier reef dives — the bottom is primarily sandy with isolated coral heads rather than continuous reef. This open topography makes it an effective site for spotting rays and bottom-dwelling species. Barbados Blue and Dive Hightide both include it in west coast dive itineraries. Multiple operators pair it with deeper reef or wreck sites for two-tank trips. Wikivoyage's regional dive-site directory independently lists "Fisherman's" as one of the reef sites on the stretch of coast running west to Holetown, corroborating both its existence and general location. (On re-audit, the Barbados Blue dive-site page previously cited here does not actually name this site, so that citation has been replaced.) The relaxed depth and calm conditions make it suitable for all experience levels. Visibility is 15–25 metres. Water temperature is 26–28°C.
+Fisherman's is described by Reefers and Wreckers as a large flat sandy area with isolated coral heads, suitable for all divers, and by Active Caribbean Travel as scattered coral heads. Wikivoyage lists it among the reefs on the west coast up to Holetown, and Visit Barbados names it with Dottins and Church Point among reefs in the Folkestone Marine Park. No source consulted gives a depth figure.
 
 ## Site Information
-- **Location**: West coast, between Holetown and the Stavronikita wreck area
+- **Location**: West coast, Holetown area
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light
-- **Best Time**: Year-round; calmest December to April
 
 ## Marine Life
 
-The sandy bottom is prime territory for southern stingrays, which are frequently spotted resting between coral heads or gliding across the sand. Peacock flounders camouflage themselves on sandy patches. Moray eels inhabit the coral heads. Parrotfish graze the coral surfaces. Schools of tropical fish congregate around each coral formation. Spotted drum and trumpetfish are also reported at this site. Hawksbill turtles are present on the adjacent reef areas.
+Reefers and Wreckers reports stingrays, peacock flounders, moray eels, parrotfish, French angelfish and rock beauties; Active Caribbean Travel reports tropical fish, rays and eels.
 
-## Dive Profile
+## Notes for Divers
 
-Navigate between coral heads across the sandy bottom at a maximum of 18 metres. The open layout makes navigation easy. Excellent bottom time available at this moderate depth.
-
-## Entry and Exit
-
-Boat dive from Holetown or Bridgetown operators. Often paired with the Stavronikita or a reef site for two-tank trips.
-
-## Tips and Recommendations
-
-Scan the sandy areas carefully for camouflaged peacock flounders and resting stingrays — both species blend into the substrate. Each coral head is a miniature ecosystem worth exploring. Good site for macro photography on the coral heads.
-
-## Safety Considerations
-
-One of Barbados's most relaxed dive sites. Light currents and moderate depth make it very manageable. Standard boat dive safety applies.
+- Depth is not confirmed by any source; the recorded 18 m is unverified.
 
 ---
-*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Wikivoyage](https://en.wikivoyage.org/wiki/Diving_in_Barbados), [Barbados.org](https://barbados.org/divesite.htm). Last updated 2026-07-17.*
+*Sources: [Active Caribbean Travel](https://activecaribbeantravel.com/barbados-diving/barbados-diving-west-coast-dive-sites/), [Reefers and Wreckers](https://scubadiving.bb/dive/), [Visit Barbados](https://visitbarbados.org/diving-20-reasons-to-dive-in-barbados), [Wikivoyage: Diving in Barbados](https://en.wikivoyage.org/wiki/Diving_in_Barbados). Last updated 2026-12-04.*
