@@ -13,38 +13,37 @@ addedBy: osm_import
 
 # Dom João de Castro Bank
 
-The only seamount in the Atlantic with shallow-water hydrothermal activity — an underwater volcano between Terceira and São Miguel, now a Protected Marine Area.
+An offshore volcanic seamount between Terceira and São Miguel with shallow hydrothermal venting, now a protected marine area.
 
 ## Overview
 
-Dom João de Castro Bank is the only seamount in the Atlantic Ocean with energetic shallow-water hydrothermal activity and the only Atlantic seamount classified as a Protected Marine Area (IUCN wilderness designation, 2011, covering 16.31 km²). Located between São Miguel and Terceira islands on the Terceira Rift, the seamount rises from 1,000 metres depth to a summit 13 metres below the surface. At the summit sits a caldera approximately 300–600 metres in diameter, with the interior floor at 50 metres depth.
+Dom João de Castro is an isolated seamount on the Terceira Rift between Terceira and São Miguel. Its summit is at about 13 m (Wikipedia, dive.visitazores.com; Portugal Dive gives 12 m). A submerged caldera 300–600 m across, with a floor at about 50 m, caps the seamount (Santos et al., 2010; Portugal Dive gives a crater of about 450 m). Santos et al. describe it as unique in the Atlantic for energetic shallow-water hydrothermal activity: gas and warm fluids, mainly CO2 with lesser H2S, H2 and CH4, are released at 16–45 m in the northwestern part of the caldera, visible to divers as bubbles. Sources differ on the extent of the vent area: Santos et al. give a small area of about 100 × 50 m, while Wikipedia gives a fumarole field of about 1,600 m².
 
-A fumarole field of approximately 1,600 m² occupies the northwestern sector of the caldera (16–45 m depth), releasing gas and warm fluid visible as bubbles from the surface. Scientific literature identifies two hydrothermal zones: a white zone with high hydrogen sulphide and methane content, and a yellow zone characterised by elevated iron and manganese. Reported temperatures vary by source: one peer-reviewed study reports the white zone at ~37°C and the yellow zone at ~60°C; another study reports higher values of ~39°C (bleached areas) and ~83°C (yellowish areas). The discrepancy likely reflects measurement methodology and temporal variability.
+The shallow part of the bank was formed by an eruption in 1720 that built a temporary island. Wikipedia dates its start to 31 December 1720 and reports that the island lasted about two years; Santos et al. report a cone about 1 km across and 150 m high that was eroded in four months, while Wikipedia gives figures of 1.5 km long and 250 m high (and elsewhere 900 m across and 180 m high). The sources do not reconcile these figures.
 
-An eruption in December 1720 briefly created an island — locally called 'Ilha Nova' (New Island) — approximately 1.5 km long and 250 m high, which marine erosion destroyed within two years. Additional seismic activity was recorded in 1997. The site sits roughly equidistant between São Miguel and Terceira; boat transit takes 110–160 minutes depending on departure port — from Praia da Vitória or Angra do Heroísmo on Terceira, or from Ponta Delgada on São Miguel — making this an expedition dive.
+Wikipedia lists the bank as a Protected Marine Area of 16.31 km², created in 2011 (IUCN category Ib); Santos et al. describe it as a Natura 2000 site. The site is about 37 nautical miles from Terceira (Portugal Dive). dive.visitazores.com gives boat times of about 110 minutes from Praia da Vitória, 140 minutes from Angra do Heroísmo and 160 minutes from Ponta Delgada. It is a seamount dive in open water, listed for Advanced Open Water divers and recommended only for experienced divers.
 
 ## Site Information
 
-- **Location**: Between São Miguel and Terceira, ~37 NM from Terceira Island
+- **Location**: Between São Miguel and Terceira, about 37 nautical miles from Terceira
 - **Entry Type**: Boat dive
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 60 meters
-- **Typical Visibility**: 30–50 meters (exceptional — fumarole bubbles enhance clarity)
+- **Maximum Depth**: 60 meters (average 18 m)
+- **Typical Visibility**: Described as very clear water
 - **Current**: Moderate to strong
-- **Best Time**: June to September
+- **Best Time**: Not reported by the sources reviewed
 
 ## Marine Life
 
-Wahoos, yellowmouth barracuda, Atlantic bonito, Almaco jacks, Bermuda chubs, Spanish mackerel, loggerhead turtles, and devil rays. Giant oceanic manta rays have been observed at this site. A unique hydrothermal-adapted mollusc community has been documented in peer-reviewed oceanographic literature; approximately 220 species have been recorded in the broader bank area.
+dive.visitazores.com lists yellowmouth barracudas, Atlantic bonitos, Almaco jacks, Bermuda chubs, wahoos, loggerhead turtles (*Caretta caretta*) and devil rays (*Mobula tarapacana*). Portugal Dive reports devil/manta rays often in groups, schools of barracuda and amberjack, Bermuda chubs, wahoos and occasional loggerhead turtles. Wikipedia also names the giant oceanic manta ray among species recorded at the bank and reports about 220 identified species for the bank overall. Santos et al. report that mollusc assemblages around the vents differ from those outside the vent influence.
 
 ## Tips and Recommendations
 
-- The only shallow-water hydrothermal seamount in the Atlantic
-- Two hydrothermal zones with visually distinct colours — white (high H₂S) and yellow (high Fe and Mn) — approximately 50 m apart; temperatures reported at 37–83°C (sources vary)
-- Protected Marine Area — no anchoring; mooring buoy required
-- 110–160 minute boat ride from Terceira (Praia da Vitória or Angra do Heroísmo) or São Miguel (Ponta Delgada) — true expedition diving; weather-dependent
-- The caldera erupted in 1720 and briefly formed a visible island
+- Marine protected area — dive responsibly (Portugal Dive stresses responsible diving)
+- Long open-water crossing; the trip is weather-dependent
+- Water temperature of 18–24 °C reported by Portugal Dive
+- Far from a harbour, with moderate to strong currents
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/banco-d-joao-de-castro), [Wikipedia – Dom João de Castro Bank](https://en.wikipedia.org/wiki/Dom_Jo%C3%A3o_de_Castro_Bank), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/banco-dom-joao-de-castro-89.html), [Santos et al. (2010), Oceanography](https://tos.org/oceanography/assets/docs/23-1_santos1.pdf). Last updated 2026-08-25.*
+*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/banco-d-joao-de-castro), [Wikipedia – Dom João de Castro Bank](https://en.wikipedia.org/wiki/Dom_Jo%C3%A3o_de_Castro_Bank), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/banco-dom-joao-de-castro-89.html), [Santos et al. (2010), Oceanography](https://tos.org/oceanography/assets/docs/23-1_santos1.pdf). Last updated 2026-12-04.*
