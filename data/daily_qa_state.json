@@ -2,14 +2,6 @@
   "rotation_started": "2026-11-27",
   "destinations_per_day": 6,
   "queue": [
-    "australia",
-    "azores",
-    "bahamas",
-    "bali",
-    "banda-sea",
-    "barbados",
-    "belize",
-    "belize-barrier-reef",
     "bermuda",
     "bocas-del-toro",
     "bonaire",
@@ -182,7 +174,15 @@
     "ambon",
     "andaman-islands",
     "antigua-and-barbuda",
-    "aruba"
+    "aruba",
+    "australia",
+    "azores",
+    "bahamas",
+    "bali",
+    "banda-sea",
+    "barbados",
+    "belize",
+    "belize-barrier-reef"
   ],
   "history": [
     {
@@ -4088,6 +4088,95 @@
       },
       "errors": [],
       "pr_url": "https://github.com/jbunderwater/dive-vibe-community/pull/182"
+    },
+    {
+      "date": "2026-12-04",
+      "slugs": [
+        "azores",
+        "bahamas",
+        "bali",
+        "banda-sea",
+        "barbados",
+        "belize-barrier-reef"
+      ],
+      "skipped_group_slugs": [
+        "australia",
+        "belize"
+      ],
+      "notes": "australia and belize are isGroup parent slugs with no data files and were skipped per precedent, so the six real destinations after them were audited. Perplexity MCP was unavailable; research used WebSearch/WebFetch, and domains returning 403/404 were dropped from citations. No site was newly validated except in banda-sea, where 10 already-tagged sites were re-confirmed from freshly fetched pages. Aggregate hallucinations_removed and marine_life_stripped mix units across destinations (claims, pages, species names) - see by_destination notes.",
+      "summary": {
+        "sites_total": 119,
+        "sites_validated_today": 10,
+        "sites_re_audited": 98,
+        "hallucinations_removed": 280,
+        "marine_life_stripped": 230,
+        "wreck_conflicts_flagged": 36,
+        "sites_unresolved": 49,
+        "by_destination": {
+          "azores": {
+            "sites_total": 14,
+            "sites_validated_today": 0,
+            "sites_re_audited": 10,
+            "hallucinations_removed": 70,
+            "marine_life_stripped": 40,
+            "wreck_conflicts_flagged": 10,
+            "sites_unresolved": 4,
+            "notes": "All 10 validated sites re-audited with 3+ domains each (Gruta dos Enxareus and Caneiro dos Meros lean on a tourism-portal page seen only via search excerpt). Dori and SS Slavonia pages now carry source ranges for length, tonnage, depth and loss details; Dori identity follows the official Azores heritage guide plus MARAD. Depth: Princess Alice Bank 35->60, Slavonia 18->15. Santa Iria, Bahia de Capelas, Lagoa and Rostro de Cao stay unvalidated (listing-only sources). Follow-ups: Princess Alice Bank, Fradinhos and Slavonia coordinates differ from published positions."
+          },
+          "bahamas": {
+            "sites_total": 26,
+            "sites_validated_today": 0,
+            "sites_re_audited": 22,
+            "hallucinations_removed": 24,
+            "marine_life_stripped": 17,
+            "wreck_conflicts_flagged": 6,
+            "sites_unresolved": 16,
+            "notes": "10 sites re-confirmed at 3+ domains (C-46, Sapona, Tiger Beach, Shark Arena, Shark Wall, Willaurie, Ray of Hope, Devil's Backbone, Current Cut, Current Cut Eleuthera). 12 previously validated sites did not reach 3 confirmed domains this pass and keep their prior tags; 4 stay unvalidated. marine_life_stripped is a page count. Depth: Willaurie 19->18, Devil's Backbone 8->11. Follow-ups for a maintainer: Current Cut / Current Cut Eleuthera are the same channel; Lost Blue Hole Andros, Highborn Key Wall, Stuart Cove Wall and Shark Rodeo Cat Island have no source using those names; Glass Window Bridge and Shark Wall depth/difficulty differ from sources."
+          },
+          "bali": {
+            "sites_total": 34,
+            "sites_validated_today": 0,
+            "sites_re_audited": 24,
+            "hallucinations_removed": 34,
+            "marine_life_stripped": 33,
+            "wreck_conflicts_flagged": 11,
+            "sites_unresolved": 21,
+            "notes": "13 sites confirmed at 3+ fetched domains (USAT Liberty, Kubu Wreck, Coral Garden Tulamben, Drop-off, Seraya Secrets, Emerald, Pyramids, Lipah Bay, Jemeluk Wall, Manta Point, Crystal Bay, Gili Mimpang, Gili Biaha). 11 re-audited sites have only 1-2 site-specific sources; 10 sites had no retrievable source and were trimmed to structural facts (last_qa_date not bumped). hallucinations_removed and marine_life_stripped are file counts. Difficulty: Kubu Wreck -> Advanced, Manta Point and Drop-off -> Intermediate. Liberty and Kubu pages carry source ranges. overview.md not yet reviewed."
+          },
+          "banda-sea": {
+            "sites_total": 13,
+            "sites_validated_today": 10,
+            "sites_re_audited": 13,
+            "hallucinations_removed": 78,
+            "marine_life_stripped": 24,
+            "wreck_conflicts_flagged": 0,
+            "sites_unresolved": 3,
+            "notes": "10 sites confirmed at 3+ domains fetched today; Jackpot, Nailaka Wall and Tanjung Cengkeh have 1-2 sources and keep prior validated tags with trimmed validation_source. No wrecks. Several unreachable domains dropped from citations. Batu Belanda depth 30->24. All sites remain Advanced. Follow-ups: Batu Payung, Nailaka Wall and Pohon Miring coordinates look off against island geography."
+          },
+          "barbados": {
+            "sites_total": 22,
+            "sites_validated_today": 0,
+            "sites_re_audited": 22,
+            "hallucinations_removed": 57,
+            "marine_life_stripped": 108,
+            "wreck_conflicts_flagged": 7,
+            "sites_unresolved": 2,
+            "notes": "20 of 22 sites re-confirmed at 3+ domains; Bell Buoy Reef (2 sources) and Coconut Court Reef (1 source) are below the bar and keep prior tags. marine_life_stripped is an approximate species-name count. Source ranges written into Stavronikita, Berwyn, Ce-Trek, Pamir, Friars Craig, Lord Combermere and The Barge. No Wikipedia article was reachable for any Barbados wreck, so cross-checks used Divernet, Caribbean Beat, Wikivoyage and operator pages. Depth: Bright Ledge 20->40, Maycocks Bay 38->40, Little Sandy Lane 24->43, Bell Buoy 22->21. Follow-ups: Pamir, Friars Craig, Bright Ledge, Dottin's Reef, Shark Bank and Bell Buoy coordinates look misplaced."
+          },
+          "belize-barrier-reef": {
+            "sites_total": 10,
+            "sites_validated_today": 0,
+            "sites_re_audited": 7,
+            "hallucinations_removed": 17,
+            "marine_life_stripped": 8,
+            "wreck_conflicts_flagged": 2,
+            "sites_unresolved": 3,
+            "notes": "7 validated sites re-audited with 3+ domains (Gallows Point Reef is borderline: one domain seen only in search results). Rusty Barge Wreck's single source was unreachable, so it was not re-audited; Catalan Rocks and Columbus Reef stay unvalidated. marine_life_stripped is a site count. Ermlund and M/V Transfer pages carry source ranges. Depth: Long Caye Aquarium 18->42, Half Moon Wall 40->42, Gallows Point Reef 33->21. Half Moon Wall kept at Advanced by the orchestrator (sources rate it Intermediate, depth 42 m). Follow-ups: Rusty Barge Wreck coordinates plot in the Belize City lagoon; Ermlund and M/V Transfer depths unsourced; Long Caye Aquarium is Intermediate at 42 m."
+          }
+        }
+      },
+      "errors": [],
+      "pr_url": "https://github.com/jbunderwater/dive-vibe-community/pull/183"
     }
   ]
 }

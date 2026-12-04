@@ -13,32 +13,30 @@ addedBy: osm_import
 
 # Rostro de Cao
 
-A small volcanic islet off São Miguel's south coast near São Roque — named for its dog-face rock profile above the waterline.
+A listed dive site at the Rosto de Cão rock formation on the south coast of São Miguel; few site-specific dive sources are available.
 
 ## Overview
 
-Rostro de Cão (Dog's Face) is a coastal volcanic islet and rock formation on the south coast of São Miguel, located near São Roque between Ponta Delgada and Lagoa. The islet is named for a natural rock formation resembling a dog's face, visible from the coastline. The surrounding underwater terrain consists of basalt volcanic rock typical of the Azores south coast. The area is accessible by boat from Ponta Delgada.
+Rosto de Cão (Dog's Snout) takes its name from a coastal rock formation that resembles a dog's muzzle from some angles; Komoot describes the islet as a landmark of the area and lists it as a beach and swimming spot. DivePlannerPro has a dive listing for the site on São Miguel's south coast, but no depth, current, marine life or entry details were found in site-specific dive sources.
 
 ## Site Information
 
-- **Location**: Near São Roque, south coast, São Miguel, Azores
+- **Location**: South coast, São Miguel, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
-- **Typical Visibility**: 10–25 meters
-- **Current**: Variable
-- **Best Time**: May to October
+- **Typical Visibility**: Not confirmed by site-specific sources
+- **Current**: Not confirmed by site-specific sources
+- **Best Time**: Not confirmed by site-specific sources
 
 ## Marine Life
 
-No site-specific marine life records found. Typical south-coast Azorean reef species expected — groupers, wrasse, octopus, and moray eels on the volcanic basalt reef. Regional species data should not be attributed specifically to this site.
+The destination's regional Azorean fauna applies, but no site-specific marine life reports were found for this site.
 
 ## Tips and Recommendations
 
-- Named for the dog-face profile visible in the rock formation above water
-- Close to Ponta Delgada — easy day-trip access
-- Volcanic basalt underwater landscape typical of the Azores south coast
+- Confirm depth, entry and conditions with a local São Miguel dive operator before diving
 
 ---
-*Description based on general south-coast São Miguel diving characteristics. No site-specific dive sources found for this site. Last updated 2026-07-17.*
+*Sources: [DivePlannerPro](https://diveplannerpro.com/spots/pt/sao-miguel/rostro-de-cao-sao-miguel-xx), [Komoot](https://www.komoot.com/highlight/7430639). Only generic listings were found; no site-specific operator sources. Last updated 2026-12-04.*

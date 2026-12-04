@@ -13,38 +13,36 @@ addedBy: osm_import
 
 ## Mandarin City
 
-Mandarin City is a shallow muck dive site in Banda Neira, located in front of Hotel Maulana near the old town harbour. It is specifically noted for a dense concentration of mandarinfish (*Synchiropus splendidus*) in 2–3 m of water, making it snorkeller-accessible as well as suitable for divers. Multiple sources describe it as one of the most reliable mandarinfish mating display sites in the Banda Islands.
+Mandarin City is the shore-entry mandarinfish site in front of Hotel Maulana at Banda Neira. Bottles Up Diving describes a dive site in front of the hotel where "you cannot miss the Mandarin fish" performing their mating dances in the late afternoon. A ScubaBoard poster reports the mandarins at about 3 m depth and notes you can even photograph them snorkelling. None of the sources consulted use the name "Mandarin City" itself; it is the name used in this database for the Maulana frontage site.
 
 ## Overview
 
-The site consists of shallow rubble, broken coral heads, and jetty rubble in front of the Banda Neira waterfront. Mandarinfish inhabit the small coral heads and rubble piles, emerging at dusk to perform their brief mating display. Divers settle over the rubble in just a few metres of water as the fish emerge in pairs.
-
-By day, the site also rewards slow exploration: scorpionfish and crocodilefish rest on the rubble, pipefish hide among the structure, and juvenile batfish inhabit the old stone surrounds near the adjacent pier. The shallow depth and shore-entry access make this the physically easiest dive in the Banda Islands. It is nonetheless rated Advanced here in line with the destination's remote, liveaboard-only access — most operators recommend Advanced Open Water certification as a baseline for the itinerary as a whole, even for individually calm sites like this one.
+Bottles Up Diving reports that the main pier of Banda Neira is only 25 m from the starting point, and that the pier is covered in sponges, soft corals and ascidians sheltering juvenile batfish, pipefish, crocodilefish, scorpionfish and large moray eels. It describes the site as a muck dive that is also good for snorkelling. A Lovely Planet describes a house site where mandarinfish appear around sunset in 2-3 m of water, and Calico Jack Charters reports mandarin fish gathering in the shallows among stones from collapsed sea walls and jetties.
 
 ## Dive Profile
 
-Shore entry to a maximum of 12 m, with most productive mandarinfish habitat in 2–8 m. No significant current. Ideal for dusk dives (30–60 minutes before sunset) and night dives.
+Shallow shore dive. Mandarinfish are reported at about 2-3 m and active in the late afternoon to sunset. No site-specific maximum depth or current rating was found in the sources consulted.
 
 ## Marine Life
 
-- Mandarinfish (dense colony; best at dusk during mating display)
-- Scorpionfish and crocodilefish on rubble
-- Pipefish and juvenile batfish
-- Moray eels in stone rubble
+Site-specific reports (Bottles Up Diving, ScubaBoard, A Lovely Planet):
+
+- Mandarinfish (late afternoon to sunset)
+- Juvenile batfish, pipefish, crocodilefish, scorpionfish
+- Large moray eels
 
 ## Entry / Exit
 
-Shore entry from the Banda Neira waterfront in front of Hotel Maulana. One of the few accessible shore dives in the Banda Islands.
+Shore entry from the waterfront in front of Hotel Maulana, with the main pier a short distance away.
 
 ## Tips
 
-- Arrive 30–45 minutes before sunset and settle into position over the rubble before the mandarinfish emerge
-- Use a small red-filtered torch for the dusk approach — bright white lights cause the fish to retreat
-- Avoid touching or stirring up the rubble substrate, which disturbs resting fish
+- Arrive in the late afternoon and settle in before the mandarinfish emerge
+- Avoid touching or stirring the rubble
 
 ## Photography
 
-A dedicated macro site. Use a macro lens or wet diopter for mandarinfish portraits. The dusk light creates a challenging low-light environment — set your camera for low-light macro before the dive.
+A macro site; low light at dusk calls for a macro setup prepared in advance.
 
 ---
-*Sources: [Merapi Tours - Banda Archipelago Dive Spots](https://www.merapitours.com/indonesia/moluccas/dive-spots-banda-archipelago), [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [All Star Liveaboards - Banda Sea Guide](https://allstarliveaboards.com/banda-sea-dive-liveaboard-forgotten-islands/), [A Lovely Planet - Banda Islands Diving Guide](https://www.alovelyplanet.com/banda-islands-diving-guide/), [ScubaBoard - Banda Sea](https://scubaboard.com/community/threads/banda-sea.579226/). Last updated 2026-07-17.*
+*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [ScubaBoard - mandarin fish at Banda Neira](https://www.scubaboard.com/community/goto/post?id=7285040), [A Lovely Planet - Banda Islands Diving Guide](https://www.alovelyplanet.com/banda-islands-diving-guide/), [Calico Jack Charters - Banda Dive Spots](https://calicojackcharters.com/dive-spots-banda/). Last updated 2026-12-04.*

@@ -13,11 +13,11 @@ addedBy: osm_import
 
 # Lagoa
 
-A south coast dive site near the municipality of Lagoa on São Miguel — volcanic reef in the island's primary diving area.
+A listed dive site near the municipality of Lagoa on São Miguel; few site-specific dive sources are available.
 
 ## Overview
 
-Lagoa is located on the south coast of São Miguel near the municipality of Lagoa. The south coast is São Miguel's primary diving area, offering more sheltered conditions and generally better visibility than the north coast. The volcanic terrain features rocky reef, arches, and sandy patches. Nearby documented sites in this area include Arcos da Caloura (cave system, 18 m) to the east and various reef sites along the south coast.
+Lagoa is listed as a dive spot on São Miguel's south coast. Zentacle lists it with no details or ratings and DivePlannerPro gives only generic text, so no dependable site-specific information on depth, entry or conditions was found. The nearby Caloura area has better-documented sites, such as Arcos da Caloura.
 
 ## Site Information
 
@@ -26,19 +26,18 @@ Lagoa is located on the south coast of São Miguel near the municipality of Lago
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
-- **Typical Visibility**: 10–25 meters
-- **Current**: Light to moderate
-- **Best Time**: May to October
+- **Typical Visibility**: Not confirmed by site-specific sources
+- **Current**: Not confirmed by site-specific sources
+- **Best Time**: Not confirmed by site-specific sources
 
 ## Marine Life
 
-No site-specific marine life records found for this named site. Typical south-coast Azorean reef species are expected — groupers, wrasse, parrotfish, stingrays, chromis, combers, moray eels, octopus, and nudibranchs. Regional species data should not be attributed specifically to this site.
+The destination's regional Azorean fauna applies, but no site-specific marine life reports were found for this site.
 
 ## Tips and Recommendations
 
-- On São Miguel's more sheltered and diveable south coast
-- Close to Arcos da Caloura cave system — can be combined as a dive trip
-- Volcanic geology typical of the Azores
+- Confirm depth, entry and conditions with a local São Miguel dive operator before diving
+- Arcos da Caloura, a documented cave site, is nearby
 
 ---
-*Description based on general south-coast São Miguel diving characteristics. No site-specific dive sources found for this named site. Last updated 2026-07-17.*
+*Sources: [DivePlannerPro](https://diveplannerpro.com/spots/pt/sao-miguel/lagoa-sao-miguel-xx), [Zentacle – Azores](https://www.zentacle.com/loc/pt/aores). Only generic listings were found; no site-specific operator sources. Last updated 2026-12-04.*

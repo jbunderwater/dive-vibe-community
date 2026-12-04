@@ -8,12 +8,12 @@ Atlantic paradise with blue sharks, mobula rays, and pristine volcanic formation
 
 ## Description
 
-Azores is a notable diving destination in the Europe region, offering diverse dive sites with depths ranging from 35 to 35 meters. Water temperatures average 10-25°C (50-77°F), with visibility typically reaching 10-40 meters (30-130 feet). The diving season runs May to October, with the best conditions during May to October.
+Azores is a notable diving destination in the Europe region, offering seamounts, volcanic reefs, caves and wrecks across several islands. Operator listings report water temperatures of 16-24°C (61-75°F). Season dates vary by site; for example, the Princess Alice Bank expedition season runs from early July to the end of September.
 
 ### Diving Opportunities
 
 - **Boat Diving**: Boat-accessible sites reached through local dive operators
-- **Wreck Diving**: Historic shipwrecks preserved in the region's waters
+- **Wreck Diving**: Wrecks including the Dori (São Miguel) and the Slavonia (Flores), both underwater archaeological parks
 - **Night Diving**: After-dark diving reveals nocturnal marine species and different reef behaviors
 
 ### Accessibility
@@ -26,16 +26,16 @@ Azores is a notable diving destination in the Europe region, offering diverse di
 
 ### Marine Life & Environment
 
-- **Water Conditions**: Water temperatures range from 10-25°C (50-77°F) with visibility of 10-40 meters (30-130 feet). Currents are generally light to moderate.
-- **Marine Biodiversity**: The waters support diverse marine ecosystems including groupers, moray eels, octopus, barracuda, sea bream, amberjack, nudibranchs, seahorses, posidonia seagrass, red coral.
+- **Water Conditions**: Operator listings report water temperatures of 16-24°C (61-75°F). Currents range from weak at sheltered coastal sites to moderate or strong at offshore seamounts and banks.
+- **Marine Biodiversity**: Regional fauna varies by site; see individual site pages for site-specific reports.
 - **Conservation**: Local conservation efforts help protect marine habitats and ensure sustainable diving practices.
 
 ## Additional Information
 
-- **Best Time to Visit**: May to October. Outside the main season, conditions may be less favorable.
+- **Best Time to Visit**: Varies by site and island; check with local operators.
 - **Currency**: Euro (EUR)
 - **Language**: Portuguese
-- **Safety**: Always dive within certification limits. Be aware of cold water (north), currents, boat traffic. Verify the location of the nearest hyperbaric chamber before diving.
+- **Safety**: Always dive within certification limits. Be aware of currents, weather-dependent offshore trips and boat traffic. Verify the location of the nearest hyperbaric chamber before diving.
 
 ---
-*Sources: [PADI - Diving in the Azores](https://www.padi.com/diving-in/azores/), [Visit Azores - Dive Spots](https://dive.visitazores.com/en/divespots), [Bluewater Dive Travel - Azores Diving](https://www.bluewaterdivetravel.com/destination/azores-diving), [SCUBA Travel - Portugal Diving (Azores)](https://www.scubatravel.co.uk/europe/portugal-diving.html), [Azores Getaways - Diving in the Azores](https://azoresgetaways.com/en-us/destination/azores/general-articles/diving-azores). Last updated 2026-04-04.*
+*Sources: [PADI - Diving in the Azores](https://www.padi.com/diving-in/azores/), [Visit Azores - Dive Spots](https://dive.visitazores.com/en/divespots), [Bluewater Dive Travel - Azores Diving](https://www.bluewaterdivetravel.com/destination/azores-diving), [SCUBA Travel - Portugal Diving (Azores)](https://www.scubatravel.co.uk/europe/portugal-diving.html), [Azores Getaways - Diving in the Azores](https://azoresgetaways.com/en-us/destination/azores/general-articles/diving-azores). Last updated 2026-12-04.*

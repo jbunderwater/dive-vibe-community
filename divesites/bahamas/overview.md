@@ -4,11 +4,11 @@ addedBy: osm_import
 
 ## Bahamas
 
-World-class diving destination famous for shark encounters, dramatic deep walls, historic wrecks, and mysterious blue holes in crystal-clear Caribbean waters.
+World-class diving destination famous for shark encounters, dramatic deep walls, historic wrecks, and blue holes in crystal-clear Caribbean waters.
 
 ## Description
 
-The Bahamas is one of the world's premier dive destinations, offering diverse dive sites ranging from 5 to 202 meters depth. The archipelago is particularly renowned for three distinct diving experiences: legendary shark dives (Tiger Beach, Shark Wall, Shark Arena), dramatic wall diving (Stuart Cove, Conception Wall, Shark Wall New Providence), and unique blue hole exploration (Dean's Blue Hole, Lost Blue Hole, Thunderball Grotto). Historic wrecks add another dimension, including the Prohibition-era SS Sapona, the WWII-era Curtiss C-46 Commando aircraft, and artificial reefs like the Ray of Hope. Water temperatures range from 26-29°C (79-84°F) year-round, with visibility typically 20-40 meters, occasionally exceeding 100 feet at certain sites. Year-round diving is possible, with optimal conditions December to April.
+The Bahamas is one of the world's premier dive destinations, offering diverse dive sites ranging from 5 to 202 meters depth. The archipelago is particularly renowned for three distinct diving experiences: legendary shark dives (Tiger Beach, Shark Wall, Shark Arena), dramatic wall diving (Stuart Cove, Conception Wall, Shark Wall New Providence), and blue hole and cave features (Dean's Blue Hole, Thunderball Grotto). Historic wrecks add another dimension, including the Prohibition-era SS Sapona, the WWII-era Curtiss C-46 Commando aircraft, and artificial reefs like the Ray of Hope. Water temperatures range from 26-29°C (79-84°F) year-round, with visibility typically 20-40 meters, occasionally exceeding 100 feet at certain sites. Year-round diving is possible, with optimal conditions December to April.
 
 ### Diving Opportunities
 

@@ -13,11 +13,11 @@ addedBy: osm_import
 
 ## Blue Lagoon
 
-Padangbai's most popular shore dive — crystal-clear, calm water with colourful coral bommies and rich marine life at beginner-friendly depths.
+A calm, sheltered bay beside Padang Bai with a white-sand slope and scattered reef.
 
 ## Overview
 
-Blue Lagoon is Padangbai's signature dive site, set in a sheltered bay just east of the ferry port on Bali's east coast. The site starts at 3–5 m over a white sandy bottom scattered with coral bommies and transitions to a deeper wall section on the right side (Tanjung Sari, max 15–18 m). The calm, protected conditions make it the go-to site for Open Water certification training and introductory dives, yet the reef is rich enough to satisfy experienced divers. The crystal-clear water earns the site its name, and visibility regularly exceeds 15 m. It is commonly paired with Gili Tepekong or Gili Mimpang for divers wanting a contrast between gentle and challenging dives.
+Bali Aqua lists Blue Lagoon at Padang Bai as a beginner-level reef and coral garden. A PADI site listing seen in search results describes a small bay just outside Padang Bai with a white-sand slope and scattered coral. Only limited site-specific sources were reviewed.
 
 ## Site Information
 
@@ -26,37 +26,14 @@ Blue Lagoon is Padangbai's signature dive site, set in a sheltered bay just east
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 20 meters
-- **Typical Visibility**: 10–20 m
-- **Current**: Minimal inside the bay
-- **Best Time**: April to November
 
 ## Marine Life
 
-Clownfish in anemones are abundant throughout the bommies. Moray eels occupy coral crevices, and lionfish rest under overhangs. Sweetlips, butterflyfish, parrotfish, and triggerfish are commonly seen. Occasional turtles graze on the reef, and reef sharks have been sighted on the wall section. Nudibranchs and small crustaceans reward patient macro searchers.
-
-## Dive Profile
-
-Enter from the beach and swim out to the bommies at 5–10 m. Follow the coral heads exploring the sandy channels between them before heading right to the Tanjung Sari wall section (15–18 m). Return via the shallow bommies for a relaxed final portion of the dive. Total dive time typically 50–60 minutes. Safety stop at 5 m.
-
-## Entry and Exit
-
-Shore entry from the Blue Lagoon beach. Walk to waist depth and submerge. The beach is a short walk or 5-minute drive from Padangbai town. Boat dives are also available from local operators for a shorter surface swim to the reef.
-
-## Tips and Recommendations
-
-- An ideal site for the first ocean dive of a certification course or a checkout dive
-- The right-hand wall at Tanjung Sari offers more depth and variety for experienced divers
-- Night dives are excellent here — octopus, cuttlefish, and lobster are active after dark
-- Visit on a weekday morning to avoid the peak snorkel tour crowds
-- Combine with Gili Tepekong or Gili Mimpang for a varied diving day from Padangbai
+Bali Aqua names clownfish and sea turtles.
 
 ## Safety Considerations
 
-The bay is very calm, but boat traffic enters and exits the area — be visible when surfacing and deploy an SMB if returning from the wall. Lionfish are present under overhangs; do not touch. Sea urchins inhabit the rocky shore entry; wear booties and shuffle-step near rocks.
-
-## Photography
-
-Excellent natural light in the shallows suits wide-angle reef shots and fish portraits. Clownfish in anemones are predictable subjects. Night dives add octopus, cuttlefish, and nudibranchs. The white sand bottom reflects light beautifully for macro shots.
+Dive within your certification and training limits, and check current, surge and conditions with a local operator before diving.
 
 ---
-*Sources: [PADI - Diving in Bali](https://www.padi.com/diving-in/bali/), [Bali AQua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [Neptune Scuba Diving - Bali Dive Sites](https://neptunescubadiving.com/bali-diving/bali-dive-sites/). Last updated 2026-07-17.*
+*Sources: [Bali Aqua - Padang Bai Diving](https://baliaqua.com/bali-dive-sites/padangbai-diving/), [PADI - Blue Lagoon](https://padi.com/dive-site/indonesia/blue-lagoon). Last updated 2026-12-04.*

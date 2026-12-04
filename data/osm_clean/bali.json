@@ -10,9 +10,9 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "gekodivebali.com,atlantis-bali-diving.com,baliaqua.com,padi.com",
+    "validation_source": "balifundiving.com,nusapenida.org,baliaqua.com",
     "tags": {
-      "description": "Drift dive site with strong currents. Also known as Batu Tiga, requires Advanced Open Water certification. Sloping reefs, craggy rocks and walls covered in hard and soft corals. Visibility often reaches 30 meters. Strong and unpredictable currents especially during full moon. White-tip reef sharks, wobbegong sharks, turtles, mola mola (Jul-Oct).",
+      "description": "Offshore islet (Batu Tiga/Sharks Point), 16-30 m, strong currents; rated Advanced.",
       "name": "Gili Mimpang",
       "place": "islet",
       "scuba_diving:dangers:current": "yes",
@@ -20,7 +20,7 @@
       "scuba_diving:entry": "boat",
       "scuba_diving:type:boat": "yes",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -34,9 +34,9 @@
     "entry_type": "shore",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "en.wikipedia.org,letsdivetulamben.com,diving-indo.com,baliaqua.com",
+    "validation_source": "en.wikipedia.org,pacificwrecks.com,letsdivetulamben.com,diving-indo.com,baliaqua.com,ameddiveexplorer.com,jukungdivebali.com",
     "tags": {
-      "description": "US Army cargo ship launched 1918, torpedoed by Japanese submarine I-66 on 11 January 1942 while carrying railway parts and rubber. Beached at Tulamben same day; slid into sea during 1963 Mount Agung eruption. Lies parallel to shore ~25m offshore, spanning 3-30m depth. Wikipedia records length as ~125m (411ft 6in); dive operators commonly cite 120m. Wreck hull encrusted in soft corals, gorgonian fans, sponges. Marine life: bigeye trevally, bumphead parrotfish (night/dawn), Napoleon wrasse, turtles, reef sharks, great barracuda, garden eels. Wikipedia additionally records a displacement of approximately 13,130 tons; this figure could not be independently corroborated by a second source, so it is noted here with that caveat rather than stated as confirmed.",
+      "description": "US Army cargo ship launched 1918, torpedoed 11 January 1942 about 10 nmi SW of the Lombok Strait and beached at Tulamben; slid into the sea in the 1963 Mount Agung eruption. Sources differ on submarine (I-66 vs I-166), length (about 120 vs 125 m), tonnage (13,130 tons displacement vs 4,809 tons), distance from shore (25 vs 40 m) and depth range (2.5-30 m).",
       "name": "USAT Liberty Wreck",
       "scuba_diving:type:apnoe": "yes",
       "scuba_diving:type:attraction": "yes",
@@ -46,7 +46,7 @@
       "wikidata": "Q2468064",
       "wikimedia_commons": "Category:USAT Liberty (ship, 1918)",
       "wikipedia": "en:USAT Liberty",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -55,18 +55,18 @@
     "lon": 114.522414,
     "osm_id": 2888289769,
     "osm_type": "node",
-    "depth": 20,
+    "depth": 12,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
     "validation_source": "menjanganislandtrip.com,gekodivebali.com,padi.com,balifundiving.com",
     "tags": {
-      "description": "North side of Menjangan Island in West Bali National Park. Shallow reef slopes from 5m to 40m+. Rich hard and soft corals, table corals, gorgonian fans, barrel sponges. Clownfish in anemones throughout shallows. Bigeye trevally, titan triggerfish, scorpionfish, sea turtles, garden eels, large grouper. Sharks (whitetip) occasionally below 20m.",
+      "description": "Shallow coral reef (5-12 m) at Menjangan Island, beginner-friendly; boat entry.",
       "leisure": "marina",
       "name": "Coral Garden",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -82,11 +82,11 @@
     "validated": true,
     "validation_source": "diveconcepts.com,gekodivebali.com,balifundiving.com,padi.com",
     "tags": {
-      "description": "South/east wall of Menjangan Island. Cave entrances at 9-12m depth, wall drops to 60m. Bats inhabit caves at waterline giving site its name. Cave crevasses harbour nudibranchs, electric clams, moray eels, crustaceans. Wall section: large gorgonians, whip corals, barrel sponges. Schools of bigeye trevally, blacktip reef sharks at depth, octopus. Pygmy seahorses on gorgonians 20-30m. Typically dived as continuation from Pos 2 drift.",
+      "description": "Reef with caves and crevices (9-12 m) at Bat Cave Point, Menjangan; 3-40 m (some sources cite up to 60 m); strong currents.",
       "leisure": "marina",
       "name": "Bat Cave",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -98,16 +98,16 @@
     "depth": 15,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Beginner",
+    "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "nusapenida.org,neptunescubadiving.com,mantapointnusapenida.com,twofishdivers.com",
+    "validation_source": "emperordivers.com,baliocean.com,baliaqua.com",
     "tags": {
-      "description": "Southwest coast of Nusa Penida. Manta ray cleaning stations at 8-15m; site extends to 35m on wall. Near year-round manta encounters (reef manta rays). Almost 10% of Nusa Penida manta population are melanistic (all-black) - documented at this site. Confirmed species: bamboo sharks, blue-spotted stingrays, blacktip reef sharks, turtles, nudibranchs, banded sea krait, crown jellyfish, mola mola (seasonal), whale sharks (rare, documented). Boat only; fully exposed to Indian Ocean swell.",
+      "description": "Cleaning station on a limestone rock, 5-15 m, with strong current and surge; manta rays reported year-round.",
       "ele": "-13",
       "name": "Manta Point",
       "sport": "scuba_diving",
       "tourism": "attraction",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -118,18 +118,18 @@
     "osm_type": "node",
     "depth": 29,
     "site_type": "reef",
-    "entry_type": "boat",
+    "entry_type": "both",
     "difficulty": "Intermediate",
     "validated": true,
     "validation_source": "baliaqua.com,atlantis-bali-diving.com,diveconcepts.com",
     "tags": {
-      "description": "Jemeluk Bay, Amed. Balinese temple sculpture on sandy seabed marked by surface buoy. Batfish gather beneath shrine structure. Jemeluk Bay reef hosts lionfish, clownfish in anemones, butterflyfish, triggerfish, stingrays, schools of big-mouth mackerel, garden eels. Coral-covered reef around bay perimeter 10-25m.",
+      "description": "Sunken statues and a small temple forming an artificial reef in Jemeluk Bay, Amed.",
       "name": "Underwater Shrine",
       "scuba_diving:depth": "29",
       "scuba_diving:type": "artificial_reef",
       "sport": "scuba_diving",
       "tourism": "attraction",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -145,7 +145,7 @@
     "validated": false,
     "validation_source": "bluehilltulamben.com",
     "tags": {
-      "description": "Likely the house reef at Bluehill Dive Resort Tulamben, a shallow shore-entry reef (2-15m) between the USAT Liberty Wreck and the Tulamben Wall. Known for statues and stone carvings scattered on the reef. Single source only; requires additional independent validation.",
+      "description": "Reef dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "name": "Blue Hill Dive Site",
       "sport": "scuba_diving",
       "last_qa_date": "2026-07-17"
@@ -164,7 +164,7 @@
     "validated": true,
     "validation_source": "menjanganislandtrip.com,gekodivebali.com,padi.com",
     "tags": {
-      "description": "Western side of Menjangan Island. Sandy-bottomed cavern at 14m lit by ambient light. Cave walls: sponges, electric clams (flash in dim light), small invertebrates. Outside: large grouper, frogfish, anglerfish in overhangs. Pygmy seahorses on gorgonian fans near cave entrance. Wall with gullies and channels. Generally mild currents on this side.",
+      "description": "Cave dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "leisure": "marina",
       "name": "Underwater Cave",
       "natural": "cave_entrance",
@@ -185,7 +185,7 @@
     "validated": true,
     "validation_source": "diveconcepts.com,gekodivebali.com,balifundiving.com",
     "tags": {
-      "description": "Corner point on Menjangan Island where reef wall turns sharply. Currents accelerate around corner. Wall drops vertically from surface to 30m+, covered in gorgonian fans, black coral trees, soft corals. Dense fish aggregations: bigeye trevally, snapper, fusiliers. Blacktip reef sharks at 20-30m. Turtles, large grouper, moray eels. Pygmy seahorses on gorgonians.",
+      "description": "Wall dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "leisure": "marina",
       "name": "Blue Corner",
       "reef": "coral",
@@ -206,7 +206,7 @@
     "validated": true,
     "validation_source": "menjanganislandtrip.com,gekodivebali.com,mimpi.com",
     "tags": {
-      "description": "Menjangan Island main entrance, in front of West Bali National Park ranger station. Gentle sandy slope to 30m. Jetty pilings: ghost pipefish, pipefish, nudibranchs, crustaceans. Sandy slope: garden eels, blue-spotted stingrays, cuttlefish. Batfish near structure. Calm conditions, excellent for training dives.",
+      "description": "Reef dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "leisure": "marina",
       "name": "Post I Jetty",
       "reef": "coral",
@@ -227,7 +227,7 @@
     "validated": true,
     "validation_source": "menjanganislandtrip.com,gekodivebali.com,padi.com",
     "tags": {
-      "description": "Western tip of Menjangan Island. Wall drops to ~30m. Good morning light through shallow corals. Dense juvenile fish nurseries in shallow branching corals. Lionfish, ghost pipefish, moray eels on wall. Turtles feeding on reef crest. Reef sharks and trevally at depth. Batfish mid-water. Slightly more sheltered than eastern wall sites.",
+      "description": "Reef dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "leisure": "marina",
       "name": "Mangrove Point",
       "reef": "coral",
@@ -248,7 +248,7 @@
     "validated": true,
     "validation_source": "balimarinediving.com,dpmdiving.com,twofishdivers.com",
     "tags": {
-      "description": "Northwest Nusa Penida near Broken Beach (Pasih Uug). Sandy bottom slopes from 5m to 12m then to 30m. Reef mantas often seen at 1-6m, no fixed cleaning stations. ~80% encounter rate. Blue-spotted stingrays, reef sharks, turtles on coral bommies. Mola mola possible July-October. Less exposed than Manta Point. Clownfish, moray eels on bommies.",
+      "description": "Shallow bay on Nusa Penida, maximum about 18 m, with sandy and coral bottoms; single-source description.",
       "name": "Manta Bay",
       "scuba_diving:current": "1",
       "scuba_diving:dangers": "stones",
@@ -258,7 +258,7 @@
       "scuba_diving:maxdepth": "20",
       "scuba_diving:type": "biology",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -269,17 +269,17 @@
     "osm_type": "node",
     "depth": 25,
     "site_type": "wall",
-    "entry_type": "shore",
+    "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
     "validation_source": "baliaqua.com,worldadventuredivers.com,ameddiveexplorer.com",
     "tags": {
-      "description": "Shore-entry wall dive along Amed's northeast Bali coastline. Reef slope drops to wall at ~5m, descends to ~25m. Hard and soft corals, sea fans, sponges. Fusiliers, angelfish, surgeonfish, hawksbill turtles, reef whitetip sharks at depth. Macro: ghost pipefish, frogfish, nudibranchs in sea fans and muck base. Visibility 10-25m. Usually mild currents.",
+      "description": "Coral wall in Amed, typically dived by jukung boat (5-40 m in a combined Bunutan/Amed Wall listing).",
       "name": "Amed wall",
       "scuba_diving:type": "reef;wall;apnoe",
       "sport": "scuba_diving",
       "tourism": "attraction",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -295,11 +295,11 @@
     "validated": true,
     "validation_source": "padi.com,baliaqua.com,neptunescubadiving.com",
     "tags": {
-      "description": "Sheltered bay east of Padangbai ferry port, east Bali. White sandy bottom with coral bommies starting at 5m, wall section (Tanjung Sari) to 15-18m. Shore entry from beach. Ideal for Open Water certification. Clownfish in anemones abundant. Moray eels, lionfish, sweetlips, turtles, reef sharks on wall, nudibranchs. Night dives: octopus, cuttlefish, lobster. Can have unexpected currents.",
+      "description": "Small sheltered bay beside Padang Bai with white sand and scattered reef; beginner level.",
       "name": "Blue Lagoon",
       "scuba_diving:depth": "20",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -315,13 +315,13 @@
     "validated": true,
     "validation_source": "baliaqua.com,indopacificimages.com,padi.com",
     "tags": {
-      "description": "Northern section of Gili Tepekong in Amuk Bay. Less challenging than the south canyon. Huge boulders to swim among and open coral plains. Moderate currents possible but manageable for intermediate divers. Boat dive from Padangbai. Reef and boulder formations 10-25m.",
+      "description": "Side of Gili Tepekong (pinnacles, drop-offs, Blue Hole canyon; 18-30+ m, strong currents). Sources do not distinguish north from south.",
       "name": "Gili Tepekong North",
       "scuba_diving:dangers:current": "yes",
       "scuba_diving:depth": "20",
       "scuba_diving:entry": "boat",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -337,13 +337,13 @@
     "validated": true,
     "validation_source": "baliaqua.com,indopacificimages.com,okdiversbali.com,padi.com",
     "tags": {
-      "description": "The Canyon ('the toilet') - southern section of Gili Tepekong. Dramatic drop-off with swim-through tunnel (28m to 18m), shark boulder, canyon formation. Strong to very strong currents with dangerous downcurrents. Bali's most technically demanding dive site. Whitetip/blacktip reef sharks, sweetlips schools, jacks, groupers, tuna, mola mola (Jul-Oct). Advanced OW + 50 logged dives minimum.",
+      "description": "Side of Gili Tepekong (pinnacles, drop-offs, Blue Hole canyon; 18-30+ m, strong currents). Sources do not distinguish north from south.",
       "name": "Gili Tepekong South",
       "scuba_diving:dangers:current": "yes",
       "scuba_diving:depth": "30",
       "scuba_diving:entry": "boat",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -357,16 +357,16 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "nusapenida.org,scubaboard.com,scubadiverlife.com,purpledivepenida.com",
+    "validation_source": "emperordivers.com,baliocean.com,baliaqua.com",
     "tags": {
-      "description": "Northwest tip of Nusa Penida. Bali's premier site for mola mola (ocean sunfish) July-October; peak August-September. Two shallow reefs on either side of bay plus deep channel to 190m. Powerful downcurrents documented causing multiple accidents and fatalities - advanced divers only. Water temperature drops to 16-18°C during cold upwellings. Mola mola cleaning stations at 20-35m. Also: manta rays, barracuda, giant trevally, whitetip/blacktip reef sharks, turtles, frogfish, wobbegong, nudibranchs.",
+      "description": "Horseshoe bay on Nusa Penida, 5-40 m, with a deep wall outside the bay; mola mola July-October.",
       "name": "Crystal Bay",
       "scuba_diving:access_easyness": "1",
       "scuba_diving:depth": "15",
       "scuba_diving:difficulty": "2",
       "scuba_diving:type": "reef",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -382,11 +382,11 @@
     "validated": true,
     "validation_source": "nusapenida.org,purpledivepenida.com,aquamarinediving.com",
     "tags": {
-      "description": "North coast of Nusa Penida, near sacred Ped temple. Drift dive along wall with wide shallow plateau. Turtles regularly on plateau. Whitetip reef sharks, barracuda, mola mola (Jul-Oct peak). Moderate drift current; pull-out currents and occasional downdrafts possible. Visibility 25-30m. Boat from Toyapakeh (15-20 min). Links seamlessly with SD Point.",
+      "description": "Drop-off with barrel sponges and whip corals on Nusa Penida's north coast; variable current; single-source description.",
       "name": "Ped",
       "scuba_diving:type": "reef",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -402,7 +402,7 @@
     "validated": true,
     "validation_source": "balifabdive.com,padi.com,divenavigator.com,diveconcepts.com",
     "tags": {
-      "description": "Shore-entry reef in Amed area. Coral clump rising from sandy bottom. Nutrient-rich Lombok Strait waters. Schools of snappers, platax (batfish), fusiliers. Tuna in blue water. Giant frogfish and leaf scorpionfish confirmed. Nudibranchs, crabs, mantis shrimps. 5-30m depth. Nil to moderate current. Good visibility 15-30m.",
+      "description": "Reef dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "name": "Batu Belah",
       "sport": "scuba_diving",
       "last_qa_date": "2026-07-17"
@@ -421,7 +421,7 @@
     "validated": true,
     "validation_source": "baliaqua.com,ameddiveexplorer.com,diveconcepts.com",
     "tags": {
-      "description": "Ghost Bay - muck dive in Amed area. Black volcanic sand bay with burrows, rubble, sparse coral. Garden eel colonies. Flying gurnard (iconic species). Blue-spotted stingrays, frogfish, mantis shrimp, nudibranchs, cuttlefish, ghost pipefish. 8-25m depth. Mild current. Note: only 2 sources found; further validation recommended. Cross-referenced against Dive Concepts' 'Ghost Bay' macro site page (Amed), which independently confirms flying gurnard, ghost pipefish, stonefish and mimic octopus in this same area.",
+      "description": "Muck dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "name": "Bulakan",
       "sport": "scuba_diving",
       "last_qa_date": "2026-07-17"
@@ -438,13 +438,13 @@
     "entry_type": "both",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "balidivecove.com,baliaqua.com,ameddiveexplorer.com",
+    "validation_source": "ameddiveexplorer.com,baliaqua.com,jukungdivebali.com,balidivecove.com",
     "tags": {
-      "description": "Jemeluk Bay, Amed. Hollow concrete pyramid structures placed by local fishermen in early 1990s as reef enhancement. Now covered in soft corals, sea fans, hard coral. ~18-22m depth. Hawksbill and green turtles at cleaning stations. Blue-spotted stingrays on sandy floor. Frogfish, leaf/stone scorpionfish on pyramids. Pygmy seahorses on pink sea fans. Shore or boat access.",
+      "description": "Artificial reef of more than 20 concrete pyramids built by fishermen in the mid-1990s, at about 18 m on a sandy plateau; 5-30 m; shore or boat entry.",
       "name": "Pyramids",
       "sport": "scuba_diving",
       "tourism": "attraction",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -458,12 +458,12 @@
     "entry_type": "shore",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "letsdivetulamben.com,balidiveresortandspa.com,michaelmcfadyenscuba.info",
+    "validation_source": "letsdivetulamben.com,jukungdivebali.com,balidivecove.com",
     "tags": {
-      "description": "Shore-entry shallow reef between Liberty Wreck and Drop-off at Tulamben. 3-15m depth. Table corals, staghorn, massive Porites heads on black volcanic sand. Sunken Balinese statues (Buddha, Hindu deities) as focal points. Ghost pipefish, leaf scorpionfish, harlequin shrimp, mantis shrimp, clownfish in large anemone patches, ribbon eels, reef sharks, bumphead parrotfish (early morning). Night: Spanish dancers. Accessible all levels.",
+      "description": "Shallow reef along Tulamben Bay (3-15 m per Let's Dive Tulamben, 3-30 m per Jukung Dive Bali) with sunken statues as an artificial reef; shore entry.",
       "name": "Coral Garden Tulamben",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -479,11 +479,11 @@
     "validated": true,
     "validation_source": "diveconcepts.com,gekodivebali.com,padi.com,balifundiving.com",
     "tags": {
-      "description": "Southeast point of Menjangan Island. Wall from 12m to 40m+. Most spectacular coral 15-25m: largest sea fans in Bali, whip corals, multi-coloured sponges. Denise pygmy seahorses on gorgonians 20-25m - one of best pygmy seahorse spots in Bali. Spotted eagle rays in mid-water. Dense fusiliers, triggerfish, trevally. Turtles. Cold upwellings; occasional mola mola and manta rays. Connects to Bat Cave for long drift.",
+      "description": "Wall at the southeastern tip of Menjangan Island starting around 12 m; boat entry.",
       "leisure": "marina",
       "name": "Menjangan - Pos 2",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -497,13 +497,13 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "balidivecove.com,baliaqua.com,balidiveresortandspa.com",
+    "validation_source": "letsdivetulamben.com,balidivecove.com,jukungdivebali.com,ameddiveexplorer.com",
     "tags": {
-      "description": "Southeast of Tulamben Bay, ~5 min by jukung. Sloping reef 12-30m+. Hard corals, large barrel sponges, gorgonian sea fans with pygmy seahorses (up to 10 per fan). Garden eels, sweetlips, angelfish, bannerfish, turtles, groupers, cuttlefish, trevally, bumphead parrotfish. Reef sharks at 20-30m. Submerged chair and table as artificial reef on sandy slope. Mild-moderate drift possible.",
+      "description": "Sloping reef at 12-30 m reached by a short jukung ride from Tulamben; sources rate it Intermediate or Advanced.",
       "name": "Emerald",
       "sport": "scuba_diving",
       "tourism": "attraction",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -515,14 +515,14 @@
     "depth": 40,
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "nicodivescoolbali.com,okdiversbali.com,padi.com,baliaqua.com",
+    "validation_source": "balifundiving.com,nusapenida.org,baliaqua.com",
     "tags": {
       "name": "Gili Biaha",
       "sport": "scuba_diving",
-      "description": "Most remote of Amuk Bay's three Gili islands; ~45 min boat from Padangbai. Black volcanic wall surrounding island drops to 40m+. Shark Cave at ~10-12m depth on northeastern face where whitetip reef sharks rest; schools of glass fish at cave entrance. Strong and unpredictable currents including downcurrents. Confirmed species: whitetip reef sharks, lobsters, crabs, pufferfish, nudibranchs, octopus, cuttlefish, frogfish, leaf scorpionfish, lionfish, turtles, mola mola (seasonal), dolphins. Best Jun-Oct.",
+      "description": "Offshore islet off Padang Bai with wall, plateau and Shark Cave; 12-30 m reported locally, area maximum 40 m; strong currents.",
       "scuba_diving:entry": "boat",
       "scuba_diving:dangers:current": "yes",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -532,15 +532,15 @@
     "site_type": "wall",
     "entry_type": "shore",
     "depth": 30,
-    "difficulty": "Beginner",
+    "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "aquamarinediving.com,ecodivebali.com,letsdivetulamben.com",
+    "validation_source": "letsdivetulamben.com,ameddiveexplorer.com,jukungdivebali.com,balidivecove.com,baliaqua.com",
     "tags": {
       "name": "Drop-off",
       "sport": "scuba_diving",
-      "description": "Tulamben Wall - volcanic wall formed by Mount Agung lava flow. Shore entry across pebble beach. Wall top 3-5m drops to 60m+. Shallow aquarium at 5m teems with reef fish. Wall: sponges, gorgonian fans, black coral, crinoids. Whitetip reef sharks, Napoleon wrasse, frogfish, ghost pipefish, nudibranchs. Adjacent to USAT Liberty wreck.",
+      "description": "Lava wall from the beach at Tulamben beginning just past the Coral Garden; reported to reach 60-80+ m. Difficulty reported from all levels to certified/experienced divers depending on current.",
       "scuba_diving:entry": "shore",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -558,7 +558,7 @@
       "sport": "scuba_diving",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape",
-      "description": "Black sand muck slope ~200m southeast of USAT Liberty wreck. Named for resident harlequin shrimps found under rocks at depth. Volcanic sand ridges with small coral outcrops. Shore entry. Single source only - requires additional independent validation for 3-source requirement.",
+      "description": "Muck dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "last_qa_date": "2026-07-17"
     }
   },
@@ -571,14 +571,14 @@
     "entry_type": "shore",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "letsdivetulamben.com,diveotion.com,michaelmcfadyenscuba.info",
+    "validation_source": "letsdivetulamben.com,ameddiveexplorer.com,jukungdivebali.com,baliaqua.com,balidivecove.com",
     "tags": {
       "name": "Seraya Secrets",
       "sport": "scuba_diving",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape",
-      "description": "~3km SE of Tulamben near Seraya village. Three sub-sites: Top Secrets (shallow), Deep Secrets (to ~35m), Noisy Reef (juvenile triggerfish sounds). Silty black volcanic sand - strict buoyancy required. Metal dome artificial structure colonised by soft corals. Confirmed species: nudibranchs (donut, pikachu), harlequin shrimp, Coleman/tiger shrimp, boxer crabs, frogfish, ghost pipefish, pygmy seahorses, blue-spotted stingrays, mimic octopus, moray eels. Night: Spanish dancers. NOTE: No airplane frame exists at this site - earlier description was in error.",
-      "last_qa_date": "2026-07-17"
+      "description": "Black-sand muck slope (3-35 m) with Top Secrets, Deep Secrets and Noisy Secrets sections; macro site dived by day and night.",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -596,7 +596,7 @@
       "sport": "scuba_diving",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape",
-      "description": "Black sand muck area adjacent to USAT Liberty wreck at Tulamben. Shore entry. Sand ridges perpendicular to shore, 12-28m. Only 2 sources found - requires additional independent validation for 3-source requirement.",
+      "description": "Muck dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "last_qa_date": "2026-07-17"
     }
   },
@@ -615,7 +615,7 @@
       "sport": "scuba_diving",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape",
-      "description": "Kubu village, 3.5km NW of Tulamben. Sandy ridges with coral outcrops shallowing to deeper reef with small wall beyond 30m. Two sub-sites. Anglerfish (multiple color morphs), pygmy seahorses on gorgonias, ghost pipefish, barrel sponges. Local porters assist with equipment. Shore entry over rocky shoreline.",
+      "description": "Reef dive site; terrain, conditions and marine life not confirmed by site-specific sources.",
       "last_qa_date": "2026-07-17"
     }
   },
@@ -626,16 +626,16 @@
     "depth": 40,
     "site_type": "wreck",
     "entry_type": "shore",
-    "difficulty": "Intermediate",
+    "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "letsdivetulamben.com,balidivecove.com,ecodivebali.com,godivingtulamben.com",
+    "validation_source": "letsdivetulamben.com,balidivecove.com,ecodivebali.com,godivingtulamben.com,jukungdivebali.com,evolutiondiver.com,indonesiaexpat.id,dune-world.com",
     "tags": {
       "name": "Kubu Wreck",
       "sport": "scuba_diving",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape",
-      "description": "Boga Wreck - most operator sources (letsdivetulamben.com, godivingtulamben.com, nofeardiving.com) describe it as a Dutch-built Indonesian government patrol vessel; one source (balidivecove.com) instead describes it as a former cargo ship. Length is reported ~40-45m, intentionally sunk September 2012 as artificial reef off Kubu village. Bow ~18m, stern 38-40m (has settled deeper over time). Deck props: non-original wooden steering wheel, Buddha statues, VW car, scuba tanks. Confirmed species: moray eels, barracuda, batfish, lionfish, nudibranchs, octopus, turtles. Gorgonian fans colonising structure.",
-      "last_qa_date": "2026-07-17"
+      "description": "Intentionally sunk vessel (2012 per most sources, 2011 per one) off Kubu village, called the Boga. Sources conflict on original role (patrol vessel vs cargo ship), length (about 40 vs 45 m) and depth range (13-45 m); builder and original name not found.",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -647,14 +647,14 @@
     "entry_type": "shore",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "padi.com,baliaqua.com,michaelmcfadyenscuba.info",
+    "validation_source": "baliaqua.com,ameddiveexplorer.com,jukungdivebali.com,balidivecove.com",
     "tags": {
       "name": "Jemeluk Wall",
       "sport": "scuba_diving",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape",
-      "description": "East end of Jemeluk Beach, Amed. Slope steepens to wall dropping to 50m+. Upper slope: small gorgonias, barrel sponges, large pink gorgonia fans, hard corals. Moray eels in crevices, ribbon eels in sandy areas, clownfish in anemones on upper slope. Wall top at ~15m. Shore entry from beach. ~10 min from Hotel Uyah. Intermediate to Advanced due to depth.",
-      "last_qa_date": "2026-07-17"
+      "description": "Wall and coral plateau at Jemeluk Bay, Amed (5-40+ m per Bali Aqua), also called the Drop-Off; boat or long shore entry.",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -663,17 +663,17 @@
     "lon": 115.6835,
     "depth": 30,
     "site_type": "reef",
-    "entry_type": "shore",
+    "entry_type": "both",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "ameddiveexplorer.com,baliaqua.com,balifabdive.com,michaelmcfadyenscuba.info",
+    "validation_source": "baliaqua.com,ameddiveexplorer.com,balidivecove.com",
     "tags": {
       "name": "Lipah Bay",
       "sport": "scuba_diving",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape",
-      "description": "~12 min from Amed. Sandy slope to 40m with artificial reef structures (coral-colonised), natural coral patches, large bommies with gorgonias and barrel sponges. Confirmed shark nursery area - baby and juvenile reef sharks shelter under large table corals alongside adult reef sharks. Hawksbill and green turtles regular. Large moray eels. Shore entry over black pebble beach. All levels when calm. Site_type corrected from wall to reef.",
-      "last_qa_date": "2026-07-17"
+      "description": "Reef and coral-restoration site at 5-30 m off Lipah Beach, Amed; shore or boat entry.",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -691,8 +691,8 @@
       "sport": "scuba_diving",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape",
-      "description": "Drift dive from east end of Bunutan Beach heading east-southeast. Wall densely covered in thousands of barrel sponges and hundreds of gorgonia fans. Large garden eel colonies on sandy bottom - among largest in Amed area. Ribbon eels and moray eels in wall crevices. Very large brain corals. Current-assisted drift; boat follows bubbles for pickup. Note: only 2 sources found. Jukung Dive Bali independently corroborates garden eels, barracuda and gorgonian-covered wall at this drift site (sometimes marketed by other operators as 'Bunutan Drift' or 'Amed Wall').",
-      "last_qa_date": "2026-07-17"
+      "description": "Wall near the eastern end of Bunutan Beach, Amed, with barrel sponges and gorgonians; single dive-report source.",
+      "last_qa_date": "2026-12-04"
     }
   }
 ]

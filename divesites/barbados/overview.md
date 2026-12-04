@@ -16,13 +16,13 @@ The island's diving is characterized by a combination of natural reefs, artifici
 
 Barbados offers a wide variety of diving experiences:
 
-**Wreck Diving**: The island is renowned for its wreck diving, with several notable sites including the SS Stavronikita, a 365-foot Greek freighter sunk in 1978 that is now one of the Caribbean's most famous artificial reefs. Carlisle Bay Marine Park features multiple shallow wrecks from World War II, making it ideal for beginners and snorkelers.
+**Wreck Diving**: The island is renowned for its wreck diving, with several notable sites including the SS Stavronikita, a 365-foot Greek freighter sunk in 1978 that is now one of the Caribbean's most famous artificial reefs. Carlisle Bay Marine Park has a circuit of shallow wrecks ranging from a WWI-era French tug (Berwyn) to vessels sunk in the 1980s-2010s, which sources describe as suitable for beginners and snorkellers.
 
 **Reef Diving**: Healthy coral reefs surround the island, featuring both hard and soft corals that support diverse marine ecosystems. Reef sites range from shallow coral gardens to deeper formations and walls.
 
 **Marine Parks**: Carlisle Bay Marine Park is a protected area featuring six shallow wrecks and healthy reef systems, providing excellent opportunities for both diving and snorkeling.
 
-**Wall Diving**: Advanced divers can explore dramatic wall dives along the island's deeper reef formations, with opportunities to encounter larger pelagic species.
+**Deep Reefs**: Dive Hightide describes Shark Bank, with reef depths of 60-145 ft, as the closest thing to a coral wall in Barbados.
 
 **Shore Diving**: Several sites offer shore access, allowing for flexible diving schedules and independent exploration.
 
@@ -38,7 +38,7 @@ Barbados offers a wide variety of diving experiences:
 
 ## Marine Life & Environment
 
-**Marine Life**: Barbados' waters support a rich diversity of Caribbean marine life. Divers commonly encounter sea turtles (green and hawksbill), various species of rays (including spotted eagle rays), barracuda, and schools of tropical reef fish including parrotfish, angelfish, butterflyfish, and grunts. The reefs support numerous species of groupers, moray eels, and invertebrates including lobsters, crabs, and various shrimp species. Larger pelagic species including sharks can occasionally be spotted at deeper sites.
+**Marine Life**: Barbados' waters support a rich diversity of Caribbean marine life. Divers commonly encounter sea turtles (green and hawksbill), various species of rays (including spotted eagle rays), barracuda, and schools of tropical reef fish including parrotfish, angelfish, butterflyfish, and grunts. The reefs support numerous species of groupers, moray eels, and invertebrates including lobsters, crabs, and various shrimp species. Site-specific sightings are listed on each site page.
 
 **Coral Health**: Barbados' coral reefs feature a mix of hard and soft corals, with healthy formations supporting diverse ecosystems. The island's artificial reefs (wrecks) have become heavily encrusted with marine life, creating additional habitat.
 
@@ -59,4 +59,4 @@ Barbados offers a wide variety of diving experiences:
 **Other Activities**: Beyond diving, Barbados offers excellent snorkeling, beautiful beaches, historic sites including Bridgetown (a UNESCO World Heritage site), vibrant nightlife, and a rich cultural scene featuring music, festivals, and local cuisine.
 
 ---
-*Sources: Barbados Tourism Board and official tourism websites, Dive site databases including dive.site, mydiveguide, and PADI dive site listings, Scuba diving forums and community resources, local dive operators, tourism resources, dive site databases. Last updated December 2024.*
+*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados.org](https://barbados.org/divesite.htm), [Wikivoyage](https://en.wikivoyage.org/wiki/Diving_in_Barbados), [Divernet](https://divernet.com/scuba-diving/barbados-diving-ss-stavronikita-carlisle-bay-wrecks/). Species lists on this page are regional generalisations; see individual site pages for site-specific reports. Last updated 2026-12-04.*

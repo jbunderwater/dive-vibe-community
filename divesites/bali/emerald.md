@@ -13,11 +13,11 @@ addedBy: osm_import
 
 ## Emerald
 
-A sloping reef and drift site southeast of Tulamben Bay — accessible only by boat, with large gorgonian sea fans, pygmy seahorses, garden eels, and a submerged chair and table serving as additional artificial reef.
+A gradually sloping reef reached by a short jukung boat ride southeast of Tulamben Bay.
 
 ## Overview
 
-Emerald (also called Batu Emerald) is a reef site located southeast of Tulamben Bay, past Batu Kelebit along the northeast Bali coastline, accessible by a short ~5-minute jukung boat ride from Tulamben. The site begins in a shallow sandy bay with scattered reef before transitioning to a sloping reef richer in hard corals, large barrel sponges, and gorgonian fans from approximately 12–30 metres. A submerged chair and table have been placed along the sandy slope as an additional artificial reef. Mild to moderate currents can create pleasant drift conditions on the right days. Due to its depth and drift potential, it is better suited to certified divers.
+Let's Dive Tulamben describes a gently sloping, less-trafficked reef at 12 to 30 m reached by a roughly 5-minute jukung ride just past Batu Kelebit; current can turn the dive into a drift. Bali Dive Cove describes the same range, with a submerged chair and table on the sandy slope that have become part of the reef. Difficulty is reported as Intermediate (Let's Dive Tulamben, Jukung Dive Bali) and Advanced (Bali Dive Cove).
 
 ## Site Information
 
@@ -26,37 +26,14 @@ Emerald (also called Batu Emerald) is a reef site located southeast of Tulamben 
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15–25 m
-- **Current**: Mild to moderate; drift possible
-- **Best Time**: April to November
 
 ## Marine Life
 
-Confirmed at this site: garden eels in sandy areas, sweetlips, angelfish, bannerfish, turtles, groupers, cuttlefish, octopus, trevally, and bumphead parrotfish. Gorgonian sea fans at depth host pygmy seahorses — up to 10 per fan have been found. Reef sharks are occasionally seen at the 20–30 metre level. The submerged furniture on the sandy slope has become colonised and functions as a critter habitat.
-
-## Dive Profile
-
-Descend to the reef crest at 5–8 m and follow the sloping reef to 20–25 m, exploring coral heads along the way. The mid-depth zone at 10–18 m is most productive for fish diversity. Ascend gradually along the slope and complete a 3-minute safety stop in the shallow coral zone.
-
-## Entry and Exit
-
-Boat dive from Tulamben. Short boat transit. Entry via back roll or giant stride. Currents are mild on most days. SMB recommended for ascent signalling.
-
-## Tips and Recommendations
-
-- A good choice for a relaxed second or third dive of the day after the Liberty wreck
-- Explore the shallow reef between 5–10 m during the safety stop for the best fish density
-- Check coral crevices carefully for lionfish and moray eels
-- Combine with Pyramids and the Liberty wreck for a comprehensive Tulamben day
-- Morning dives typically offer better visibility and calmer conditions
+Species named by Let's Dive Tulamben: sweetlips, pufferfish, grouper, angelfish, bannerfish, schooling sardines, garden eels, octopuses, stingrays, reef sharks under table corals and feather stars. Bali Dive Cove names sweetlips, angelfish, bannerfish, turtles, grouper, trevallies, cuttlefish, octopus, garden eels, reef sharks and, occasionally, pygmy seahorses on deeper sea fans.
 
 ## Safety Considerations
 
-Currents are generally mild but can pick up in the afternoon. Lionfish in overhangs are venomous — maintain a safe viewing distance. Sea urchins on the reef rubble — avoid contact. Maintain good buoyancy to protect coral formations.
-
-## Photography
-
-Good natural light in the shallows suits wide-angle reef shots and fish portraits. Turtles on the reef provide accessible wide-angle subjects. The fish diversity makes for productive "reef scene" photography. Macro shooters will find nudibranchs and cleaner shrimps in the rubble zones.
+Dive within your certification and training limits, and check current, surge and conditions with a local operator before diving.
 
 ---
-*Sources: [Bali Dive Cove - Emerald](https://www.balidivecove.com/bali-dive-site/emerald/), [Bali AQua - Tulamben Diving](https://baliaqua.com/bali-dive-sites/tulamben-diving/), [Bali Dive Resort & Spa - Tulamben Sites](https://www.balidiveresortandspa.com/dive-sites-tulamben/). Last updated 2026-07-17.*
+*Sources: [Let's Dive Tulamben - Emerald](https://letsdivetulamben.com/dive-sites/emerald/), [Bali Dive Cove - Emerald](https://www.balidivecove.com/bali-dive-site/emerald/), [Jukung Dive Bali - Amed Dive Sites](https://www.jukungdivebali.com/amed-scuba-diving-sites-jukung-dive-bali/), [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/). Last updated 2026-12-04.*

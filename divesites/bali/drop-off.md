@@ -2,7 +2,7 @@
 name: Drop-off
 lat: -8.2788333
 lng: 115.5955833
-difficulty: Beginner
+difficulty: Intermediate
 maxDepth: 30
 entryType: shore
 siteType: wall
@@ -12,41 +12,27 @@ addedBy: contributor
 
 ## Drop-off
 
-Tulamben's dramatic volcanic wall — a shore-entry wall dive formed by a historic Mount Agung lava flow, right next to the famous USAT Liberty wreck.
+A lava-slope wall beginning just beyond the Coral Garden at Tulamben, reached from the beach and dropping well beyond recreational depth.
 
 ## Overview
 
-The Tulamben Drop-off, also known as the Tulamben Wall, is a vertical wall formed by solidified lava from Mount Agung's eruptions. The wall begins just meters from shore, with the top at 3-5 meters dropping steeply to over 60 meters. Shore entry across a pebble beach leads to a short surface swim before the wall begins. A shallow "aquarium section" at 5 meters teems with reef fish, making the site accessible to beginners at shallow depths while offering deeper exploration for experienced divers. The wall is heavily encrusted with sponges, gorgonian fans, black coral bushes, and crinoids.
+Let's Dive Tulamben says divers enter from the beach and make a short swim to the wall, which reaches 3 to 70+ m; Jukung Dive Bali gives 3 m to over 80 m and Amed Dive Explorer describes entry across black pebbles and a wall dropping past 60 m. The wall is covered in gorgonians, sponges and fan corals. Sources differ on difficulty: Jukung Dive Bali lists all levels, while Amed Dive Explorer says currents can intensify and make it better suited to experienced divers, and Bali Dive Cove lists it for certified divers.
 
 ## Site Information
 
 - **Location**: Tulamben, east Bali (adjacent to USAT Liberty wreck)
 - **Entry Type**: Shore entry
 - **Site Type**: Wall dive
-- **Difficulty Level**: Beginner
+- **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15-30 m
-- **Current**: Generally mild
-- **Best Time**: Year-round; best visibility April to November
 
 ## Marine Life
 
-The wall supports prolific macro life including frogfish, ghost pipefish, leaf scorpionfish, nudibranchs, octopus, and cuttlefish. Larger species include white-tip reef sharks, Napoleon wrasse, and large moray eels. Clown triggerfish and schools of fusiliers are common along the wall face. The sandy slope before the wall is an excellent macro photography area. Occasional mola mola and pelagics pass in the blue water beyond the wall.
-
-## Dive Profile
-
-Enter from the pebble beach and swim a short distance to the wall edge. The shallow aquarium section at 3-5 meters is ideal for a warmup. Drop along the wall to your desired depth — the wall is productive at all levels from 5-30 meters. The sandy slope at the base of the wall transitions into deeper territory. Return along the wall at a shallower depth for your safety stop before swimming back to shore.
-
-## Tips and Recommendations
-
-- Easily combined with a dive on the adjacent USAT Liberty wreck
-- The sandy slope before the wall is excellent for macro photography — look for frogfish and ghost pipefish
-- Early morning dives offer the best lighting on the wall face
-- Night dives on the Drop-off are popular for hunting flashlight fish and Spanish dancers
+Let's Dive Tulamben names moray eels, mantis shrimp, octopus, frogfish, lionfish, pygmy seahorses, longnose hawkfish, several angelfish species, anemonefish, bumphead parrotfish, tuna, trevally, triggerfish and pufferfish. Amed Dive Explorer adds sweetlips, barracuda, blacktip and whitetip reef sharks, sea turtles and nudibranchs; Jukung Dive Bali adds white-tip reef sharks and shrimp.
 
 ## Safety Considerations
 
-The shallow wall top makes this site very accessible for beginners, but depth increases rapidly. Watch your depth gauge carefully along the wall. Shore entry over loose pebbles can be slippery — water shoes or booties recommended.
+Current can build along the wall and the wall continues far below recreational limits; monitor depth closely and dive within your certification and training limits, and check current, surge and conditions with a local operator before diving.
 
 ---
-*Sources: [Aquamarine Diving - Tulamben Drop Off](https://www.aquamarinediving.com/tulamben-drop-off-dive-site-bali/), [Ecodive Bali - Tulamben Wall](https://ecodivebali.com/tulamben-wall-drop-off-dive/), [Let's Dive Tulamben - Drop Off](https://letsdivetulamben.com/dive-sites/drop-off/). Last updated 2026-07-17.*
+*Sources: [Let's Dive Tulamben - Drop Off](https://letsdivetulamben.com/dive-sites/drop-off/), [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/), [Jukung Dive Bali - Amed Dive Sites](https://www.jukungdivebali.com/amed-scuba-diving-sites-jukung-dive-bali/), [Bali Dive Cove - Dive Sites](https://www.balidivecove.com/dive-sites/), [Bali Aqua - Dive Sites](https://baliaqua.com/bali-dive-sites/). Last updated 2026-12-04.*
