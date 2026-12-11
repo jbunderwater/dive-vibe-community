@@ -11,45 +11,37 @@ osmId: 817763093
 addedBy: osm_import
 ---
 
-## HMCS Longueuil
+# HMCS Longueuil
 
-HMCS Longueuil is a historic wreck dive in British Columbia, North America.
+A River-class frigate whose hulk was expended as part of a breakwater at Kelsey Bay, Vancouver Island.
 
 ## Overview
 
-HMCS Longueuil was a River-class frigate commissioned in 1944 that served in the North Atlantic as a convoy escort during the final stages of World War Two, and was subsequently grounded as a breakwater at Kelsey Bay on northern Vancouver Island in the late 1940s. The site sits in Discovery Passage near the community of Kelsey Bay, where fast-moving tidal currents maintain good visibility and deliver nutrients that sustain a healthy invertebrate community across the wreck. The hull lies close to HMCS Lasalle and HMCS Runnymede, making this stretch of shoreline a rare multi-wreck dive destination in BC.
+HMCS Longueuil (K672) was built by Canadian Vickers at Montreal: laid down 17 July 1943, launched 30 October 1943 and commissioned 18 May 1944 (Wikipedia, Canada.ca, uboat.net). Wikipedia gives her length as 91.82 m overall and Canada.ca as 91.9 m; both give a displacement of 1,445 tons (standard). She served on convoy duty, and uboat.net lists Lt.Cdr. Mervyn John Woods, RCNVR, as her commander from 10 April 1944.
+
+## Wreck History
+
+Sources conflict on the end of her career. Canada.ca and uboat.net give her paying-off date as 31 December 1945 (Canada.ca: at Esquimalt), while Wikipedia gives 31 December 1946. Canada.ca says she was sold in 1947 and reportedly expended as part of a breakwater at Kelsey Bay in 1948; Wikipedia says she was scuttled for the Kelsey Bay breakwater in 1947. Uboat.net does not state her fate.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Kelsey Bay breakwater, Vancouver Island, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 28 meters
 
-## Wreck History
+## Dive Profile
 
-HMCS Longueuil (K672) was a River-class frigate built by Canadian Vickers Ltd. at Montreal, Quebec. She was laid down 17 July 1943, launched 30 October 1943, and commissioned on 18 May 1944. Under the command of Lieutenant Commander M.J. Woods, RCNVR — her only commanding officer — Longueuil served as a convoy escort in the Battle of the Atlantic. Her first convoy escort was with Convoy HX.302, which departed New York City on 4 August 1944 and arrived at Liverpool on 17 August. She spent her entire wartime career on convoy duty, serving at times as Senior Officer's Ship of her escort group. In June 1945, she was deployed to Esquimalt in preparation for Operation Downfall, the Allied invasion of Japan, joining the RCN's Pacific Fleet only weeks before Japan's surrender following the atomic bombings of Hiroshima and Nagasaki. Longueuil was paid off at Esquimalt on 31 December 1945, sold in 1947, and expended as part of the breakwater at Kelsey Bay, BC in 1948. She lies in proximity to HMCS LaSalle and HMCS Runnymede along the same foreshore.
+No dive-specific source for the Kelsey Bay hulks was found, so depth, conditions, access and structure could not be verified.
 
 ## Marine Life
 
-Like the adjacent HMCS LaSalle and Runnymede hulks, Longueuil's steel structure in the cold, current-swept Discovery Passage environment supports dense colonization by plumose anemones, boot sponges, and encrusting invertebrates. Rockfish shelter in the corroding steel. Giant Pacific octopus find den sites in the deteriorating hull recesses. Lingcod and cabezon occupy elevated surfaces, and nudibranchs are found throughout the sponge-covered areas. The high nutrient load delivered by Discovery Passage tidal currents maintains rich benthic communities across all three frigate hulks.
-
-## Dive Profile
-
-The Longueuil hulk lies along the Kelsey Bay foreshore in Discovery Passage, in close proximity to HMCS LaSalle (coordinates differ by only tens of metres) and HMCS Runnymede. The hull has deteriorated and settled into the bottom over more than 75 years; structure is partially buried and collapsed. Maximum dive depth is approximately 28 meters on the outer hull. Discovery Passage currents dominate dive planning — the site is diveable only around slack water.
-
-## Entry and Exit
-
-Boat access from Campbell River (approximately 40 km south via Highway 19) or from Kelsey Bay Marina at Sayward. Campbell River charter operators provide the most reliable access to Discovery Passage wreck sites.
-
-## Tips and Recommendations
-
-The proximity of three frigate hulks at Kelsey Bay makes this a multi-wreck dive area rarely matched elsewhere in BC. A liveaboard or multi-day charter based at Campbell River can cover all three sites plus other Discovery Passage highlights such as the HMCS Columbia at Maude Island. Plan around Discovery Passage slack-water windows — a local current table or tidal prediction for Seymour Narrows provides the base reference.
+The destination's regional fauna applies, but no site-specific marine-life reports were found for this wreck.
 
 ## Safety Considerations
 
-Strong Discovery Passage tidal currents; dive only within a narrow slack-water window. Drysuit required (water 7–10°C). Partially collapsed hull — do not penetrate without proper structural assessment and equipment. Remote location; emergency response is limited.
+Cold water requires a drysuit. Wreck penetration requires proper training and equipment; breakwater hulks may be collapsed or unstable.
 
 ---
-*Sources: [Wikipedia — HMCS Longueuil (K672)](https://en.wikipedia.org/wiki/HMCS_Longueuil_(K672)), [uboat.net — HMCS Longueuil](https://uboat.net/allies/warships/ship/182.html), [Wikimapia — Kelsey Bay breakwater hulks](http://wikimapia.org/9834071/Kelsey-Bay-breakwater-hulks). Last updated 2026-05-17.*
+*Sources: [Wikipedia - HMCS Longueuil](https://en.wikipedia.org/wiki/HMCS_Longueuil), [Canada.ca - Ships' histories: Longueuil](https://www.canada.ca/en/navy/services/history/ships-histories/longueuil.html), [uboat.net - HMCS Longueuil](https://uboat.net/allies/warships/ship/182.html), [Wikimapia - Kelsey Bay breakwater hulks](http://wikimapia.org/9834071/Kelsey-Bay-breakwater-hulks). Last updated 2026-12-11.*

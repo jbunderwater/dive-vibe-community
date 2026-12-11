@@ -2667,9 +2667,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,artificialreefsocietybc.ca,cbc.ca",
-      "last_qa_date": "2026-07-19",
-      "depth_note": "QA 2026-05-20: Depth confirmed 32-33m at keel level per ARSBC."
+      "validation_source": "wikipedia.org,artificialreefsocietybc.ca,xray-mag.com,dan.org",
+      "last_qa_date": "2026-12-11",
+      "depth_note": "Sources report 32-33 m at the keel (ARSBC, Wikipedia, DAN)."
     }
   },
   {
@@ -2691,9 +2691,9 @@
       "wreck:visible_at_low_tide": "yes",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "validated": "true",
+      "validated": "false",
       "validation_source": "scubabc.ca,dive.bc.ca,openstreetmap.org",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -2901,8 +2901,8 @@
       "wreck:visible_at_low_tide": "yes",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "navsource.net,wikipedia.org,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,navsource.net,bigdoer.com,calameo.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -2927,8 +2927,8 @@
       "wreck:date_sunk": "1948",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com,calameo.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -2954,7 +2954,7 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "atlasobscura.com,vanisle.news,uasbc.com",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -2976,9 +2976,9 @@
       "wreck:visible_at_low_tide": "no",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "validated": "true",
+      "validated": "false",
       "validation_source": "scubabc.ca,dive.bc.ca,diveidc.com",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3008,9 +3008,9 @@
     "lon": -123.2076498,
     "osm_id": 12589834904,
     "osm_type": "node",
-    "depth": 28,
+    "depth": 21,
     "site_type": "wreck",
-    "entry_type": "boat",
+    "entry_type": "shore",
     "difficulty": "Advanced",
     "tags": {
       "description": "Popular scuba and freediving site",
@@ -3020,8 +3020,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "coldoceandiver.ca,britanniabeach.com,dan.org",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "britanniabeach.com,scubaboard.com,zentacle.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3104,7 +3104,7 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "scubaboard.com,zentacle.com",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3316,8 +3316,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,canada.ca,forposterityssake.ca",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3340,8 +3340,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,canada.ca,uboat.net",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3364,8 +3364,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,canada.ca,uboat.net",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3476,7 +3476,7 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "atlasobscura.com,bigdoer.com,uasbc.com",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {

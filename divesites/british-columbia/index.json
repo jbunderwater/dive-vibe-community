@@ -1721,8 +1721,8 @@
     "lat": 49.6195937,
     "lng": -123.2076498,
     "difficulty": "Advanced",
-    "maxDepth": 28,
-    "entryType": "boat",
+    "maxDepth": 21,
+    "entryType": "shore",
     "siteType": "wreck",
     "ref": "",
     "osmId": 12589834904
