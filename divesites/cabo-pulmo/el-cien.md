@@ -14,7 +14,7 @@ addedBy: osm_import
 # El Cien
 
 ## Overview
-El Cien ("One Hundred," named for its approximate depth in feet) is a deep outer reef site with a dramatic drop-off, offering Cabo Pulmo's most exposed pelagic diving. Also referred to locally as Mario's Reef — a ScubaBoard trip report confirms these are the same site ("Mario's Reef/Le Cien"). Bull sharks and nurse sharks patrol the deeper sections, while large groupers, dog snappers, and bigeye trevally aggregations move through the site. Sea turtles are regular visitors. The 30-meter depth and exposure to open-ocean currents — which can be strong and unpredictable — make this advanced divers only. El Cien and La Esperanza are often paired on the same boat trip. One diver's ScubaBoard trip report described it as "somewhat barren at times" outside of shark encounters, so pelagic activity should be expected to vary dive to dive rather than being guaranteed. Tiger sharks have been listed as a possible encounter at this outer reef site, but no confirmed sighting reports were found for this specific location.
+El Cien ("The Hundred") is a deep outer reef site in Cabo Pulmo National Marine Park. Adventures in Baja lists El Cien together with La Esperanza at about 30 meters (100 feet) and "for advanced certified divers only". My Scuba Diving Gear Guide describes a site it calls Mario's Reef at 30 meters with poorer coral at that depth and strong current possible, for experienced divers. A ScubaBoard trip report refers to "Mario's Reef or Le Cien", the basis for treating the two names as the same site. The ScubaBoard diver described it as "a deeper dive and somewhat barren at times". Girls That Scuba groups El Cien with La Esperanza as deeper, less frequently visited outer sites and recommends a private guide.
 
 ## Site Information
 - **Location**: Cabo Pulmo National Marine Park, Baja California Sur (outer reef)
@@ -22,21 +22,12 @@ El Cien ("One Hundred," named for its approximate depth in feet) is a deep outer
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Moderate to strong; unpredictable
-- **Best Time**: October to May for peak pelagic activity
 
 ## Marine Life
-Bull sharks (most reliably November–May), nurse sharks, large groupers, dog snappers, bigeye trevally, sea turtles, mobula rays (seasonal). The drop-off edge is where most pelagic encounters occur. Tiger sharks are listed as a possible species at outer Cabo Pulmo reef sites; no site-specific confirmed sighting reports were found for El Cien.
+My Scuba Diving Gear Guide reports big grouper, dog snapper, and bull and nurse sharks at Mario's Reef. A ScubaBoard diver notes that bull sharks sometimes gather there. Adventures in Baja lists bull, sand, tiger and nurse sharks, tuna, bigeye trevally, turtles and mobula rays for El Cien and La Esperanza together; Girls That Scuba reports "rumoured" tiger sharks. No source confirms tiger shark sightings.
 
 ## Dive Profile
-Advanced certification required. The reef drops to 30 meters and currents can shift without warning. Descend to the reef edge and scan the blue water for pelagic traffic. Monitor depth and air carefully — deep profiles with current reduce safe bottom time below the 45-minute park limit. Carry an SMB.
-
-## Tips and Recommendations
-- Often paired with La Esperanza on the same boat trip
-- Position yourself near the drop-off edge for best pelagic viewing
-- Wide-angle setup essential
-- Current strength varies significantly between dives — listen to the guide's briefing carefully
+Sources give a maximum depth of about 30 meters with possibly strong current. Park dives are limited to 45 minutes (Girls That Scuba); at this depth, no-decompression time may be shorter.
 
 ---
-*Sources: [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [ScubaBoard](https://scubaboard.com/community/threads/cabo-pulmo-la-paz.570555/). Re-audited 2026-07-23: added ScubaBoard confirmation of the Mario's Reef/El Cien alias and a diver account tempering pelagic-activity expectations. Last updated 2026-07-23.*
+*Sources: [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Girls That Scuba](https://www.girlsthatscuba.com/scuba-diving-cabo-pulmo-mexico/), [ScubaBoard](https://scubaboard.com/community/threads/cabo-pulmo-la-paz.570555/). Last updated 2026-12-11.*

@@ -14,29 +14,20 @@ addedBy: osm_import
 # La Esperanza
 
 ## Overview
-La Esperanza ("Hope") is an outer reef site in Cabo Pulmo National Marine Park, divided into North and South sections, and a reliable destination for pelagic encounters. Bull sharks and nurse sharks patrol the rocky outcrops, and multiple sources note tiger sharks as a possible encounter at this site, though sightings are not regularly reported and should not be considered likely. Amberjacks, tuna, dog snappers, and bigeye trevally pass through regularly, and mobula rays are seen seasonally. Depths reach approximately 21 meters (70 feet), with less current than the outermost reef sites, though conditions can still be strong and unpredictable. Advanced certification is recommended.
+La Esperanza ("Hope") is an outer reef site in Cabo Pulmo National Marine Park. My Scuba Diving Gear Guide describes rocky outcrops with less coral at about 21 meters (70 feet) and less current than the outermost sites, suited to experienced divers. **Depth reports conflict:** Cabo Pulmo Beach Resort lists 75 to 85 feet (about 23 to 26 meters), and Adventures in Baja groups La Esperanza with El Cien at about 30 meters (100 feet), calling the pair "for advanced certified divers only". Girls That Scuba says the deeper outer sites are not suitable for all divers.
 
 ## Site Information
 - **Location**: Cabo Pulmo National Marine Park, Baja California Sur (outer reef)
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 21 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Moderate to strong; unpredictable
-- **Best Time**: October to May for peak pelagic activity
+- **Maximum Depth**: 21 meters (sources report 21 to 30 meters)
 
 ## Marine Life
-Bull sharks (most reliably November–May), nurse sharks, amberjacks, dog snappers, schooling tuna, bigeye trevally, mobula rays (seasonal). Tiger sharks have been listed as a possible encounter at outer Cabo Pulmo reef sites including La Esperanza, but no site-specific confirmed sightings were found in sources consulted. The rocky outcrops and reduced current compared to El Cien make this a slightly more accessible pelagic site.
+Reported at La Esperanza: amberjacks, bull jacks, tuna, dog snappers and small reef fish (My Scuba Diving Gear Guide); groupers, snappers, turtles, stingrays and several eel species (Cabo Pulmo Beach Resort). Adventures in Baja lists bull, sand, tiger and nurse sharks, tuna, bigeye trevally, turtles and mobula rays for La Esperanza and El Cien together; Girls That Scuba lists nurse and bull sharks and "rumoured" tiger sharks for the two sites. Cabo Pulmo Beach Resort lists mobula rays and guitarfish as seasonal and tiger and bull sharks as possible. No source confirms tiger shark sightings.
 
 ## Dive Profile
-Advanced certification recommended. Depths to approximately 21 meters (70 feet). The site has less coral than the central reef bars, with rocky outcrops as the primary structure. Divers typically explore either the North or South section per dive. Monitor depth and air carefully — the 45-minute park dive limit applies. Carry an SMB.
-
-## Tips and Recommendations
-- Often paired with El Cien on the same boat trip
-- Wide-angle setup essential for pelagic encounters
-- Best pelagic action is typically during incoming current
-- Not suitable for inexperienced divers regardless of certification level
+Sources describe rocky outcrops rather than a coral-rich reef. Girls That Scuba recommends a private guide for the outer sites. Park dives are limited to 45 minutes (Girls That Scuba).
 
 ---
-*Sources: [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo). Re-audited 2026-07-23: all factual claims re-checked against current source content, no corrections needed. Last updated 2026-07-23.*
+*Sources: [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Girls That Scuba](https://www.girlsthatscuba.com/scuba-diving-cabo-pulmo-mexico/). Last updated 2026-12-11.*
