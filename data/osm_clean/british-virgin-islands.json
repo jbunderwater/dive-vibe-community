@@ -903,12 +903,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,wikipedia.org,bvidiving.com,bviscuba.org",
+    "validation_source": "wikipedia.org,divernet.com,bvinationalparkstrust.org",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Features the anchor from the RMS Rhone, dragged around a coral head during the hurricane of 29 October 1867. Captain cut the chain to attempt escape. Anchor still wrapped around same coral head, covered in colorful coral growth.",
-      "last_qa_date": "2026-07-23"
+      "notes": "The RMS Rhone's anchor, lost in the hurricane of 29 October 1867. Wikipedia places it in Great Harbour, Peter Island, chain wrapped around the coral head that trapped it; BVI National Parks Trust reports about 55 ft (17 m). Accounts differ on how it was lost (ordered cut loose per Wikipedia; shackle parted in hawse pipe per Divernet).",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -922,14 +922,14 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvidiving.com,bviscuba.org,dreamwrecks.com,bvi-dive-map.com,bviwreckweek.com",
+    "validation_source": "dreamwrecks.com,moorings.com,dive-the-world.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "notes": [
-        "246-foot refrigerator vessel (some sources report 240 feet - dreamwrecks.com; most sources including bviscuba.org, bvidiving.com, and bvi-dive-map.com report 246 feet; treat length as 240-246 ft / 73-75m) based in St. Maarten, serviced Japanese fishing fleets. Deliberately set ablaze and cast adrift by owners in early 1981 when hurricane threatened St. Maarten harbor. Drifted toward Marina Cay; tugboat tow line snapped injuring crew member; sank 7.5 miles NW of Tortola. Lies on port side, starboard rail at ~15m (50ft), bottom at 23m (75ft). Three accessible cargo holds. Resident Goliath grouper documented. One confirmed whale shark encounter at site (Cuan Law dive). Note: some sources say built in Japan 1960 as Seujo Maru No. 1, but this is from a single source and unverified by a second independent source - re-confirmed 2026-07-23, still unverified, do not state as fact."
+        "Refrigerator vessel based in St. Maarten; length reported as 240 ft (dreamwrecks.com) or 246 ft (moorings.com), 269 ft in one other source; origin reported as Korean (dreamwrecks.com) or Japanese (moorings.com). Set on fire and cast adrift in early 1981 when a hurricane threatened St. Maarten; sank near Tortola. Lies on port side, starboard rail ~15 m, bottom ~23 m. Three cargo holds with open hatches. No verified build year or tonnage."
       ],
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
