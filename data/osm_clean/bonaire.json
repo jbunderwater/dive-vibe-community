@@ -706,7 +706,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,padi.com,divers-guide.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. Depth ranges differ (InfoBonaire 9-30 m; Bonaire.com 3-30 m). Neighbours on the marked-site list corrected."
     }
   },
   {
@@ -727,8 +728,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "beyondthecorals.com,infobonaire.com,divers-guide.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Coral nursery at 5-9m confirmed by beyondthecorals.com."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (1 domain): infobonaire.com. Coral nursery claim attributed to beyondthecorals.com (not re-fetched). Neighbouring-site directions corrected from marked-site numbering."
     }
   },
   {
@@ -748,9 +749,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "sunwisebonaire.com,beyondthecorals.com,infobonaire.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Double reef system confirmed. Named for angelfish. BNMP #44."
+      "validation_source": "infobonaire.com,sunwisebonaire.com,bonaire.com",
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (3 domains): infobonaire.com, sunwisebonaire.com, bonaire.com. Depth 30-40 m by source; entry described as rocky shoreline (Sunwise) or small sandy beach (Bonaire.com)."
     }
   },
   {
@@ -771,7 +772,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "divers-guide.com,bonaire.com,scubaboard.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): bonaire.com, scubaboard.com. Depth: Bonaire.com 5-20 m (25-30 m in channel), ScubaBoard trip report max ~15 m."
     }
   },
   {
@@ -791,7 +793,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. Depth 27 m recorded; InfoBonaire 30 m, Bonaire.com 35 m. Neighbouring-site directions corrected."
     }
   },
   {
@@ -811,8 +814,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Washington Slagbaai National Park area — noted as currently closed for diving on infobonaire.com as of 2026."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (1 domain): infobonaire.com. InfoBonaire lists site as closed for diving; depth 6-20 m per InfoBonaire vs 40 m recorded."
     }
   },
   {
@@ -833,8 +836,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Washington Slagbaai National Park area — noted as currently closed for diving on infobonaire.com as of 2026."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (1 domain): infobonaire.com. InfoBonaire lists site as closed for diving."
     }
   },
   {
@@ -854,8 +857,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Washington Slagbaai National Park area — noted as currently closed for diving on infobonaire.com as of 2026."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (1 domain): infobonaire.com. InfoBonaire lists site as closed for diving. Halocline claim attributed to divers-guide.com (not re-fetched)."
     }
   },
   {
@@ -878,7 +881,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. Bonaire.com describes sandy-beach entry with stones at waterline (not an ironshore channel). Difficulty: header intermediate, text recommends Advanced Open Water."
     }
   },
   {
@@ -901,8 +905,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "House reef of Divi Flamingo resort."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. Depth: InfoBonaire 6-30 m, Bonaire.com 2-35 m."
     }
   },
   {
@@ -924,9 +928,9 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "sunwisebonaire.com,scuba-diving-smiles.com,divers-guide.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Depth corrected to 40m (reef slopes to 40m+ per sources). BNMP #20."
+      "validation_source": "infobonaire.com,sunwisebonaire.com,bonaire.com,scuba-diving-smiles.com",
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (4 domains): infobonaire.com, sunwisebonaire.com, bonaire.com, scuba-diving-smiles.com. Depth and entry-ledge height differ by source (see markdown)."
     }
   },
   {
@@ -947,8 +951,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "validation_source": "infobonaire.com,scuba-diving-smiles.com,bonaire.com",
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (3 domains): infobonaire.com, scuba-diving-smiles.com, bonaire.com. Bonaire.com source is its site index (plateau to 45 m, all levels)."
     }
   },
   {
@@ -968,8 +973,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Located adjacent to airport runway. Named for airport windsock visible from shore."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (1 domain): infobonaire.com. Airport/windsock naming attributed to divers-guide.com (not re-fetched). Bonaire.com 'Windsock Steep' not matched to this entry."
     }
   },
   {
@@ -989,8 +994,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,123carrentalbonaire.com,divers-guide.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Depth corrected to 40m: steep drop-off wall site. Site type confirmed wall per 123carrentalbonaire.com."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. Bonaire.com index: wall 18-40 m, Advanced; InfoBonaire: 6-23 m, small partial cliff."
     }
   },
   {
@@ -1010,9 +1015,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "divers-guide.com,scuba-diving-smiles.com,johnnyafrica.com",
-      "last_qa_date": "2026-07-19",
-      "qa_note": "Depth corrected to 40m (sandy bottom at 35-45m per sources). BNMP #9. Wall profile confirmed. Difficult entry/exit over rocks."
+      "validation_source": "infobonaire.com,scuba-diving-smiles.com,bonaire.com",
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (3 domains): infobonaire.com, scuba-diving-smiles.com, bonaire.com. Bonaire.com rates Advanced with wall 15-46 m; InfoBonaire 6-30 m; trip report max ~24 m."
     }
   },
   {
@@ -1032,8 +1037,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "infobonaire.com,bonaire.com,padi.com,scubaboard.com",
-      "last_qa_date": "2026-05-24"
+      "validation_source": "infobonaire.com,bonaire.com,scubaboard.com",
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (3 domains): infobonaire.com, bonaire.com, scubaboard.com. Depth: InfoBonaire 5-30 m, Bonaire.com 8-60+ m (second wall). Drift ~600 m (Bonaire.com) vs ~1 hour swim (ScubaBoard 2008)."
     }
   },
   {
@@ -1053,7 +1059,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. InfoBonaire lists site as closed for diving; depth 5-20 m (InfoBonaire) vs max 40 m (Bonaire.com)."
     }
   },
   {
@@ -1074,7 +1081,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. Name origin per InfoBonaire: palms at the Lt. Governor's house. Depth 6-25 m (InfoBonaire) vs 3-30/40 m (Bonaire.com)."
     }
   },
   {
@@ -1094,8 +1102,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "divers-guide.com,infobonaire.com,harpsguidetobonaire.com",
-      "last_qa_date": "2026-07-19",
-      "qa_note": "Re-audited 2026-07-19. Carel Steensma naming story, 2005 opening, and 1999 Hurricane Lenny damage all reconfirmed via additional independent source (harpsguidetobonaire.com / aggregated search of zentacle.com, scubaboard.com). Swapped out the greatestdivesites.com citation (site now serves a self-signed/untrusted TLS certificate, unreliable) for harpsguidetobonaire.com in the source list."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. Bonaire.com notes site may be closed due to SCTLD; verify with STINAPA."
     }
   },
   {
@@ -1115,7 +1123,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (0 domains): none fetched. No per-site page fetched; Duikersgids (~40 m, strong surge, experienced) and SSI listings seen only in search results."
     }
   },
   {
@@ -1135,7 +1144,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-05-24",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (0 domains): none fetched. Page not changed: duikersgids.nl and dive.site only seen in search results (bot-blocked); species list not re-verified."
     }
   },
   {
@@ -1155,7 +1165,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (1 domain): scubaboard.com. Single 2016 ScubaBoard thread: unmarked, south of Salt Pier past Invisibles; top ~18 m, front ~27 m."
     }
   },
   {
@@ -1174,9 +1185,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "dreamwrecks.com,divers-guide.com,numa.net,mass.cultureelerfgoed.nl",
-      "last_qa_date": "2026-07-19",
-      "qa_note": "Deep re-audit 2026-07-19 found MAJOR conflicts across independent sources on cause of sinking, casualties, tonnage, and depth. Netherlands Cultural Heritage maritime-archaeology database (mass.cultureelerfgoed.nl) says: 1278 tons, storm shifted loose tar cargo causing list, anchor failed, grounded on reef 7 Dec 1912, no casualties mentioned, wreck at 60m with a mast visible at 12m. NUMA (numa.net) says: 1,315 tons, 239ft, ran aground in a storm then cargo (asphalt) caught fire from a kerosene lamp causing explosions, 4 crew died/28 survived, wreck at 140-180ft (43-55m). DreamWrecks says: 378 tons, initial grounding 7 Dec 1905, then a separate hurricane in Dec 1912 capsized her; a historian (Maurice Coutts) theorized the captain deliberately grounded the aging ship; 2 people died later during salvage when a mast fell; wreck at ~200ft (61m) with one mast in 30ft (9m) of water. Markdown rewritten to present only the facts common to all sources (built 1874, Glasgow, Barclay Curle & Co; wrecked on a Bonaire reef in a storm in 1912) and to explicitly flag the conflicting tonnage/cause/casualty/depth claims rather than picking one. Removed prior unsupported claim that 'both masts still stand upright' -- no current source confirms standing masts at 35-40m; sources instead describe masts lying on the bottom or a mast section in much shallower water (9-12m)."
+      "validation_source": "dreamwrecks.com,numa.net,mass.cultureelerfgoed.nl,sunwisebonaire.com",
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (4 domains): dreamwrecks.com, numa.net, mass.cultureelerfgoed.nl, sunwisebonaire.com. Wreck-history conflicts across sources (tonnage 378/1,278/1,315; length 230/239 ft; cause; casualties 0/4/2; depth 43-61 m) are stated in the markdown. No Wikipedia article for Mairi Bhan found."
     }
   },
   {
@@ -1197,7 +1208,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (0 domains): none fetched. InfoBonaire has no page for this site; location per Duikersgids search listing (Kralendijk, next to cruise pier). Prior text placing it near Oil Slick Leap removed."
     }
   },
   {
@@ -1206,10 +1218,10 @@
     "lon": -68.4132212,
     "osm_id": 4200486589,
     "osm_type": "node",
-    "depth": 18,
+    "depth": 30,
     "site_type": "reef",
-    "entry_type": "shore",
-    "difficulty": "Intermediate",
+    "entry_type": "boat",
+    "difficulty": "Advanced",
     "tags": {
       "name": "Bisé Morto",
       "source": "osm_extended",
@@ -1217,8 +1229,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Depth corrected to 18m per depth_max field. Previous depth of 30m conflicted with depth_max=18. Washington Slagbaai National Park area."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (2 domains): infobonaire.com, bonaire.com. Bonaire.com: boat only, heavy current, Advanced, 6-30 m; name 'dead deer' (InfoBonaire and Bonaire.com). InfoBonaire lists site as closed for diving."
     },
     "depth_max": 18
   },
@@ -1239,8 +1251,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24",
-      "qa_note": "Washington Slagbaai National Park area."
+      "last_qa_date": "2026-12-11",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (1 domain): infobonaire.com. InfoBonaire lists Wayaka (#5) as closed for diving; 10-30 m per InfoBonaire. Species list attributed to divers-guide.com (not re-fetched)."
     }
   },
   {
@@ -1260,7 +1272,8 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "infobonaire.com,divers-guide.com,bonaireisland.com",
-      "last_qa_date": "2026-05-24"
+      "last_qa_date": "2026-05-24",
+      "qa_note": "Re-audit 2026-12-11. Confirmed this pass (0 domains): none fetched. Page not changed: duikersgids.nl seen only in search results; divers-guide.com not re-fetched."
     }
   },
   {

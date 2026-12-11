@@ -13,52 +13,34 @@ addedBy: jbunderwater_ai
 
 # Carel's Vision
 
-*Named for Carel Steensma — Dutch WWII resistance fighter and Bonaire Marine Park founder — this primarily boat-accessed reef sits at the BOPEC end of the north coast. High-density hard coral cover and a westward current with limited shore exit options.*
+*Named for Carel Steensma, a Dutch WWII resistance member and Bonaire conservation figure — a hard-coral reef (BNMP #8) at the north end of the coast, usually dived from a boat, with strong westward current.*
 
 ## Overview
 
-Carel's Vision is named after Carel Steensma, a Dutch WWII resistance fighter who was instrumental in the founding of Bonaire National Marine Park. The site opened in 2005 and lies near the BOPEC oil terminal on Bonaire's north coast (mainland, not Klein Bonaire). It is primarily a boat dive — road access requires a difficult 4WD route past BOPEC plus a 50-meter walk to a stony beach, and there is limited mobile reception. The reef itself features high-density hard- and soft-coral cover, including substantial black coral, and shows reasonable recovery from Hurricane Lenny (1999) damage.
+Carel's Vision is marked site #8 in the Bonaire National Marine Park. Bonaire.com says the site opened in 2005 and is named after Carel Steensma, a Dutch WWII resistance member and Bonaire conservation figure. Hurricane Lenny (1999) damaged the reef, which has partly recovered and is now dominated by black corals, with plate, star and boulder corals re-established. InfoBonaire describes it as similar to neighboring Nukove, with wide expansive views and high-density hard coral cover, and suggests wide-angle lenses for photographers.
+
+Bonaire.com lists the site at 6–30 meters (recommended maximum 25 meters) and notes it may be closed due to Stony Coral Tissue Loss Disease — check with STINAPA or a local operator before planning a dive.
 
 ## Site Information
 
-- **Location**: North Bonaire mainland, near the BOPEC oil terminal
+- **Location**: Northwest Bonaire, near the BOPEC terminal (BNMP #8)
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: ~25 meters
-- **Current**: Westward, with limited exit options
-- **Best Time**: Calm-weather days with reliable boat support
+- **Current**: Westward and sometimes strong, possibly carrying divers away from exit points; intensified by northwest wind (Bonaire.com)
 
 ## Marine Life
 
-Black coral is a defining feature here, along with plate, star, and cobble corals. Parrotfish, sponges, stingrays, triggerfish, and a variety of juvenile fish populate the reef. The healthy coral structure draws species variety beyond the average western Bonaire site.
-
-## Dive Profile
-
-The reef begins shallow and slopes through the 6–25 meter range, continuing deeper. The westward current is the operational concern: shore exit points are limited, so a boat-supported plan is the realistic choice for most divers. Plan depth and gas conservatively given the current's effect on the return swim.
+Bonaire.com reports black corals in deeper areas, plate corals at about 15–25 meters, star and boulder corals, sponges and small crustaceans (good for macro), nudibranchs, and larger fish including barracuda, angelfish and parrotfish with occasional rays or sharks.
 
 ## Entry and Exit
 
-Boat access via an operator running the BOPEC end of the coast. Shore access — for those committed to it — is via a 4WD route past the BOPEC facility plus a 50-meter walk to a stony beach. Mobile reception is limited; bring an emergency plan that doesn't rely on a phone call.
-
-## Tips
-
-- Dive this from a boat unless you have specific reason to attempt shore access
-- Carry an SMB; westward drift exit can leave you well away from the entry
-- The black coral is a highlight — bring a light to bring out color at depth
-
-## Safety
-
-Limited shore exit options combined with a westward current make this an Advanced site even with a boat overhead. Mobile reception is unreliable in the area. Avoid in marginal conditions.
-
-## Photography
-
-The dense hard- and soft-coral cover photographs well on wide-angle. Black coral close-ups reward a light source.
+Bonaire.com describes boat dives as a common option. Shore entry requires a 4WD for the last 2 km of unpaved road, then about 50 meters over sand and coral gravel to a stone beach. It advises against diving at wind force 4 or higher from the northwest, and recommends a surface marker buoy, Advanced Open Water certification, drift and current experience, and roughly 50–100 logged dives.
 
 ## Nearby Sites
 
-Playa Frans lies further north along the coast at the Washington-Slagbaai boundary. Boka Slagbaai and other park sites are reached via the park's 4WD access road. Karpata and Taylor Made are to the southeast.
+Nukove (#7) precedes it on the marked-site list; Karpata (#9) follows.
 
 ---
-*Sources: [Divers-Guide – Carel's Vision](https://www.divers-guide.com/en/carels-vision), [InfoBonaire – Carel's Vision](https://infobonaire.com/carels-vision/), [Harp's Guide to Bonaire – Carel's Vision](https://www.harpsguidetobonaire.com/bonairedivesite/8/carel%E2%80%99s-vision). Re-audited 2026-07-19: dropped Greatest Dive Sites as a source (its site now serves an untrusted self-signed TLS certificate and could not be re-verified); Carel Steensma naming history, 2005 opening, and Hurricane Lenny (1999) damage reconfirmed via independent sources. Last updated 2026-07-19.*
+*Sources: [Bonaire.com – Carel's Vision](https://bonaire.com/en/dive-sites/carels-vision/), [InfoBonaire – Carel's Vision](https://infobonaire.com/carels-vision/), [Divers-Guide – Carel's Vision](https://www.divers-guide.com/en/carels-vision), [Harp's Guide to Bonaire – Carel's Vision](https://www.harpsguidetobonaire.com/bonairedivesite/8/carel%E2%80%99s-vision). Last updated 2026-12-11.*

@@ -13,52 +13,35 @@ addedBy: jbunderwater_ai
 
 # Bachelor's Beach
 
-*A central Bonaire shore reef with a notable coral nursery at 5–9 metres — one of the BNMP's active reef restoration sites, with easy conditions and good fish density.*
+*A central Bonaire site (BNMP #38) with stairway access to a small beach, suited to snorkelers and novice divers.*
 
 ## Overview
 
-Bachelor's Beach is a central Bonaire shore site on the west coast south of Kralendijk. The site is notable for hosting a BNMP coral nursery project in the 5–9 metre range, where coral fragments are grown on underwater tree structures and later transplanted to restore damaged sections of reef. The reef slope itself is typical of the central west coast: gradual, calm, and well-populated with reef fish. It is an easy shore dive suitable for beginners, and the shallow nursery section adds an educational dimension to the dive.
+Bachelor's Beach is marked site #38 in the Bonaire National Marine Park, between Corporal Meiss (#37) and Chez Hines (#39) on the InfoBonaire list. InfoBonaire lists a depth range of 15–100 feet (5–30 meters), says a convenient stairway provides access to the small beach, and describes it as a good site for snorkelers and novice divers to gain experience. Beyond the Corals reports a Bonaire National Marine Park coral nursery in the 5–9 meter range, where coral fragments are grown on underwater structures for reef restoration.
 
 ## Site Information
 
-- **Location**: Central Bonaire, west coast south of Kralendijk
+- **Location**: Central Bonaire, west coast south of Kralendijk (BNMP #38)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: All day
 
 ## Marine Life
 
-Reef fish typical of central Bonaire: parrotfish, grunts, snapper, angelfish, and damselfish populate the slope. Turtles are seen along this stretch. The nursery structures attract fish that shelter among the coral fragments. Moray eels in reef crevices.
-
-## Dive Profile
-
-Enter from the staircase and swim to the reef. The coral nursery is at 5–9 metres. The main reef slope continues deeper. A relaxed, shallow profile to observe the nursery, then a descent to the main reef, makes good use of the site.
+InfoBonaire advises divers to watch for turtles and rays. No other site-specific marine-life reports were found; Bonaire's regional reef fauna applies.
 
 ## Entry and Exit
 
-Shore entry via a staircase to the beach. Exit at the same point.
+Shore entry via the stairway to the beach. Exit at the same point.
 
 ## Tips
 
-- Look for the coral nursery frames at 5–9 metres — you can see the coral fragments growing
-- Do not touch or disturb the nursery structures
-- Excellent site for beginner divers and those interested in reef conservation
-
-## Safety
-
-Easy conditions. Shallow and calm. The staircase entry is manageable for all skill levels.
-
-## Photography
-
-The coral nursery frames are an unusual photographic subject. Standard reef photography on the slope.
+- If visiting the coral nursery, do not touch or disturb the structures.
 
 ## Nearby Sites
 
-Windsock and Corporal Meiss are nearby to the north. Calabas Reef and 18th Palm are to the south.
+Corporal Meiss (#37) and Windsock (#36) are the previous marked sites; Chez Hines (#39) is the next.
 
 ---
-*Sources: [Beyond the Corals Bonaire – Bachelor's Beach](https://beyondthecorals.com/bonaire/dive-sites/), [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Bachelor's Beach](https://www.divers-guide.com/en/dive-spots/bachelors-beach). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Bachelor's Beach](https://infobonaire.com/bachelors-beach-fondu-di-kalki/), [Beyond the Corals Bonaire](https://beyondthecorals.com/bonaire/dive-sites/), [Divers-Guide – Bachelor's Beach](https://www.divers-guide.com/en/dive-spots/bachelors-beach). Last updated 2026-12-11.*

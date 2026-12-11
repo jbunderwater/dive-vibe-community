@@ -13,53 +13,42 @@ addedBy: jbunderwater_ai
 
 # Angel City
 
-*Named for its abundant angelfish population — a classic Bonaire double-reef dive with a sandy-channel structure from 4.5 to 18 metres, adjacent to the Hilma Hooker wreck site.*
+*Named for its angelfish — a double-reef site (BNMP #44) with a sandy channel between the reefs, a short distance from the Hilma Hooker wreck.*
 
 ## Overview
 
-Angel City (BNMP #44) sits on the south coast between the Hilma Hooker wreck and the Salt Pier, sharing the same double-reef system that makes this stretch of coastline particularly productive. The site is named for the large angelfish populations that characterise it. The dive offers the double-reef layout typical of southern Bonaire: an inner reef at 4.5–18 metres, a sandy channel, and an outer reef continuing deeper. The "sweet spot" is the 8–20 metre range where fish density is highest. The site has a mooring buoy 25 metres from shore, making it easy to locate and reducing the surface swim. It is suitable for most experience levels including recently-certified divers, and is a popular night dive site where tarpons, octopus, and hunting jacks are active.
+Angel City is marked site #44 in the Bonaire National Marine Park, just south of Kralendijk between Alice in Wonderland and the Hilma Hooker wreck (Sunwise Bonaire). InfoBonaire calls it one of the more interesting double-reef dives: a sand channel separates two distinct reef systems, and the double-reef layout can be confusing to navigate, so shore divers should watch their navigation.
+
+Depth figures differ by source. InfoBonaire lists 20–100 feet (6–30 meters); Sunwise Bonaire gives about 4.5 meters to roughly 40 meters; Bonaire.com puts the first reef at about 5–18 meters, the sand channel at 8–12 meters and the second reef at about 9–40 meters. Sunwise Bonaire and Bonaire.com both place most of the activity at roughly 8–20 meters.
 
 ## Site Information
 
-- **Location**: South Bonaire, BNMP Site #44 — between Salt Pier and Hilma Hooker
+- **Location**: South of Kralendijk, between Alice in Wonderland and Hilma Hooker (BNMP #44)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20 metres average
-- **Current**: Usually mild
-- **Best Time**: Morning and dusk; excellent for night diving
+- **Current**: Mild (Sunwise Bonaire); Bonaire.com reports mild to moderate current mainly along the second reef's drop-off
 
 ## Marine Life
 
-Angelfish are the defining species — queen angelfish, French angelfish, and grey angelfish are all seen in higher-than-average numbers. Trumpetfish, filefish, and scorpionfish are common. Garden eels inhabit the sandy channel. Turtles and moray eels are regular sightings. Eagle rays and barracuda pass through on the outer reef side. At night, octopus emerge, jacks hunt actively near the reef structure, and tarpon cruise the shallows.
+InfoBonaire names French angelfish, parrotfish, garden eels and stingrays in the sand channel. Sunwise Bonaire also lists trumpetfish, filefish, scorpionfish, moray eels, frogfish, jawfish, flounders, eagle rays and occasional turtles, and says night dives bring out octopus, hunting jacks and tarpon. Bonaire.com adds queen and gray angelfish, southern and yellow stingrays in the channel, and schools of barracuda and tarpon, especially at dusk.
 
 ## Dive Profile
 
-Swim from shore to the mooring buoy at 25 metres and descend to the inner reef at 4.5 metres. Most divers explore the inner reef and sand channel in the 8–20 metre depth range, which holds the greatest variety of marine life. The outer reef descends deeper for those who want to extend the dive. A standard mooring buoy ascent for the safety stop works well given the close-to-shore position.
+The first reef is a short swim from shore; a sandy channel (about 15 meters wide according to Bonaire.com) separates it from the second reef.
 
 ## Entry and Exit
 
-Shore entry across rocky shoreline — dive shoes or booties are useful. Follow the yellow mooring buoy line and the yellow painted stone marking the site entry. The swim from shore to the mooring is short. Exit at the same point.
+The site is marked by a yellow mooring buoy and a yellow stone. Sunwise Bonaire describes parking nearby and walking across the rocky shoreline; Bonaire.com describes a small sandy beach with a walk of up to about 20 meters from parking to the water, a buoy about 25 meters offshore, and limited parking on coral gravel (arrive early). There are no toilets or rinse water.
 
 ## Tips
 
-- This is an excellent site for night diving: the short swim and calm conditions make it very manageable
-- Check the sand channel carefully for garden eels and eagle rays
-- Visit both early in the day and at dusk on the same trip for two quite different experiences
-- The proximity to Hilma Hooker makes combining both sites in a day straightforward
-
-## Safety
-
-The site is benign for most experience levels. The outer reef requires some depth awareness. Monitor buoyancy over the sandy channel to avoid stirring sediment. Light current is the norm; flag or SMB for the surface return.
-
-## Photography
-
-The high angelfish density makes portrait-quality fish photography consistently rewarding. Trumpetfish and scorpionfish photograph well. Night photography of hunting jacks and octopus subjects is excellent given the calm conditions and accessible depth.
+- Sunwise Bonaire recommends bringing a dive light even by day to check coral nooks, and notes the site is popular for night dives.
 
 ## Nearby Sites
 
-Hilma Hooker lies approximately 200 metres south along the same reef. Salt Pier is north. Aquarius, Larry's Lair, and Punt Vierkant are in the same southern corridor.
+Hilma Hooker (#43) is the previous marked site on the list and Alice in Wonderland (#45) the next.
 
 ---
-*Sources: [Sunwise Bonaire – Angel City](https://sunwisebonaire.com/blog/bonaire-dive-sites-angel-city/), [Beyond the Corals Bonaire – Angel City](https://beyondthecorals.com/bonaire/dive-sites/), [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/). Last updated 2026-05-24.*
+*Sources: [Sunwise Bonaire – Angel City](https://sunwisebonaire.com/blog/bonaire-dive-sites-angel-city/), [InfoBonaire – Angel City](https://infobonaire.com/angel-city/), [Bonaire.com – Angel City](https://bonaire.com/en/dive-sites/angel-city/), [Beyond the Corals Bonaire](https://beyondthecorals.com/bonaire/dive-sites/). Last updated 2026-12-11.*
