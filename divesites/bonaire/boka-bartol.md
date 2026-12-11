@@ -13,53 +13,37 @@ addedBy: jbunderwater_ai
 
 # Boka Bartol
 
-*The northernmost dive on Bonaire — remote, surf-pounded entry over a rocky beach inside Washington-Slagbaai National Park. Pristine reef in exchange for difficult access and very strong current.*
+*The northernmost dive site on Bonaire (BNMP #1) — remote, inside Washington-Slagbaai National Park, with a difficult entry and strong current. InfoBonaire currently lists it as closed for diving; verify status before visiting.*
 
 ## Overview
 
-Boka Bartol is the northernmost dive site on Bonaire (BNMP #1), at the far end of the route through Washington-Slagbaai National Park. The remoteness has kept the coral healthy and brings larger species in, but the entry, the surf, and the current all make this an experienced-divers-only site. The adjacent salt lake (Salina Bartol) hosts flamingos, and the coastline is dramatic cliff-and-cove terrain.
+Boka Bartol is marked site #1 in the Bonaire National Marine Park, the northernmost dive site, inside Washington-Slagbaai National Park. InfoBonaire describes it as an excellent place to look for larger fish species, with large, unusual coral formations in the shallows and a sandy bottom that is habitat for rays and garden eels, and lists 20–80 feet (5–20 meters). Bonaire.com describes a maximum depth of 40 meters (average about 20 meters), coral gardens from 5–8 meters, moderate to very strong current depending on tides, wind and season, and rates it advanced (minimum Advanced Open Water plus about 50 dives). As of this update InfoBonaire lists the site as closed for diving — **verify the current status with STINAPA before visiting**.
 
 ## Site Information
 
-- **Location**: Northernmost Bonaire, inside Washington-Slagbaai National Park (4WD + Nature Tag required)
+- **Location**: Washington-Slagbaai National Park, far northwest Bonaire (BNMP #1)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 40 meters
-- **Typical Visibility**: 20–30 meters
-- **Current**: Often very strong; turbulent surf at entry
-- **Best Time**: Calm-weather days only
+- **Current**: Moderate to very strong (Bonaire.com), with downcurrents along the wall and rip currents through channels
 
 ## Marine Life
 
-Sightings include eagle rays, large groupers, barracuda, spotted garden eels, peacock flounders, thornback rays, and sea turtles. The remote location and healthy reef draw larger species more reliably than the busier southern sites.
-
-## Dive Profile
-
-Once past the surf line, the reef slopes from shallow water to ~40 meters. The wall has dense hard- and soft-coral cover; the deeper slope continues beyond recreational limits. Plan a conservative depth profile and time the entry/exit carefully against surf sets.
+Bonaire.com reports eagle rays (often at 20–35 meters), barracuda in schools of 10–25, groupers over a meter long, stingrays, tarpon (March–August), a large garden eel colony, peacock flounders, and green and hawksbill turtles. InfoBonaire names rays and garden eels.
 
 ## Entry and Exit
 
-Approach via Washington-Slagbaai park road (4WD required). Park near the marked Boka Bartol area and walk approximately 60 meters across unpaved terrain to the rocky beach. The entry is genuinely difficult in any meaningful surf — boat access is the safer option when available. Exit at the same point, again timed between sets.
+Bonaire.com describes the traditional entry on the south side of the bay over sharp coral and loose, uneven rocks with waves breaking on them, and an alternative entry about 50 meters toward the north-side cliff that is calmer but harder to find. It recommends a boat dive for less experienced divers or in poor weather. Access is by 4WD on an unpaved road, with no cell reception; the park is open Tuesday–Sunday, 8:00–17:00, with last entry at 14:30.
 
 ## Tips
 
-- Boat dive is the recommended approach
-- If shore-diving, walk-in gear is heavier than you remember — pace yourself
-- Do not attempt on any windward swell
-- The park closes at 5pm; plan time for the drive out
-
-## Safety
-
-The combination of surf, rocky entry, strong current, remote location, and lack of nearby emergency services make Boka Bartol one of Bonaire's higher-risk sites. Conservative gas management is essential. Carry an SMB. Avoid in any but the calmest conditions.
-
-## Photography
-
-The pristine reef and dramatic coastline reward wide-angle. Larger pelagics are realistic targets. Visibility is typically excellent on calm days.
+- If the current carries you into a downcurrent along the wall, Bonaire.com advises swimming horizontally away from the wall.
+- Bonaire.com recommends early morning in the dry season, before winds pick up around noon.
 
 ## Nearby Sites
 
-Boka Slagbaai, Boka Katuna, Playa Funchi, and Playa Benge are the nearest sites — all within Washington-Slagbaai Park, all with similar 4WD access requirements.
+Playa Benge (#2) follows on the marked-site list; the other nearby sites are also inside Washington-Slagbaai Park.
 
 ---
-*Sources: [Divers-Guide – Boka Bartol](https://www.divers-guide.com/en/boka-bartol), [InfoBonaire – Insider's Guide to Washington Park](https://infobonaire.com/the-insiders-guide-to-washington-park/). Last updated 2026-05-16.*
+*Sources: [InfoBonaire – Boka Bartol](https://infobonaire.com/boca-bartol/), [Bonaire.com – Boka Bartol](https://bonaire.com/en/dive-sites/boka-bartol/), [Divers-Guide – Boka Bartol](https://www.divers-guide.com/en/boka-bartol), [InfoBonaire – Insider's Guide to Washington Park](https://infobonaire.com/the-insiders-guide-to-washington-park/). Last updated 2026-12-11.*

@@ -32,7 +32,7 @@ Lighthouse Point is on Bonaire's south coast, several hundred meters north of th
 
 ## Marine Life
 
-The combination of steep wall, current, and proximity to open water draws larger species. Expect pelagic visitors — barracuda, tarpon, and jacks pass along the wall. Healthy soft corals, sponges, and gorgonians cover the reef face. Resident species include groupers, snappers, parrotfish, and the usual Caribbean reef fish. Turtles are seen periodically.
+InfoBonaire notes a chance of seeing rays in the shallows over a sandy bottom. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -62,4 +62,4 @@ The shallow shelf at 2–5 meters has excellent ambient light and dense soft cor
 Willemstoren Lighthouse lies just south. Sweet Dreams and the unmarked southern sites are further north along the same coastline.
 
 ---
-*Sources: [Bonaire.com – Lighthouse Point](https://bonaire.com/en/dive-sites/lighthouse-point/), [Divers-Guide – Lighthouse Point](https://www.divers-guide.com/en/lighthouse-point), [Reef Smart Guides – Lighthouse Point](https://reefsmartguides.com/lighthouse-point/). Last updated 2026-05-16.*
+*Sources: [InfoBonaire – Lighthouse Point](https://infobonaire.com/lighthouse-point/). Last updated 2026-12-11.*

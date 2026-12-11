@@ -13,51 +13,27 @@ addedBy: jbunderwater_ai
 
 # Chachacha Beach
 
-*A shallow north-central Bonaire shore reef near Oil Slick Leap — beginner-friendly with a sandy beach entry and a shallow fringing reef to 15 metres.*
+*A simple shore dive in Kralendijk next to the cruise ship pier, often used for dive courses.*
 
 ## Overview
 
-Chachacha Beach is a shallow shore dive site on Bonaire's north-central west coast, in the vicinity of Oil Slick Leap. The site has a sandy beach entry leading to a shallow fringing reef — one of the shallower sites on the west coast, with a maximum depth of 15 metres making it well suited to beginners, snorkellers, and photographers wanting to work a shallow reef in good light. The name refers to the beach at this point on the coastal road.
+Duikersgids describes Chachacha as a simple shore dive in Kralendijk, next to the cruise ship pier, often used for dive courses and suitable for all levels. It notes that diving is not possible while a cruise ship is docked, so arrival and departure times should be checked first, and that the site is noted for night dives, when eagle rays sometimes visit. Chachacha Beach also appears by name in Bonaire.com's site index, which gives no further details. No depth or conditions figures were confirmed in this update.
 
 ## Site Information
 
-- **Location**: North-central Bonaire west coast, near Oil Slick Leap
+- **Location**: Kralendijk, next to the cruise ship pier
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 15 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light
-- **Best Time**: Morning
 
 ## Marine Life
 
-Typical west-coast reef species in a shallow setting: parrotfish, damselfish, wrasses, and grunts. The shallow reef is also accessible to snorkellers.
-
-## Dive Profile
-
-Sandy beach entry and short swim to the fringing reef. Maximum depth 15 metres — suitable for a relaxed shallow dive or snorkel.
-
-## Entry and Exit
-
-Sandy beach entry. Exit at the same point.
+Duikersgids mentions eagle rays sometimes visiting on night dives. No other site-specific marine-life reports were found; Bonaire's regional reef fauna applies.
 
 ## Tips
 
-- Good option for a shallow afternoon dive when northerly trade winds push swells into exposed sites
-- Accessible to snorkellers and beginner divers
-
-## Safety
-
-Straightforward conditions. Light current. Standard precautions.
-
-## Photography
-
-The shallow depth and good light make this well suited to reef photography and snorkel photography.
-
-## Nearby Sites
-
-Oil Slick Leap is nearby to the south. Karpata is further north.
+- Check cruise ship schedules before planning a dive here.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Bonaire](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Duikersgids – Chachacha](https://www.duikersgids.nl/en/chachacha), [Bonaire.com – Dive Sites](https://bonaire.com/en/dive-sites/), [Divers-Guide – Bonaire](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-12-11.*

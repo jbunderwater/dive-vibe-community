@@ -13,11 +13,11 @@ addedBy: jbunderwater_ai
 
 # Willemstoren Lighthouse
 
-*The southernmost active lighthouse in the Dutch Caribbean, standing at Bonaire's southern tip — a wall/slope dive exposed to current sweeping around the point, suitable for experienced divers only.*
+*A dive off Bonaire's southern tip, named for the island's historic lighthouse — a slope dive exposed to current sweeping around the point, suitable for experienced divers only.*
 
 ## Overview
 
-Willemstoren Lighthouse stands at Bonaire's southern tip, one of the oldest lighthouses in the Dutch Caribbean. The dive site takes its name from this landmark and shares the character of Red Slave and the other southern-tip sites: a steep reef slope that dives like a wall, exposure to current rounding the point, and Advanced conditions that reward experienced divers with a pristine, less-visited reef. The coastal road ends well before this point — access requires driving the southern route past the salt pier and slave huts and parking near the lighthouse.
+Willemstoren Lighthouse stands at Bonaire's southern tip, the island's oldest lighthouse, built in 1837 and named for King William I of the Netherlands (per Dutch heritage and lighthouse-database listings). The dive site takes its name from this landmark and shares the character of Red Slave and the other southern-tip sites: a steep reef slope that dives like a wall, exposure to current rounding the point, and Advanced conditions that reward experienced divers with a pristine, less-visited reef.
 
 ## Site Information
 
@@ -32,7 +32,7 @@ Willemstoren Lighthouse stands at Bonaire's southern tip, one of the oldest ligh
 
 ## Marine Life
 
-The current-swept southern tip brings pelagic species past the reef. Barracuda, horse-eye jacks, and groupers are regular sightings. Turtles are seen. The steep sponge-covered slope supports the same colourful community as Red Slave.
+InfoBonaire reports schooling fish, lobsters hiding under corals, and occasional turtles and tarpon. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -61,4 +61,4 @@ The sponge-covered slope and pelagic visitors make for productive photography. T
 Red Slave is a short drive west along the same southern coastal track. Vista Blue and Sweet Dreams are also in the area.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Re-audited 2026-07-19: 1837 lighthouse construction date reconfirmed via independent sources; no other changes. Last updated 2026-07-19.*
+*Sources: [InfoBonaire – Willemstoren Lighthouse](https://infobonaire.com/willemstoren-lighthouse/), [Dutch Cultural Heritage Agency – Willemstoren Lighthouse](https://mass.cultureelerfgoed.nl/willemstoren-lighthouse-2), [InfoBonaire – Bonaire's historic lighthouses](https://infobonaire.com/bonaires-historic-lighthouses). InfoBonaire states shore entry is rough, currents are strong, and the site is for advanced divers only. Last updated 2026-12-11.*

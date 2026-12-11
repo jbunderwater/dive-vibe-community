@@ -1,6 +1,6 @@
 ---
 name: Cristobal Colon
-lat: 32.4851
+lat: 32.48512
 lng: -64.72
 difficulty: Intermediate
 maxDepth: 18
@@ -13,51 +13,35 @@ addedBy: osm_import
 
 ## Cristobal Colon
 
-Bermuda's largest shipwreck — a 499-foot Spanish luxury liner that struck the North Shore reef on October 25, 1936 and now sprawls across 100,000 square feet of seabed.
+Bermuda's largest known shipwreck, a 499-foot Spanish liner wrecked on the North Shore reef in the 1930s and now scattered over roughly 100,000 square feet of seabed.
 
 ## Overview
 
-The Cristóbal Colón is the largest known shipwreck in Bermuda waters. This 499-foot Spanish luxury ocean liner, over 10,000 tons, was launched in 1923 as one of the most advanced passenger vessels of her time. On October 25, 1936, the captain wedged the ship into a coral reef just east of North Rock at 15 knots, eight miles north of the island. The wreck sat partially exposed at the surface and was heavily salvaged — pianos, paintings, brass portholes, and even the chapel doors were removed. The wreck was subsequently used as a bombing and target practice site (sources differ on whether it was the US Air Force or RAF) to flatten it ahead of WWII. Today the shattered wreckage is scattered across 100,000 square feet of seabed between 5 and 18 meters depth and can be enjoyed by both snorkelers and divers. The stern section reportedly preserves green-tiled bathroom fixtures, prop shafts, winches, boilers, and engines. Unexploded ordnance from the bombing practice is reportedly present on site.
+The Cristobal Colon was a Spanish luxury liner launched in 1923, about 499 feet (152 m) long, and is described as the largest known shipwreck in Bermuda waters (Frommer's gives 472 feet). She ran onto the reef east of North Rock in the 1930s. Sources disagree on the date: the Department of Environment gives October 25, 1936, Dive Magazine gives November 1936, other sources give 1936, and the Government of Bermuda wreck table and Blue Water Divers list 1935. According to Dive Bermuda at Grotto Bay she was sailing from Cardiff to Vera Cruz without passengers and all crew were rescued. After the wreck she was used for bombing practice: the Department of Environment says the US Air Force used her for target practice and that Teddy Tucker was commissioned to blow up the remains, while Grotto Bay says the American Army Air Force used her in the early 1940s. The wreckage is split into two halves on either side of the reef, with depths reported as 15-60 feet (Grotto Bay), 30-55 feet (Department of Environment) and 9-17 m (Frommer's). Visible remains include boilers (six according to the Department of Environment, eight according to Grotto Bay), steam turbines or engines, deck winches and spare propellers; Grotto Bay also notes that divers may see an unexploded bomb.
 
 ## Site Information
 
-- **Location**: North Shore reef, east of North Rock, 8 miles north of Bermuda
+- **Location**: North Shore reef, east of North Rock
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 15–30 meters (50–100 feet)
-- **Current**: Light to moderate
-- **Water Temperature**: 18–28°C (64–82°F)
-- **Best Time**: May–October
 
 ## Marine Life
 
-Large groupers are a defining feature of this wreck, and the debris field is described by local sources as a haven for a wide variety of colorful reef fish moving between the scattered structural elements. Engines, propellers, and prop shafts provide hard substrate for coral and sponge colonization. No source-specific reports of turtles or other megafauna at this particular site were found during this review; earlier text naming "resident green turtles" has been removed as unconfirmed.
+The Department of Environment describes the wreck as a haven for large groupers and a variety of reef fish. No other source consulted named species at this wreck.
 
 ## Dive Profile
 
-The vast scale of this wreck means multiple dives are needed to cover it comprehensively. A first dive typically focuses on the most recognizable structural features: engines, propellers, and boilers in the 12–18 meter range. A second dive can explore the shallower northern sections accessible to snorkelers. Navigation across the debris field uses prominent structural landmarks. The wreck is split with portions on each side of the reef.
+The wreck is large and broken up, spread across the reef in two halves, so a single dive covers only part of it.
 
 ## Entry and Exit
 
-Boat dive from North Shore operators or Bermuda dive centers. The site is well-known to all operators. Giant stride entry. The surface swim from the boat to the wreck is short at most mooring positions.
-
-## Tips and Recommendations
-
-- Multiple dives are needed to explore the full 100,000-square-foot debris field
-- The stern section reportedly retains tile-lined bathroom fixtures — a highlight of one dive
-- Unexploded ordnance is reportedly present on site — observe but never touch or disturb any suspicious metallic objects
-- Snorkelers can explore the shallower sections independently — organize boat logistics accordingly
-- Bermuda's clear North Shore visibility makes this excellent for wide-angle photography
+Boat dive from North Shore operators.
 
 ## Safety Considerations
 
-The depth range (5–18 meters) is accessible but the scale and complexity of the debris field can cause navigation confusion. Always maintain orientation relative to the surface and the boat. Unexploded practice ordnance is reportedly present — do not approach, touch, or disturb any suspicious cylindrical objects. Notify your operator immediately if suspicious objects are encountered.
-
-## Photography
-
-The Cristóbal Colón is one of Bermuda's premier photography wrecks. The combination of massive structural debris, abundant marine life, and extraordinary visibility creates exceptional wide-angle compositions. Natural light at the shallower sections is excellent.
+Unexploded ordnance has been reported at the site. Do not touch or disturb any metal objects, and report suspicious items to your operator. Entering wreck interiors requires appropriate training and equipment; stay outside enclosed spaces unless qualified. Depth, current and surface conditions vary, so dive within your certification and with a local operator.
 
 ---
-*Sources: [Bermuda Department of Environment and Natural Resources](https://environment.bm/cristobal-colon), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda), [Bermuda Attractions - Cristobal Colon](https://www.bermuda-attractions.com/bermuda_000046.htm), [Bermuda Dive Bermuda at Grotto Bay](https://www.bermudascubagrottobay.com/bermuda-dive-sites), [Blue Water Divers Bermuda](https://www.divebermuda.com/shipwrecks/). Re-audited 2026-07-19 (previously validated 2026-05-18) — trimmed unconfirmed turtle claim; the US Air Force / RAF bombing-practice conflict remains unresolved across sources and is noted above rather than guessed.*
+*Sources: [Bermuda Dept. of Environment and Natural Resources](https://environment.bm/cristobal-colon), [Dive Bermuda at Grotto Bay](https://www.bermudascubagrottobay.com/bermuda-dive-sites), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda), [Government of Bermuda - Open Shipwrecks and Protected Moorings Program](https://www.gov.bm/articles/open-shipwrecks-and-protected-moorings-program), [Go To Bermuda - Top Shipwreck Dives](https://www.gotobermuda.com/article/bermudas-top-shipwreck-dives), [Frommer's - Best Dive Sites in Bermuda](https://www.frommers.com/destinations/bermuda/things-to-do/the-best-dive-sites/), [Blue Water Divers - Shipwrecks](https://www.divebermuda.com/shipwrecks/). Last updated 2026-12-11.*

@@ -13,51 +13,35 @@ addedBy: osm_import
 
 ## King George
 
-A 171-foot government dredger built in 1910, scuttled in 1930 after being replaced by more modern equipment, now resting upright and intact in 18 meters with ladders, catwalks, engines, and winches all accessible.
+A 171-foot government dredger that arrived in Bermuda in 1911 and was sunk around 1930, resting upright in about 18 meters of water north of the island.
 
 ## Overview
 
-The King George was one of three purpose-built dredgers commissioned by the Bermuda Government to deepen harbour channels for visiting vessels. Built in 1910 at the Glasgow yard of Lobnitz and Co., she arrived in Bermuda on June 28, 1911. Her 30 dredging buckets initially deepened channels to 30 feet; she was later refitted to dredge an additional 4 feet. After the more modern Lord Cochrane replaced her in 1930, the King George was towed five miles from North Rock and scuttled — making her one of Bermuda's first purpose-sunk dive sites. Today the 171-foot dredger rests upright and largely intact in 18 meters (60 feet) of water, with ladders, catwalks, engines, winches, and forward holds all accessible to divers. Over the decades she has become colonized with purple tunicates, soft corals, and clouds of schooling fish.
+The King George was a 171-foot (52 m) dredger commissioned by the Bermuda Government to deepen harbour channels. Dive Bermuda at Grotto Bay states she was built in 1910 in Glasgow by Lobnitz & Co.; Dive Magazine and Go To Bermuda agree she arrived in Bermuda in 1911. Grotto Bay reports she was replaced by the Lord Cochrane in 1930, and Dive Magazine and Go To Bermuda say she was obsolete or no longer needed by 1930 and was towed about five miles inside North Rock and left to sink. She rests upright and largely intact in about 60 feet (18 m) of water, and Grotto Bay lists ladders, catwalks, engines and holds among accessible features. This wreck is separate from the tug known as The King, which sits in 65 feet with the Forceful.
 
 ## Site Information
 
-- **Location**: Approximately 5 miles from North Rock, Bermuda
+- **Location**: North of Bermuda, about five miles inside North Rock
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 15–30 meters (50–100 feet)
-- **Current**: Light to moderate
-- **Water Temperature**: 18–28°C (64–82°F)
-- **Best Time**: May–October
 
 ## Marine Life
 
-The King George's operator (Dive Bermuda at Grotto Bay) reports coral, reef fish, lobsters, octopus, and even the occasional seahorse living among the wreck's structure. Soft corals and purple tunicates blanket much of the hull. Beyond these confirmed sightings, no source-specific reports of grouper or barracuda at this particular wreck were found during this review.
+Dive Bermuda at Grotto Bay reports coral, reef fish, lobsters, octopus and occasional seahorses at the wreck. No other source consulted named species here.
 
 ## Dive Profile
 
-Descend to the main deck level and work systematically through the accessible interior spaces — the engine room, forward holds, and catwalks are all penetrable without special equipment. The dredging buckets and associated machinery provide unique photographic landmarks not found on other Bermuda wrecks. The 18-meter maximum depth provides comfortable no-decompression time for Intermediate divers. Work from the deepest structural features upward. Safety stop at 5 meters before surfacing.
+Operators describe an upright, intact wreck with ladders, catwalks, engines and holds.
 
 ## Entry and Exit
 
-Boat dive from Bermuda operators. Giant stride or back roll entry. The offshore location means surface conditions should be assessed before departure. Deploy SMB for boat pickup.
-
-## Tips and Recommendations
-
-- The dredging buckets and mechanical infrastructure are unique among Bermuda wrecks — look for the chain conveyor system
-- A torch illuminates the interior spaces and reveals resident lobster and encrusting invertebrates
-- The purple tunicate colonization of the hull is a distinctive photographic subject
-- The upright orientation makes navigation inside this wreck intuitive
-- Combine with nearby wreck sites for a productive multi-dive day
+Boat dive from Bermuda operators.
 
 ## Safety Considerations
 
-Intermediate depth and offshore location are the primary considerations. Moderate currents can develop — if current increases significantly during the dive, abort and ascend. Deploy SMB before surfacing as vessel traffic can be significant in the approach channels.
-
-## Photography
-
-The King George's dredging machinery — buckets, chains, engines — provides industrial-scale photographic subjects not found on typical Bermuda wrecks. The purple tunicate colonization creates vivid color contrast against the steel hull. Wide-angle natural light photography captures the intact upright profile in Bermuda's clear water.
+Entering wreck interiors requires appropriate training and equipment; stay outside enclosed spaces unless qualified. Depth, current and surface conditions vary, so dive within your certification and with a local operator.
 
 ---
-*Sources: [Bermuda Dive Bermuda at Grotto Bay](https://www.bermudascubagrottobay.com/bermuda-dive-sites), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda), [DiveBuddy - King George Dredger](http://www.divebuddy.com/divesite/5050/king-george-dredger-bermuda/), [Blue Water Divers Bermuda](https://www.divebermuda.com/shipwrecks/), [Bermuda Dive Bermuda at Somerset](https://www.bermudascubasomerset.com/bermuda-dive-sites). Re-audited 2026-07-19 (previously validated 2026-05-18) — history reconfirmed; marine life trimmed to species named by the site operator.*
+*Sources: [Dive Bermuda at Grotto Bay](https://www.bermudascubagrottobay.com/bermuda-dive-sites), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda), [Go To Bermuda - Top Shipwreck Dives](https://www.gotobermuda.com/article/bermudas-top-shipwreck-dives). Last updated 2026-12-11.*

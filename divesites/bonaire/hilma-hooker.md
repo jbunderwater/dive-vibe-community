@@ -13,11 +13,11 @@ addedBy: jbunderwater_ai
 
 # Hilma Hooker
 
-*Bonaire's most famous wreck — a 236-foot cargo freighter seized with 25,000 pounds of marijuana, now lying on her starboard side in 30 meters and home to large tarpon, barracuda, and dense coral encrustation.*
+*Bonaire's most famous wreck — a cargo freighter of roughly 72 metres seized with about 25,000 pounds of marijuana, now lying on her starboard side in about 30 metres of water.*
 
 ## Overview
 
-The Hilma Hooker is Bonaire's most iconic dive and one of the Caribbean's premier wreck sites. Originally named Midsland, this 71.8-meter (236-foot) general cargo freighter was built in 1951 by Van der Giessen de Noord shipyard in the Netherlands. The vessel changed hands and names six times over three decades — Midsland, Mistral, William Express, Anna C., Doric Express, and finally Hilma Hooker — before arriving at Kralendijk harbor in mid-1984 with engine failure. When Bonaire customs boarded the vessel and the captain could not produce registration papers, authorities discovered a false bulkhead concealing 25,000 pounds (approximately 11 tonnes) of marijuana. The crew were arrested and the ship impounded, but no owners came forward to claim it. As the neglected hull deteriorated and took on water at the Town Pier, authorities towed it to an anchorage off the south coast on September 7, 1984. Five days later, on September 12, 1984, at 9:08 AM, water entered through lower portholes, the ship rolled onto her starboard side, and slipped beneath the surface in approximately two minutes. After more than 40 years underwater, the wreck is heavily encrusted with corals and sponges and supports a thriving ecosystem anchored by large tarpon and barracuda schools.
+The Hilma Hooker is one of Bonaire's best-known dive sites (BNMP #43). Wikipedia and the Dutch cultural heritage agency (RCE) both record that she was launched on 21 May 1951 as the Midsland by Van der Giessen de Noord in the Netherlands, and that she later carried the names Mistral, William Express, Anna C., and Doric Express before becoming the Hilma Hooker in 1979 (exact years differ slightly between sources). Reported length differs by source: Wikipedia's infobox gives 71.78 m (235 ft 6 in) while its dive-site section says 240 ft (73 m), RCE gives 235 ft (71.6 m), and Sunwise Bonaire gives 72 m, so sources report a length of roughly 71.6 to 73 meters. Wikipedia gives 691 gross tons and 1,025 deadweight tons; RCE gives 1,027 tons. About 25,000 pounds (11,000 kg) of marijuana was found in a false bulkhead when the ship was boarded at Kralendijk, and the ship was held as evidence. She sank at Bonaire on 12 September 1984 at 9:08 am. Wikipedia and RCE both describe the sinking as following neglect during detention: water entered through lower portholes, and she rolled onto her starboard side and went down within about two minutes. Sources disagree on intent: RCE says she had been towed to Angel City to be sunk as a diving attraction, and Sunwise Bonaire says she was deliberately sunk, while Wikipedia describes the loss as a result of hull deterioration. Wikipedia also mentions a rumor about the ship's loss in the Dominican Republic in 1975, which it presents as unconfirmed.
 
 ## Site Information
 
@@ -32,32 +32,29 @@ The Hilma Hooker is Bonaire's most iconic dive and one of the Caribbean's premie
 
 ## Marine Life
 
-Tarpon are the Hilma Hooker's signature species — large individuals patrol the hull sides and disappear into the shadows of the wreck interior. Schools of barracuda and horse-eye jacks circle above the structure. Large resident groupers hold territory around the hull openings. Green and spotted moray eels inhabit crevices throughout the wreck. The coral-encrusted hull provides habitat for parrotfish, angelfish, snappers, wrasses, damselfish, and squirrelfish. Spiny lobsters shelter beneath overhangs. Eagle rays and sea turtles are regular visitors. Scorpionfish and frogfish camouflage themselves on the encrusted surfaces. The surrounding sand flats host garden eels, and macro photographers find seahorses, cleaner shrimp, and gobies on and around the structure. Night dives reveal a different cast of nocturnal species.
+Sunwise Bonaire reports large tarpon and barracuda (especially early morning and late afternoon), spiny lobsters near the masts, schools of fish moving through the openings in the wreck, and frogfish and eagle rays on the surrounding reef. InfoBonaire notes hard corals growing on the wreck. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
-The wreck lies on her starboard side on a sand channel within a double reef system, parallel to the shoreline. Three yellow buoys mark the site: the southern buoy at the bow, the center buoy amidships at the reef edge, and the northern buoy at the stern. The port rail sits at approximately 18 meters (60 feet), accessible to Intermediate divers with good buoyancy control. The sand bottom beneath the keel is most commonly cited at 28–30 meters (95–100 feet, matching Wikipedia's ~30m/100ft figure), though Divers-Guide.com gives a wider 10–34 meter range for the site overall and notes some divers report excursions to around 40 meters — treat 30 meters as the reliable planning depth and anything beyond as source-dependent. The mainmast extends across the sand channel toward the outer reef. At 236 feet long, the wreck rewards multiple dives to explore fully from bow to stern. Cargo holds are open with hatch covers resting on the sand below. Nitrox is recommended to maximize bottom time at the deeper sections.
+The wreck lies on her starboard side on a sandy plateau between two reefs, near the start of Bonaire's double reef system. InfoBonaire gives the top of the wreck at about 60 feet (18 m) and the mast reaching about 100 feet (30 m); Wikipedia and RCE give the sand bottom at about 30 meters. The surrounding reef spans roughly 5–30 meters. Sunwise Bonaire reports a length of 72 m, so a single dive explores only part of the structure; plan multiple dives for a full tour.
 
 ## Entry and Exit
 
-Shore entry over ironshore — a wetsuit or dive skin is recommended for the entry to protect against scrapes. The site is marked with a painted rock onshore. Snorkel on the surface to the furthest buoy to conserve air before descending to the wreck. The swim from shore is short — the wreck lies close to the reef line. Boat access is available but this is primarily dived as a shore dive, consistent with Bonaire's shore-diving culture.
+Sunwise Bonaire reports that shore entry is common and that a boat dive can be easier when the shore is crowded.
 
 ## Tips
 
-- Arrive early (by 7:30–8:00 AM) to beat cruise ship dive groups that typically arrive around 9–10 AM and stir up sediment
-- Snorkel out to the buoys on the surface to save air for the wreck
-- Plan at least two dives to properly explore the full 236-foot length
-- Bring a dive light to illuminate the hull interior and bring out the colors of sponge and coral encrustation
-- Nitrox 32% is strongly recommended given the 30-meter working depth
-- The top of the wreck at 18 meters offers excellent exploration for divers not comfortable at depth
+- Plan more than one dive to see the full length of the wreck
+- A dive light helps for looking into openings and at the encrusting growth
+- The top of the wreck at about 18 meters can be explored without going to the sand bottom
 
 ## Safety
 
-The Hilma Hooker spans a wide depth range — from 18 meters at the port rail to 30 meters at the sand bottom. Divers exploring the deeper sections should monitor bottom time carefully and plan gas consumption for the return swim. Penetration into the hull interior is possible through cargo holds and superstructure openings but should only be attempted with proper wreck training, a dive light, and awareness of entanglement hazards — the bridge and superstructure have sprung and cracked plates, and interior structures are deteriorated and unpredictable. Current can be moderate to strong. Always dive with a buddy and carry an SMB.
+The wreck spans about 18 meters at the top to about 30 meters at the sand bottom, so monitor depth, bottom time, and gas. Sunwise Bonaire notes that penetrating the wreck requires advanced training; penetration should only be attempted with proper wreck training, equipment, and a light, and interior structures can be deteriorated. Wreck penetration always carries risk. Carry a surface marker buoy and dive with a buddy.
 
 ## Photography
 
-The Hilma Hooker is one of the Caribbean's most photogenic wrecks. The dense encrustation of sponges and corals on the hull creates vivid color and texture. Tarpon silhouetted against the blue water alongside the hull are the signature shot. Wide-angle compositions of the full hull profile with divers for scale are dramatic from the sand channel. The open cargo holds frame interesting light patterns. A strobe is essential at depth to restore the reds and oranges of the sponge growth. Macro subjects — frogfish, seahorses, cleaning stations — reward patient photographers on the encrusted surfaces.
+No site-specific photography information was found. InfoBonaire notes hard corals developing on the wreck.
 
 ---
-*Sources: [Wikipedia – Hilma Hooker](https://en.wikipedia.org/wiki/Hilma_Hooker), [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [STINAPA Bonaire Marine Park](https://stinapabonaire.org/bonaire-national-marine-park/dive-map/), [Tourism Corporation Bonaire](https://bonaireisland.com/experiences/diving/sites/), [Buddy Dive Resort Bonaire](https://buddydive.com/about-bonaire/diving/), [Divers-Guide – Hilma Hooker](https://www.divers-guide.com/en/hilma-hooker). Ship history and sinking timeline re-confirmed against Wikipedia July 2026; Divers-Guide.com's claim that the ship was deliberately scuttled to create a dive site was checked and rejected as inconsistent with the well-corroborated accidental-sinking account. Last updated 2026-07-19.*
+*Sources: [Wikipedia – Hilma Hooker](https://en.wikipedia.org/wiki/Hilma_Hooker), [Cultural Heritage Agency of the Netherlands (RCE) – Hilma Hooker](https://mass.cultureelerfgoed.nl/hilma-hooker), [InfoBonaire – The wreck of the Hilma Hooker](https://infobonaire.com/the-wreck-of-the-hilma-hooker/), [Sunwise Bonaire – Hilma Hooker](https://sunwisebonaire.com/blog/bonaire-dive-sites-hilma-hooker/). Sources differ on length, tonnage, and whether the sinking was intentional; see Overview. Last updated 2026-12-11.*

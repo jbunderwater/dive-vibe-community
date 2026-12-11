@@ -13,55 +13,31 @@ addedBy: osm_import
 
 # Wreck Alley
 
-A cluster of deliberately sunk vessels off the north shore of Cooper Island — five wrecks at different stages of coral colonisation, diveable from the same mooring line at depths of 15–27 metres.
+Wreck Alley is a group of four wrecks deliberately sunk off Cooper Island as artificial reefs.
 
 ## Overview
 
-Wreck Alley sits offshore from Red Bluff on the north side of Cooper Island and contains five purpose-sunk wrecks that can all be visited on a single dive. The site has grown over decades: the Marie L, a 90-foot cargo vessel, was scuttled in 1991; the Pat Rex, an inter-island trader of similar size, was sunk in 1995 and struck the Marie L as it descended, so the two now lie port-to-port creating a dramatic double-wreck profile. The Beata, a well-preserved tugboat, was scuttled in 2000 upright with her bow resting near the reef slope. The Island Seal, a small cargo ship carrying seven containers, grounded on a shoal near Salt Island in August 2006 and eventually capsized; the crew was rescued and the wreck was subsequently relocated to Wreck Alley as an artificial reef, with reefsmartguides.com giving 2009 for that relocation. Each vessel lies on sandy seabed at 15–27 metres adjacent to a natural reef slope. Visibility averages 20–30 metres. Water temperature is 26–28°C year-round.
-
-*Depth note (2026-07-23 re-audit): sources disagree on the site's overall depth. bviscuba.org and bviwreckweek.com describe the general depth range as 3–20 m (10–65 ft), while reefsmartguides.com and islandrootscharters.com report the wreck cluster itself sitting on sand at 26–27 m (85–90 ft). This page follows the latter, wreck-specific figures.*
+Reef Smart Guides and Island Roots Charters list the Marie L (a cargo ship about 90 ft / 27.5 m long, sunk in 1991), the Pat (an inter-island trader sunk in 1995 that struck the Marie L as it went down, so the two lie side by side), the Beata (a tugboat sunk in 2000, with one source giving 2001) and the Island Seal (a container ship, sunk in 2009 and lying upside down). Sources disagree on the Island Seal's history: Reef Smart Guides says it ran aground near Salt Island and capsized before being towed to the site, while Dive the World places the grounding near Brandywine Bay in 2006. Sail Caribbean Divers mentions a swim-through, hatches and a toilet on the wrecks, and Reef Smart Guides says a slight current usually runs south to north. 
 
 ## Site Information
 
-| Detail | Value |
-|--------|-------|
-| Depth Range | 15–27 m |
-| Difficulty | Advanced |
-| Entry Type | Boat |
-| Site Type | Wreck |
-| Visibility | 20–30 m |
-| Current | Light |
-| Water Temp | 26–28°C |
+- **Entry Type**: Boat dive
+- **Site Type**: Wreck dive
+- **Difficulty Level**: Advanced
+- **Maximum Depth**: 27 meters
+- **Reported Depths**: Reef Smart Guides lists 26-27.5 m (85-90 ft) on a sandy seabed next to a natural reef slope, Sail Caribbean Divers lists 26 m, and Island Roots Charters lists about 85 ft (recommended for Advanced Open Water divers). Dive the World gives about 20 m (65 ft), a lower figure than the other sources.
 
 ## Marine Life
 
-The five wrecks collectively host a diverse fish community. Dog snappers and blue chromis are consistently reported at Wreck Alley. Schools of smaller fish shelter inside the superstructure of the larger vessels. Garden eels inhabit the sandy bottom between wrecks. Eagle rays and southern stingrays are commonly observed on the sand around the wreck perimeters. The natural reef slope adjacent to the Beata provides additional habitat. Lobsters, barracuda, and various invertebrates have established themselves across all five structures.
+Reef Smart Guides lists dog snapper, nurse shark, eagle ray, southern stingray and brown garden eel. Dive the World lists octopus, stingrays, garden eels, conch and eagle rays. The Moorings blog lists garden eels, green moray eels, conch and southern stingrays.
 
-## Dive Profile
+## Notes
 
-Descend the mooring line and orient to the Marie L and Pat Rex, which lie port-to-port and are the most visually complex starting point. Work your way through the cluster: the double-wreck of the Marie L and Pat, then the Beata (note the bow pointing toward shore near the reef slope), and the Island Seal for the largest hull profile. Each wreck has distinct character — the double-wreck drama, the intact tugboat, the large cargo hull. Safety stop in the water column above the shallowest point.
-
-## Entry and Exit
-
-Boat dive from Road Town operators on Tortola. Giant stride or backward roll entry. DSMB required on ascent. The site is a comfortable day trip from most Tortola anchorages.
-
-## Tips and Recommendations
-
-Ask operators about the current condition of each wreck — the older Marie L and Pat are more degraded, while the Beata is described as well-preserved. Carry a torch for the interior sections of the larger vessels. The multiple-wreck character means each return visit offers different emphases. The Island Seal, as the largest vessel, offers the most interior exploration potential for certified wreck divers.
+Dive the World and the Moorings blog say the wrecks can be explored in one dive, and the Moorings blog describes one wreck as broken in half.
 
 ## Safety Considerations
 
-The deepest wrecks at 27 metres require attention to NDL limits, especially when exploring multiple structures. Do not penetrate enclosed spaces without wreck diving training. DSMB required. Monitor air consumption carefully in the multi-wreck environment where the interesting terrain can extend dive time beyond planned limits.
-
-## Photography
-
-The variety of wrecks in different stages of marine colonisation creates interesting comparative photography. Older heavily encrusted sections contrast with more recently colonised areas. Wide-angle shots capturing multiple wrecks in a single frame, or the classic wreck portrait with fish clouds above the superstructure, are the main subjects.
-
-## Additional Resources
-
-- BVI Wreck Week annually features dives on all five Wreck Alley vessels
-- Road Town dive operators including Blue Water Divers: include Wreck Alley on dive itineraries
-- Often combined with the RMS Rhone for a two-tank wreck diving day
+Wreck penetration requires proper training and equipment. This page does not describe interior routes, and nothing here should be read as saying that entering the wreckage is safe.
 
 ---
-*Sources: [BVI Scuba - Wreck Alley](https://bviscuba.org/destinations/wreck-alley/), [BVI Wreck Week - Wreck Alley](https://bviwreckweek.com/tours/wreck-alley/), [BVI Dive Map - Wreck Alley](https://bvi-dive-map.com/site/marie-l/), [Island Roots Charters](https://www.islandrootscharters.com/charter-blog/bvi-wreck-diving-guide-rhone-wreck-alley-willy-t), [Reef Smart Guides](https://reefsmartguides.com/wreck-alley/). Last updated 2026-07-23.*
+*Sources: [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/), [Reef Smart Guides - Wreck Alley](https://reefsmartguides.com/wreck-alley/), [Island Roots Charters](https://www.islandrootscharters.com/charter-blog/bvi-wreck-diving-guide-rhone-wreck-alley-willy-t), [Dive the World](https://dive-the-world.com/diving-sites-bvi.php), [The Moorings blog](https://www.moorings.com/blog/seven-cant-miss-diving-spots-british-virgin-islands). Last updated 2026-12-11.*

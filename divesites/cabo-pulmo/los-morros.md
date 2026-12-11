@@ -14,7 +14,7 @@ addedBy: osm_import
 # Los Morros
 
 ## Overview
-Los Morros is a series of massive rock formations covered in sea fans and corals, located north of El Bajo and further offshore than the central reef sites. This is one of Cabo Pulmo's most iconic sites for the park's signature spectacle: the jack tornado. Massive schools of bigeye trevally form swirling columns so dense they can block out the sunlight overhead. The rocky formations feature tunnels, crevices, and sandy patches full of garden eels. The site can experience cooler water and stronger current than inshore sites — conditions that experienced divers rate this as a more demanding dive than its 18-meter maximum depth suggests. The high fish concentration is a direct result of the park's 30+ years of marine protection.
+Los Morros is the Cabo Pulmo site most consistently associated with schooling jacks. Cabo Pulmo Beach Resort lists schools of bigeye trevally here, My Scuba Diving Gear Guide reports "swarms of jacks", and a ScubaBoard diver wrote that jacks appeared on two dives at Los Morros. My Scuba Diving Gear Guide describes patches of reef with sandy bottom in between, at about 15 meters, with strong currents possible and suitability for experienced divers; Cabo Pulmo Beach Resort gives a depth range of roughly 9 to 17 meters (30 to 55 feet).
 
 ## Site Information
 - **Location**: Cabo Pulmo National Marine Park, Baja California Sur
@@ -22,22 +22,12 @@ Los Morros is a series of massive rock formations covered in sea fans and corals
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Mild to moderate
-- **Best Time**: Year-round; jack tornado most reliable October-May
 
 ## Marine Life
-Bigeye trevally (jack tornado formations), large groupers including Gulf groupers and Goliath groupers, schooling snapper, stingrays, moray eels, garden eels in sandy patches between formations. The sheer biomass at this site is what makes it exceptional — quantity as much as variety. Sea lions are occasionally observed transiting the area.
+Reported at Los Morros: bigeye trevally and other jacks, groupers (My Scuba Diving Gear Guide names Goliath grouper; Cabo Pulmo Beach Resort lists groupers generally), snappers, sea turtles, stingrays, garden eels, king angelfish, porkfish and balloonfish. Cabo Pulmo Beach Resort lists mobula rays, guitarfish and manta rays as seasonal visitors and whale sharks and bull sharks as possible.
 
 ## Dive Profile
-Maximum depth of 18 meters along the broken reef. Most of the action happens in mid-water as the jack schools form and reform around divers. Stay neutrally buoyant in the water column to enjoy the spectacle without disturbing the reef below. The 45-minute park dive limit applies.
-
-## Tips and Recommendations
-- Wide-angle lens essential — this is the site for the classic jack tornado shot
-- Stay still and let the school come to you rather than chasing
-- Often combined with El Bajo on the same boat trip
-- Be prepared for cooler water and potential current at this offshore site
-- Check the tunnel and crevice formations for resting groupers
+Sources give a depth of about 15 meters with rocky reef patches separated by sand. Park dives are limited to 45 minutes (Girls That Scuba).
 
 ---
-*Sources: [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Dive O'Clock](https://www.diveoclock.com/destinations/Latin-America/Mexico/Cabo_Pulmo/). Re-audited 2026-07-23: all factual claims re-checked against current source content, no corrections needed. Last updated 2026-07-23.*
+*Sources: [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [ScubaBoard](https://scubaboard.com/community/threads/plenty-of-fish-in-the-sea-of-cortez-cabo-pulmo-trip-report-september-2020.600831/), [ScubaBoard](https://www.scubaboard.com/community/threads/cabo-pulmo-2019-trip-report-more.589403/). Last updated 2026-12-11.*

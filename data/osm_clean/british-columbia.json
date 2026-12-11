@@ -16,9 +16,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "true",
-      "validation_source": "dive.bc.ca,rockfishdivers.com,vancouverisland.com",
-      "last_qa_date": "2026-07-19"
+      "validated": "false",
+      "validation_source": "racerocks.ca (no wreck confirmed)",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -36,9 +36,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "true",
-      "validation_source": "racerocks.ca,rockfishdivers.com,uvicscuba.com",
-      "last_qa_date": "2026-05-20"
+      "validated": "false",
+      "validation_source": "racerocks.ca,divemagazine.com,scubaboard.com (general Race Rocks only)",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -58,10 +58,10 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "true",
-      "validation_source": "racerocks.ca,uasbc.com,coldoceandiver.ca",
-      "last_qa_date": "2026-07-19",
-      "depth_note": "QA 2026-05-20: Corrected from 28m to 12m \u2014 wreck sits in ~12m at Pilot Bay per UASBC and racerocks.ca. The 28m figure reflects slope past wreck."
+      "validated": "false",
+      "validation_source": "racerocks.ca,shipindex.org",
+      "last_qa_date": "2026-12-11",
+      "depth_note": "QA 2026-05-20: Corrected from 28m to 12m — wreck sits in ~12m at Pilot Bay per UASBC and racerocks.ca. The 28m figure reflects slope past wreck."
     }
   },
   {
@@ -122,9 +122,9 @@
       "sport": "scuba_diving",
       "wreck:date_sunk": "1944-12-27",
       "addedBy": "extended_overpass",
-      "validated": "true",
-      "validation_source": "nauticapedia.ca,uasbc.com,scubaboard.com",
-      "last_qa_date": "2026-07-19"
+      "validated": "false",
+      "validation_source": "nauticapedia.ca,scubaboard.com,uasbc.com (partially confirmed)",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -155,7 +155,7 @@
     "lon": -123.384114,
     "osm_id": 663869277,
     "osm_type": "node",
-    "depth": 25,
+    "depth": 35,
     "site_type": "wall",
     "entry_type": "shore",
     "difficulty": "Intermediate",
@@ -165,8 +165,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "coldoceandiver.ca,zentacle.com,scubabc.ca",
-      "last_qa_date": "2026-05-20"
+      "validation_source": "divemagazine.com,wikipedia.org,thescubanews.com,shorediving.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -562,7 +562,7 @@
     "lon": -123.2866667,
     "osm_id": 663869306,
     "osm_type": "node",
-    "depth": 28,
+    "depth": 27,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -574,8 +574,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "artificialreefsocietybc.ca,wikipedia.org,scubabc.ca",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "artificialreefsocietybc.ca,wikipedia.org,xray-mag.com,steemit.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -970,9 +970,9 @@
       "natural": "reef",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "validated": "true",
-      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
-      "last_qa_date": "2026-05-20"
+      "validated": "false",
+      "validation_source": "rendezvousdiving.com,portalbernivisitorcentre.ca (Barkley Sound generally; site not named)",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -1044,7 +1044,7 @@
     "lon": -125.0070774,
     "osm_id": 2452316961,
     "osm_type": "node",
-    "depth": 30,
+    "depth": 12,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -1059,8 +1059,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,canada.ca,atlasobscura.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,canada.ca,uasbc.com,shipwreckworld.com,atlasobscura.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -1483,7 +1483,7 @@
     }
   },
   {
-    "name": "Imp\u00e9rieuse Rock",
+    "name": "Impérieuse Rock",
     "lat": 49.2613562,
     "lon": -124.1252523,
     "osm_id": 5777590757,
@@ -1493,7 +1493,7 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "tags": {
-      "name": "Imp\u00e9rieuse Rock",
+      "name": "Impérieuse Rock",
       "natural": "reef",
       "wikidata": "Q22427417",
       "source": "osm_extended",
@@ -1927,7 +1927,7 @@
     "lon": -123.3881989,
     "osm_id": 6416967672,
     "osm_type": "node",
-    "depth": 30,
+    "depth": 20,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Intermediate",
@@ -1937,8 +1937,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "coldoceandiver.ca,victoriaharbourhistory.com,wannadive.net,zentacle.com",
-      "last_qa_date": "2026-07-19",
+      "validation_source": "coldoceandiver.ca,victoriaharbourhistory.com,wannadive.net,zentacle.com,fbhp.ca,vimarina.ca,cowichanvalleycitizen.com",
+      "last_qa_date": "2026-12-11",
       "historic": "wreck"
     }
   },
@@ -2667,9 +2667,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,artificialreefsocietybc.ca,cbc.ca",
-      "last_qa_date": "2026-07-19",
-      "depth_note": "QA 2026-05-20: Depth confirmed 32-33m at keel level per ARSBC."
+      "validation_source": "wikipedia.org,artificialreefsocietybc.ca,xray-mag.com,dan.org",
+      "last_qa_date": "2026-12-11",
+      "depth_note": "Sources report 32-33 m at the keel (ARSBC, Wikipedia, DAN)."
     }
   },
   {
@@ -2691,9 +2691,9 @@
       "wreck:visible_at_low_tide": "yes",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "validated": "true",
+      "validated": "false",
       "validation_source": "scubabc.ca,dive.bc.ca,openstreetmap.org",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -2901,8 +2901,8 @@
       "wreck:visible_at_low_tide": "yes",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "navsource.net,wikipedia.org,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,navsource.net,bigdoer.com,calameo.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -2927,8 +2927,8 @@
       "wreck:date_sunk": "1948",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com,calameo.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -2954,7 +2954,7 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "atlasobscura.com,vanisle.news,uasbc.com",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -2976,9 +2976,9 @@
       "wreck:visible_at_low_tide": "no",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "validated": "true",
+      "validated": "false",
       "validation_source": "scubabc.ca,dive.bc.ca,diveidc.com",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3008,9 +3008,9 @@
     "lon": -123.2076498,
     "osm_id": 12589834904,
     "osm_type": "node",
-    "depth": 28,
+    "depth": 21,
     "site_type": "wreck",
-    "entry_type": "boat",
+    "entry_type": "shore",
     "difficulty": "Advanced",
     "tags": {
       "description": "Popular scuba and freediving site",
@@ -3020,8 +3020,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "coldoceandiver.ca,britanniabeach.com,dan.org",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "britanniabeach.com,scubaboard.com,zentacle.com",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3104,7 +3104,7 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "scubaboard.com,zentacle.com",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3316,8 +3316,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,canada.ca,forposterityssake.ca",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3340,8 +3340,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,canada.ca,uboat.net",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3364,8 +3364,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "wikipedia.org,forposterityssake.ca,bigdoer.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,canada.ca,uboat.net",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -3476,7 +3476,7 @@
       "addedBy": "extended_overpass",
       "validated": "true",
       "validation_source": "atlasobscura.com,bigdoer.com,uasbc.com",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-11"
     }
   },
   {

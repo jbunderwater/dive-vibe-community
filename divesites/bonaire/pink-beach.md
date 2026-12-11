@@ -13,11 +13,11 @@ addedBy: jbunderwater_ai
 
 # Pink Beach
 
-*Named for the distinctive rose-tinted sand created by crushed red coral and shells — a popular beach and shore dive on the southern coast with a healthy reef slope and easy entry.*
+*Named for the distinctive rose-tinted sand, which InfoBonaire attributes to reddish minerals from foraminifera — a popular beach and shore dive on the southern coast with a healthy reef slope and easy entry.*
 
 ## Overview
 
-Pink Beach (BNMP #53) is one of southern Bonaire's most photographed above-water locations, where the sand takes on a distinctive pink hue from the accumulated fragments of red coral and shells mixed with white sand. Below the surface, the site delivers a typical southern Bonaire reef dive with a gradual slope from shore into a healthy coral garden. The site is accessible to beginners and snorkellers and sees significant surface-level traffic due to the beach's visual appeal, though the reef itself is generally uncrowded. Located between Tori's Reef to the north and English Garden to the south, it is frequently combined with adjacent sites on a single day.
+Pink Beach (BNMP #53) is one of southern Bonaire's most photographed above-water locations, where, according to InfoBonaire, the sand takes on its pink color from the reddish minerals of foraminifera (tiny shelled organisms). Below the surface, the site delivers a typical southern Bonaire reef dive with a gradual slope from shore into a healthy coral garden. The site is accessible to beginners and snorkellers and sees significant surface-level traffic due to the beach's visual appeal, though the reef itself is generally uncrowded. Located between Tori's Reef to the north and English Garden to the south, it is frequently combined with adjacent sites on a single day.
 
 ## Site Information
 
@@ -27,12 +27,12 @@ Pink Beach (BNMP #53) is one of southern Bonaire's most photographed above-water
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 30 meters
 - **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate
+- **Current**: Can be strong (per InfoBonaire)
 - **Best Time**: Morning to early afternoon
 
 ## Marine Life
 
-The reef supports the standard southern Bonaire assemblage: schools of grunts, parrotfish, snapper, and angelfish. Turtles are seen regularly. Moray eels inhabit reef crevices. The gentle slope supports coral formations that shelter the usual array of Caribbean reef fish. Eagle ray sightings are occasionally reported over the sandy bottom between reef sections.
+InfoBonaire reports stingrays and bonefish along the shallow sandy bottom. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -61,4 +61,4 @@ The pink sand beach provides unique entry/exit photography above water. Below th
 Tori's Reef lies to the north along the same coast. English Garden is to the south. Alice in Wonderland is a short drive north.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [123 Car Rental Bonaire – Dive Sites](https://123carrentalbonaire.com/bonaire-dive-sites/), [Divers-Guide – Pink Beach](https://www.divers-guide.com/en/pink-beach). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Pink Beach](https://infobonaire.com/pink-beach/). Last updated 2026-12-11.*

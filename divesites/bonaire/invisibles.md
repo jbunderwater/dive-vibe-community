@@ -32,7 +32,7 @@ Invisibles is a southern Bonaire shore dive named for its unusual double-reef st
 
 ## Marine Life
 
-The sand channel between the reefs hosts garden eels. The inner reef supports schools of grunts, parrotfish, angelfish, and snapper. The outer reef's deeper sections host larger groupers and barracuda. Turtles are seen along this stretch of coast.
+InfoBonaire notes a chance of seeing garden eels in shallow water. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -54,11 +54,11 @@ The outer reef extends to 35 metres — this is the deepest section and requires
 
 ## Photography
 
-Wide-angle compositions across the sand channel from one reef to the other are unusual and distinctive. Garden eels in the sand make strong close-up subjects. The outer reef's larger coral formations photograph well with a strobe at depth.
+Wide-angle compositions across the sand channel from one reef to the other are unusual and distinctive. The outer reef's larger coral formations photograph well with a strobe at depth.
 
 ## Nearby Sites
 
 Salt City is immediately north. The Rock is nearby. Alice in Wonderland is south along the same coast with a very similar double-reef structure.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Beyond the Corals Bonaire – Invisibles](https://beyondthecorals.com/bonaire/dive-sites/), [Divers-Guide](https://www.divers-guide.com/en/bonaire). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Invisibles](https://infobonaire.com/invisibles/). Last updated 2026-12-11.*

@@ -13,54 +13,35 @@ addedBy: osm_import
 
 # Hospital Point
 
-A shallow reef-to-wall transition at the northwest tip of Isla Solarte — one of Bocas del Toro's most accessible wall dives, named for the United Fruit Company hospital that once stood here, with caverns and crevices in the wall face.
+A wall and shallow coral dive on Isla Solarte that sources describe as suitable for all skill levels and for night dives.
 
 ## Overview
 
-Hospital Point sits at the northwest tip of Isla Solarte, approximately five minutes by boat from the dive centers on Isla Colón. The site has historical significance: the point was once the location of a hospital complex built by the United Fruit Company in 1901 to serve banana plantation workers. Today the headland is better known as a dive and snorkel site.
+Tourism Panama places Hospital Point at the northern tip of Isla Solarte. Operators describe a shallow sandy bay for practising skills, brain coral and lettuce coral, and a wall with caverns and ledges (The Real Deal Tours); Bocas Dive Center calls it a steep wall that drops into deeper water; Tropical Arts Bocas describes shallow coral gardens, rocky ledges and caverns.
 
-The underwater topography begins as a shallow sandy bay at 2 meters — useful for equipment checks and entry — then transitions to a fringing reef of lettuce and brain coral starting at 3 meters. The reef gradually descends and becomes a wall at approximately 12–18 meters, with numerous cracks, caverns, and overhanging ledges cutting into the wall face. The wall provides shelter for a variety of reef invertebrates and fish that use the shaded overhangs. Visibility averages 15–20 meters. Water temperature is 28–30°C.
+Depth: sources report a maximum between 14 m (Tourism Panama, 50 ft; The Real Deal Tours average 14 m) and 18 m (The Real Deal Tours maximum, 60 ft); Tropical Arts Bocas gives 3-16 m.
+
+The Real Deal Tours states the dive is "open to all skill levels. Great for beginners and night dives."
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 2–18 m |
-| Difficulty | Beginner |
+| Depth Range | 3-18 m (sources report a maximum of 14-18 m) |
+| Difficulty | Beginner (open to all skill levels per The Real Deal Tours) |
 | Entry Type | Boat |
 | Site Type | Wall |
-| Visibility | 15–20 m |
-| Current | Light |
-| Water Temp | 28–30°C |
+| Visibility | Not reported |
+| Current | Not reported |
 
 ## Marine Life
 
-The sandy bay at the site's entrance is an active night dive location — nurse sharks, southern stingrays, and hermit crabs are confirmed active on the sand after dark. Seahorses have been recorded at the site (sources vary on the exact microhabitat — reef crevices vs. seagrass — both are plausible and non-contradictory). Lobster and crabs are confirmed by two independent sources (therealdealtours.com, tourismpanama.com). The wall itself hosts colourful encrusting corals and fish that shelter in the cavern and ledge formations. Parrotfish and schools of reef fish occupy the shallow coral sections. The site is popular for a relaxed dive at any time of day.
-
-## Dive Profile
-
-Enter the shallow sandy bay at 2 meters for equipment checks, then descend to the reef at 3 meters. Follow the reef slope down to the wall at 12 meters, exploring the cavern openings and crevices in the wall face. Maximum depth of 18 meters. The very shallow bay section makes this excellent for certification dives and practice. Total dive: 45–60 minutes.
-
-## Entry and Exit
-
-Boat dive from Isla Colón operators, approximately 5 minutes travel. Entry into calm, shallow water. The protected position of the northwest tip of Isla Solarte means conditions are reliable. Suitable for all levels including discovery scuba and certification dives.
-
-## Tips and Recommendations
-
-Hospital Point is an excellent night dive — the sandy bottom comes alive after dark with nurse sharks and rays that are rarely seen during the day. Bring a torch for exploring the cavern and ledge formations in the wall face where the most interesting invertebrates shelter. This is one of the few sites in Bocas del Toro where the wall character begins within recreational beginner depth range.
+- Lobster, hermit crabs, rays and nurse sharks on night dives: The Real Deal Tours; Tourism Panama also reports lobsters, crabs, rays and sharks coming out of the caves at night.
+- Seahorses in the seagrass: Bocas Dive Center.
+- Nurse sharks and parrotfish: Tropical Arts Bocas.
 
 ## Safety Considerations
 
-The site is appropriate for beginners and discovery divers. The wall transition at 12 meters means divers should be aware of depth — the wall face drops further than the maximum recreational beginner depth at the bottom. Standard beginner precautions apply. Fire coral may be present on shallow reef sections.
+The wall drops below the depth most beginners are trained for; stay within your certification limit. Fire coral can occur on shallow reef; check with your operator.
 
-## Photography
-
-The wall crevices and caverns provide good torch-lit subjects. The shallow coral garden at 3–8 meters has excellent ambient light for reef photography. Night dives offer the best conditions for nurse shark and ray photography.
-
-## Additional Resources
-
-- Historical context: The United Fruit Company hospital complex was built here in 1901
-- Night diving: Hospital Point is one of the recommended Bocas del Toro night dive sites
-
----
-*Sources: [Bocas Dive Center - Best Dive Sites](https://bocasdivecenter.com/bdc-blog/best-dive-sites), [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [bocas-del-toro.org - Scuba Diving](https://www.bocas-del-toro.org/activities/scuba-diving.htm), [Tourism Panama - Bocas del Toro Dive Sites](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/). Last updated 2026-07-19.*
+*Sources: [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [Tourism Panama - Bocas del Toro Dive Sites](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/), [Bocas Dive Center - Best Dive Sites](https://bocasdivecenter.com/best-dive-sites/), [Tropical Arts Bocas - Diving & Snorkeling Guide](https://tropicalartsbocas.com/?p=530). Last updated 2026-12-11.*

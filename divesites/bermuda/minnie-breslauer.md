@@ -1,7 +1,7 @@
 ---
 name: Minnie Breslauer
-lat: 32.2446
-lng: -64.8086
+lat: 32.24463
+lng: -64.8087
 difficulty: Intermediate
 maxDepth: 21
 entryType: boat
@@ -13,51 +13,35 @@ addedBy: osm_import
 
 ## Minnie Breslauer
 
-A 300-foot steel English freighter lost on her maiden voyage on New Year's Day 1873 carrying wine, dried fruit, cork, and 160-pound lead ingots from Malaga to New York, with a dramatic stern section including propeller and rudder resting off Horseshoe Bay.
+A 300-foot steamer lost on her maiden voyage in 1873 off the south shore, with a broken bow and a more intact stern in 12-21 meters of water.
 
 ## Overview
 
-The Minnie Breslauer was a 300-foot steel-hulled English steamer built in 1872, lost on her maiden voyage in 1873. On New Year's Day 1873, Captain Peter Corbet — unfamiliar with Bermuda's reefs — edged the ship toward shore and struck the submerged reef one mile offshore near Horseshoe Bay. An attempt to back the ship off the reef only completed its sinking. Her cargo of wine, dried fruit, bales of cork, and 160-pound lead ingots with Portuguese foundry markings now rests across the reef in depths ranging from 35 to 70 feet (10–21 meters). The bow section is collapsed and smashed across the reef; the stern section is relatively intact, with a large steam boiler, steering quadrant, four-bladed propeller, and rudder still attached. The stern's propeller and rudder in 70 feet make for the most dramatic diving.
+The Minnie Breslauer was a 300-foot (91 m) English steamer built in 1872, lost on her maiden voyage in 1873 (Department of Environment, Bermuda 100 Project, Government of Bermuda). Accounts differ on details: the Department of Environment says she was sailing from Portugal and the Bermuda 100 Project says from Malaga, bound for New York; Dive Bermuda Somerset gives New Year's Day 1873 and says she struck the reef while being towed to safety, whereas the Bermuda 100 Project says she struck the South West Breaker reef, was pulled off and towed toward St. George's but sank before reaching port; the Department of Environment says the attempt to back her off the reef sank her. Cargo reported by the Department of Environment includes wine, dried fruit, cork and lead ingots. Depths are given as 35-70 feet (Department of Environment) with the bow in about 40-45 feet and the stern near 70 feet. The Bermuda 100 Project describes the bow as broken up and largely taken over by coral, and the stern as holding the only piece of black coral known in Bermuda at such shallow depth. Dive Bermuda Somerset mentions an identifiable boiler and propeller.
 
 ## Site Information
 
-- **Location**: South Shore, one mile off Horseshoe Bay, Bermuda
+- **Location**: South Shore, about one mile off Horseshoe Bay
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 21 meters
-- **Typical Visibility**: 15–30 meters (50–100 feet)
-- **Current**: Light to moderate
-- **Water Temperature**: 18–28°C (64–82°F)
-- **Best Time**: May–October
 
 ## Marine Life
 
-No source-specific marine life reports were found for the Minnie Breslauer during this review. The wreck's coral and sponge colonization over 150 years is well documented, but no source confirms specific fish or invertebrate species sightings at this site.
+The Bermuda 100 Project reports coral growth on the bow and a piece of black coral at the stern. No fish or invertebrate species were named at this wreck in the sources consulted.
 
 ## Dive Profile
 
-Begin at the stern section's prominent propeller and rudder assembly — the most intact and dramatic element of the dive. Work forward along the wreck axis toward the scattered bow debris at shallower depths. The 10–21 meter depth range accommodates a comfortable Intermediate dive profile. Allow time at the stern before ascending — this is the most significant section of the wreck.
+The bow is broken across the reef while the stern rests in the sand with a boiler and propeller identifiable.
 
 ## Entry and Exit
 
-Boat dive from Bermuda South Shore operators. The site is positioned one mile off Horseshoe Bay on the outer reef system. Giant stride or back roll entry. South Shore swell can be a factor — morning dives are typically calmer.
-
-## Tips and Recommendations
-
-- The four-bladed propeller and rudder at the stern are the defining photographic features — plan your approach for the best light angle
-- Lead ingots with Portuguese foundry markings are among the most unusual cargo artifacts on any Bermuda wreck
-- A torch illuminates the coral-encrusted spaces around the boiler and propeller mount
-- The bow section's scattered nature rewards slow, thorough exploration
-- The South Shore can be exposed to Atlantic swell — check conditions before committing to this site
+Boat dive.
 
 ## Safety Considerations
 
-The 21-meter maximum depth is appropriate for Intermediate divers with good buoyancy control. Monitor air consumption, especially when spending extended time examining the stern section. South Shore currents can develop — ascend and deploy an SMB if conditions worsen. Always maintain buddy contact across the separated bow and stern sections.
-
-## Photography
-
-The Minnie Breslauer offers contrasting photographic environments: the dramatic intact propeller and rudder at the stern, and the chaotic scattered ironwork of the broken bow. Coral and sponge colonization over 150 years creates rich color and texture. Natural light photography at 10–21 meters is effective in Bermuda's clear water.
+Entering wreck interiors requires appropriate training and equipment; stay outside enclosed spaces unless qualified. Depth, current and surface conditions vary, so dive within your certification and with a local operator.
 
 ---
-*Sources: [Bermuda Department of Environment and Natural Resources - Minnie Breslauer](https://environment.bm/minnie-breslauer), [Bermuda Attractions - Minnie Breslauer](https://www.bermuda-attractions.com/bermuda_00004f.htm), [Bermuda Dive Bermuda at Somerset](https://www.bermudascubasomerset.com/bermuda-dive-sites), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda), [Blue Water Divers Bermuda](https://www.divebermuda.com/shipwrecks/). Re-audited 2026-07-19 (previously validated 2026-05-18) — history reconfirmed and captain's name added; removed unconfirmed marine life claims.*
+*Sources: [Bermuda Dept. of Environment and Natural Resources](https://environment.bm/minnie-breslauer), [Bermuda 100 Project (UCSD)](https://chei.ucsd.edu/bermuda100/minnie-breslauer/), [Dive Bermuda Somerset](https://www.bermudascubasomerset.com/bermuda-dive-sites), [Blue Water Divers - Shipwrecks](https://www.divebermuda.com/shipwrecks/), [Government of Bermuda - Open Shipwrecks and Protected Moorings Program](https://www.gov.bm/articles/open-shipwrecks-and-protected-moorings-program). Last updated 2026-12-11.*

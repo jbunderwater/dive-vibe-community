@@ -17,7 +17,7 @@ addedBy: jbunderwater_ai
 
 ## Overview
 
-Wayaka 2 is one of the dive sites inside Washington-Slagbaai National Park on Bonaire's northwestern tip. Access requires a 4WD vehicle, a Nature Tag, and travel through the park within its operating hours; the road closes after heavy rain and the small beach is only visible at low tide. The dive profile is a shallow plateau of dead/relict coral that gives way to a steeply sloping reef with the bottom continuing past 45 meters. The combination of remote location, exposure, and slope depth makes this a site for experienced divers only.
+Wayaka 2 is one of the dive sites inside Washington-Slagbaai National Park on Bonaire's northwestern tip. Access requires a 4WD vehicle, a Nature Tag, and travel through the park within its operating hours; the road closes after heavy rain and the small beach is only visible at low tide. The dive profile is a shallow plateau of dead/relict coral that gives way to a steeply sloping reef with the bottom continuing past 45 meters. The combination of remote location, exposure, and slope depth makes this a site for experienced divers only. InfoBonaire lists the park's Wayaka site (marked site #5) at 30–100 feet (10–30 meters), describes it as a newer dive site with little diving history, and advises divers to keep their eyes on the blue for larger wildlife; as of this update InfoBonaire lists it as closed for diving, so **verify the current status with STINAPA or the park entrance before visiting**.
 
 ## Site Information
 
@@ -62,4 +62,4 @@ The dense fish life on the slope and healthy coral cover reward wide-angle. Visi
 Other Washington-Slagbaai park sites include Boka Slagbaai, Boka Bartol, Boka Katuna, Playa Funchi, and Playa Benge — all similarly remote, all with similar 4WD access requirements.
 
 ---
-*Sources: [Divers-Guide – Wayaka 2](https://www.divers-guide.com/en/wayaka-2-1819), [InfoBonaire – Insider's Guide to Washington Park](https://infobonaire.com/the-insiders-guide-to-washington-park/). Last updated 2026-05-16.*
+*Sources: [Divers-Guide – Wayaka 2](https://www.divers-guide.com/en/wayaka-2-1819), [InfoBonaire – Wayaka](https://infobonaire.com/wayaca-2/), [InfoBonaire – Insider's Guide to Washington Park](https://infobonaire.com/the-insiders-guide-to-washington-park/). Last updated 2026-12-11.*

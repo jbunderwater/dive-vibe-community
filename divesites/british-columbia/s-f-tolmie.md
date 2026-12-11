@@ -13,43 +13,39 @@ addedBy: osm_import
 
 ## S. F. Tolmie
 
-S. F. Tolmie is a historic wreck dive in British Columbia, North America.
+S. F. Tolmie is a boat-access wreck site near Victoria, British Columbia, the remains of a wooden vessel lost in 1944.
 
 ## Overview
 
-The S.F. Tolmie was a 235-foot four-masted barquentine built in Victoria in 1921 and named after Simon Fraser Tolmie, the 21st Premier of British Columbia. On December 27, 1944, gale-force winds broke the ship free from its moorings in Victoria Harbour and drove it aground near Harrison Island, where the hull was eventually lost. The wooden structure has largely dissolved over the decades, leaving behind scattered metal fittings and frames lying at 9–12 metres depth, with the whole scattered site covered in the rich marine growth typical of BC's cold-water environments near Victoria.
+Nauticapedia describes the S.F. Tolmie as a four-masted barquentine with a wooden hull built in 1921 at Victoria by Cholberg Shipyard, later converted to a log barge. On 27 December 1944 she broke loose from her moorings at Ogden Point and was wrecked at Macaulay Point, where she broke up. Sources conflict on details: a University-linked dive society (UASBC) listing places the wreck at Harrison Island and calls her an auxiliary schooner rather than a barquentine. A ScubaBoard thread notes that divers once took the wreck for the Major Tompkins until the UASBC measured it. Length, tonnage and current depth were not confirmed.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Victoria area, British Columbia, Canada
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 28 meters
 
-## Marine Life
-
-The scattered wreck structure is colonised by encrusting invertebrates typical of southern Vancouver Island's cold-water environment. Plumose anemones and fish-eating anemones attach to exposed metal knees and hawse pipes. Small rockfish and kelp greenlings shelter among the debris, and giant Pacific octopus den in the crevices where wreck material meets the sandy bottom. Sea stars are common on adjacent substrate, and harbour seals frequently haul out on the small surrounding islands and investigate divers below.
-
-## Dive Profile
-
-The wreck lies at approximately 30–40 feet (9–12 m) depth, following the line where rocky reef transitions to sand. The shallowest remnants (including the hawse pipes near the former bow) begin at around 30 feet; deeper debris scatters toward 40 feet. Because the hull was wooden, little superstructure survives — what remains are iron structural members, metal fittings, and scattered frames colonised in marine growth. Visibility in this area is moderate and improves in winter months.
-
 ## Wreck History
 
-The S.F. Tolmie was a 235-foot (72 m), 1,497-deadweight-ton four-masted barquentine with a wooden hull, built in 1921 at Victoria, BC, by the Cholberg Shipyard and named in honour of Simon Fraser Tolmie, who later served as Premier of British Columbia. The vessel operated on voyages to the Orient and Australia before being sold and converted, eventually becoming a log barge with masts removed. On December 27, 1944, gale-force winds drove the barge free from its moorings at Ogden Point in Victoria Harbour; it dragged its anchor out of the harbour and was wrecked on Macaulay Point (also described as Harrison Island) where the wooden hull broke up. The wreck is now only diveable by boat, as the adjacent shoreline is Department of National Defence property.
+- Vessel: wooden-hulled four-masted barquentine (Nauticapedia) or auxiliary schooner (UASBC listing); built 1921, Victoria, by Cholberg Shipyard (Nauticapedia).
+- Later history: converted to a log barge; Nauticapedia lists Nelson Bros. Fisheries as owner in 1932, with conversion by the Gibson Brothers.
+- Loss: 27 December 1944, after breaking free of moorings at Ogden Point (Nauticapedia).
+- Location: Macaulay Point (Nauticapedia) or Harrison Island (UASBC listing).
+- Length and tonnage: not confirmed.
+
+## Marine Life
+
+The regional fauna of southern Vancouver Island applies, but no site-specific marine-life reports were found.
 
 ## Entry and Exit
 
-Boat access only from West Bay or other Victoria-area launch points. The adjacent land is DND property, so shore access is not permitted. The site suits open-water certified divers given its shallow depth; a compass heading following the reef-to-sand transition helps locate scattered wreckage.
-
-## Tips and Recommendations
-
-Look for the distinctive hawse pipes (anchor chain tubes, 6–10 feet long) near the bow area as a navigational anchor point. Rusticles similar in appearance to those on the Titanic can be seen in protected sections, and coralline algae gives some wreckage a pink hue. Low-viz conditions respond well to wide-angle macro work. A dry suit is recommended year-round given Victoria's cold water (7–10°C).
+A ScubaBoard poster reports shore access was closed to divers by military police, leaving boat access; this is an older report, so confirm current access before planning a dive. A diver there reported little of the wreck remaining.
 
 ## Safety Considerations
 
-Cold water (7–10°C) requires a dry suit or a well-fitted thick wetsuit. The site is relatively sheltered but Victoria Harbour's tidal cycles affect visibility and mild currents — time dives to slack water for best conditions. No overhead hazards on this open, scattered wreck.
+Cold water requires a drysuit. Entering any part of a wreck requires proper training and equipment.
 
 ---
-*Sources: [Nauticapedia — S.F. Tolmie](https://www.nauticapedia.ca/Gallery/SF_Tolmie.php), [UASBC — San Pedro & S.F. Tolmie](http://www.uasbc.com/exploration-dive-trips/san-pedro-sf-tolmie), [ScubaBoard — S.F. Tolmie Wreck Video](https://scubaboard.com/community/threads/mar-25-2012-s-f-tolmie-wreck-victoria-video.415645/), [ScubaBC — Wreck Diving on Vancouver Island](https://www.scubabc.ca/wreck-diving-on-vancouver-island/). Last updated 2026-05-17.*
+*Sources: [Nauticapedia: S.F. Tolmie](https://nauticapedia.ca/Gallery/SF_Tolmie.php), [ScubaBoard: S.F. Tolmie](https://scubaboard.com/community/threads/s-f-tolmie.94270/), [UASBC: San Pedro & S.F. Tolmie](https://uasbc.com/exploration-dive-trips/san-pedro-sf-tolmie-0) (seen in search results). Last updated 2026-12-11.*

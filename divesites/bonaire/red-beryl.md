@@ -32,7 +32,7 @@ Red Beryl is a southern Bonaire shore site on the southwest coast, positioned be
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, grunts, snapper, groupers, and turtles. The southwest-coast reef supports healthy coral communities in less-dived conditions.
+InfoBonaire calls it another good site for spotting turtles and rays, with schooling fish often feeding near the surface. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -53,11 +53,11 @@ Intermediate conditions due to southwest exposure. Light-to-moderate current pos
 
 ## Photography
 
-Clear southern water. Good reef subjects including coral formations and reef fish.
+No site-specific photography information was found.
 
 ## Nearby Sites
 
 Atlantis is to the south. Margate Bay is to the north. Vista Blue is further south.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Red Beryl](https://infobonaire.com/red-beryl/). Last updated 2026-12-11.*

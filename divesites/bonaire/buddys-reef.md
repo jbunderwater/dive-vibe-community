@@ -32,7 +32,7 @@ Buddy's Reef is the house reef of Buddy Dive Resort, Bonaire's largest dive oper
 
 ## Marine Life
 
-Typical central Bonaire reef species: parrotfish, angelfish, surgeonfish, grunts, snapper, and sergeant majors populate the reef face. Moray eels and groupers hold territory in reef crevices. Turtles are seen along this stretch of coast. The shallow sections are active during dawn and dusk periods.
+InfoBonaire reports black crinoids perched on coral heads in the shallows and a resident tarpon that greets most night divers. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -54,11 +54,11 @@ A beginner-appropriate site with no significant hazards. Monitor boat traffic ne
 
 ## Photography
 
-The reef slope provides standard Caribbean reef photography. Macro subjects are present throughout the encrusted reef face.
+No site-specific photography information was found.
 
 ## Nearby Sites
 
 La Machaca is immediately south. Cliff and Andrea II are nearby to the north. Bari Reef (Sand Dollar Resort) is also in the same area.
 
 ---
-*Sources: [Buddy Dive Resort](https://buddydive.com/about-bonaire/diving/), [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Buddy's Reef](https://infobonaire.com/buddys-reef/). Last updated 2026-12-11.*

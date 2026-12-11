@@ -32,7 +32,7 @@ Larry's Lair is a southern Bonaire shore site located in the busy dive belt betw
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, snapper, grunts, groupers, and moray eels. Turtles are seen along the coast.
+InfoBonaire reports rays and turtles (species not specified). No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -59,4 +59,4 @@ Standard Bonaire reef photography.
 Jeannie's Glory is nearby to the south. Aquarius is to the north. Hilma Hooker and Salt Pier bracket this corridor.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [PADI – Bonaire Sites](https://www.padi.com/dive-site/bonaire/), [Divers-Guide](https://www.divers-guide.com/en/bonaire). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Larry's Lair](https://infobonaire.com/larrys-lair/). Last updated 2026-12-11.*
