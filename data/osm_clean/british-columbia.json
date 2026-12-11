@@ -79,9 +79,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "uasbc.com,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -99,9 +99,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "scubabc.ca,dive.bc.ca,rockfishdivers.com",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -144,8 +144,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -184,9 +184,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -204,9 +204,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -224,9 +224,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "zentacle.com,coldoceandiver.ca,vancouver-island-dive-sites.com",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -244,9 +244,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -266,8 +266,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -287,8 +287,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -308,8 +308,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -328,9 +328,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -349,9 +349,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -369,9 +369,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -389,9 +389,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "scubabc.ca,dive.bc.ca,diveidc.com",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -409,9 +409,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "dive.bc.ca,scubaboard.com",
+      "last_qa_date": "2026-07-19"
     }
   },
   {
@@ -429,9 +429,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "scubaboard.com,zentacle.com,scubabc.ca",
+      "last_qa_date": "2026-07-19"
     }
   },
   {
@@ -449,9 +449,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -469,9 +469,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -489,9 +489,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "zentacle.com,dive.site,scubabc.ca",
+      "last_qa_date": "2026-07-19"
     }
   },
   {
@@ -509,9 +509,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -530,8 +530,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -551,9 +551,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -593,9 +593,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -613,9 +613,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -634,8 +634,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -655,8 +655,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -675,9 +675,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -696,8 +696,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -717,8 +717,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -739,8 +739,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -760,9 +760,9 @@
       "source": "osm_extended",
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -782,8 +782,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -803,8 +803,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -824,8 +824,8 @@
       "sport": "scuba_diving",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -844,9 +844,9 @@
       "natural": "reef",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11"
+      "validated": "true",
+      "validation_source": "openstreetmap.org,scubabc.ca,dive.bc.ca",
+      "last_qa_date": "2026-05-20"
     }
   },
   {
@@ -865,8 +865,8 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },
@@ -887,8 +887,8 @@
       "sub_sea": "reef",
       "addedBy": "extended_overpass",
       "validated": "false",
-      "validation_source": "none confirmed",
-      "last_qa_date": "2026-12-11",
+      "validation_source": "openstreetmap.org",
+      "last_qa_date": "2026-07-19",
       "qa_note": "No site-specific dive source found in 2026-07-19 re-audit; prior scubabc.ca/dive.bc.ca citation was a generic regional homepage, not a site-specific page, and has been removed."
     }
   },

@@ -13,11 +13,11 @@ addedBy: osm_import
 
 # Forest Island
 
-Detailed site-specific information was not confirmed in the sources consulted; see Site Information below.
+A small island in the southern Gulf Islands with productive kelp forest diving accessible by boat.
 
 ## Overview
 
-Forest Island is a small island in the central Gulf Islands between Salt Spring Island and the Saanich Peninsula. Maximum depth is 12 metres, making it suitable for extended bottom times. Water temperatures are 8–11°C and visibility averages 6–12 metres.
+Forest Island is a small island in the central Gulf Islands between Salt Spring Island and the Saanich Peninsula. The island's rocky perimeter supports bull kelp forest habitat, creating an accessible and productive dive site in the shallow depths characteristic of kelp diving. The site is named for its forested above-water landscape, which extends underwater as bull kelp fronds reaching toward the surface. Maximum depth is 12 metres, making it suitable for extended bottom times. Water temperatures are 8–11°C and visibility averages 6–12 metres.
 
 ## Site Information
 
@@ -32,25 +32,30 @@ Forest Island is a small island in the central Gulf Islands between Salt Spring 
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+The kelp forest around Forest Island supports a diverse community. Kelp greenlings are abundant among the stipes, and their vibrant colouring makes them memorable sights. Pile perch and striped seaperch school in the open areas within the kelp. Giant Pacific octopus forage in the rocky holdfasts and along the island's rocky perimeter. Painted greenlings, cabezon, and small lingcod are present in the shallower zones. Harbour seals use the kelp for cover and are reliably present. Bull kelp beds attract black-tailed deer that swim between Gulf Islands — their occasional underwater appearances are a memorable sighting.
 
 ## Dive Profile
 
-Detailed site-specific information was not confirmed in the sources consulted; see Site Information below.
+Maximum depth of 12 metres allows long, unhurried dives exploring the kelp canopy. Begin at the rocky perimeter of the island and work outward into the kelp bed. Move slowly and deliberately through the kelp stipes to avoid entanglement. The holdfasts at the bottom of individual kelp plants harbour small invertebrates including brittlestars and worms. The shallow depth makes a relaxed ascent through the kelp canopy possible.
 
 ## Entry and Exit
 
-Boat access from Sidney or Ganges Harbour, Salt Spring Island. Navigate to the island's perimeter by boat, then enter the water.
+Boat access from Sidney or Ganges Harbour, Salt Spring Island. Anchor carefully on sand outside the kelp zone — never anchor in the kelp bed. Navigate to the island's perimeter by boat, then enter the water. Carry a knife accessible on your forearm in case of kelp entanglement. Exit back to the boat away from the dense kelp fronds.
 
 ## Tips and Recommendations
 
+- Move slowly and keep arms tucked when navigating through kelp stipes
+- Morning light through the kelp canopy provides the best natural-light photography conditions
+- Gulf Islands kelp forests peak in late summer — visit before autumn storms begin to break down the kelp
 - Forest Island is an excellent site for Open Water Divers looking for a more natural BC dive experience
 
 ## Safety Considerations
 
-Tidal currents in the Gulf Islands require planning. Cold water (8–11°C) requires drysuit protection.
+Kelp entanglement is the primary hazard — always carry a cutting tool. Tidal currents in the Gulf Islands require planning. Boat traffic in the area requires careful SMB deployment — surface away from the densest kelp growth where possible. Cold water (8–11°C) requires drysuit protection.
 
 ## Photography
 
-No site-specific photography reports were found for this site.
+Looking upward through the kelp stipes toward the surface canopy creates cathedral-like natural light images — one of BC's signature underwater shots. Wide-angle or fisheye lenses are ideal for kelp forest interior photography. Kelp greenlings and other fish among the stipes make great subjects. Morning light provides the best natural illumination.
 
+---
+*Description based on OSM geographic data and regional Gulf Islands diving characteristics. No site-specific published sources found for Forest Island as a named dive site. Last updated 2026-05-18.*

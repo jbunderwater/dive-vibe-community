@@ -17,7 +17,7 @@ A small island in the Gulf Islands with productive rocky reef diving around its 
 
 ## Overview
 
-Imrie Island is a small island in the central Gulf Islands between Salt Spring Island and the Saanich Peninsula. As with most Gulf Islands features, the rocky perimeter extends below the waterline to create productive reef terrain. Water temperatures are 8–11°C with visibility of 8–15 metres.
+Imrie Island is a small island in the central Gulf Islands between Salt Spring Island and the Saanich Peninsula. As with most Gulf Islands features, the rocky perimeter extends below the waterline to create productive reef terrain. The island's shores are subject to the moderate tidal currents that flow through the channels of the archipelago, supporting encrusting invertebrate communities and the fish species that depend on them. Water temperatures are 8–11°C with visibility of 8–15 metres.
 
 ## Site Information
 
@@ -32,7 +32,8 @@ Imrie Island is a small island in the central Gulf Islands between Salt Spring I
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+No site-specific marine life reports were found for Imrie Island in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
+
 
 ## Dive Profile
 
@@ -40,7 +41,7 @@ A circumnavigation dive of the island's perimeter is the natural approach. The i
 
 ## Entry and Exit
 
-Boat access from Sidney or Ganges Harbour. The island is navigated on standard marine charts. Approach carefully and anchor on sand away from the rocky perimeter.
+Boat access from Sidney or Ganges Harbour. The island is navigated on standard marine charts. Approach carefully and anchor on sand away from the rocky perimeter. Respect any wildlife haul-out areas on the island — approach seals on land with care and distance.
 
 ## Tips and Recommendations
 
@@ -51,9 +52,14 @@ Boat access from Sidney or Ganges Harbour. The island is navigated on standard m
 
 ## Safety Considerations
 
-Tidal currents in the Gulf Islands can be significant. Monitor current timing carefully. Vessel traffic in the region requires SMB deployment before any ascent. Cold water (8–11°C) demands drysuit protection.
+Tidal currents in the Gulf Islands can be significant. Monitor current timing carefully. Vessel traffic in the region requires SMB deployment before any ascent. Wildlife disturbance — particularly of haul-out seals — must be avoided. Cold water (8–11°C) demands drysuit protection.
 
 ## Photography
 
-No site-specific photography reports were found for this site.
+Island perimeter dives offer diverse photographic compositions — from wide-angle reef scenes to tight macro shots. Lingcod resting on horizontal rock with encrusting sponge backgrounds are strong subjects. Octopus in crevice entrances make compelling images. Harbour seals underwater are particularly photogenic in clear Gulf Islands water.
 
+- Sidney area dive operators
+- Fisheries and Oceans Canada tide tables: tides.gc.ca
+
+---
+*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Imrie Island in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*

@@ -17,7 +17,7 @@ A cluster of submerged reefs in the Gulf Islands offering productive cold-water 
 
 ## Overview
 
-Celia Reefs is a complex of submerged reef structures in the central Gulf Islands, lying in the waters between Salt Spring Island and the Saanich Peninsula. The site is accessible from Sidney or Ganges and represents a typical Gulf Islands intermediate dive. Water temperatures range from 8–11°C, and visibility averages 8–15 metres in the summer and autumn months.
+Celia Reefs is a complex of submerged reef structures in the central Gulf Islands, lying in the waters between Salt Spring Island and the Saanich Peninsula. The multiple reef pinnacles and rocky terrain create a varied dive landscape with excellent invertebrate growth encouraged by steady tidal flow. The site is accessible from Sidney or Ganges and represents a typical Gulf Islands intermediate dive. Water temperatures range from 8–11°C, and visibility averages 8–15 metres in the summer and autumn months.
 
 ## Site Information
 
@@ -32,11 +32,12 @@ Celia Reefs is a complex of submerged reef structures in the central Gulf Island
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+No site-specific marine life reports were found for Celia Reefs in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
+
 
 ## Dive Profile
 
-The reef complex offers multiple pinnacles and connecting ridges to explore. A typical dive covers 2–3 of the reef structures, working from deeper terrain back to shallower areas near the end of the dive. Maximum depth is 18 metres on the sandy patches between reef structures.
+The reef complex offers multiple pinnacles and connecting ridges to explore. A typical dive covers 2–3 of the reef structures, working from deeper terrain back to shallower areas near the end of the dive. Maximum depth is 18 metres on the sandy patches between reef structures. The mid-depth zone around 8–15 metres is where invertebrate life is most concentrated.
 
 ## Entry and Exit
 
@@ -55,5 +56,10 @@ Moderate currents are present throughout the Gulf Islands. Time dives to slack t
 
 ## Photography
 
-No site-specific photography reports were found for this site.
+Multiple reef structures provide varied photographic compositions. Wide-angle shots of reef pinnacles draped in anemones and sponges are highly effective. Macro photographers will find exceptional nudibranch diversity. Octopus den photography requires patience — respect the animal's space and wait for it to emerge naturally.
 
+- Sidney and Salt Spring Island dive operators
+- Fisheries and Oceans Canada tide tables: tides.gc.ca
+
+---
+*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Celia Reefs in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*

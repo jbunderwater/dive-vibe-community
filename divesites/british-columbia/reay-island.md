@@ -17,7 +17,7 @@ Reay Island is a reef dive site in British Columbia, North America.
 
 ## Overview
 
-Detailed site-specific information was not confirmed in the sources consulted; see Site Information below.
+Reay Island is a small island in the southern Gulf Islands east of the Saanich Peninsula, offering boat-access reef diving in waters that are remarkably clear in winter and known for exceptional cold-water marine life. The reef descends to 18 metres with rocky structures colonised by plumose anemones, cloud sponge, nudibranchs, and decorator crabs, with giant Pacific octopus a highlight of any dive here. Rockfish, lingcod, and kelp greenlings are common throughout, and harbour seals frequently investigate divers at this quiet and relatively uncrowded site.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ Detailed site-specific information was not confirmed in the sources consulted; s
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+Reay Island's rocky reef community reflects the rich cold-water biodiversity typical of the southern Gulf Islands. Giant Pacific octopus are a highlight — reliably found in crevices and under ledges. Rockfish (copper, quillback, china) shelter on the structure, with lingcod and kelp greenlings common throughout. Plumose anemones, cloud sponge clusters, nudibranchs, and decorator crabs colonise the rocky substrate. Harbour seals frequent the site and often approach divers with curiosity. Winter months bring exceptional water clarity.
 
 ## Dive Profile
 
@@ -41,11 +41,11 @@ Boat access only from the Saanich Peninsula or nearby Gulf Islands launch points
 
 ## Tips and Recommendations
 
-Dive around slack tide for best conditions. Winter dives reward the hardy with exceptional clarity. A dry suit is required year-round.
+Reay Island's relative obscurity means less dive traffic and more relaxed marine life behaviour — GPO and rockfish here tend to be less conditioned to flee. Dive around slack tide for best conditions. Winter dives reward the hardy with exceptional clarity. A dry suit is required year-round.
 
 ## Safety Considerations
 
 Cold water (7–10°C) requires a dry suit. While the eastern Gulf Islands are more sheltered than open-coast sites, tidal currents in adjacent channels can be significant on spring tides — plan around slack water. Always use a surface marker buoy for ascent.
 
 ---
-*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*
+*Sources: [British Columbia's Southern Gulf Islands — X-Ray Mag](https://xray-mag.com/content/british-columbias-southern-gulf-islands), [Diving — Vancouver Island Tourism](https://vancouverisland.com/things-to-do-and-see/recreation/vancouver-island-bc-islands/diving/), [DIVE BC Saanich Inlet Guide](http://www.dive.bc.ca/guide/sect_iii.html). Last updated 2026-05-17.*

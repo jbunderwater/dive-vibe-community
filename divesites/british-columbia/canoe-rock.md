@@ -13,11 +13,11 @@ addedBy: osm_import
 
 # Canoe Rock
 
-Detailed site-specific information was not confirmed in the sources consulted; see Site Information below.
+A well-known submerged rock in the Gulf Islands renowned for its invertebrate-covered walls and rockfish.
 
 ## Overview
 
-Canoe Rock is one of the better-known dive sites in the central Gulf Islands, lying in the Haro Strait near Portland Island. Accessible from Sidney or Ganges on Salt Spring Island, this site sees regular dive traffic and has been a favourite of Gulf Islands divers for many years. Water temperatures are 8–11°C with visibility of 8–15 metres in season.
+Canoe Rock is one of the better-known dive sites in the central Gulf Islands, lying in the Haro Strait near Portland Island. Named for its elongated shape resembling an upturned canoe, the rock sits in moderate tidal current that feeds the plumose anemone and sponge communities covering its flanks. Accessible from Sidney or Ganges on Salt Spring Island, this site sees regular dive traffic and has been a favourite of Gulf Islands divers for many years. Water temperatures are 8–11°C with visibility of 8–15 metres in season.
 
 ## Site Information
 
@@ -32,11 +32,12 @@ Canoe Rock is one of the better-known dive sites in the central Gulf Islands, ly
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+No site-specific marine life reports were found for Canoe Rock in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
+
 
 ## Dive Profile
 
-The rock's summit is at about 5–8 metres below the surface, making the upper section accessible for decompression safety stops. Complete a safety stop on the shallow summit before ascending.
+The rock's summit is at about 5–8 metres below the surface, making the upper section accessible for decompression safety stops. The main dive is conducted along the rock's flanks between 10–18 metres where invertebrate growth is heaviest. Circle the rock during the dive to experience all its aspects — the current-facing side has the richest anemone growth, while the sheltered side tends to have more octopus and fish life. Complete a safety stop on the shallow summit before ascending.
 
 ## Entry and Exit
 
@@ -46,6 +47,7 @@ Boat access from Sidney marina or Ganges Harbour on Salt Spring Island. The rock
 
 - Arrive early to get the best of the slack tide window before current builds
 - Sidney Island and Portland Island Marine Park make this a great dive trip destination
+- A dive light enhances the colours of encrusting sponges in overhangs
 - The rock rewards multiple dives — different species are active at different times
 
 ## Safety Considerations
@@ -54,5 +56,10 @@ Current in the Gulf Islands channels can be significant. Always plan dives aroun
 
 ## Photography
 
-No site-specific photography reports were found for this site.
+Canoe Rock offers classic Pacific Northwest invertebrate photography. Wide-angle shots of anemone-covered walls with rockfish in the mid-water column are stunning. Macro work on sponge surfaces reveals nudibranchs, hydroids, and small crustaceans. Octopus behaviours — colour change, den maintenance — make exceptional subjects.
 
+- Sidney area dive charters and dive shops
+- Fisheries and Oceans Canada tide tables: tides.gc.ca
+
+---
+*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Canoe Rock in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*

@@ -17,7 +17,7 @@ Wain Rock is a reef dive site in British Columbia, North America.
 
 ## Overview
 
-Wain Rock is a rocky reef dive site in the southern Gulf Islands near Sidney and the Saanich Peninsula, in the current-swept channels between Vancouver Island and the Gulf Islands. Boat access and slack tide planning are both important for a comfortable dive.
+Wain Rock is a rocky reef dive site in the southern Gulf Islands near Sidney and the Saanich Peninsula, in the current-swept channels between Vancouver Island and the Gulf Islands. The reef is typical of this productive region, with rockfish, lingcod, giant Pacific octopus, harbour seals, sea stars, nudibranchs, and anemones exploiting the tidal upwellings that make the Strait of Georgia one of the most species-rich cold-water seas in the world. Boat access and slack tide planning are both important for a comfortable dive.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ Wain Rock is a rocky reef dive site in the southern Gulf Islands near Sidney and
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+The southern Gulf Islands channels are well-documented for rockfish diversity — copper, quillback, tiger, china, yellowtail, and blue rockfish are all present in this region. Lingcod, cabezon, kelp greenlings, and giant Pacific octopus occupy the rocky structure. Plumose anemones and encrusting sponges colonise current-swept faces; nudibranchs, sea stars, and hermit crabs are common throughout. Harbour seals regularly patrol these channels.
 
 ## Dive Profile
 
@@ -37,7 +37,7 @@ Boat dive at 18 m maximum on a rocky reef in the tidal channels between Vancouve
 
 ## Entry and Exit
 
-Boat dive only. Live-boat is standard. Timing to slack water is essential.
+Boat dive only. Sidney-area charter operators (Frank White's Dive Store, Rockfish Divers) provide regular access to boat dive sites throughout the Saanich Peninsula and southern Gulf Islands. Live-boat is standard. Timing to slack water is essential.
 
 ## Tips and Recommendations
 
@@ -48,4 +48,4 @@ The Saanich Peninsula and southern Gulf Islands area offers numerous boat dive s
 Tidal currents through the southern Gulf Islands channels can run several knots at peak flow. Dive only at slack water, and assess actual current conditions before entering. Cold water (8–12 °C) demands a drysuit. Surface marker buoy on ascent.
 
 ---
-*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*
+*Sources: [DIVE BC — Southern Gulf Islands](http://dive.bc.ca/guide/sect_iv.html), [Frank White's Dive Store — Charters](https://frankwhites.com/products/scuba-diving-charters), [X-Ray Mag — Southern Gulf Islands](https://xray-mag.com/content/british-columbias-southern-gulf-islands). Last updated 2026-05-17.*

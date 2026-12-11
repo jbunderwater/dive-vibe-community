@@ -13,7 +13,7 @@ addedBy: osm_import
 
 # Chain Islet
 
-Chain Islet is a dive site in British Columbia, Canada.
+A small rocky islet near Victoria with productive underwater terrain and active marine wildlife.
 
 ## Overview
 
@@ -32,7 +32,8 @@ Chain Islet is a small rocky outcrop in the Haro Strait east of Victoria, part o
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+No site-specific marine life reports were found for Chain Islet in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
+
 
 ## Dive Profile
 
@@ -40,18 +41,25 @@ Dive the rocky perimeter of the islet, beginning at the deeper sections on the m
 
 ## Entry and Exit
 
-Boat access from Victoria Inner Harbour, Oak Bay Marina, or Sidney. Anchor on sand well away from the islet's rocky perimeter. Ascend with a deployed SMB as ferry and vessel traffic is significant in the Haro Strait.
+Boat access from Victoria Inner Harbour, Oak Bay Marina, or Sidney. Approach the islet carefully and maintain a safe distance from haul-out areas to avoid disturbing sea lions. Anchor on sand well away from the islet's rocky perimeter. Ascend with a deployed SMB as ferry and vessel traffic is significant in the Haro Strait.
 
 ## Tips and Recommendations
 
+- Approach any hauled-out sea lions or seals quietly and at a distance — disturbing haul-outs is illegal
+- Underwater sea lion encounters happen on the sea lions' terms — let them approach you
 - The small islet can be circumnavigated in a single dive
 - Victoria dive charters regularly include Chain Islet in multi-site day trips
 
 ## Safety Considerations
 
-Haro Strait tidal currents require careful timing to slack. BC Ferries and international shipping use this corridor — surface with a very visible SMB. Cold water demands drysuit protection.
+Haro Strait tidal currents require careful timing to slack. BC Ferries and international shipping use this corridor — surface with a very visible SMB. Sea lion interactions, while generally safe for respectful divers, require awareness of the animals' potentially large size and power. Cold water demands drysuit protection.
 
 ## Photography
 
-No site-specific photography reports were found for this site.
+Sea lion interactions produce some of the most dynamic wildlife photography available in BC diving. Wide-angle or fisheye lenses capture the animals' speed and playfulness. Look for moments when sea lions pose near the camera for portrait shots. The islet's rocky underwater structure with plumose anemones also provides fine invertebrate compositions.
 
+- Victoria area dive charters for current timing and multi-site itineraries
+- Fisheries and Oceans Canada tide tables: tides.gc.ca
+
+---
+*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Chain Islet in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*

@@ -32,11 +32,12 @@ Shirt Tail Reef lies in the complex of reefs and shoals east of the Gulf Islands
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+No site-specific marine life reports were found for Shirt Tail Reef in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
+
 
 ## Dive Profile
 
-Total dive time 40–50 minutes at this depth.
+Descend to the reef base and work along the structure at 12–18 metres, checking crevices and boulder piles for GPO and wolf eels. Spend significant time in the 8–12 metre zone where rockfish and lingcod concentrations are highest. Finish in the shallower kelp canopy for nudibranchs and safety stop. Total dive time 40–50 minutes at this depth.
 
 ## Entry and Exit
 
@@ -45,6 +46,9 @@ Boat access from Sidney or Mayne Island nearby. Caution around Active Pass appro
 ## Tips and Recommendations
 
 - Active Pass ferry traffic creates wake — anchor well clear of the navigational lanes
+- Nudibranch diversity is outstanding — bring a macro lens or dual-system camera
+- Lingcod tend to be large and bold at this site; move slowly for close approaches
+- Late summer into autumn is optimal for visibility after summer plankton peaks
 
 ## Safety Considerations
 
@@ -52,5 +56,7 @@ The Active Pass approaches see very heavy commercial and recreational vessel tra
 
 ## Photography
 
-No site-specific photography reports were found for this site.
+Nudibranchs are the standout macro subjects in this area — bring your best macro setup. Lingcod portraits are excellent — the large resident animals sit boldly. Wide-angle anemone wall images on the current-swept sides of the reef are highly rewarding.
 
+---
+*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Shirt Tail Reef in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*

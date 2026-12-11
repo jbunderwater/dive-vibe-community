@@ -31,7 +31,7 @@ Dyer Rocks is a shore dive site on Ardmore Drive in the Saanich Inlet area near 
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+No site-specific marine life reports for Dyer Rocks were found in this research pass. Saanich Inlet broadly is known for giant Pacific octopus, wolf eels, lingcod, rockfish, and (in winter, in the inlet's deeper zones) six-gill shark sightings, but these are regional characteristics rather than confirmed observations at Dyer Rocks specifically.
 
 ## Dive Profile
 
@@ -43,6 +43,7 @@ Shore entry from Ardmore Drive in the Saanich Inlet area. Exact parking and entr
 
 ## Tips and Recommendations
 
+- Saanich Inlet generally is well regarded for octopus encounters, though this is not confirmed specifically for Dyer Rocks
 - Victoria dive shops and clubs are familiar with Saanich Inlet shore sites and are the best source for current local knowledge of this site
 
 ## Safety Considerations
@@ -50,4 +51,4 @@ Shore entry from Ardmore Drive in the Saanich Inlet area. Exact parking and entr
 Saanich Inlet is relatively sheltered compared to outer coastal sites, but tidal currents still occur. Cold water (8–11°C) requires drysuit protection. Surface with a deployed SMB. Maintain buddy contact.
 
 ---
-*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*
+*Sources: [ScubaBC — Dive Sites](https://www.scubabc.ca/dive-sites/), [Zentacle — Dyer Rocks](https://www.zentacle.com/Beach/9413/dyer-rocks). Last updated 2026-07-19.*

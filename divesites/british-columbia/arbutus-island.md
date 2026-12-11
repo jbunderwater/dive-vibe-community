@@ -17,7 +17,7 @@ Arbutus Island is a reef dive in the Gulf Islands of British Columbia, Canada.
 
 ## Overview
 
-Arbutus Island sits in the northern Gulf Islands between Saltspring Island and the Saanich Peninsula, taking its name from the Pacific madrone trees — known locally as arbutus — that grow along the rocky shorelines of this region. Maximum depth reaches 18 metres on the outer edges. Water temperature ranges from 8 to 11°C, making a dry suit the practical choice for comfortable bottom time.
+Arbutus Island sits in the northern Gulf Islands between Saltspring Island and the Saanich Peninsula, taking its name from the Pacific madrone trees — known locally as arbutus — that grow along the rocky shorelines of this region. The underwater terrain mirrors the rugged surface topography, with barnacle-covered rock shelves descending into boulder-strewn slopes and kelp-draped ridges. Maximum depth reaches 18 metres on the outer edges. Water temperature ranges from 8 to 11°C, making a dry suit the practical choice for comfortable bottom time. Visibility is typically 8 to 15 metres, with the best clarity in the summer months when plankton blooms subside.
 
 ## Site Information
 
@@ -33,11 +33,12 @@ Arbutus Island sits in the northern Gulf Islands between Saltspring Island and t
 
 ## Marine Life
 
-The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
+No site-specific marine life reports were found for Arbutus Island in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
+
 
 ## Dive Profile
 
-Descend from the anchored boat to the reef crest and then work down the sloped edges to the maximum depth. A safety stop at 5 metres completes the dive.
+Descend from the anchored boat to the reef crest and then work down the sloped edges to the maximum depth. The most productive zone for fish and invertebrates lies between 8 and 15 metres, where the rock faces are most varied. Work back shallower across the reef top, pausing in the kelp zone before beginning your ascent. A safety stop at 5 metres completes the dive.
 
 ## Entry and Exit
 
@@ -46,6 +47,8 @@ Boat access only. Anchor well away from delicate reef areas or use established m
 ## Tips and Recommendations
 
 - Dive at or near slack water for comfortable conditions
+- Scan along kelp holdfasts for nudibranchs and small crustaceans
+- Lingcod are most accessible in winter — dress for colder conditions in the 7-9°C range
 - A dive light helps reveal colour in crevices and under ledges
 - Check current predictions for the region before diving
 
@@ -55,5 +58,7 @@ Boat traffic in the Gulf Islands is frequent, particularly on summer weekends. A
 
 ## Photography
 
-No site-specific photography reports were found for this site.
+The reef and kelp combination at Arbutus Island supports both wide-angle and macro work. Rocky slopes colonised by sponges and anemones make compelling wide-angle subjects, while the sea floor and rock crevices yield nudibranchs and small invertebrates for macro lenses. Natural light quality is best from late spring through early autumn.
 
+---
+*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Arbutus Island in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
