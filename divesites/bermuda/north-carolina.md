@@ -13,51 +13,35 @@ addedBy: osm_import
 
 ## North Carolina
 
-A 205-foot iron-hulled three-masted barque built in Scotland in 1876, sunk on January 1, 1880 when a refloating attempt went disastrously wrong, its prominent bowsprit and ghostly rows of deadeyes making it one of Bermuda's most atmospheric wreck dives.
+A 205-foot iron-hulled barque lost on the western reef on New Year's Day 1880, sitting upright on sand in roughly 8-14 meters of water.
 
 ## Overview
 
-The North Carolina was a 205-foot (62.5 m), 533-ton iron-hulled three-masted barque built in 1876 at Macmillan & Son Shipyard in Scotland, and owned by Patton, Vickers and Co. of Liverpool. Carrying a cargo of cotton, bark, and fuel from Baltimore to Liverpool, the ship developed a damaged rudder and diverted to Bermuda for repairs. After repairs at St. George's, she departed on December 30, 1879, and promptly ran aground on the western reef on January 1, 1880. A subsequent attempt to refloat her on January 27 ended in disaster when the anchor broke free and crashed through the hull, sinking the vessel immediately. Today the wreck rests in 25–45 feet (8–14 meters) of water, with the bow and stern sections fairly intact but the mid-section collapsed. The bowsprit extends prominently forward, and rows of deadeyes — the triple-holed wooden pulleys used to tension rigging — line the deck railings in ghostly rows. Some researchers have proposed the sinking may have been intentional, though no definitive conclusion has been established.
+The North Carolina was an iron-hulled barque, 205 feet (62.5 m) long according to the Bermuda 100 Project, the Department of Environment and Dive Magazine; Go To Bermuda gives 250 feet. The Bermuda 100 Project reports she was built in 1876 at Macmillan & Son in Scotland and displaced 533 tons. After repairs in Bermuda she ran aground on a western reef on January 1, 1880. Per the Bermuda 100 Project and Dive Magazine, an attempt to refloat her on January 27 failed when an anchor broke loose and holed the hull; the Department of Environment and Dive Bermuda Somerset likewise attribute the sinking to an anchor breaching the hull. She sits upright on the sand; depth is reported as 25-45 feet (UCSD, Dive Magazine), 25-40 feet (Department of Environment) and about 12 m (Frommer's). The bow and stern are recognizable and the mid-section has collapsed into iron and coral, per Dive Bermuda Somerset.
 
 ## Site Information
 
-- **Location**: Outer reef, approximately 8.5 miles west and 5 miles south of Gibbs Hill Lighthouse
+- **Location**: Western reef, off the West End of Bermuda
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 14 meters
-- **Typical Visibility**: 15–30 meters (50–100 feet)
-- **Current**: Light to moderate
-- **Water Temperature**: 18–28°C (64–82°F)
-- **Best Time**: May–October
 
 ## Marine Life
 
-The bowsprit and rigging attachment points carry dense coral and sponge encrustation. No source-specific marine life reports were found for this particular site during this review; the destination's typical reef and wreck fauna is present, but specific species sightings here are not independently confirmed.
+The Bermuda 100 Project reports hogfish and snapper often sighted at the wreck. The Department of Environment describes vibrant marine life without naming species.
 
 ## Dive Profile
 
-Begin at the distinctive bowsprit for orientation, then work systematically along the hull from bow to stern, taking time to examine the rows of deadeyes and imagine the rigging configuration in its operational state. The 14-meter maximum depth allows comfortable bottom time. A safety stop over the surrounding reef provides additional viewing opportunities before surfacing.
+The bow and stern sections are the most intact; the mid-section is collapsed.
 
 ## Entry and Exit
 
-Boat dive from Bermuda operators. Giant stride or back roll entry. Offshore location — assess weather before departure. Deploy SMB for boat pickup at the end of the dive.
-
-## Tips and Recommendations
-
-- Study the rigging configuration of 19th-century square-rigged barques before your dive — the deadeyes make much more sense with context
-- The bowsprit extending forward from the bow is the most dramatic wide-angle photography subject
-- Carry a torch to illuminate the encrusted deadeyes and bring out their color for photography
-- A knowledgeable dive guide can point out lesser-visible details that make this wreck extraordinary
-- Combine with other outer reef wrecks on a multi-dive day — the North Carolina's sailing ship character contrasts well with steam-era wrecks
+Boat dive from Bermuda operators.
 
 ## Safety Considerations
 
-The 14-meter depth is appropriate for Intermediate divers. Moderate currents can develop on the outer reef — exit the water if current builds significantly. The offshore location means weather monitoring is important. Always deploy an SMB on ascent given the potential for vessel traffic in this area.
-
-## Photography
-
-The North Carolina is considered one of Bermuda's most photogenic wrecks precisely because of the intact bowsprit and deadeye rows. Wide-angle natural light photography at 14 meters captures the sailing ship atmosphere powerfully. The rows of deadeyes against the sandy bottom are a detail that rewards close-focus treatment. Bermuda's excellent visibility makes this site exceptional for underwater photography.
+Entering wreck interiors requires appropriate training and equipment; stay outside enclosed spaces unless qualified. Depth, current and surface conditions vary, so dive within your certification and with a local operator.
 
 ---
-*Sources: [Bermuda 100 Project - North Carolina](https://bermuda100.ucsd.edu/north-carolina/), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda), [Bermuda Attractions - North Carolina](https://www.bermuda-attractions.com/bermuda_00004e.htm), [Blue Water Divers Bermuda](https://www.divebermuda.com/shipwrecks/), [Cambridge Core - Wreck of the Barque North Carolina](https://www.cambridge.org/core/journals/american-antiquity/article/abs/wreck-of-the-barque-north-carolina-bermuda-1880-an-underwater-crime-scene/089AB339F43EB42B0E275BC5515F49CC). Re-audited 2026-07-19 (previously validated 2026-05-18) — history reconfirmed across sources; removed unconfirmed marine life claims (no site-specific source found).*
+*Sources: [Bermuda 100 Project (UCSD)](https://chei.ucsd.edu/bermuda100/north-carolina/), [Bermuda Dept. of Environment and Natural Resources](https://environment.bm/north-carolina), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda), [Dive Bermuda Somerset](https://www.bermudascubasomerset.com/bermuda-dive-sites), [Go To Bermuda - Where to Go Diving](https://gotobermuda.com/inspiration/article/where-go-diving-bermuda-best-locations-all-skill-levels), [Frommer's - Best Dive Sites in Bermuda](https://www.frommers.com/destinations/bermuda/things-to-do/the-best-dive-sites/). Last updated 2026-12-11.*
