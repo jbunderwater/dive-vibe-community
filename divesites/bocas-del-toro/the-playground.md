@@ -13,56 +13,35 @@ addedBy: osm_import
 
 # The Playground
 
-A heavily coral-encrusted, "nearly unrecognizable" shipwreck in the sheltered inner archipelago of Bocas del Toro — so overgrown that most operators describe it only by its reef-like swim-throughs and small caverns, with excellent turtle encounters.
+A shallow site between Isla Colón, Isla Solarte and Isla Carenero that includes a heavily overgrown shipwreck, described by operators as suitable for photography.
 
 ## Overview
 
-The Playground is one of Bocas del Toro's most popular beginner-and-up dive sites, located approximately 5 minutes by boat from the dive centers on Isla Colón. therealdealtours.com states directly: "The Playground is home to a nearly unrecognizable shipwreck. The shipwreck is a playground for many colorful fish, colorful mollusks and nudibranchs hiding amongst the coral." No vessel name, build date, dimensions, or sinking cause are documented in any source consulted — the wreck's identity and history are undocumented, and none of these details are stated here to avoid fabricating them.
+Tourism Panama places The Playground in the middle of Colón, Solarte and Carenero islands. The Real Deal Tours states "the Playground is home to a nearly unrecognizable shipwreck" and describes it as a popular photography spot with heavy boat traffic. Bocas Dive Center describes swim-throughs, small caverns and coral formations, and recommends it for more experienced divers, without mentioning a wreck. Tourism Panama describes it as a shallow dive suited to beginners.
 
-The heavy coral overgrowth explains why other operators (Bocas Dive Center, Tourism Panama, La Buga) describe the site purely in reef terms — "swim-throughs, small caverns, and coral formations" — without naming it a wreck. The two descriptions are not in conflict: the swim-throughs and caverns other sources mention are consistent with an overgrown wreck structure.
+Wreck history: no vessel name, build date, length, tonnage or sinking cause was found in any source consulted (including a search for Wikipedia or maritime-record entries), so none is given here. Sources also differ on whether the site is a wreck dive at all.
 
-The site descends from 7 meters to a maximum of 22 meters, with the wreck/reef structure, swim-throughs, and cavern sections in the upper 15 meters and a sandy base below. The warm, calm conditions typical of Bocas del Toro's sheltered inner archipelago make this an accessible dive. Visibility is 15–20 meters.
+Depth: The Real Deal Tours reports an average of 7-14 m and a maximum of 22 m (72 ft); Tourism Panama reports a maximum of 15 m (50 ft). Sources report a maximum between 15 and 22 m.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 7–22 m |
-| Difficulty | Beginner |
+| Depth Range | 7-22 m (sources report a maximum of 15-22 m) |
+| Difficulty | Beginner (The Real Deal Tours: all skill levels; Bocas Dive Center: more experienced divers) |
 | Entry Type | Boat |
-| Site Type | Wreck |
-| Visibility | 15–20 m |
-| Current | Light |
-| Water Temp | 28–30°C |
+| Site Type | Wreck (overgrown; identity undocumented) |
+| Visibility | Not reported |
+| Current | Not reported |
 
 ## Marine Life
 
-The site supports a typical Caribbean inner-reef community living on and around the encrusted wreck structure. Hawksbill turtles have been confirmed at the site (notably April–June per therealdealtours.com). Colorful fish, mollusks, and nudibranchs are noted sheltering among the coral growth on the wreck (therealdealtours.com). Sea stars are also mentioned. The swim-through and cavern sections of the wreck attract fish that shelter in reduced-light environments.
-
-## Dive Profile
-
-Descent to the wreck/reef structure, exploration of the swim-throughs and small caverns formed by the overgrown hull in the 7–15 meter range, then navigation to the sandy base at 22 meters if desired. The site's open structure allows divers to cover a large area without complex routing. Total dive: 50–65 minutes at an easy pace.
-
-## Entry and Exit
-
-Boat dive from Bocas Town operators. Entry by giant stride into calm water. Suitable for open water certification dives and refresher dives.
-
-## Tips and Recommendations
-
-The swim-throughs and small caverns — formed by the coral-encrusted wreck structure — are what distinguish The Playground from other inner sites; a torch enhances the experience in the shaded sections. Sources disagree on the appropriate experience level: Bocas Dive Center recommends the site for "more experienced divers," while Tourism Panama lists it as ideal for beginners. Discuss with your operator if you are a newer diver. The site dives well as a morning dive paired with Hospital Point.
+- Colorful fish, mollusks and nudibranchs among the coral: The Real Deal Tours.
+- Hawksbill turtles between April and June: The Real Deal Tours.
+- Starfish: Tourism Panama.
 
 ## Safety Considerations
 
-Do not penetrate any enclosed sections of the wreck structure without wreck diving training and equipment — even where openings appear to be simple swim-throughs. The swim-throughs and small caverns require good buoyancy to avoid silt disturbance. Fire coral is present on some reef sections. DSMB recommended.
+Do not penetrate any enclosed part of the wreck structure without wreck-diving training and equipment. The Real Deal Tours notes heavy boat traffic; follow your divemaster's instructions when surfacing.
 
-## Photography
-
-The swim-throughs and cavern openings — remnants of the wreck's structure — make stronger compositional subjects than plain reef photography. Hawksbill turtles photograph well in ambient light. Wide-angle reef/wreck scenes with the swim-through entrances as focal points are achievable.
-
-## Additional Resources
-
-- La Buga Dive Center and Bocas Dive Center: The Playground is a regularly used beginner-and-up site
-- Often the first full scuba experience for visitors to Bocas del Toro
-
----
-*Sources: [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [Bocas Dive Center - Best Dive Sites](https://bocasdivecenter.com/bdc-blog/best-dive-sites), [Tourism Panama - Bocas del Toro Dive Sites](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/). Last updated 2026-07-19.*
+*Sources: [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [Tourism Panama - Bocas del Toro Dive Sites](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/), [Bocas Dive Center - Best Dive Sites](https://bocasdivecenter.com/best-dive-sites/). Last updated 2026-12-11.*

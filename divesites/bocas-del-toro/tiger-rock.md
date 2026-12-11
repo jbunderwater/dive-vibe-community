@@ -13,54 +13,43 @@ addedBy: osm_import
 
 # Tiger Rock
 
-Bocas del Toro's premier advanced dive — an offshore pinnacle in the open Caribbean where currents deliver exceptional visibility and shark encounters in clear Atlantic water.
+An offshore seamount tip and the archipelago's main advanced dive, reached by a long boat ride and dived only in calm seas.
 
 ## Overview
 
-Tiger Rock is the outstanding advanced dive site of Bocas del Toro and one of the best pinnacle dives in Panama. The site consists of a group of seamounts rising from the open Caribbean, approximately 1 hour 15 minutes to 1 hour 30 minutes by boat from Bocas Town. Sources report a maximum depth around 33–35 meters (110ft), with the richest diving on the flanks at 15–35 meters; one source (tribloo.com) also references a deeper 42m figure elsewhere on the page, but three independent sources converge on ~35m as the working maximum. The isolated offshore position in moving Atlantic water brings the conditions that define great pinnacle diving: strong current, excellent visibility (25+ meters), and concentrated pelagic marine life using the rock as a gathering point.
+Tiger Rock is described by The Real Deal Tours as "the tip of a seamount rising less than 7 feet above the ocean surface," dived as a full-day trip. Tribloo describes a rocky canyon and ridge ("an underwater hill"). Tourism Panama calls it a sea mountain that rises above the surface and descends into the depths, about an hour's sail from Bocas Town near Punta Valiente; Tribloo gives the boat trip as about 1 hour 30 minutes.
 
-Tiger Rock is only accessible in calm sea conditions, with the best access typically from August through November when the water stabilises. The site is also described as accessible during the dry season (February–March) for maximum visibility. Strong currents are the rule — drift diving experience is an advantage.
+Depth: The Real Deal Tours (average 18 m, maximum 35 m / 110 ft), Tourism Panama (maximum 35 m) and Traveling with Scuba Jay ("right around the rock is about 110ft deep") agree on roughly 35 m. Tribloo states the site "lies between 16-42m" and also lists other maximum depths of 35 and 25 m, so sources report a maximum between 25 and 42 m.
+
+Access is seasonal and sea-state dependent. Tribloo says it is accessible only in summer months while the sea is calm; Tourism Panama recommends September and October. The Real Deal Tours lists strong currents and rough entry and exit even in calm seas.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 16–35 m |
-| Difficulty | Advanced |
+| Depth Range | 16-35 m (sources report up to 42 m) |
+| Difficulty | Advanced (Tribloo: "Advanced level at the very least") |
 | Entry Type | Boat |
-| Site Type | Pinnacle |
-| Visibility | 25+ m |
-| Current | Strong, variable |
-| Water Temp | 27–29°C |
+| Site Type | Pinnacle / seamount |
+| Visibility | Not reported |
+| Current | Strong (The Real Deal Tours) |
 
 ## Marine Life
 
-Black-tip reef sharks are the confirmed signature sighting at Tiger Rock — schools circling the pinnacle. Nurse sharks, manta rays, and eagle rays have also been recorded at the site (bocasdiversparadise.com specifically confirms eagle rays). Green moray eels, giant crabs, and crayfish shelter in the rock's crevices, with larger groupers on the deeper flanks. Two independent sources (therealdealtours.com, tourismpanama.com) separately report occasional tiger shark and hammerhead shark sightings — these are described as rare/incidental compared to the reliable blacktip reef shark, nurse shark, and ray encounters. The clear water and strong current bring schools of jacks and other pelagics to the pinnacle. Note: specific species occurrence varies seasonally and conditions — the sharks and pelagics are the draw but encounters are never guaranteed.
+Site-specific reports:
 
-## Dive Profile
+- Blacktip reef sharks and nurse sharks: The Real Deal Tours, Tribloo.
+- Manta rays: The Real Deal Tours, Tourism Panama, Tribloo.
+- Hammerhead sharks: Tourism Panama, Traveling with Scuba Jay, Tropical Arts Bocas.
+- Bull sharks: Traveling with Scuba Jay, Tropical Arts Bocas.
+- Moray eels, groupers and crayfish along the walls: Tribloo.
+- Schools of jacks and barracuda: Tropical Arts Bocas.
+- Dolphins: The Real Deal Tours.
 
-Boat drop at the pinnacle, descent to the crest at approximately 16 meters, then a controlled descent along the flanks as directed by the guide. The deepest sections at 30–35 meters have short no-decompression limits on air — plan carefully and begin ascent before limits are reached. The most productive shark and ray encounters typically occur in the 16–30 meter zone. Open-water safety stop with DSMB.
-
-## Entry and Exit
-
-Boat dive from Bocas Town advanced operators. Tiger Rock requires a long offshore run (1 hour 15 min–1 hour 30 min) and is only conducted in suitable sea state and current conditions. This site is weather and season dependent — conditions must be assessed by the operator before committing. DSMB mandatory. The exposed pinnacle position means self-rescue skills are important.
-
-## Tips and Recommendations
-
-Tiger Rock is strictly a site for Advanced Open Water certified divers with genuine offshore and drift experience. The combination of depth, current, and open-ocean environment is not appropriate as a first advanced dive in Bocas del Toro. Remain calm and neutral when sharks are present — active movement typically causes them to retreat. The guide's judgment on current and conditions is paramount at this site.
+Sightings of the larger sharks are reported by some sources and not others, and are not guaranteed.
 
 ## Safety Considerations
 
-Multiple hazards exist at Tiger Rock: strong current, significant depth, open-ocean environment. Dive within your training and certification limits — the deeper pinnacle sections exceed safe recreational no-decompression limits for most divers on air. Never swim far from the pinnacle structure in current. DSMB deployment must be planned before the safety stop.
+Strong current, depth and an open-ocean setting. Tribloo recommends advanced-level experience, especially for drift diving. Carry a surface marker buoy and dive within your training limits.
 
-## Photography
-
-Tiger Rock offers wide-angle shark photography in clear water — the visibility and multiple sharks make it Bocas del Toro's best site for this. The pinnacle flanks with schools of jacks and pelagic action above provide strong wide-angle compositions.
-
-## Additional Resources
-
-- Bocas Dive Center and La Buga Dive Center: operate guided advanced dives to Tiger Rock
-- Seasonal access: confirm conditions with operator before booking — site is not always accessible
-
----
-*Sources: [Tribloo - Tiger Rock](https://www.tribloo.com/en/dive-sites/690/tiger-rock.html), [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [Bocas Divers Paradise - Dive Sites](https://bocasdiversparadise.com/2024/07/02/what-are-the-dive-sites-like-in-bocas-del-toro/), [Sol Bungalows - Scuba Diving Guide](https://solbungalowsbocas.com/scuba-diving-in-bocas-del-toro/), [Tourism Panama - Bocas del Toro Dive Sites](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/). Last updated 2026-07-19.*
+*Sources: [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [Tourism Panama - Bocas del Toro Dive Sites](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/), [Tribloo - Tiger Rock](https://www.tribloo.com/en/dive-sites/690/tiger-rock.html), [Traveling with Scuba Jay - Panama Dive Guide](https://travelingwithscubajay.com/the-ultimate-guide-to-scuba-diving-in-panama/), [Tropical Arts Bocas - Diving & Snorkeling Guide](https://tropicalartsbocas.com/?p=530). Last updated 2026-12-11.*
