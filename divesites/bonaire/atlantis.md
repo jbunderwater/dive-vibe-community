@@ -32,7 +32,7 @@ Atlantis is a southern Bonaire shore site on the southwest coast, south of Marga
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, grunts, snapper, groupers, and turtles.
+InfoBonaire reports turtles and larger fish species (not named) along the reef edge. No species beyond turtles were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -40,7 +40,7 @@ Shore entry and gradual reef slope to 30 metres. Most productive at 8–22 metre
 
 ## Entry and Exit
 
-Shore entry from the road. Exit at the same point.
+InfoBonaire notes this is Kite Beach, a kiteboarding area: enter and exit far from kiteboarding activity, avoid the surface and shallows in the kiteboarding zone, and avoid diving here unless there is no wind.
 
 ## Tips
 
@@ -59,4 +59,4 @@ Clear southern water with good reef photography opportunities.
 Margate Bay is to the north. Red Beryl is to the south. Vista Blue is further south.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Atlantis (Kite Beach)](https://infobonaire.com/atlantis/). Last updated 2026-12-11.*

@@ -32,8 +32,7 @@ The Little Group Islands are a cluster of small rocky islands in the central Gul
 
 ## Marine Life
 
-No site-specific marine life reports were found for Little Group Islands in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
@@ -41,25 +40,19 @@ Multiple islands provide multiple dive targets. A single dive typically focuses 
 
 ## Entry and Exit
 
-Boat access from Sidney or Ganges Harbour. The islands appear on navigational charts. Anchor on sand between the islands, clear of rocky perimeters. Respect any wildlife haul-out areas. Deploy SMB before ascending — Gulf Islands vessel traffic is active in summer.
+Boat access from Sidney or Ganges Harbour. The islands appear on navigational charts. Anchor on sand between the islands, clear of rocky perimeters. Deploy SMB before ascending — Gulf Islands vessel traffic is active in summer.
 
 ## Tips and Recommendations
 
 - Multiple islands allow dive site selection based on current — choose the most current-sheltered island if needed
-- Sea lion encounters are possible around these small islands
 - Morning dives benefit from calmer water before afternoon winds develop in the Gulf Islands
 - Local dive operators in Sidney and Salt Spring Island know these islands well
 
 ## Safety Considerations
 
-Tidal currents and vessel traffic in the Gulf Islands require planning and SMB deployment. Wildlife haul-out areas must be respected — approach seals and sea lions with care and distance. Cold water (8–11°C) demands drysuit protection. Multiple dive targets require careful gas management.
+Tidal currents and vessel traffic in the Gulf Islands require planning and SMB deployment. Cold water (8–11°C) demands drysuit protection. Multiple dive targets require careful gas management.
 
 ## Photography
 
-Sea lion and seal interactions around island dive sites are exceptional wildlife photography opportunities. Wide-angle compositions of island perimeter terrain with fish and invertebrates make strong images. The multiple islands allow varied compositions within a single dive day.
+No site-specific photography reports were found for this site.
 
-- Sidney and Salt Spring Island dive operators
-- Fisheries and Oceans Canada tide tables: tides.gc.ca
-
----
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Little Group Islands in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*

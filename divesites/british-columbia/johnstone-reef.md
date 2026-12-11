@@ -13,11 +13,11 @@ addedBy: osm_import
 
 # Johnstone Reef
 
-A reef near Victoria in the Haro Strait with strong tidal influence and productive cold-water marine life.
+Johnstone Reef is a dive site in British Columbia, Canada.
 
 ## Overview
 
-Johnstone Reef is located in the Haro Strait south of Victoria, in the channel between Vancouver Island and the San Juan Islands of Washington State. The reef sits in significant tidal flow that supports rich invertebrate communities on its exposed faces. The site is accessible by boat from Victoria or Sidney and experiences the stronger tidal conditions characteristic of the Haro Strait. Water temperatures are 8–11°C and visibility ranges 8–15 metres in the summer and autumn.
+Johnstone Reef is located in the Haro Strait south of Victoria, in the channel between Vancouver Island and the San Juan Islands of Washington State. The site is accessible by boat from Victoria or Sidney and experiences the stronger tidal conditions characteristic of the Haro Strait. Water temperatures are 8–11°C and visibility ranges 8–15 metres in the summer and autumn.
 
 ## Site Information
 
@@ -32,12 +32,11 @@ Johnstone Reef is located in the Haro Strait south of Victoria, in the channel b
 
 ## Marine Life
 
-No site-specific marine life reports were found for Johnstone Reef in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
-The reef rises to approximately 8–10 metres, with outer flanks to 18 metres. The current-facing sides have the richest invertebrate growth and should be prioritised when current is minimal at slack. Work the perimeter of the reef efficiently during the slack window and begin ascending before current returns. Complete a 3-metre safety stop and ascend with a deployed SMB.
+The reef rises to approximately 8–10 metres, with outer flanks to 18 metres. Work the perimeter of the reef efficiently during the slack window and begin ascending before current returns. Complete a 3-metre safety stop and ascend with a deployed SMB.
 
 ## Entry and Exit
 
@@ -47,7 +46,6 @@ Boat access from Victoria or Sidney. Haro Strait currents require precise timing
 
 - Haro Strait timing requires careful research — use specific current tables for this location
 - Victoria dive charter operators have extensive experience with Haro Strait sites and can advise on timing
-- The Victoria and Sidney area has exceptional whale-watching opportunities — resident orca frequent the Haro Strait
 - Autumn diving in the Haro Strait often benefits from clearer visibility and reduced boat traffic
 
 ## Safety Considerations
@@ -56,10 +54,5 @@ Haro Strait currents can be powerful and change quickly between slack and full t
 
 ## Photography
 
-The current-swept reef faces with dense plumose anemone growth create outstanding wide-angle photography. Pacific white-sided dolphin surface encounters near the dive site are worth photographing. Lingcod territorial behaviour and octopus foraging provide behavioural subjects. Bring strobes for colour accuracy at depth.
+No site-specific photography reports were found for this site.
 
-- Victoria and Sidney dive operators for Haro Strait current timing
-- Fisheries and Oceans Canada tide tables: tides.gc.ca
-
----
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Johnstone Reef in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*

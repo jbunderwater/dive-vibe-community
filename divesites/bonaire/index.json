@@ -366,7 +366,7 @@
     "lng": -68.2280778,
     "difficulty": "Advanced",
     "maxDepth": 15,
-    "entryType": "shore",
+    "entryType": "both",
     "siteType": "reef",
     "ref": "",
     "osmId": 663869411

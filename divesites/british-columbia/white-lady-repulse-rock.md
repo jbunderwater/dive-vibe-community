@@ -17,7 +17,7 @@ White Lady (Repulse Rock) is a reef dive site in British Columbia, North America
 
 ## Overview
 
-White Lady, also known as Repulse Rock, is a reef and rock dive site in the Haro Strait area west of the Saanich Peninsula, in the tidal channels between southern Vancouver Island and the Gulf Islands. The site is known for encounters with playful harbour seals, and the rocky terrain supports the typical fauna of this region including rockfish, lingcod, giant Pacific octopus, nudibranchs, sea stars, and encrusting anemones. The Haro Strait is subject to significant tidal currents, so timing the dive to slack water is important for safe and comfortable conditions.
+White Lady, also known as Repulse Rock, is a reef and rock dive site in the Haro Strait area west of the Saanich Peninsula, in the tidal channels between southern Vancouver Island and the Gulf Islands. The Haro Strait is subject to significant tidal currents, so timing the dive to slack water is important for safe and comfortable conditions.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ White Lady, also known as Repulse Rock, is a reef and rock dive site in the Haro
 
 ## Marine Life
 
-White Lady / Repulse Rock is noted for regular harbour seal encounters — seals here are described as playful. The rocky structure supports rockfish, lingcod, giant Pacific octopus, nudibranchs, sea stars, and plumose anemones typical of Saanich Inlet and Haro Strait channel diving. Cloud sponges have been documented at the site, though downrigger damage to sponge colonies has been reported by local divers. Current-swept rock faces show encrusting invertebrate growth.
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
@@ -41,11 +41,11 @@ Boat dive only, mooring buoy available. Charter operators depart from Sidney (Tu
 
 ## Tips and Recommendations
 
-Cloud sponges at this site are at risk from boat anchor downriggers — do not touch or fin near any sponge colonies, and ensure the boat is tied to the mooring buoy rather than anchoring. Visit at slack water for the calmest conditions. Combined with other Saanich Inlet sites on a day charter, this is a productive outing for rockfish and seal encounters.
+Visit at slack water for the calmest conditions.
 
 ## Safety Considerations
 
-Haro Strait currents can be significant at peak tidal flow. Dive at slack and monitor conditions. Cold water (8–12 °C); drysuit required. Cloud sponge fragility is both an ecological and a legal concern in BC — no-touch protocol applies.
+Haro Strait currents can be significant at peak tidal flow. Dive at slack and monitor conditions. Cold water (8–12 °C); drysuit required.
 
 ---
-*Sources: [ScubaBoard — Saanich Inlet Sites](https://scubaboard.com/community/threads/saanich-inlet-sites-w-buoys.223982/), [DIVE BC — Saanich Inlet](http://www.dive.bc.ca/guide/sect_iii.html), [Rockfish Divers — Charters](https://www.rockfishdivers.com/charters-805995-404646-553944.html). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*

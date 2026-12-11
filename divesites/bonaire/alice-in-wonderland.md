@@ -32,7 +32,7 @@ Alice in Wonderland (BNMP #45) is one of southern Bonaire's most celebrated dive
 
 ## Marine Life
 
-The inner reef supports a wide range of typical Caribbean reef fish: horse-eye jacks, triggerfish, barracuda, parrotfish, and angelfishes. Sea turtles are seen along both reef zones. Eagle ray sightings are reported on the outer reef and over the sandy channel. Garden eels inhabit the sandy channel between the two reefs. The outer reef's larger coral structures provide shelter for bigger groupers, snappers, and the site's distinctive large sponge colonies.
+No site-specific marine-life reports were found in the sources consulted. Bonaire's regional reef fauna applies to this site, but no source confirms specific species sightings here.
 
 ## Dive Profile
 
@@ -45,8 +45,6 @@ Shore entry over a sandy and rocky beach. Follow the marked path to the water. E
 ## Tips
 
 - The inner reef alone is excellent for a beginner-level dive; leave the outer reef crossing to when buoyancy is solid
-- The sandy channel between reefs is the best place to watch for eagle rays and garden eels
-- Look closely at the large tube sponges on the outer reef for resident fish
 - Morning light illuminates the inner reef most effectively
 
 ## Safety
@@ -55,11 +53,11 @@ The outer reef dive requires disciplined depth management — the channel bottom
 
 ## Photography
 
-Wide-angle works well for the large sponge formations and fan corals on the outer reef, particularly with a diver for scale. The inner reef is good for reef-fish portraits. The sandy channel with garden eels in the background is an unusual composition.
+Wide-angle works well for the large sponge formations and fan corals on the outer reef, particularly with a diver for scale. 
 
 ## Nearby Sites
 
 Pink Beach lies a short distance south along the same coast. English Garden and Tori's Reef are nearby. Hilma Hooker and Angel City are accessible by driving a short distance north.
 
 ---
-*Sources: [InfoBonaire – Alice in Wonderland](https://infobonaire.com/alice-in-wonderland/), [Divers-Guide – Alice in Wonderland](https://www.divers-guide.com/en/alice-in-wonderland), [Beyond the Corals Bonaire](https://beyondthecorals.com/bonaire/dive-sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Alice in Wonderland](https://infobonaire.com/alice-in-wonderland/). Last updated 2026-12-11.*

@@ -17,7 +17,7 @@ Ten Mile Point is a reef dive site in British Columbia, North America.
 
 ## Overview
 
-Ten Mile Point near Cadboro Bay is one of Victoria's most sought-after advanced shore dives, famous for a dramatically vertical rock wall so densely packed with plumose anemones that the rock face is barely visible beneath them. Descending the wall to around 24–30 metres reveals swimming scallops, colonial ascidians, clown nudibranchs, and an abundance of rockfish, while wolf eels are a highlight in the deeper rubble sections. Currents here can reach 3.5 knots during large tidal exchanges, so the dive must be timed precisely to slack water — the narrow window is worth it for what is regularly described as one of the finest wall dives on Vancouver Island.
+Currents here can reach 3.5 knots during large tidal exchanges, so the dive must be timed precisely to slack water — the narrow window is worth it for what is regularly described as one of the finest wall dives on Vancouver Island.
 
 ## Site Information
 
@@ -29,11 +29,11 @@ Ten Mile Point near Cadboro Bay is one of Victoria's most sought-after advanced 
 
 ## Marine Life
 
-The wall is densely packed with plumose anemones (Metridium senile) from the shallows down to depth, leaving little bare rock visible on the face. Encrusting sponges, sea squirts (tunicates), zoanthids, feather stars, and colonial ascidians coat the wall below the kelp zone. Rockfish — including quillback, copper, and black rockfish — are abundant, along with lingcod, kelp greenling, red Irish lords, and cabezon. Wolf eels are a regular sighting in the deeper rubble sections. Giant Pacific octopus occupy crevices and overhangs. Dungeness and red rock crabs patrol the sandy bottom at the base of the wall. Harbour seals occasionally follow divers. Rare orca sightings have been reported at the surface.
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
-Bull kelp covers the upper wall to approximately 15 metres, below which the main vertical face drops away to a sandy bottom at 27–30 metres. The most productive zone is 21–27 metres (70–90 feet), where the anemone coverage is densest and fish diversity greatest. Tidal currents at this site can reach 3.5–7 knots during large exchanges — the dive window at slack is 20–30 minutes. Use Race Passage tide tables, offsetting approximately 15 minutes for this site. Drift diving is possible when current is approximately 1 knot.
+Tidal currents at this site can reach 3.5–7 knots during large exchanges — the dive window at slack is 20–30 minutes. Use Race Passage tide tables, offsetting approximately 15 minutes for this site. Drift diving is possible when current is approximately 1 knot.
 
 ## Entry and Exit
 
@@ -51,9 +51,7 @@ Shore entry from the end of White Rock Street in the Cadboro Bay district. Parki
 ## Tips and Recommendations
 
 - Reference Race Passage current tables and arrive 30 minutes before predicted slack.
-- Bring a dive light to appreciate the colour of the anemones and invertebrates.
 - A drift dive along the wall is possible when currents are moderate (~1 knot).
-- Visibility is best in autumn and winter outside plankton bloom periods.
 
 ---
-*Sources: [Ten Mile Point — Zentacle/ShoreDiving](https://www.zentacle.com/Earth/Canada/Vancouver_Island/Ten_Mile_Point/index.htm), [Five Amazing Shore Dives Victoria — Just Gotta Dive](https://www.justgottadive.com/dive_resources/travel_articles/five-amazing-shore-dives-victoria), [Ten Mile Point — Vancouver Island Dive Sites](http://www.vancouver-island-dive-sites.com/ten-mile-point.html), [Victoria BC — Scuba Diving Magazine](https://www.scubadiving.com/travel/canada/victoria-bc). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*

@@ -17,7 +17,7 @@ Tumbo Reef is a reef dive site in British Columbia, North America.
 
 ## Overview
 
-Tumbo Reef lies off the eastern tip of Tumbo Island in the southern Gulf Islands, near Saturna Island and Reef Harbour — an area noted for abalone, unusual invertebrates, and some of the clearest waters in the Strait of Georgia. The reef sits close to the BC-Washington border in a zone frequented by orcas, and divers can expect lingcod, rockfish, Dungeness crabs, sea urchins, and dense anemone growth on the rocky structure. Access is by boat from Saturna or nearby islands, and conditions can be affected by weather exposure from the Georgia Strait.
+Access is by boat from Saturna or nearby islands, and conditions can be affected by weather exposure from the Georgia Strait.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ Tumbo Reef lies off the eastern tip of Tumbo Island in the southern Gulf Islands
 
 ## Marine Life
 
-The waters around Saturna Island and Tumbo Island are noted for abalone and "unusual coral" — the southernmost Gulf Islands sit in some of the clearest water in the Strait of Georgia. Rocky reef sites at this depth in the outer Gulf Islands support lingcod, multiple rockfish species, Dungeness crab, sea urchins, and dense anemone growth. Giant Pacific octopus are common throughout Gulf Islands reefs. The proximity to the BC-Washington border and the open southern Strait places this area in waters frequented by transient orcas, as well as harbour seals and harbour porpoises.
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
@@ -53,4 +53,4 @@ Boat-only access. Tumbo Island is part of Gulf Islands National Park Reserve; ac
 - Autumn and early winter (October–January) offer peak visibility in these southern Gulf Islands waters.
 
 ---
-*Sources: [Saturna Island — Visitor in Victoria](https://visitorinvictoria.ca/saturna-island/), [Off The Beaten Path: Cabbage and Tumbo Islands — PassageMaker](http://passagemaker.com/channels/new-article/), [Diving — Gulf Islands National Park](https://www.gulfislandsnationalpark.com/recreation/diving/). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*

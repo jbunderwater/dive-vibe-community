@@ -11,54 +11,37 @@ osmId: 663869266
 addedBy: osm_import
 ---
 
-# Race Rocks - West and Central
+## Race Rocks - West and Central
 
-A Marine Protected Area in the Strait of Juan de Fuca swept by ferocious tidal currents that attract Steller sea lions, six-gill sharks, and one of the richest invertebrate communities on Canada's Pacific coast.
+Race Rocks is a boat-access dive area about 10 kilometres southwest of Victoria, within the Race Rocks Ecological Reserve.
 
 ## Overview
 
-Race Rocks lies about 10 kilometres southwest of Victoria, where the Strait of Juan de Fuca funnels tidal flows between the open Pacific and the Salish Sea. The resulting currents — up to 7 knots on spring tides — deliver a continuous supply of cold, nutrient-rich water that sustains remarkable biodiversity. The site has been a Marine Protected Area and Ecological Reserve since 1980; the lighthouse on Great Race Rock has been staffed since 1860. West and Central Race Rocks refers to the submerged reefs and rocky pinnacles flanking the main islet group, where the combination of strong surge and kelp-draped boulders creates one of BC's most dramatic underwater landscapes. This is genuinely Advanced diving — arriving divers who misjudge the slack window can find themselves in current that makes forward progress impossible.
+Race Rocks is an ecological reserve at the eastern end of the Strait of Juan de Fuca, reached by boat from Victoria. Dive Magazine describes it as a small rocky islet with a kelp forest and a wall dive to about 34 metres, and notes that it can be subject to high currents. The sources found for this entry describe Race Rocks generally; none describe the West and Central areas separately, so the depth range and profile of those two areas are not confirmed. The listed maximum depth of 35 metres is from our dataset.
 
 ## Site Information
 
-- **Location**: Strait of Juan de Fuca, 10 km southwest of Victoria, British Columbia
+- **Location**: Race Rocks Ecological Reserve, near Victoria, British Columbia, Canada
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 35 meters
-- **Typical Visibility**: 8–20 metres; best late summer and autumn
-- **Current**: Extreme — up to 7 knots at spring tides; slack window often under 20 minutes
-- **Best Time**: June through September; always on neap tides
 
 ## Marine Life
 
-The combination of exposed rock, cold upwelling, and protected status has produced exceptional density and diversity. Steller sea lions haul out on the islets and routinely swim through during dives, close enough to touch (though touching is prohibited). Harbour seals are ubiquitous. Northern elephant seals have been documented in recent years. Six-gill sharks patrol the deeper reef zones and are occasionally encountered by divers. Giant Pacific octopus and wolf eels occupy rock piles and boulder crevices. Lingcod reach impressive size here — fish over a metre long are documented. Purple sea urchin barrens alternate with dense plumose anemone fields. Nudibranchs are abundant on the rock surfaces.
+Steller and California sea lions are reported at Race Rocks: Dive Magazine says they haul out there in large numbers and make occasional flybys of divers, and Race Rocks Ecological Reserve census posts count both species at the islets. ScubaBoard divers report sea lions during dives, and several describe them nipping at fins and hoods. Elephant seals were reported on the rocks, not underwater. No site-specific marine-life reports were found for the West and Central areas beyond this.
 
-## Dive Profile
+## Currents and Conditions
 
-Descend immediately on reaching the slack — bottom time is limited. The west reef has a sloping profile from 5 metres on the ridge crest to 30–35 metres on the sand perimeter. Central Race features shallower boulder piles with surge surge-polished rock faces. Divers typically explore the top of the reef at 10–20 metres during the brief slack window, noting where sea lions congregate. Ascend conservatively; a 5-minute safety stop at 5 metres is essential. Exit by boat pickup with a deployed SMB.
+Dive Magazine says the site can be subject to high currents. ScubaBoard divers describe strong current with back eddies that can be used for a second pass. Diving here is generally planned around slack water; consult current tables and a local operator.
 
 ## Entry and Exit
 
-Boat access from Victoria (Pedder Bay Marina or Victoria Harbour). Local operators running Race Rocks trips provide current predictions and underwater guide service. No shore access is permitted on the ecological reserve. Boat operator maintains position during your dive; surface with SMB deployed.
-
-## Tips and Recommendations
-
-- Dive on neap tides only — spring tides are unsafe even at predicted slack
-- Local knowledge of current predictions is essential; hire a guide for your first visit
-- Sea lion encounters are among BC's best wildlife experiences — a wide-angle lens is essential
-- Descend quickly at slack and ascend early — the window can close faster than predicted
-- The shallower boulder terrain (10–18 metres) offers more bottom time than the deep perimeter
+Boat access only. Dive Magazine describes Ogden Point Dive Center running a fast boat to the site. Collecting is not permitted in the reserve; check the reserve's published guidelines for diving.
 
 ## Safety Considerations
 
-Race Rocks demands genuine current experience. Divers should have demonstrated the ability to manage strong tidal flow before attempting this site. A missed slack means potentially drifting into the shipping lane of the Strait of Juan de Fuca. Always carry an SMB and signal mirror. Boat operators should maintain visual contact at all times. Do not dive alone or with a novice buddy at this site. Cold water at 7–11°C requires a drysuit in good condition.
-
-## Photography
-
-Sea lion interactions are the headline subject — shoot wide (10–17 mm equivalent) and be ready for fast, close passes. The kelp-draped boulders in available light during mid-slack provide atmospheric Pacific Northwest wide-angle compositions. Macro opportunities include colourful nudibranchs and the intricate structure of plumose anemone clusters.
-
-## Additional Resources
+Cold water requires a drysuit. Currents can be strong and sea lions can behave boldly toward divers. Use a surface marker buoy and a live boat.
 
 ---
-*Sources: [Race Rocks Ecological Reserve](https://racerocks.ca/), [Rockfish Divers — Race Rocks Charter](https://www.rockfishdivers.com/charters-410001.html), [UVic Scuba — Race Rocks](https://www.uvicscuba.com/race-rocks.html), [DAN — Howe Sound](https://dan.org/alert-diver/article/howe-sound/). Last updated 2026-05-18.*
+*Sources: [Race Rocks Ecological Reserve](https://racerocks.ca/), [Dive Magazine: Diving Vancouver Island](https://divemagazine.com/scuba-diving-travel/diving-vancouver-island), [ScubaBoard: Race Rocks, Victoria BC](https://scubaboard.com/community/threads/race-rocks-victoria-bc.58712). Last updated 2026-12-11.*

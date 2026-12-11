@@ -13,11 +13,11 @@ addedBy: jbunderwater_ai
 
 # Something Special
 
-*Bonaire's standout muck dive — a silty slope next to Harbour Village marina entrance, hands-down the island's best site for seahorses, frogfish, and yellowhead jawfish.*
+*Bonaire's standout muck dive — a silty slope next to Harbour Village marina entrance, a sand-and-rubble site reported by InfoBonaire to produce more unusual fish sightings than other Bonaire sites.*
 
 ## Overview
 
-Also known by its Papiamentu name "Pali Grandi," Something Special sits at the entrance to Harbour Village marina, just north of Kralendijk. The bottom here is silt and rubble rather than the hard reef of most western Bonaire sites — and that is precisely the point. The site is sheltered, calm, easily accessible from shore, and consistently produces the kind of macro and critter sightings that elsewhere on Bonaire are rare. Sources unanimously cite it as the island's best site for seahorses, frogfish, and yellowhead jawfish.
+Also known by its Papiamentu name "Pali Grandi," Something Special sits at the entrance to Harbour Village marina, just north of Kralendijk. The bottom here is silt and rubble rather than the hard reef of most western Bonaire sites — and that is precisely the point. The site is sheltered, calm, easily accessible from shore, and consistently produces the kind of macro and critter sightings that elsewhere on Bonaire are rare. InfoBonaire describes the site as pretty much devoid of coral near the marina entrance, with coral rubble and a sandy bottom, many fish attributed to the marina, and more unique fish sightings than any other site. It is also one of the Reef Renewal Foundation Bonaire coral-nursery locations. InfoBonaire lists a depth range of 6–25 meters (20–80 feet).
 
 ## Site Information
 
@@ -32,7 +32,7 @@ Also known by its Papiamentu name "Pali Grandi," Something Special sits at the e
 
 ## Marine Life
 
-The site is a critter checklist: seahorses (both longsnout and lined), several species of frogfish, yellowhead jawfish (incubating eggs in the mouth at the right time of year), seahorses, octopus, juvenile spotted drums, peacock flounders, and a long list of macro invertebrates. The marina-channel sand attracts garden eels and stingrays. Goldentail and spotted moray eels are common. Bonaire's macro photographers come back here repeatedly.
+InfoBonaire reports garden eels at about 55 feet (17 m) and rays (species not specified), and says the site has more unique fish sightings than any other Bonaire site. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -47,7 +47,6 @@ Park at the marina/Eden Beach area and walk a short distance to the entry. The e
 - Slow down: this is a critter dive, not a swimming dive
 - Bring a dive light even by day to peer into recesses and crevices
 - Night dives here are excellent and consistently productive
-- Check coral heads carefully for frogfish that match the sponge color
 - Macro lens or compact camera with macro mode is the right tool
 
 ## Safety
@@ -56,11 +55,11 @@ The proximity to the marina channel means boats transit the area — keep to the
 
 ## Photography
 
-A muck/critter photographer's site. Macro lens, focus light, and patience produce the goods. The seahorses are well-known and often stay put for portraits. Frogfish reward slow circling and varied compositions. Avoid stirring silt — buoyancy control is the difference between great shots and a fog of suspended sediment.
+A silty, rubble-and-sand site. Avoid stirring silt — buoyancy control is the difference between clear shots and a fog of suspended sediment.
 
 ## Nearby Sites
 
 Bari Reef, La Machaca, and Cliff lie nearby along the central west coast, all within a short drive. Buddy's Reef and Calabas Reef are also close.
 
 ---
-*Sources: [InfoBonaire – Something Special / Pali Grandi](https://infobonaire.com/something-special-pali-grandi/), [Sunwise Bonaire – Something Special](https://sunwisebonaire.com/blog/bonaire-dive-sites-something-special/), [DiveGlobe – Something Special](https://www.thediveglobe.com/app/en/dive/somethings-special-bonaire). Last updated 2026-05-16.*
+*Sources: [InfoBonaire – Something Special / Pali Grandi](https://infobonaire.com/something-special-pali-grandi/). Last updated 2026-12-11.*

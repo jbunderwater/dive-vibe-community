@@ -13,11 +13,11 @@ addedBy: jbunderwater_ai
 
 # Bari Reef
 
-*House reef of the Sand Dollar Resort just north of Kralendijk — ranked #1 in the Caribbean for fish diversity by REEF.org survey data, with hundreds of species recorded.*
+*House reef of the Sand Dollar Resort just north of Kralendijk — described by InfoBonaire and Bonaire Island as ranked #1 in the Caribbean for fish diversity, with more than 300 species recorded.*
 
 ## Overview
 
-Bari Reef is the house reef of Sand Dollar Resort on Bonaire's central west coast, just north of Kralendijk. It has a strong claim as the highest-fish-diversity dive site in the Caribbean: REEF.org volunteer surveys have logged 300+ species here, with some counts going considerably higher. The site is also notably easy — calm conditions, gentle slope, sandy entry — which makes it accessible for divers of all levels and ideal as a first or warm-up dive on the island.
+Bari Reef is the house reef of Sand Dollar Resort on Bonaire's central west coast, just north of Kralendijk. It has a strong claim as the highest-fish-diversity dive site in the Caribbean: InfoBonaire, Bonaire Island, and Sunwise Bonaire all report more than 300 fish species recorded here (InfoBonaire attributes the count to REEF surveys). Sunwise Bonaire describes conditions as calm with minimal current and suitable for beginners.
 
 ## Site Information
 
@@ -32,34 +32,33 @@ Bari Reef is the house reef of Sand Dollar Resort on Bonaire's central west coas
 
 ## Marine Life
 
-The high fish count is what defines Bari Reef. Tarpon greet divers in the shallows, particularly on early or late dives. Resident species include yellowhead jawfish, frogfish (find them on sponges), octopus, queen and French angelfish, large schools of chromis, parrotfish, and grunts. Eels — green and spotted moray, goldentail — are common. Macro subjects are abundant. The site is excellent for night diving, when octopus, lobsters, and tarpon become more active.
+Bari Reef is known for fish diversity (300+ species reported). Sunwise Bonaire specifically reports tarpon, seahorses, schools of chromis, frogfish, yellow-headed jawfish, and octopus, along with brightly colored sponges. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
-Enter from the sand and follow the reef edge that runs parallel to shore. The slope begins around 6–8 meters and continues down past 30 meters. Most marine life is concentrated in the 6–20 meter range, making this an ideal long, shallow dive. Plan a relaxed pace — Bari rewards careful observation more than distance covered.
+InfoBonaire gives a depth range of 9–30 meters (30–100 feet). Sunwise Bonaire notes that deeper sections are available to experienced divers and that the site is less crowded than more touristy spots. Detailed route and depth-zone information was not confirmed in the sources consulted.
 
 ## Entry and Exit
 
-Sandy beach entry at Sand Dollar Resort. Easy on/off with no rocks or surf to navigate. Exit at the same location. The reef is close enough to shore that air management is rarely an issue.
+InfoBonaire reports access through Isidel Beach Park, with a concrete ramp into the sea that is known to be slippery. Sunwise Bonaire describes entry from a sandy beach and notes that boats moor at a nearby pier where divers also jump in, so care is needed. Booties are recommended for comfortable entry. Buy the STINAPA nature tag in advance.
 
 ## Tips
 
 - Slow down and look — this is a species-spotting dive
 - Bring a fish ID slate or memory; the diversity is the experience
-- Night dives are particularly rewarding for tarpon, octopus, and squid
 - Excellent for trying out new camera setups or first Bonaire dives
 
 ## Safety
 
-A genuinely benign site. Watch boat traffic when surfacing — the marina and dock areas are close. Otherwise the calm, shallow profile makes this one of Bonaire's easiest dives.
+Sunwise Bonaire describes calm conditions with minimal current. Take care at the concrete ramp, which InfoBonaire reports can be slippery, and near the pier where boats moor.
 
 ## Photography
 
-Macro photography excels here given the species density. Wide-angle works for tarpon in the shallows, particularly on dawn/dusk dives. Strobes recover color on the slope.
+No site-specific photography information was found.
 
 ## Nearby Sites
 
 Buddy's Reef, La Machaca, and Cliff are within walking or short driving distance along the same coast. Something Special — the muck/critter dive — is also nearby.
 
 ---
-*Sources: [InfoBonaire – Bari Reef / Sand Dollar](https://infobonaire.com/bari-reef-sand-dollar-bonaire/), [Scuba Diving Magazine – Bari Reef](https://www.scubadiving.com/dive-bari-reef), [Bonaire Island – Bari Reef](https://bonaireisland.com/experiences/diving/sites/bari-reef/), [REEF.org Volunteer Fish Survey](https://www.reef.org/). Re-audited 2026-07-19: sources re-checked and content confirmed consistent; no changes needed. Last updated 2026-07-19.*
+*Sources: [InfoBonaire – Bari Reef](https://infobonaire.com/bari-reef-sand-dollar-resort-condominiums/), [Bonaire Island – Bari Reef](https://bonaireisland.com/experiences/diving/sites/bari-reef/), [Sunwise Bonaire – Bari Reef](https://sunwisebonaire.com/blog/bonaire-dive-sites-bari-reef/). Last updated 2026-12-11.*

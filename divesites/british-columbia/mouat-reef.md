@@ -17,7 +17,7 @@ Mouat Reef is a reef dive site in British Columbia, North America.
 
 ## Overview
 
-Mouat Reef lies in Haro Strait south of Saltspring Island, a heavily tidal channel that separates the Canadian Gulf Islands from the American San Juan Islands. The currents sweeping through the strait feed the reef's marine life, including plumose anemones, sea stars, lingcod, and rockfish on the rocky substrate, with giant Pacific octopus a reliable find in deeper crevices. Haro Strait is one of the busiest whale-watching corridors in the region, and orcas and harbor seals are commonly seen on the surface near dive sites here.
+Mouat Reef lies in Haro Strait south of Saltspring Island, a heavily tidal channel that separates the Canadian Gulf Islands from the American San Juan Islands.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ Mouat Reef lies in Haro Strait south of Saltspring Island, a heavily tidal chann
 
 ## Marine Life
 
-Haro Strait's strong tidal currents feed a rich reef community. Plumose anemones and strawberry anemones colonise exposed rock surfaces throughout the site. Rockfish — including quillback and copper varieties — hold on the structure alongside lingcod. Giant Pacific octopus are reliably found in crevices at depth. Sea stars and sea urchins occupy the rocky substrate. Harbor seals frequent the area, and Haro Strait is one of the primary corridors for southern resident orca pods in the region.
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
@@ -45,7 +45,7 @@ Time dives to coincide with slack water in Haro Strait, which experiences both e
 
 ## Safety Considerations
 
-Haro Strait is an active shipping and whale-watching lane; boat traffic can be frequent, particularly in summer. Deploy a surface marker buoy (SMB) on every ascent. Water temperature is 7–12°C year-round — drysuit or 7 mm wetsuit with hood required. Currents can build quickly; abort dive if current becomes uncomfortable before planned exit.
+Deploy a surface marker buoy (SMB) on every ascent. Water temperature is 7–12°C year-round — drysuit or 7 mm wetsuit with hood required. Currents can build quickly; abort dive if current becomes uncomfortable before planned exit.
 
 ---
-*Sources: [X-Ray Mag — Diving Coastal British Columbia](https://xray-mag.com/content/diving-coastal-british-columbia), [Rowand's Reef Scuba Shop](https://www.rowandsreef.com/activities-shop/private-divemaster-tour). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*

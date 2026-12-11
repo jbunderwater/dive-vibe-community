@@ -13,11 +13,11 @@ addedBy: osm_import
 
 # Brinn Rock
 
-A submerged rocky outcrop in the Haro Strait near Victoria supporting diverse cold-water marine life.
+Brinn Rock is a dive site in British Columbia, Canada.
 
 ## Overview
 
-Brinn Rock lies in the Haro Strait southeast of Victoria, in the channel between Vancouver Island and the San Juan Islands. This exposed submerged rock sits in tidal currents that bring nutrients up from depth, supporting a rich encrustation of invertebrate life. The site is accessed by boat from Victoria and offers typical Gulf Islands cold-water diving conditions. Water temperatures range 8–12°C and visibility averages 8–15 metres, with best conditions in late summer.
+Brinn Rock lies in the Haro Strait southeast of Victoria, in the channel between Vancouver Island and the San Juan Islands. The site is accessed by boat from Victoria and offers typical Gulf Islands cold-water diving conditions. Water temperatures range 8–12°C and visibility averages 8–15 metres, with best conditions in late summer.
 
 ## Site Information
 
@@ -32,12 +32,11 @@ Brinn Rock lies in the Haro Strait southeast of Victoria, in the channel between
 
 ## Marine Life
 
-No site-specific marine life reports were found for Brinn Rock in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
-The rock crest is accessible at about 8–10 metres depth, with the base dropping to 18 metres. Work down the current-facing face where invertebrate growth is heaviest, then circle the rock at mid-depth before ascending the shallower lee side. Time your dive to the slack period — Haro Strait has significant current. Allow a 3-metre safety stop with a fully deployed SMB before surfacing.
+The rock crest is accessible at about 8–10 metres depth, with the base dropping to 18 metres. Time your dive to the slack period — Haro Strait has significant current. Allow a 3-metre safety stop with a fully deployed SMB before surfacing.
 
 ## Entry and Exit
 
@@ -47,7 +46,6 @@ Boat access from Victoria Inner Harbour or Oak Bay Marina. GPS coordinates are e
 
 - Victoria area dive operators frequently visit this site and can advise on optimal timing
 - Haro Strait sees significant BC Ferries and US commercial traffic — surface visibility is critical
-- A current hook allows comfortable viewing of the invertebrate-covered faces
 - Arrive at the site 15–20 minutes before predicted slack for best conditions
 
 ## Safety Considerations
@@ -56,10 +54,5 @@ Haro Strait currents can exceed 3 knots — timing to slack is non-negotiable. I
 
 ## Photography
 
-The dense invertebrate encrustation on current-facing surfaces is visually striking for wide-angle photography. Plumose anemone colonies with rockfish hovering above make classic Pacific Northwest compositions. Macro opportunities include nudibranchs, amphipods, and small crustaceans on sponge surfaces. Bring a video light for accurate colour rendition.
+No site-specific photography reports were found for this site.
 
-- Victoria area dive shops and charters familiar with Haro Strait conditions
-- Fisheries and Oceans Canada tide tables: tides.gc.ca
-
----
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Brinn Rock in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*

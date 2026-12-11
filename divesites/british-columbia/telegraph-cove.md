@@ -17,7 +17,7 @@ Telegraph Cove is a reef dive site in British Columbia, North America.
 
 ## Overview
 
-Telegraph Cove is a calm, shore-accessible muck dive in the Cadboro Bay area of Victoria, offering sheltered and shallow diving to around 15 metres on a sediment bottom interspersed with eelgrass beds and scattered rubble patches. The gentle conditions and easy entry make it well-suited for macro hunting, with nudibranchs, small flatfish, shrimp, and occasional giant Pacific octopus among the typical finds. Currents can develop further offshore, but the inner bay area provides a low-stress environment ideal for photography and leisurely exploration of Victoria's more sediment-rich subtidal habitats.
+Currents can develop further offshore, but the inner bay area provides a low-stress environment ideal for photography and leisurely exploration of Victoria's more sediment-rich subtidal habitats.
 
 ## Site Information
 
@@ -29,11 +29,11 @@ Telegraph Cove is a calm, shore-accessible muck dive in the Cadboro Bay area of 
 
 ## Marine Life
 
-The shallow sediment-and-eelgrass bottom of Telegraph Bay (the Cadboro Bay-area site at coordinates 48.46, -123.27) hosts crabs, gunnels, urchins, shrimp, sea stars, and rockfish among the kelp beds. Nudibranchs are found on encrusting growth. Giant Pacific octopus are occasionally encountered in rocky patches at the edge of the bay. Sea lions have been sighted but are not reliably present. Bull kelp provides habitat in the shallower sections.
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
-The site is shallow throughout, reaching a maximum of approximately 10–11 metres (35 feet). The bottom is largely flat sand and silt with eelgrass beds near shore giving way to scattered rubble further out. A light current develops about 75 metres from shore. The site is beginner-friendly in the inner bay; more experienced divers may find it limited.
+The site is shallow throughout, reaching a maximum of approximately 10–11 metres (35 feet). A light current develops about 75 metres from shore. The site is beginner-friendly in the inner bay; more experienced divers may find it limited.
 
 ## Entry and Exit
 
@@ -43,14 +43,11 @@ Shore entry from Telegraph Bay Road in the Cadboro Bay district of Victoria, nea
 
 - Light current can develop about 75 metres from shore; stay in the inner bay if conditions deteriorate.
 - Cold water (8–12°C); drysuit recommended.
-- Kelp beds can be an entanglement hazard in summer; carry a dive knife.
 - Suitable for training dives and beginners when conditions are calm.
 
 ## Tips and Recommendations
 
-- Best visited in colder months (November–February) when kelp dies back and visibility typically improves.
-- Macro photography is the site's strength: look for nudibranchs, small fish, and invertebrates in the eelgrass.
 - The nearby Spring Bay and Ten Mile Point offer more advanced diving on the same day.
 
 ---
-*Sources: [Telegraph Bay — Zentacle/ShoreDiving](https://www.zentacle.com/Earth/Canada/Vancouver_Island/Telegraph/index.htm), [Victoria BC Dive Sites — Vancouver Island Dive Sites](http://www.vancouver-island-dive-sites.com/victoria-bc-dive-sites.html), [Five Amazing Shore Dives Victoria — Just Gotta Dive](https://www.justgottadive.com/dive_resources/travel_articles/five-amazing-shore-dives-victoria). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*

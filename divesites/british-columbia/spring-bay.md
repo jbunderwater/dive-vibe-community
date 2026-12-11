@@ -17,7 +17,7 @@ Spring Bay is a reef dive site in British Columbia, North America.
 
 ## Overview
 
-Spring Bay is a muck dive site near Victoria in the Cadboro Bay area, offering sheltered, shallow diving to around 15 metres on a sandy and silty bottom well-suited to finding small cryptic creatures. The soft substrate hosts a variety of nudibranchs, shrimp, tiny flatfish, and burrowing invertebrates, with giant Pacific octopus dens found on any rock or rubble patches along the bottom. Conditions are generally calm and the site is accessible year-round, making it a popular choice for macro photography and for divers looking to explore the quieter, more sediment-rich habitats of the Victoria area.
+Spring Bay is a muck dive site near Victoria in the Cadboro Bay area, offering sheltered, shallow diving to around 15 metres on a sandy and silty bottom well-suited to finding small cryptic creatures. Conditions are generally calm and the site is accessible year-round, making it a popular choice for macro photography and for divers looking to explore the quieter, more sediment-rich habitats of the Victoria area.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ Spring Bay is a muck dive site near Victoria in the Cadboro Bay area, offering s
 
 ## Marine Life
 
-Spring Bay supports the diverse cryptic community typical of Victoria-area muck and mixed-substrate diving. Giant Pacific octopus den on any rocky rubble patches along the bottom, their dens betrayed by crab shell middens. Nudibranchs are abundant on encrusting surfaces and in the eelgrass beds. Purple sea urchins, sea cucumbers, crabs (rock crabs, hermit crabs), flatfish, and sea stars are distributed across the sandy and silty bottom. Heading straight from the bay opens up rocky reef terrain with lingcod and rockfish; heading left follows a calmer rocky shoreline suited to small-creature searching.
+The regional fauna of southern British Columbia applies, but no site-specific marine-life reports were found for this site.
 
 ## Dive Profile
 
@@ -41,11 +41,11 @@ Shore entry via Tudor Avenue in the Cadboro Bay district of Victoria. Parking fo
 
 ## Tips and Recommendations
 
-Dive at slack tide for best visibility. For macro and cryptic species, head left along the rocky shoreline and keep close to shore. For reef fish and nudibranchs on rocky structure, head straight out of the bay. Avoid venturing toward Ten Mile Point unless you are an experienced diver comfortable with current — conditions change quickly in that direction. This site is productive year-round; winter months bring the best visibility.
+Dive at slack tide for best visibility. For macro and cryptic species, head left along the rocky shoreline and keep close to shore. Avoid venturing toward Ten Mile Point unless you are an experienced diver comfortable with current — conditions change quickly in that direction. This site is productive year-round; winter months bring the best visibility.
 
 ## Safety Considerations
 
 Tidal currents increase sharply toward Ten Mile Point — stay in the bay if inexperienced with current. Cold water (7–10°C) requires a dry suit or thick wetsuit with hood and gloves. The rocky entry can be slippery, especially with gear; booties with good grip are important. Always dive at or near slack water.
 
 ---
-*Sources: [Spring Bay — Zentacle Dive Reviews](https://www.zentacle.com/Beach/1382/spring-bay), [Shore Diving in Victoria — Rockfish Divers](https://www.rockfishdivers.com/shore-diving.html), [Victoria BC Dive Sites — vancouver-island-dive-sites.com](http://www.vancouver-island-dive-sites.com/victoria-bc-dive-sites.html). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources were confirmed in the 2026-12-11 review. Last updated 2026-12-11.*
