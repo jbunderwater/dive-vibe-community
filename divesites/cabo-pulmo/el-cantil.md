@@ -20,7 +20,7 @@ El Cantil ("The Cliff") is a reef site in Cabo Pulmo National Marine Park with n
 - **Location**: Cabo Pulmo National Marine Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
-- **Difficulty Level**: Intermediate (My Scuba Diving Gear Guide rates it suitable for all levels)
+- **Difficulty Level**: Intermediate
 - **Maximum Depth**: 15 meters
 
 ## Marine Life

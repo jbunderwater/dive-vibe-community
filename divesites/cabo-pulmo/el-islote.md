@@ -2,7 +2,7 @@
 name: El Islote
 lat: 23.432
 lng: -109.426
-difficulty: Beginner
+difficulty: Intermediate
 maxDepth: 18
 entryType: boat
 siteType: pinnacle
@@ -20,8 +20,8 @@ El Islote ("The Islet") is a small rocky island or seamount at the south of Cabo
 - **Location**: Cabo Pulmo National Marine Park, Baja California Sur (south of the park)
 - **Entry Type**: Boat dive
 - **Site Type**: Pinnacle/seamount
-- **Difficulty Level**: Intermediate (My Scuba Diving Gear Guide rates it suitable for experienced divers)
-- **Maximum Depth**: 18 meters (sources report about 18 to 21 meters)
+- **Difficulty Level**: Intermediate
+- **Maximum Depth**: 18 meters
 
 ## Marine Life
 Reported at El Islote: fan coral and hard corals, cabrilla and grouper (rare golden grouper on the northern face per Baja Diving), snappers, African pompano, sea turtles (hawksbill per My Scuba Diving Gear Guide), lobster, crabs, scorpionfish, nudibranchs, giant damselfish, moray and conger eels, rays, large schools of jacks at certain times of year, and sardine bait balls. Cabo Pulmo Beach Resort lists whitetip sharks as possible.

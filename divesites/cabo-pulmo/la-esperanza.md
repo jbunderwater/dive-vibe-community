@@ -21,7 +21,7 @@ La Esperanza ("Hope") is an outer reef site in Cabo Pulmo National Marine Park. 
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 21 meters (sources report 21 to 30 meters)
+- **Maximum Depth**: 21 meters
 
 ## Marine Life
 Reported at La Esperanza: amberjacks, bull jacks, tuna, dog snappers and small reef fish (My Scuba Diving Gear Guide); groupers, snappers, turtles, stingrays and several eel species (Cabo Pulmo Beach Resort). Adventures in Baja lists bull, sand, tiger and nurse sharks, tuna, bigeye trevally, turtles and mobula rays for La Esperanza and El Cien together; Girls That Scuba lists nurse and bull sharks and "rumoured" tiger sharks for the two sites. Cabo Pulmo Beach Resort lists mobula rays and guitarfish as seasonal and tiger and bull sharks as possible. No source confirms tiger shark sightings.

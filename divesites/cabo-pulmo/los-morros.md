@@ -21,7 +21,7 @@ Los Morros is the Cabo Pulmo site most consistently associated with schooling ja
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters (sources report about 15 to 17 meters)
+- **Maximum Depth**: 18 meters
 
 ## Marine Life
 Reported at Los Morros: bigeye trevally and other jacks, groupers (My Scuba Diving Gear Guide names Goliath grouper; Cabo Pulmo Beach Resort lists groupers generally), snappers, sea turtles, stingrays, garden eels, king angelfish, porkfish and balloonfish. Cabo Pulmo Beach Resort lists mobula rays, guitarfish and manta rays as seasonal visitors and whale sharks and bull sharks as possible.

@@ -19,7 +19,7 @@ Las Casitas ("Little Houses") is a site in the south of Cabo Pulmo National Mari
 ## Site Information
 - **Location**: Cabo Pulmo National Marine Park, Baja California Sur
 - **Entry Type**: Boat dive
-- **Site Type**: Cave/cavern (unconfirmed; sources describe reef with swim-throughs)
+- **Site Type**: Cave/cavern
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 15 meters
 

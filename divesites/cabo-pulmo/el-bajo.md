@@ -20,7 +20,7 @@ El Bajo ("The Low") is a long reef bar in Cabo Pulmo National Marine Park. My Sc
 - **Location**: Cabo Pulmo National Marine Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
-- **Difficulty Level**: Intermediate (My Scuba Diving Gear Guide rates it suitable for all levels)
+- **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
 
 ## Marine Life

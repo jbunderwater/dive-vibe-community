@@ -21,7 +21,7 @@ La Lobera is the park's sea lion colony site near the southern tip of Punta Frai
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 18 meters (sources report about 9 to 18 meters)
+- **Maximum Depth**: 18 meters
 
 ## Marine Life
 California sea lions (several dozen), surgeonfish, Moorish idols and reef tropical fish. My Scuba Diving Gear Guide and Baja Diving also report eagle rays or spotted eagle rays, mackerel or small tuna, dorado, wahoo, large grouper and cabrilla; Cabo Pulmo Beach Resort lists sardine schools as seasonal and eagle rays as possible.

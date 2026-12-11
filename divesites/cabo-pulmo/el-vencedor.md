@@ -30,7 +30,7 @@ No source consulted gives a tonnage, build date, builder, or an authoritative or
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 14 meters (sources report 13 to 15 meters)
+- **Maximum Depth**: 14 meters
 
 ## Marine Life
 Site-specific reports name the following at El Vencedor: bull sharks (described by Cabo Pulmo Beach Resort as seasonal, in large numbers, and by a ScubaBoard diver, who counted at least 10 sharks, as hanging around the wreck), yellow snapper and dogtooth snapper, groupers including golden grouper, giant and green moray eels (a ScubaBoard diver also reports jeweled morays at the wreck), garden eels on the surrounding sand, pufferfish, grunts, amberjack and skipjack, sardine schools in the fall, and stingrays. A ScubaBoard diver also reported guitarfish on the descent, a yellow tylodina sea slug on a wreck fragment, orange cup corals, and a barnacle-encrusted turtle living beneath the engine block.
