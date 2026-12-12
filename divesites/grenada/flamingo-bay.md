@@ -1,7 +1,7 @@
 ---
 name: Flamingo Bay
-lat: 12.05
-lng: -61.76
+lat: 12.09177
+lng: -61.7585
 difficulty: Beginner
 maxDepth: 18
 entryType: boat

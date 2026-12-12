@@ -1,7 +1,7 @@
 ---
 name: Veronica L Wreck
-lat: 12.045
-lng: -61.755
+lat: 12.04436
+lng: -61.77097
 difficulty: Beginner
 maxDepth: 15
 entryType: boat
