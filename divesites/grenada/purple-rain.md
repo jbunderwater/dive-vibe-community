@@ -1,7 +1,7 @@
 ---
 name: Purple Rain
-lat: 12.07
-lng: -61.72
+lat: 12.01968
+lng: -61.80067
 difficulty: Intermediate
 maxDepth: 25
 entryType: boat

@@ -18,8 +18,8 @@
   },
   {
     "name": "Underwater Sculpture Park",
-    "lat": 12.06,
-    "lon": -61.74,
+    "lat": 12.08343,
+    "lon": -61.76558,
     "depth": 8,
     "site_type": "reef",
     "entry_type": "boat",
@@ -30,13 +30,15 @@
       "validated": "true",
       "validation_source": "underwatersculpture.com,wikipedia.org,puregrenada.com,ecodiveandtrek.com,padi.com",
       "last_qa_date": "2026-08-05",
-      "qa_notes": "Re-audited 2026-08-05. Sculpture count re-confirmed consistent: 75 original + 27 (2023 'Coral Carnival') = 102 matches current third-party reporting range of 'over 100' (some outlets round to 80-100+). No factual corrections needed; official underwatersculpture.com was unreachable this round (HTTP 503) so figure is corroborated instead via fresh WebSearch aggregation of Smithsonian, Wikipedia, and puregrenada.com summaries rather than a direct refetch of the primary site. No hallucinations found."
+      "qa_notes": "Re-audited 2026-08-05. Sculpture count re-confirmed consistent: 75 original + 27 (2023 'Coral Carnival') = 102 matches current third-party reporting range of 'over 100' (some outlets round to 80-100+). No factual corrections needed; official underwatersculpture.com was unreachable this round (HTTP 503) so figure is corroborated instead via fresh WebSearch aggregation of Smithsonian, Wikipedia, and puregrenada.com summaries rather than a direct refetch of the primary site. No hallucinations found.",
+      "coordinate_source": "wikipedia.org (Molinere Underwater Sculpture Park)",
+      "coordinate_fix": "2026-12 issue #184: replaced rounded gap-fill placeholder"
     }
   },
   {
     "name": "Flamingo Bay",
-    "lat": 12.05,
-    "lon": -61.76,
+    "lat": 12.09177,
+    "lon": -61.7585,
     "depth": 18,
     "site_type": "reef",
     "entry_type": "boat",
@@ -47,7 +49,9 @@
       "validated": "true",
       "validation_source": "ecodiveandtrek.com,padi.com,puregrenada.com",
       "last_qa_date": "2026-08-05",
-      "qa_notes": "Re-audited 2026-08-05. Depth range 5-18m and species list re-confirmed via fresh direct fetch of padi.com/dive-site/grenada/flamingo-bay/ (live) and ecodiveandtrek.com/about-us/dive-sites/ (live, fresh pull): chromis, squirrelfish, jackknife fish, grouper, jacks, rays all match. No corrections needed."
+      "qa_notes": "Re-audited 2026-08-05. Depth range 5-18m and species list re-confirmed via fresh direct fetch of padi.com/dive-site/grenada/flamingo-bay/ (live) and ecodiveandtrek.com/about-us/dive-sites/ (live, fresh pull): chromis, squirrelfish, jackknife fish, grouper, jacks, rays all match. No corrections needed.",
+      "coordinate_source": "Rev. Biol. Trop. 60(Suppl.1) 2012 monitoring station; padi.com within 55 m",
+      "coordinate_fix": "2026-12 issue #184: replaced rounded gap-fill placeholder"
     }
   },
   {
@@ -69,8 +73,8 @@
   },
   {
     "name": "Dragon Bay",
-    "lat": 12.01,
-    "lon": -61.74,
+    "lat": 12.085,
+    "lon": -61.7626,
     "depth": 28,
     "site_type": "reef",
     "entry_type": "boat",
@@ -81,13 +85,15 @@
       "validated": "true",
       "validation_source": "ecodiveandtrek.com,padi.com,puregrenada.com,scubadiving.place",
       "last_qa_date": "2026-08-05",
-      "qa_notes": "Re-audited 2026-08-05. Re-confirmed live via padi.com/dive-site/grenada/dragon-bay/ (fresh fetch, live) and ecodiveandtrek.com fresh pull, which now labels this 'Slope and wall dive' rather than pure reef - not a strong enough signal to reclassify away from 'reef' given the site's own name and existing slope-to-28m description already captures this. Tug wreck (Sept 2007), grouper/angelfish/moray marine life re-confirmed. No corrections needed."
+      "qa_notes": "Re-audited 2026-08-05. Re-confirmed live via padi.com/dive-site/grenada/dragon-bay/ (fresh fetch, live) and ecodiveandtrek.com fresh pull, which now labels this 'Slope and wall dive' rather than pure reef - not a strong enough signal to reclassify away from 'reef' given the site's own name and existing slope-to-28m description already captures this. Tug wreck (Sept 2007), grouper/angelfish/moray marine life re-confirmed. No corrections needed.",
+      "coordinate_source": "Rev. Biol. Trop. 60(Suppl.1) 2012 monitoring station; padi.com within 370 m",
+      "coordinate_fix": "2026-12 issue #184: replaced rounded gap-fill placeholder"
     }
   },
   {
     "name": "Purple Rain",
-    "lat": 12.07,
-    "lon": -61.72,
+    "lat": 12.01968,
+    "lon": -61.80067,
     "depth": 25,
     "site_type": "reef",
     "entry_type": "boat",
@@ -98,13 +104,15 @@
       "validated": "true",
       "validation_source": "ecodiveandtrek.com,padi.com,sportifdive.co.uk",
       "last_qa_date": "2026-08-05",
-      "qa_notes": "Re-audited 2026-08-05. Fresh direct fetch of padi.com/dive-site/grenada/purple-rain/ (live) explicitly lists nurse sharks among the site's marine life alongside lobsters, stingrays, turtles, and Creole wrasse - ADDED nurse sharks to marine life section on this basis (source-confirmed, not previously listed). All other prior content re-confirmed, no removals needed."
+      "qa_notes": "Re-audited 2026-08-05. Fresh direct fetch of padi.com/dive-site/grenada/purple-rain/ (live) explicitly lists nurse sharks among the site's marine life alongside lobsters, stingrays, turtles, and Creole wrasse - ADDED nurse sharks to marine life section on this basis (source-confirmed, not previously listed). All other prior content re-confirmed, no removals needed.",
+      "coordinate_source": "padi.com (Purple Rain)",
+      "coordinate_fix": "2026-12 issue #184: replaced rounded gap-fill placeholder"
     }
   },
   {
     "name": "Veronica L Wreck",
-    "lat": 12.045,
-    "lon": -61.755,
+    "lat": 12.04436,
+    "lon": -61.77097,
     "depth": 15,
     "site_type": "wreck",
     "entry_type": "boat",
@@ -115,13 +123,15 @@
       "validated": "true",
       "validation_source": "ecodiveandtrek.com,dreamwrecks.com,xray-mag.com,one-million-places.com",
       "last_qa_date": "2026-08-05",
-      "qa_notes": "Re-audited 2026-08-05. Re-confirmed via fresh ecodiveandtrek.com pull: '120ft cargo barge', depth 6-15m (20-50ft), squirrelfish/trumpetfish/frogfish/banded coral shrimp - consistent with existing description and prior length conflict note (120-131ft range across sources). No corrections needed; prior 2026-06-04 QA held up."
+      "qa_notes": "Re-audited 2026-08-05. Re-confirmed via fresh ecodiveandtrek.com pull: '120ft cargo barge', depth 6-15m (20-50ft), squirrelfish/trumpetfish/frogfish/banded coral shrimp - consistent with existing description and prior length conflict note (120-131ft range across sources). No corrections needed; prior 2026-06-04 QA held up.",
+      "coordinate_source": "padi.com (Veronical L)",
+      "coordinate_fix": "2026-12 issue #184: replaced rounded gap-fill placeholder"
     }
   },
   {
     "name": "Shakem Wreck",
-    "lat": 12.055,
-    "lon": -61.745,
+    "lat": 12.02455,
+    "lon": -61.78565,
     "depth": 32,
     "site_type": "wreck",
     "entry_type": "boat",
@@ -132,13 +142,15 @@
       "validated": "true",
       "validation_source": "ecodiveandtrek.com,dreamwrecks.com,freedomtourtravel.com,californiadiver.com",
       "last_qa_date": "2026-08-05",
-      "qa_notes": "Re-audited 2026-08-05. Re-confirmed via fresh ecodiveandtrek.com pull: '180ft freighter', depth 16-30m (55-100ft), black gorgonians/white hydroids/green moray eels - consistent with existing description. No corrections needed; prior 2026-06-04 QA held up."
+      "qa_notes": "Re-audited 2026-08-05. Re-confirmed via fresh ecodiveandtrek.com pull: '180ft freighter', depth 16-30m (55-100ft), black gorgonians/white hydroids/green moray eels - consistent with existing description. No corrections needed; prior 2026-06-04 QA held up.",
+      "coordinate_source": "padi.com (Shakem)",
+      "coordinate_fix": "2026-12 issue #184: replaced rounded gap-fill placeholder"
     }
   },
   {
     "name": "Northern Exposure",
-    "lat": 12.06,
-    "lon": -61.77,
+    "lat": 12.03948,
+    "lon": -61.76798,
     "depth": 23,
     "site_type": "reef",
     "entry_type": "boat",
@@ -149,7 +161,9 @@
       "validated": "true",
       "validation_source": "ecodiveandtrek.com,puregrenada.com,sportifdive.co.uk,diveadvisor.com",
       "last_qa_date": "2026-08-05",
-      "qa_notes": "Re-audited 2026-08-05. Re-confirmed via fresh ecodiveandtrek.com pull: depth 6-23m (20-75ft), barracuda/Atlantic spadefish/turtles, azure vase sponges. Southwest-coast location (not north coast) re-confirmed again. No corrections needed; prior 2026-06-04 QA held up."
+      "qa_notes": "Re-audited 2026-08-05. Re-confirmed via fresh ecodiveandtrek.com pull: depth 6-23m (20-75ft), barracuda/Atlantic spadefish/turtles, azure vase sponges. Southwest-coast location (not north coast) re-confirmed again. No corrections needed; prior 2026-06-04 QA held up.",
+      "coordinate_source": "Rev. Biol. Trop. 60(Suppl.1) 2012 monitoring station (deep)",
+      "coordinate_fix": "2026-12 issue #184: replaced rounded gap-fill placeholder"
     }
   },
   {
@@ -170,8 +184,8 @@
   },
   {
     "name": "Valley of Whales",
-    "lat": 12.02,
-    "lon": -61.735,
+    "lat": 12.09094,
+    "lon": -61.76054,
     "depth": 28,
     "site_type": "wall",
     "entry_type": "boat",
@@ -182,7 +196,9 @@
       "validated": "true",
       "validation_source": "ecodiveandtrek.com,padi.com,turq.com,sportifdive.co.uk",
       "last_qa_date": "2026-08-05",
-      "qa_notes": "Re-audited 2026-08-05 - SIGNIFICANT CORRECTIONS. HALLUCINATION-ADJACENT CLAIM REMOVED: 'vehicle graveyard (cars and buses) at 90ft' - the 2026-06-04 QA attributed this to PADI and Sportif Dive, but a direct fresh fetch of padi.com/dive-site/grenada/happy-valley/ (fetched twice on 2026-08-05) explicitly contains NO mention of vehicles, cars, buses, or a graveyard, and sportifdive.co.uk/divesites/... now 404s and cannot be re-verified. The claim appears to trace only to an AI-generated WebSearch aggregation, not to any directly-fetchable primary source - removed per anti-hallucination policy. SITE IDENTITY AMBIGUITY FLAGGED: fresh fetch of turq.com shows it treats 'Valleys of the Whale' (whale-sighting naming story, ~18m/60ft, part of the Boss Reef 'Valleys' section) and 'Happy Valley' (Admiralty anchor, wall dive to 28m/90ft, drift to Dragon Bay) as two neighbouring but distinct entries - not confirmed as the same site. Our coordinates/depth/wall classification match 'Happy Valley' far more closely than 'Valleys of the Whale'. WHALE-NAMING STORY DOWNGRADED TO SINGLE-SOURCE: only turq.com attests to the whale-and-calf sighting naming origin; no second independent source could be found despite targeted search - this fails the 2-source bar for historical/naming claims and is now explicitly flagged as unconfirmed in the markdown rather than stated as fact. Admiralty anchor and wall-to-Dragon-Bay drift character remain well-supported (turq.com, live padi.com fetch, live ecodiveandtrek.com fetch - 3 sources)."
+      "qa_notes": "Re-audited 2026-08-05 - SIGNIFICANT CORRECTIONS. HALLUCINATION-ADJACENT CLAIM REMOVED: 'vehicle graveyard (cars and buses) at 90ft' - the 2026-06-04 QA attributed this to PADI and Sportif Dive, but a direct fresh fetch of padi.com/dive-site/grenada/happy-valley/ (fetched twice on 2026-08-05) explicitly contains NO mention of vehicles, cars, buses, or a graveyard, and sportifdive.co.uk/divesites/... now 404s and cannot be re-verified. The claim appears to trace only to an AI-generated WebSearch aggregation, not to any directly-fetchable primary source - removed per anti-hallucination policy. SITE IDENTITY AMBIGUITY FLAGGED: fresh fetch of turq.com shows it treats 'Valleys of the Whale' (whale-sighting naming story, ~18m/60ft, part of the Boss Reef 'Valleys' section) and 'Happy Valley' (Admiralty anchor, wall dive to 28m/90ft, drift to Dragon Bay) as two neighbouring but distinct entries - not confirmed as the same site. Our coordinates/depth/wall classification match 'Happy Valley' far more closely than 'Valleys of the Whale'. WHALE-NAMING STORY DOWNGRADED TO SINGLE-SOURCE: only turq.com attests to the whale-and-calf sighting naming origin; no second independent source could be found despite targeted search - this fails the 2-source bar for historical/naming claims and is now explicitly flagged as unconfirmed in the markdown rather than stated as fact. Admiralty anchor and wall-to-Dragon-Bay drift character remain well-supported (turq.com, live padi.com fetch, live ecodiveandtrek.com fetch - 3 sources).",
+      "coordinate_source": "padi.com (Happy Valley)",
+      "coordinate_fix": "2026-12 issue #184: replaced rounded gap-fill placeholder"
     }
   },
   {

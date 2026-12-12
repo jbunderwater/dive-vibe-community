@@ -1,7 +1,7 @@
 ---
 name: Shakem Wreck
-lat: 12.055
-lng: -61.745
+lat: 12.02455
+lng: -61.78565
 difficulty: Advanced
 maxDepth: 32
 entryType: boat

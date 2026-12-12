@@ -1,7 +1,7 @@
 ---
 name: Valley of Whales
-lat: 12.02
-lng: -61.735
+lat: 12.09094
+lng: -61.76054
 difficulty: Intermediate
 maxDepth: 28
 entryType: boat

@@ -1,7 +1,7 @@
 ---
 name: Underwater Sculpture Park
-lat: 12.06
-lng: -61.74
+lat: 12.08343
+lng: -61.76558
 difficulty: Beginner
 maxDepth: 8
 entryType: boat

@@ -1,7 +1,7 @@
 ---
 name: Dragon Bay
-lat: 12.01
-lng: -61.74
+lat: 12.085
+lng: -61.7626
 difficulty: Intermediate
 maxDepth: 28
 entryType: boat

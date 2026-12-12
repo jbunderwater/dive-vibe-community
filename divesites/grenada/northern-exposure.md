@@ -1,7 +1,7 @@
 ---
 name: Northern Exposure
-lat: 12.06
-lng: -61.77
+lat: 12.03948
+lng: -61.76798
 difficulty: Beginner
 maxDepth: 23
 entryType: boat
