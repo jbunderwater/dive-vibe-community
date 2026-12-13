@@ -1,7 +1,7 @@
 ---
 name: Montana
-lat: 32.362
-lng: -64.908
+lat: 32.36362
+lng: -64.9135
 difficulty: Beginner
 maxDepth: 9
 entryType: boat
@@ -13,11 +13,11 @@ addedBy: osm_import
 
 ## Montana
 
-A 236-foot Confederate blockade runner that grounded on December 30, 1863, its twin paddlewheel frames and twin boilers resting in 9 meters beside the companion wreck of the Constellation.
+A 236-foot paddlewheel blockade runner lost on a reef off Bermuda's northwest coast on 30 December 1863, lying in about 9 meters of water beside the Constellation.
 
 ## Overview
 
-The Montana was a 236-foot (72 m) paddlewheel steamer built in Glasgow, Scotland, operated as a blockade runner for the Confederacy during the American Civil War — carrying arms, ammunition, and contraband between England, Bermuda, and Confederate ports under various aliases including Nola, Gloria, and Paramount. On December 30, 1863, she struck a reef near the opening of Western Blue Cut on Bermuda's northwest side and sank after an approximately 10-foot breach opened below the waterline. The crew and much of the cargo escaped. Today the two steam boilers and twin paddlewheel frames lying on their sides are the most recognizable features of the wreck, heavily encrusted with soft and hard corals. The paddlewheels nearly reach the surface at low tide. The Montana sits close to the WWII-era Constellation, and the two wrecks are typically dived together as one of Bermuda's famous paired-wreck experiences.
+The Montana was a Glasgow-built side-paddlewheel steamer, 236 feet (72 m) long, used as a Confederate blockade runner during the American Civil War. She operated under several names, including Nola, Gloria and Paramount. On 30 December 1863 she struck a reef off Bermuda's northwest coast, near the Western Blue Cut, and sank; Wikipedia attributes the loss mainly to a gash of more than 10 feet in her side, and reports that the crew survived and much of the cargo was saved. Sources report the wreck in about 30 feet (9-10 m) of water, though the Bermuda 100 Project statistics list a maximum of 12 meters and a photo caption on the same page says 50 feet. She remains partly intact and is described as heavily encrusted with hard and soft corals. Dive Bermuda Somerset describes her bow as recognizable, her engine standing upright and her paddle wheels forming circles on the seabed. The Constellation lies close by.
 
 ## Site Information
 
@@ -26,38 +26,22 @@ The Montana was a 236-foot (72 m) paddlewheel steamer built in Glasgow, Scotland
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 9 meters
-- **Typical Visibility**: 15–30 meters (50–100 feet)
-- **Current**: Light
-- **Water Temperature**: 18–28°C (64–82°F)
-- **Best Time**: May–October
 
 ## Marine Life
 
-The Montana hosts a resident school of large gray snappers around the boilers and paddlewheel frames. A school of barracuda gathers in the sand hole beside the paddlewheels, with counts reported as high as 500 individuals during spring and autumn. The heavily deteriorated structure is thickly encrusted with hard and soft corals. No source-confirmed reports of other specific reef fish species were found for this site during this review.
+Bermuda's regional reef and wreck fauna applies here, but no site-specific marine life reports were found in the sources consulted, so no species are listed.
 
 ## Dive Profile
 
-The two prominent steam boilers are the defining navigational features of the wreck. Explore the paddlewheel frames lying on their sides, then visit the bow section which remains relatively intact and heavily coral-encrusted. Cross to the adjacent Constellation wreck on the same dive to cover both historical sites. The 9-meter depth provides ample bottom time within recreational limits.
+Operators describe the recognizable bow, the upright engine and the paddle-wheel frames on the seabed. The Constellation wreck lies nearby, so the two are commonly visited together.
 
 ## Entry and Exit
 
-The site is buoyed under the Bermuda Dive Sites program. Boat dive from any Bermuda operator — this is one of the island's most frequently visited sites. Giant stride entry. Snorkelers can also explore this site given its shallowness.
-
-## Tips and Recommendations
-
-- The paddlewheel frames are the most dramatic structural features — circle them for perspective on 19th-century steam paddle technology
-- Swim across to the Constellation wreck to complete the paired-wreck experience
-- The boilers at this site are easily distinguishable even for first-time wreck divers
-- Morning dives provide the calmest conditions at this northwest offshore site
-- The wreck is protected under the Bermuda Dive Sites program with a 500-meter no-fishing zone
+Boat dive. Bernews reports the wreck is buoyed as a dive site under the Department of Conservation Services' program.
 
 ## Safety Considerations
 
-At 9 meters, depth hazards are minimal. The primary concerns are the offshore location — weather changes can make the return boat trip uncomfortable. Assess morning conditions carefully. Always stay with the group at this relatively exposed site. The wreck is a protected site — do not disturb any artifacts or structural elements.
-
-## Photography
-
-The paddlewheel frames and twin boilers are iconic photographic subjects that illustrate 19th-century steam paddle technology. Wide-angle natural light photography at 9 meters is highly effective. A split-level shot through the surface in calm conditions captures both the reef environment and the boat above.
+Entering wreck interiors requires appropriate training and equipment; stay outside enclosed spaces unless qualified. Depth, current and surface conditions vary, so dive within your certification and with a local operator.
 
 ---
-*Sources: [Bermuda Department of Environment and Natural Resources](https://environment.bm/montana), [Bermuda Attractions - The Montana](https://www.bermuda-attractions.com/bermuda_00004b.htm), [Scuba Diver Life - Montana and Constellation](https://scubadiverlife.com/dive-site-bermuda-shipwrecks-montana-constellation/), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda), [Blue Water Divers Bermuda](https://www.divebermuda.com/shipwrecks/). Re-audited 2026-07-19 (previously validated 2026-05-18).*
+*Sources: [Bermuda 100 Project (UCSD)](https://chei.ucsd.edu/bermuda100/montana/), [Bermuda Dept. of Environment and Natural Resources](https://environment.bm/montana), [Wikipedia - Montana (ship)](https://en.wikipedia.org/wiki/Montana_(ship)), [Bernews - Exploring Wreck of Civil War Blockade Runner](https://bernews.com/2013/04/exploring-wreck-of-civil-war-blockade-runner), [Dive Bermuda Somerset](https://www.bermudascubasomerset.com/bermuda-dive-sites), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda). Last updated 2026-12-11.*

@@ -32,7 +32,7 @@ Aquarius is a southern Bonaire shore site in the busy dive corridor between the 
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, snapper, grunts, and groupers. Turtles are seen along this stretch of coast. Moray eels in reef crevices.
+InfoBonaire describes the site as home to many schooling species (not named). No species were confirmed by name at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -59,4 +59,4 @@ Standard southern reef photography.
 Larry's Lair and Jeannie's Glory are nearby. Hilma Hooker is to the south. Salt Pier is to the north.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Aquarius](https://www.divers-guide.com/en/dive-spots/aquarius), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Aquarius](https://infobonaire.com/aquarius/). Last updated 2026-12-11.*

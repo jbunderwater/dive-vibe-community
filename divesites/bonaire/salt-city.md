@@ -32,7 +32,7 @@ Salt City is a southern Bonaire shore site on the west coast near the salt produ
 
 ## Marine Life
 
-Parrotfish, angelfish, grunts, snapper, and groupers. Turtles seen along the coast. Moray eels in reef crevices.
+InfoBonaire reports a good chance of seeing turtles and eagle rays. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -59,4 +59,4 @@ Standard southern Bonaire reef photography.
 Invisibles is to the north. Jeannie's Glory is to the south. The Rock is also nearby.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [PADI – Bonaire Sites](https://www.padi.com/dive-site/bonaire/), [Divers-Guide](https://www.divers-guide.com/en/bonaire). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Salt City](https://infobonaire.com/salt-city/). Last updated 2026-12-11.*

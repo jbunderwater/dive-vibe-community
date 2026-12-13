@@ -32,7 +32,7 @@ Punt Vierkant ("Square Point" in Dutch) is a southern Bonaire shore site sitting
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, grunts, snapper, turtles, and groupers. The southern coast reef has good diversity consistent with the overall protected reef system.
+InfoBonaire reports many types of schooling fish (not named). No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -53,11 +53,11 @@ Intermediate rating due to depth and mild current potential. Standard precaution
 
 ## Photography
 
-Good southern coast reef photography. The proximity to the Hilma Hooker area means the reef is regularly dived and fish are accustomed to divers.
+Good southern coast reef photography. InfoBonaire notes the site marks the beginning of the double reef system; its Dutch name means "square point."
 
 ## Nearby Sites
 
 Angel City and Hilma Hooker are to the north. Aquarius and Larry's Lair are nearby. Salt Pier is to the south.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Punt Vierkant](https://www.divers-guide.com/en/dive-spots/punt-vierkant), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Punt Vierkant](https://infobonaire.com/punt-vierkant/). Last updated 2026-12-11.*

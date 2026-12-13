@@ -14,7 +14,7 @@ addedBy: osm_import
 # Meros
 
 ## Overview
-Meros ("Groupers") is a northern reef bar that extends from El Bajo, featuring meandering coral and rock formations. Named for the groupers that congregate here, the site tends to have noticeably more sea turtles than adjacent El Bajo, and the grouper aggregations are its defining characteristic. Mobula rays are seen seasonally. During December through March, humpback whale songs are audible underwater across Cabo Pulmo — multiple divers report this at park sites in general, and Meros is one of the sites where this is mentioned by operators. Whale shark transits through the park area are possible seasonally but no source specifically confirmed whale shark sightings at Meros as a regular occurrence. The 9–18 meter depth range and moderate conditions make Meros accessible to intermediate divers while still delivering the grouper aggregations and turtle encounters the site is known for.
+Meros ("Groupers") is described by Adventures in Baja as a reef bar at the northernmost point of Cabo Pulmo National Marine Park, with meandering coral and rock formations at about 9 to 18 meters (30 to 60 feet). Girls That Scuba describes it as the northernmost reef in the park and an extension of El Bajo, with similar marine life and more turtles. Only two independent sources were found that name this site, so details here are limited.
 
 ## Site Information
 - **Location**: Cabo Pulmo National Marine Park, Baja California Sur (northern reef)
@@ -22,21 +22,12 @@ Meros ("Groupers") is a northern reef bar that extends from El Bajo, featuring m
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Mild to moderate
-- **Best Time**: December-March for whale songs and mobula rays; year-round for reef life
 
 ## Marine Life
-Grouper congregations (the site's namesake — notably higher concentrations than El Bajo), sea turtles, mobula rays (seasonal), diverse reef fish throughout the coral and rock formations. Humpback whale songs are audible underwater during December–March across the park, including at this site. Whale sharks transit the broader Cabo Pulmo area but were not confirmed as a regular Meros-specific sighting in sources consulted.
+Adventures in Baja reports transiting whale sharks and mobula rays, sea turtles, and tropical fish, and says humpback whale songs can be heard in the winter months. Girls That Scuba reports marine life similar to El Bajo (angelfish, pufferfish, eels, rays, snapper, grunts) with more turtles. Neither source describes grouper aggregations at this site.
 
 ## Dive Profile
-Depths from 9 to 18 meters along the reef bar. Follow the meandering coral formations, checking overhangs for resting groupers. The reef connects to the El Bajo system to the south. The 45-minute park dive limit applies.
-
-## Tips and Recommendations
-- Dive in winter for the chance to hear humpback whale songs underwater
-- Often combined with El Bajo on the same boat trip
-- Look under overhangs and in crevices for the groupers the site is named after
-- Keep an eye on the blue water — whale sharks and mobulas transit through without warning
+Sources give a depth range of about 9 to 18 meters. Park dives are limited to 45 minutes (Girls That Scuba).
 
 ---
-*Sources: [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Girls That Scuba](https://www.girlsthatscuba.com/scuba-diving-cabo-pulmo-mexico/), [ScubaBoard](https://scubaboard.com/community/threads/baja-in-november-december.434943/). Re-audited 2026-07-23: cabopulmodiving.com is offline and cabopulmo.com does not actually mention Meros on re-check — both dropped and replaced with confirmed sources ("El Bajo de los Meros"). Last updated 2026-07-23.*
+*Sources: [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Girls That Scuba](https://www.girlsthatscuba.com/scuba-diving-cabo-pulmo-mexico/). Only two sources were found for this site. Last updated 2026-12-11.*

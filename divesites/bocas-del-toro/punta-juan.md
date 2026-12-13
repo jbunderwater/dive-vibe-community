@@ -13,33 +13,25 @@ addedBy: osm_import
 
 # Punta Juan
 
-A point reef on the western side of Isla Bastimentos — the site name could not be independently verified during QA. The geographic point exists but its use as a named dive site has not been confirmed by any source.
+No source was found listing this point as a dive site; the details of this entry are unverified.
 
 ## Overview
 
-Punta Juan is listed in the Bocas del Toro site database at coordinates corresponding to the western side of Isla Bastimentos. The geographic point "Punta Juan Brown" (9.3333/-82.2000) is confirmed on mapping sources. However, the specific name "Punta Juan" as a dive site does not appear in any dive operator listing, ScubaBoard thread, or dive database consulted during the May 2026 quality audit.
-
-A reef dive at this location is plausible — point topography typically creates productive dive conditions — but the site name, depth, and specific details are unverified.
+Punta Juan is listed in the site database but does not appear in any of the dive-site listings consulted on 2026-12-11: The Real Deal Tours, Tourism Panama, Bocas Dive Center, Tropical Arts Bocas, and the ScubaBoard dive-site thread.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | Unconfirmed (listed as 4–16 m) |
+| Depth Range | Unconfirmed |
 | Difficulty | Beginner (unconfirmed) |
-| Entry Type | Boat |
+| Entry Type | Boat (unconfirmed) |
 | Site Type | Reef (unconfirmed) |
 | Visibility | Unknown |
 | Current | Unknown |
-| Water Temp | 28–30°C (regional) |
 
 ## Marine Life
 
-The previously listed marine life has been removed as it was AI-generated without source verification. No site-specific marine life information was found.
+No site-specific marine-life reports were found beyond those listed here. The Caribbean fauna of the Bocas del Toro archipelago applies in general, but it is not attributed to this site.
 
-## Additional Resources
-
-- Bocas del Toro dive operators: contact operators to confirm whether a dive site at this location is offered and under what name
-
----
-*Description based on geographic coordinates only. No site-specific sources found. 2026-07-19 deep-QA re-audit confirmed again: zero results across labugapanama.com, bocasdivecenter.com, tourismpanama.com, and a direct re-fetch of the ScubaBoard aggregation thread. Last updated 2026-07-19.*
+*Description based on geographic coordinates only. No site-specific sources found. Last updated 2026-12-11.*

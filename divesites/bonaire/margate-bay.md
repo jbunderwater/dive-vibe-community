@@ -32,7 +32,7 @@ Margate Bay is a southern Bonaire shore site on the southwest coast, south of Pi
 
 ## Marine Life
 
-Parrotfish, angelfish, grunts, snapper, and groupers. Turtles are seen along the southern coast. Occasional stingrays on the sandy bottom.
+InfoBonaire reports black margates sleeping among other snappers near the gorgonian corals along the drop-off, and says turtles are commonly seen. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -60,4 +60,4 @@ Standard southern reef photography.
 Pink Beach is to the north. English Garden is nearby. Atlantis is to the south.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Margate Bay](https://infobonaire.com/margate-bay/). Last updated 2026-12-11.*

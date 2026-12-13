@@ -13,53 +13,34 @@ addedBy: jbunderwater_ai
 
 # Oil Slick Leap
 
-*A wall dive on Bonaire's north-central coast with two entry options — a 2-metre cliff jump or a steel ladder — leading to a coral-covered drop-off with good fish life and minimal current.*
+*A coral-wall shore site (BNMP #20) with a giant-stride entry from a low limestone ledge or a steel ladder, known for barracuda and a coral nursery.*
 
 ## Overview
 
-Oil Slick Leap (BNMP #20) sits on the northwest coast between the Andrea sites to the south and 1000 Steps to the north. The name refers not to any actual oil but to a failed oil terminal project planned for this stretch of coast. The site is known for its easy, well-organised entry: divers can choose between a giant stride off a low limestone cliff (about 2 metres above the surface) or a steel ladder for a more conventional approach. Below the surface, the reef starts at around 6 metres and slopes steeply through a productive coral garden to depths over 40 metres. The site is relatively uncrowded compared to the more southerly Bonaire sites and offers calm conditions with little current throughout most of the year. Both diving and snorkelling are popular here.
+Oil Slick Leap is marked site #20 in the Bonaire National Marine Park, about 7 km north of Kralendijk (Bonaire.com). The name refers to oil storage terminals proposed for the site that were never built (InfoBonaire, Bonaire.com). InfoBonaire notes large numbers of barracuda "often seen here" and a coral nursery with elkhorn corals. Bonaire.com describes a gradual sandy slope that becomes a reef wall with overhangs and crevices from about 8 meters, and Sunwise Bonaire describes a reef top at about 6 meters sloping to over 40 meters, with most activity at 10–25 meters.
+
+Depth figures differ: InfoBonaire lists 20–80 feet (6–25 meters), Bonaire.com 3–24 meters, and Sunwise Bonaire over 40 meters.
 
 ## Site Information
 
-- **Location**: North-central Bonaire, BNMP Site #20 — between Andrea I and 1000 Steps
+- **Location**: Northwest coast, BNMP #20
 - **Entry Type**: Shore entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 40 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning to afternoon; tends to be less crowded than southern sites
+- **Current**: Little to minimal (Sunwise Bonaire, Bonaire.com)
 
 ## Marine Life
 
-The reef supports schools of parrotfish, barracuda cruising the drop-off, sea turtles, and frogfish camouflaged on sponge-covered surfaces. Seahorses have been reported in the coral garden zone. Hunting jacks pass through near the drop-off. Angelfish, filefish, turtles, and flounder are seen regularly. The mix of exposed coral wall and sheltered garden areas produces a good diversity of reef fish throughout the dive.
-
-## Dive Profile
-
-The cliff entry drops you directly onto the shallow reef zone. Swim out from the entry point to the drop-off at around 6 metres, then follow the wall at your preferred depth. The productive zone is 6–25 metres; the wall continues steeply to 40 metres and beyond. Most divers work the wall at mid-depth and return to the shallows for their safety stop. The site rewards slow swimming and careful observation in the coral garden sections.
+Bonaire.com reports barracuda schools of 20–50 fish usually at 10–15 meters; parrotfish, surgeonfish, trumpetfish and French and queen angelfish; snappers and tarpon; longsnout seahorses near the coral nursery; and frogfish, octopus, spiny lobsters, yellow stingrays and nudibranchs. Sunwise Bonaire lists parrotfish, barracuda, frogfish and hunting jacks near the drop-off, and seahorses in coral nooks. A ScubaDiving-Smiles trip report notes two turtles, tarpon and several fish species.
 
 ## Entry and Exit
 
-The cliff entry requires confidence: stand on the limestone ledge and take a committed giant stride into approximately 2 metres of drop. The steel ladder is immediately adjacent for divers who prefer a controlled descent. Exiting via the ladder is the standard approach regardless of entry method — the rocky shoreline makes clambering out freely difficult. The platform area is well-maintained. A valid STINAPA nature tag is required.
-
-## Tips
-
-- The steel ladder makes entry/exit accessible to all — no obligation to take the cliff jump
-- Check the shallow areas carefully for frogfish and seahorses before heading deeper
-- Less busy than the southern sites: mornings here are often uncrowded
-- The gentle current and good vis make this a reliable dive in most conditions
-
-## Safety
-
-Light current is the norm. The cliff entry is straightforward but requires the entry point to be free of other divers. Do not jump if visibility at the surface suggests rocks or divers below. The drop-off starts quickly after entry — establish buoyancy control before descending.
-
-## Photography
-
-The coral garden offers good macro opportunities: frogfish, cleaning stations, and seahorse subjects. The wall provides wide-angle framing with strong ambient light in the morning. Schools of parrotfish and barracuda photograph well in open water alongside the drop-off.
+Divers either take a giant stride from the low limestone ledge or use the steel ladder. Sources differ on the jump height: Sunwise Bonaire gives about 2 meters, Bonaire.com about 2.5 meters, and a trip report about 10 feet (3 meters). Bonaire.com notes the bottom rung or two of the ladder are sometimes missing after storm damage and recommends neoprene boots. A STINAPA nature tag is required.
 
 ## Nearby Sites
 
-Andrea I and II lie to the south with similar wall/reef profiles. 1000 Steps is a short drive north. Jeff Davis Memorial and Boka di Tolo are also nearby along the northern coast road.
+Weber's Joy (#17), Jeff Davis Memorial (#18) and Kalli's Reef (#19) precede it on the marked-site list; Barcadera (#21) and Andrea I and II follow.
 
 ---
-*Sources: [Sunwise Bonaire – Oil Slick Leap](https://sunwisebonaire.com/blog/bonaire-dive-sites-oil-slick-leap/), [Scuba Diving Smiles – Bonaire Northern Sites](https://www.scuba-diving-smiles.com/bonaire-diving.html), [123 Car Rental Bonaire – Dive Sites](https://123carrentalbonaire.com/bonaire-dive-sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Oil Slick Leap](https://infobonaire.com/oil-slick-leap/), [Sunwise Bonaire – Oil Slick Leap](https://sunwisebonaire.com/blog/bonaire-dive-sites-oil-slick-leap/), [Bonaire.com – Oil Slick Leap](https://bonaire.com/en/dive-sites/oil-slick-leap/), [Scuba Diving Smiles – Bonaire northern sites](https://www.scuba-diving-smiles.com/bonaire-diving.html), [123 Car Rental Bonaire – Dive Sites](https://123carrentalbonaire.com/bonaire-dive-sites/). Last updated 2026-12-11.*

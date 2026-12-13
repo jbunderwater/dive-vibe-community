@@ -17,7 +17,7 @@ addedBy: jbunderwater_ai
 
 ## Overview
 
-Salt Pier is unlike any other Bonaire dive. This is an active industrial facility — a working pier used to load salt from the southern salt pans onto cargo ships — and the dive happens beneath and around the concrete pilings that support it. Over decades, those pilings have become encrusted with colourful sponges, hard and soft corals, and encrusting organisms, creating a dense artificial reef in very shallow water. The site depth ranges from 5 to 15 metres, making it accessible to snorkellers and novice divers. Schools of barracuda, tarpons, and grunts congregate around the pilings; the encrusted surfaces harbour seahorses, octopus, blennies, gobies, and spotted eagle rays. The catch: **diving is strictly prohibited when a salt carrier is docked at the pier**. Check from the road before gearing up — if a ship is present, come back another day.
+Salt Pier is unlike any other Bonaire dive. This is an active industrial facility — a working pier used to load salt from the southern salt pans onto cargo ships — and the dive happens beneath and around the concrete pilings that support it. Over decades, those pilings have become encrusted with colourful sponges, hard and soft corals, and encrusting organisms, creating a dense artificial reef in very shallow water. The site depth ranges from 5 to 15 metres, making it accessible to snorkellers and novice divers. Schools of barracuda, tarpons, and grunts congregate around the pilings; the encrusted surfaces harbour seahorses, octopus, blennies, and spotted eagle rays. The catch: **diving is strictly prohibited when a salt carrier is docked at the pier**. Check from the road before gearing up — if a ship is present, come back another day.
 
 ## Site Information
 
@@ -32,7 +32,7 @@ Salt Pier is unlike any other Bonaire dive. This is an active industrial facilit
 
 ## Marine Life
 
-The encrusted pilings create a microhabitat for a remarkable range of creatures. Seahorses shelter in sponge growth on the pilings. Octopus hide in piling crevices, particularly at night. Blennies and gobies occupy every available niche in the encrusting organisms. Schools of grunts and snapper circle the piling bases. Large barracuda and tarpon cruise the open-water sections between pilings. Sea turtles and spotted eagle rays pass through regularly. At night the pilings come alive with moray eels actively hunting and lobster emerging from cover.
+Sunwise Bonaire reports barracudas, tarpons, and grunts sheltering under the pier, sea turtles, spotted eagle rays, and seahorses, octopuses, and blennies on the pilings, with sponges and gorgonians attached. InfoBonaire notes large schools of fish in the shadows under the salt terminal. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -56,11 +56,11 @@ Two entry points: north side (closer to the road, sandy entry) and south side (s
 
 ## Photography
 
-Salt Pier is exceptional for macro photography on the colourful sponge-encrusted pilings. The structures also provide dramatic wide-angle compositions with school fish and available light filtering through the pier deck above. Strobes are essential to reveal the reds and oranges of the sponge growth. Night photography of hunting eels and seahorse portraits on the pilings rewards patient photographers.
+InfoBonaire describes Salt Pier as good for photography, with pillars fully encrusted with sponges and coral. The structures also provide dramatic wide-angle compositions with school fish and available light filtering through the pier deck above. Strobes are essential to reveal the reds and oranges of the sponge growth. Night photography of hunting eels and seahorse portraits on the pilings rewards patient photographers.
 
 ## Nearby Sites
 
 Hilma Hooker is approximately 1.5 km south — a frequent day-trip pairing with Salt Pier. Angel City and Alice in Wonderland are along the same southern coast.
 
 ---
-*Sources: [Sunwise Bonaire – Salt Pier](https://sunwisebonaire.com/blog/bonaire-dive-sites-salt-pier/), [Beyond the Corals Bonaire – Salt Pier](https://beyondthecorals.com/bonaire/dive-sites/), [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/). Re-audited 2026-07-19: sources re-checked and content confirmed consistent; no changes needed. Last updated 2026-07-19.*
+*Sources: [InfoBonaire – Salt Pier](https://infobonaire.com/salt-pier-waf-di-salina/), [Sunwise Bonaire – Salt Pier](https://sunwisebonaire.com/blog/bonaire-dive-sites-salt-pier/). Both sources report depths of about 5–15 meters and that diving is not allowed when ships are docking. Last updated 2026-12-11.*

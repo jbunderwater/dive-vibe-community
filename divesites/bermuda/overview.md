@@ -4,36 +4,26 @@ addedBy: osm_import
 
 ## Bermuda
 
-World-class shipwreck diving, coral reefs, and mysterious blue holes.
+World-class shipwreck diving and coral reefs.
 
 ## Description
 
-Bermuda is a notable diving destination in the Atlantic region with depths ranging from 5 to 30 meters. Water temperatures average 20-28°C (68-82°F), with visibility typically reaching 15-30 meters (50-100 feet). Year-round diving is possible, with the best conditions during May to October.
+Bermuda is an Atlantic diving destination known for its shipwrecks. Blue Water Divers cites more than 300 documented wrecks around the island, and the Government of Bermuda's Open Shipwrecks and Protected Moorings Program lists 24 wrecks open to visitors, designated by the Custodian of Wrecks. Bermuda's shallow wrecks, including the Montana, Constellation, Taunton and Darlington, lie in roughly 6-12 meters of water, while Hermes, Pelinaion and Minnie Breslauer lie in about 20-24 meters. The Bermuda 100 Project reports visibility averaging about 70 feet in summer and in excess of 200 feet in winter on at least one wreck page. Go To Bermuda describes the best-preserved wrecks as lying east and north of the island in 40 to 80 feet of water.
 
 ### Diving Opportunities
 
-- **Night Diving**: After-dark diving reveals nocturnal marine species and different reef behaviors
-
-### Accessibility
-
-- **Getting There**: Bermuda is accessible via international and regional flights to nearby airports. Check with airlines for current routes and connections.
-- **Dive Operators**: Professional dive operators offer equipment rental, guided dives, certification courses, and boat trips to offshore sites.
-- **Accommodation**: Options range from dedicated dive resorts to budget-friendly guesthouses, with many properties located near popular dive sites.
-- **Transportation**: Local transportation and dive operator transfers are the primary means of reaching dive sites.
-- **Facilities**: Dive sites vary in available amenities; operator-run sites typically provide comprehensive facilities while remote sites may have limited infrastructure.
+- **Wrecks**: Civil War blockade runners, steamers, sailing ships and deliberately sunk artificial reefs are covered in the site pages.
+- **Reefs**: Breaker reefs ringing the island, such as South West Breaker, and reef sites with arches and swim-throughs, such as Tarpon Hole and the Cathedral.
 
 ### Marine Life & Environment
 
-- **Water Conditions**: Water temperatures range from 20-28°C (68-82°F) with visibility of 15-30 meters (50-100 feet). Currents are generally light to moderate.
-- **Marine Biodiversity**: The waters support diverse marine ecosystems including sea turtles, reef sharks, groupers, snappers, parrotfish, angelfish, moray eels, lobsters, brain corals, sea fans.
-- **Conservation**: Local conservation efforts help protect marine habitats and ensure sustainable diving practices.
+Marine life is described on individual site pages only where a source reports sightings at that site.
 
 ## Additional Information
 
-- **Best Time to Visit**: May to October. Diving is possible year-round.
 - **Currency**: Bermudian Dollar (BMD)
 - **Language**: English
-- **Safety**: Always dive within certification limits. Be aware of boat traffic, currents, occasional swells. Verify the location of the nearest hyperbaric chamber before diving.
+- **Safety**: Always dive within certification limits and with local operators familiar with conditions at each site.
 
 ---
-*Sources: [Go To Bermuda - Top Dive Sites](https://www.gotobermuda.com/plan/inspiration/article/top-dive-sites-in-bermuda), [Go To Bermuda - Bermuda Shipwrecks](https://www.gotobermuda.com/plan/inspiration/article/dive-into-bermuda-shipwrecks), [Scuba Diving Magazine - Guide to Scuba Diving Bermuda](https://www.scubadiving.com/guide-to-scuba-diving-bermuda), [Blue Water Divers Bermuda - Shipwrecks](https://www.divebermuda.com/shipwrecks/), [Bermuda Attractions - Famous Shipwrecks and Dive Sites](https://www.bermuda-attractions.com/bermuda_000045.htm). Last updated 2026-04-04.*
+*Sources: [Blue Water Divers Bermuda](https://www.divebermuda.com/our-sites/), [Government of Bermuda - Open Shipwrecks and Protected Moorings Program](https://www.gov.bm/articles/open-shipwrecks-and-protected-moorings-program), [Bermuda 100 Project (UCSD)](https://chei.ucsd.edu/bermuda100/lartington/), [Go To Bermuda - Top Shipwreck Dives](https://www.gotobermuda.com/article/bermudas-top-shipwreck-dives). Last updated 2026-12-11.*

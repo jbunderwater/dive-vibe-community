@@ -13,52 +13,34 @@ addedBy: jbunderwater_ai
 
 # Calabas Reef
 
-*The house reef of Divi Flamingo Beach Resort on Bonaire's central west coast — an accessible fringing reef with easy beach entry and a slope running to 35 metres.*
+*The house reef of Divi Flamingo Beach Resort (BNMP #34) in Kralendijk — a sheltered, gradually sloping reef with a pier entry, suited to check-out and night dives.*
 
 ## Overview
 
-Calabas Reef is the house reef of Divi Flamingo Beach Resort, one of Bonaire's established dive resort hotels on the central west coast. The site is used heavily as a training dive, warm-up dive, and night dive by resort guests. The fringing reef here is typical of central Bonaire: a gradual slope starting in shallow water and running to around 35 metres, with healthy coral formations and steady fish life. The beach entry is easy and comfortable, making this one of the more accessible sites in the central corridor.
+Calabas Reef is marked site #34 in the Bonaire National Marine Park and the house reef of Divi Flamingo Beach Resort. InfoBonaire calls it a great place for a check-out dive or a first night dive, and notes many fish gather here hoping to be fed, with occasional turtles and rays. Bonaire.com describes a gradual slope with shallow coral gardens and a deeper reef wall with sponges and soft corals, a large anchor at 5–6 meters and a sailboat wreck at about 23 meters.
+
+Depth ranges differ by source: InfoBonaire lists 20–100 feet (6–30 meters); Bonaire.com lists 2–35 meters, with the most interesting parts at 5–25 meters.
 
 ## Site Information
 
-- **Location**: Central Bonaire, Divi Flamingo Beach Resort house reef
+- **Location**: Kralendijk, in front of Divi Flamingo Beach Resort (BNMP #34)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 35 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: All day
+- **Current**: Minimal to absent (Bonaire.com)
 
 ## Marine Life
 
-Central Bonaire reef community: parrotfish, angelfish, grunts, snapper, and groupers on the reef slope. Turtles are seen along this stretch of coast. The resort proximity means the reef is dived regularly and the fish are relatively accustomed to divers.
-
-## Dive Profile
-
-Beach entry from the resort and swim to the reef. Gradual slope from shallow to 35 metres. Most of the interesting life is in the 8–25 metre range.
+InfoBonaire reports many fish habituated to feeding and occasional turtles and rays. Bonaire.com adds green turtles, parrotfish, French and queen angelfish, eagle rays, barracuda, octopus, tarpon around the pier (especially at night) and garden eels in the deeper sand.
 
 ## Entry and Exit
 
-Easy beach entry from Divi Flamingo resort. Exit at the same point.
-
-## Tips
-
-- Night dives are excellent given the easy beach entry and proximity to the resort
-- Good training site for recent graduates working on buoyancy
-- The shallow inner reef is ideal for snorkelling
-
-## Safety
-
-Easy beginner conditions. The 35m slope is deeper than it looks — monitor depth on the outer section.
-
-## Photography
-
-Standard Bonaire reef photography. The inner reef in good morning light is particularly photogenic.
+Bonaire.com describes entering from the Divi Flamingo wooden pier, which has stairs, or from the beach and swimming about 70 meters to a yellow mooring buoy marking the reef at 6 meters. Parking is outside the resort along Abraham Boulevard, and divers must check in at Divi Dive Bonaire before diving.
 
 ## Nearby Sites
 
-18th Palm is just north. Windsock and Bachelor's Beach are in the same central corridor. Chachacha Beach is nearby.
+Something Special (#32) and Town Pier (#33) precede it on the marked-site list; Eighteen Palms (#35) follows.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Calabas Reef](https://www.divers-guide.com/en/dive-spots/calabas-reef), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Calabas Reef](https://infobonaire.com/calabas-reef/), [Bonaire.com – Calabas Reef](https://bonaire.com/en/dive-sites/calabas-reef/), [Divers-Guide – Calabas Reef](https://www.divers-guide.com/en/dive-spots/calabas-reef), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-12-11.*

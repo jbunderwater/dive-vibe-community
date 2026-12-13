@@ -2,9 +2,9 @@
 name: Bisé Morto
 lat: 12.2935303
 lng: -68.4132212
-difficulty: Intermediate
-maxDepth: 18
-entryType: shore
+difficulty: Advanced
+maxDepth: 30
+entryType: boat
 siteType: reef
 ref: 
 osmId: 4200486589
@@ -13,51 +13,32 @@ addedBy: jbunderwater_ai
 
 # Bisé Morto
 
-*A remote far-north Bonaire shore reef near Washington-Slagbaai National Park — intermediate conditions with an exposed rocky coast and a fringing reef in the 8–18 metre range.*
+*A Washington-Slagbaai National Park site (BNMP #4) named "dead deer" — reportedly a boat-only advanced dive over staghorn coral fields with heavy current. InfoBonaire currently lists it as closed for diving.*
 
 ## Overview
 
-Bisé Morto is a far-north Bonaire shore dive site at the edge of Washington-Slagbaai National Park on the northwest coast. The site name translates roughly as "dead bay" in Papiamentu. Like the other far-north sites, it requires a drive along rougher roads and is more exposed than the central west-coast belt. The shallow maximum depth (18 metres) reflects the shelf character of this section of coast rather than a deep wall.
+Bisé Morto is marked site #4 in the Bonaire National Marine Park, within Washington-Slagbaai National Park. InfoBonaire and Bonaire.com both say the name means "dead deer"; Bonaire.com relates this to the antler-like staghorn coral. Bonaire.com describes a protected site known for healthy reef and large staghorn coral fields, with a shallow plateau at 6–15 meters at the core of the site. InfoBonaire lists 20–100 feet (6–30 meters) and reports that deep-water pelagics such as whale sharks, manta rays and even spouting humpback whales have been spotted here. As of this update InfoBonaire lists the site as closed for diving — **verify the current status with STINAPA or an operator before planning a dive**.
 
 ## Site Information
 
-- **Location**: Far-north Bonaire, northwest coast near Washington-Slagbaai National Park
-- **Entry Type**: Shore entry
+- **Location**: Washington-Slagbaai National Park, northwest Bonaire (BNMP #4)
+- **Entry Type**: Boat dive
 - **Site Type**: Reef
-- **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate; can be stronger on windier days
-- **Best Time**: Calm conditions; morning
+- **Difficulty Level**: Advanced
+- **Maximum Depth**: 30 meters
+- **Current**: Heavy (Bonaire.com); guides may choose drift or reverse routes depending on conditions
 
 ## Marine Life
 
-Northern Bonaire reef species: parrotfish, grunts, snapper, groupers, and typical Caribbean reef fish. The northern coast sees less dive traffic than the central zone.
-
-## Dive Profile
-
-Shore entry with access to a fringing reef. Maximum depth 18 metres on this section of the northwest coast. Most productive at 5–15 metres.
+Bonaire.com reports staghorn, brain, finger and elkhorn corals, sponges and sea fans; angelfish, groupers, triggerfish and parrotfish; and possible sightings of whale sharks, mantas, horse-eye jacks and barracuda, with seahorses and flamingo tongues for macro. InfoBonaire lists whale sharks, manta rays and humpback whales as sightings, not regular residents.
 
 ## Entry and Exit
 
-Shore entry from the far-north coastal road. Rocky shoreline typical of the northwest coast. Exit at the same point.
-
-## Tips
-
-- Access requires driving north along the coastal road — check conditions before committing
-- Best combined with other north coast sites (Playa Frans, Karpata) on the same day
-
-## Safety
-
-Intermediate conditions due to exposed location. Check swell and wind before entry. Carry an SMB.
-
-## Photography
-
-Quieter reef with less dive traffic. Good conditions for unhurried reef photography.
+Bonaire.com describes a negative entry from a floating boat, dropping immediately because of the current, with all divers entering together. It requires Advanced Open Water certification and drift-diving experience and recommends a Drift Diving specialty. The park is closed Mondays and may close on some holidays or after heavy rain.
 
 ## Nearby Sites
 
-Boka Bartol, Boka Katuna, and Playa Frans are in the same far-north zone. Carel's Vision is further south.
+Playa Funchi (#3) precedes it on the marked-site list; Wayaka (#5) follows.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Bise Morto](https://infobonaire.com/bise-morto/), [Bonaire.com – Bise Morto](https://bonaire.com/en/dive-sites/bise-morto/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-12-11.*

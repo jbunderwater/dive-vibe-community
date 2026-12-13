@@ -13,46 +13,27 @@ addedBy: osm_import
 
 # Dolphins Bay
 
-A sheltered bay (Laguna Bocatorito) south of the Bocas del Toro archipelago with a resident population of bottlenose dolphins — primarily a snorkelling and boat tour destination, with limited diving information available.
+A sheltered bay known for dolphin watching; no source consulted lists it as a scuba dive site.
 
 ## Overview
 
-Laguna Bocatorito, known as Dolphin Bay, is located approximately 12 km south of Bocas Town — about 15–20 minutes by boat. The bay is bounded by Cristóbal Island to the west and a mainland peninsula, and is well-known for its resident year-round population of bottlenose dolphins, including mothers with calves. The bay's protected waters and mangrove-fringed edges provide ideal habitat for the dolphins.
+Anywhere.com describes Dolphin Bay as about 6 miles (10 km) from Colón Island, 15 to 20 minutes by boat, where dolphins are usually spotted in pairs or in pods of five or six. It gives June and July as the best time to see dolphins, "when rough seas make the calm water of the bay especially appealing." The page does not mention diving. The reef type and depth in this entry are unconfirmed.
 
-This site is primarily operated as a snorkelling and dolphin-watching boat tour destination. Multiple sources indicate that swimming may be restricted in certain parts of the bay to protect the dolphins. No source specifically documents this as a scuba diving site with reef at depth. The reef diving character and 10m depth listed in this entry are unconfirmed by independent sources — treat with caution and confirm with local operators before planning a dive.
+A different, documented dive site called Dolphin Rock exists in the archipelago and should not be confused with this bay.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
 | Depth Range | Unconfirmed |
-| Difficulty | Beginner |
+| Difficulty | Beginner (unconfirmed) |
 | Entry Type | Boat |
 | Site Type | Reef (unconfirmed) |
-| Visibility | Variable |
-| Current | Light |
-| Water Temp | 28–30°C |
+| Visibility | Unknown |
+| Current | Unknown |
 
 ## Marine Life
 
-Bottlenose dolphins are the confirmed resident population — year-round, with best sightings June–July when rough seas in the open ocean drive dolphins into the calm bay. Mother dolphins with calves are characteristic of this location. No verified site-specific scuba diving marine life documentation has been found.
+Dolphins (Anywhere.com). No site-specific scuba marine-life reports were found.
 
-## Entry and Exit
-
-Boat tour from Bocas Town operators. Check with local operators for current access rules regarding dolphin interaction and swimming within the bay. The site is 15–20 minutes by boat.
-
-## Tips and Recommendations
-
-Dolphin encounters are highly likely given the resident population — described as "pretty much guaranteed" to see dolphins. Best viewing is from the boat; swimming access depends on current regulations. If scuba diving is offered at this location, confirm depth, conditions, and marine life details with the operator directly.
-
-## Safety Considerations
-
-Follow local regulations for dolphin interaction. Do not enter the water without operator guidance regarding current bay access rules.
-
-## Additional Resources
-
-- Bocas del Toro boat tour operators: offer dolphin bay tours from Bocas Town
-- Best dolphin sightings: June–July
-
----
-*Description based on dolphin watching and boat tour sources only. No scuba dive operator lists this as a dive site — reconfirmed on 2026-07-19 re-audit. Note: a distinct, well-documented dive site called "Dolphin Rock" also exists in Bocas del Toro (offshore rock pinnacle, ~19-21m, per therealdealtours.com and labugapanama.com) — this is a different site and should not be confused with Dolphins Bay/Laguna Bocatorito. Sources: [Anywhere.com - Dolphin Bay](https://www.anywhere.com/panama/attractions/dolphin-bay-island), [Bocas.com - Dolphins Bay](https://www.bocas.com/ingles/bocascom-attractions-dolphinsbay-ing.html). Last updated 2026-07-19.*
+*Sources: [Anywhere.com - Dolphin Bay](https://www.anywhere.com/panama/attractions/dolphin-bay-island). Last updated 2026-12-11.*

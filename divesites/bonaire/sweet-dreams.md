@@ -32,7 +32,7 @@ Sweet Dreams is on Bonaire's remote southwest coast, in the exposed stretch sout
 
 ## Marine Life
 
-Parrotfish, angelfish, groupers, barracuda, and turtles. The sponge-covered slope supports typical Caribbean reef species with the cleaner water of the less-dived south coast.
+InfoBonaire describes gorgonians in the shallows and large sponges and coral heads against a sugar-sand bottom. No site-specific marine-life reports were found in the sources consulted. Bonaire's regional reef fauna applies to this site, but no source confirms specific species sightings here.
 
 ## Dive Profile
 
@@ -61,4 +61,4 @@ The clear southern water and quieter reef offer good photography in calm conditi
 Vista Blue is to the north. Willemstoren Lighthouse is to the south.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Sweet Dreams](https://infobonaire.com/sweet-dreams/). Last updated 2026-12-11.*

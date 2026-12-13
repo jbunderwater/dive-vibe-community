@@ -10,12 +10,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "wikipedia.org,divebvi.com,bvi-dive-map.com,bviscuba.org,sailcaribbeandivers.com",
+    "validation_source": "wikipedia.org,divebvi.com,dive-the-world.com,sailcaribbeandivers.com,islandrootscharters.com,bviscuba.org,frommers.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "310 ft (94 m) long, 40 ft beam, 2,738 GRT. Built Millwall Iron Works, launched February 1865. Sank 29 October 1867 in San Narciso Hurricane. Of ~145 aboard, 25 survived. Bow at 24m, stern at 6-15m. BVI National Marine Park since 1980.",
-      "last_qa_date": "2026-07-23"
+      "notes": "310 ft (94-95 m) long, 40 ft beam, 2,738 GRT; launched 11 Feb 1865 (builder: Millwall Iron Works per Wikipedia, launch place given as Cornwall by divebvi.com); lost 29 Oct 1867 (hurricane per Wikipedia and islandrootscharters.com; dive-the-world.com says she struck a rock). Casualty figures conflict (123 deaths vs ~145 aboard / 25 survived). Bow ~24 m, stern ~9 m, max 26 m. National park since 1980.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -24,17 +24,17 @@
     "lon": -64.5167,
     "osm_id": null,
     "osm_type": null,
-    "depth": 35,
+    "depth": 15,
     "site_type": "pinnacle",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,bluewaterdiversbvi.com,divebvi.com",
+    "validation_source": "sailcaribbeandivers.com,dive-the-world.com,moorings.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Four rocky pinnacles rising above sea surface. Site type updated from reef to pinnacle - confirmed by multiple operators. Depth corrected: best diving 5-20m, base to 35m. Strong currents possible.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Four rocky pinnacles near Norman Island. Depth reports: 15 m (sailcaribbeandivers.com), 3-10.5 m (dive-the-world.com), 3-15 m (moorings.com). Strong current possible.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -62,17 +62,17 @@
     "lon": -64.6333,
     "osm_id": null,
     "osm_type": null,
-    "depth": 31,
+    "depth": 30,
     "site_type": "pinnacle",
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,scubaboard.com,divebvi.com",
+    "validation_source": "sailcaribbeandivers.com,zentacle.com,bvidiving.com,dive.site",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Offshore pinnacle 1.5km SE of Norman Island. Depths 6-31m. Craggy top with fire coral. Pelagic fish. ScubaBoard confirms as deep pinnacle accessible at various levels.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Offshore pinnacle ~1.5 miles SE of Norman Island's tip, boat only, mooring present. Depth reports 21-30 m. Advanced; calm days only.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -103,14 +103,14 @@
     "depth": 21,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Beginner",
+    "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "sailcaribbeandivers.com,frommers.com,moorings.com,zentacle.com,bvidiving.com,divebvi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "SW side of Ginger Island. Spur and groove reef 11-21m. Huge mushroom-shaped coral heads. Eagle rays, stingrays, turtles, reef sharks common. Visibility often 30m+. Easy navigation.",
-      "last_qa_date": "2026-05-20"
+      "notes": "SW of Ginger Island; coral slope/wall with ridges, canyons and large mushroom-shaped corals. Depth reports 12-30 m. Intermediate per sailcaribbeandivers.com; beginner-intermediate per moorings.com.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -124,14 +124,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bviscuba.org,bviwreckweek.com,bvi-dive-map.com,islandrootscharters.com,reefsmartguides.com",
+    "validation_source": "sailcaribbeandivers.com,reefsmartguides.com,islandrootscharters.com,dive-the-world.com,moorings.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": [
-        "Five scuttled wrecks off Cooper Island: Marie L (90-ft cargo, 1991), Pat Rex (inter-island trader, 1995 - struck the Marie L while descending and the two now lie port-to-port per islandrootscharters.com), Beata (tugboat, 2000), Island Seal (cargo/container ship, grounded near Salt Island Aug 2006, capsized, later relocated to Wreck Alley as an artificial reef - reefsmartguides.com gives 2009 for this relocation). Depth conflict (re-audit 2026-07-23): bviscuba.org and bviwreckweek.com describe the site's overall depth range as 10-65ft (3-20m), while reefsmartguides.com and islandrootscharters.com report the wreck cluster itself sits on sand at 85-90ft (26-27m); our depth/difficulty fields follow the latter, more site-specific figures. Difficulty confirmed Advanced (islandrootscharters.com, bvidiving.com); note markdown Site Information table previously had a stale 'Intermediate' entry that contradicted frontmatter - corrected to Advanced."
-      ],
-      "last_qa_date": "2026-07-23"
+      "notes": "Four wrecks sunk off Cooper Island: Marie L (~90 ft, 1991), Pat (1995, lies beside Marie L), Beata (tug, 2000; one source says 2001), Island Seal (container ship, 2009, upside down; capsized 2006 per dive-the-world.com). Depth 26-27.5 m per reefsmartguides.com and sailcaribbeandivers.com; dive-the-world.com gives ~20 m. Advanced.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -159,17 +157,17 @@
     "lon": -64.4833,
     "osm_id": null,
     "osm_type": null,
-    "depth": 12,
+    "depth": 14,
     "site_type": "cave",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com,bvidiving.com",
+    "validation_source": "sailcaribbeandivers.com,bvidiving.com,zentacle.com,divebvi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Vertical chimney swim-through 12m to 3-4m exit on reef top. Protected site. Cavern environment (not true cave). Sail Caribbean Divers confirms beginner-accessible.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Chimney/crevasse swim-through at Great Dog Island with two canyons and an arch. Depth 5-14 m. Novice per divebvi.com and bvidiving.com; divers can go over the top.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -202,12 +200,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,scubaboard.com,divebvi.com",
+    "validation_source": "sailcaribbeandivers.com,dive-the-world.com,bviscuba.org,divebvi.com,bvidiving.com,zentacle.com,divessi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Three dramatic step walls on Ginger Island southwest: 12m, 20m, 29m. Tube sponges, sea fans, corals. ScubaBoard forum confirms this as terraced wall dive.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Three-step wall on Ginger Island with ledges at roughly 12, 18 and 24 m; max depth reports 26-30 m. Intermediate.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -235,17 +233,17 @@
     "lon": -64.628194,
     "osm_id": null,
     "osm_type": null,
-    "depth": 27,
+    "depth": 25,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,divebvi.com,bvidiving.com",
+    "validation_source": "dive-the-world.com,bvidiving.com,divebuddy.com,zentacle.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Southwest of Norman Island. Captivating canyons and ridges with gorgonians.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Canyons and ridges on Norman Island's SW side. Depth reports 6-25 m. Mostly rated beginner.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -259,12 +257,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "sailcaribbeandivers.com,zentacle.com,bvidiving.com,divebvi.com,divessi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Northwestern tip of George Dog. Features ridges, archways, canyons with soft and pillar coral. Sail Caribbean Divers lists as beginner site (difficulty corrected from Intermediate).",
-      "last_qa_date": "2026-07-23"
+      "notes": "Canyons, ridges and an arch at George Dog's NW tip; depth reports 11-16 m; beginner/novice per three sources (BVI Diving lists advanced); surge possible.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -387,17 +385,17 @@
     "lon": -64.560314,
     "osm_id": null,
     "osm_type": null,
-    "depth": 18,
-    "site_type": "wall",
+    "depth": 14,
+    "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Intermediate",
+    "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "sailcaribbeandivers.com,dive-the-world.com,moorings.com,bvidiving.com,divebuddy.com,zentacle.com,justgottadive.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Near Dead Chest Island. Four gullies with canyons, walls, and a narrow cave. Bold yellow, red, orange, purple corals. Hawksbill turtles, nurse sharks.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Canyons and gullies off Dead Chest Island (one source places it at Peter Island); stepped slopes rather than a vertical wall. Depth reports 3-15 m. Beginner.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -444,17 +442,17 @@
     "lon": -64.437631,
     "osm_id": null,
     "osm_type": null,
-    "depth": 28,
+    "depth": 19,
     "site_type": "cave",
     "entry_type": "boat",
-    "difficulty": "Advanced",
+    "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "beachtomato.com,zentacle.com,sailcaribbeandivers.com,divebvi.com,bvidiving.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Uninhabited islet. National park since 1974. Caves, ledges, rocky formations covered with colorful sponges and corals.",
-      "last_qa_date": "2026-07-23"
+      "notes": "West Seal Dog islet: rock pinnacles, canyons, caves/swim-throughs. Depth reports 15-19 m (6-24 m on one listing). Beginner.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -504,14 +502,14 @@
     "depth": 24,
     "site_type": "wreck",
     "entry_type": "boat",
-    "difficulty": "Advanced",
+    "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,dreamwrecks.com,divebvi.com,bviwreckweek.com,wikipedia.org",
+    "validation_source": "wikipedia.org,virginislandsnewsonline.com,reefsmartguides.com,islandrootscharters.com,dive-the-world.com,sailcaribbeandivers.com,divebuddy.com,divein.com,seamester.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Two sunken ships at Peter Island. The Fearless: USS Fearless (AMc-80), an Accentor-class coastal minesweeper, launched 18 Nov 1941, 98'5\" length, 275 tons displacement; sunk as a target in 1973, resting upright ~800 yards north of Great Harbour, Peter Island, at 24m (80ft). CORRECTION (2026-07-23 re-audit): dive-tourism sources widely repeat that the Fearless is a \"sister ship\" of Jacques Cousteau's RV Calypso, but this is not supported by primary naval records - Wikipedia's own RV Calypso entry documents it as a BYMS Mark 1 class motor minesweeper (139ft/42m, 294 GRT, built by Ballard Marine Railway Co., Seattle, laid down Aug 1941) with only one confirmed sister ship (USS YMS-328, later the yacht Wild Goose); the Fearless's own Wikipedia entry (Accentor-class, 98ft) does not mention Calypso at all. Treat the sister-ship claim as unverified local dive lore, not confirmed history. The Willy T: former floating bar, damaged by Hurricane Irma (Sept 2017), scuttled 7 August 2019 by Beyond the Reef nonprofit at Key Bay, Peter Island, landing upright between two coral heads; crow's nest ~10m (35ft), deck ~20m (65ft). Both wooden wrecks severely degraded - no penetration of Fearless.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Willy T (former floating bar, sunk 7 Aug 2019 in Key Bay by Beyond The Reef; ~18-21 m) and Fearless (USS Fearless AMc-80 per Wikipedia, sunk as target 1973, ~24 m; other sources give 1986 and 2003; Calypso sister-ship claim unverified). Do not penetrate wreckage.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -525,12 +523,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvidiving.com,bvi-dive-map.com,bviwreckweek.com,bviscuba.org",
+    "validation_source": "bvidiving.com,virgin-islands-charter-yachts.com,zentacle.com,wikipedia.org,wikivoyage.org",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "136-foot inter-island cargo freighter built in Holland in 1950 for Scottish company. Sold to Captain Cosmos Sealey 1988. Grounded in storm (some sources say Hurricane Bertha July 1996), deliberately sunk August 1996 by BVI Dive Operators Association. Rests upright on sand at 29m (95ft), mastheads at 14m (45ft). Engine and most doors removed before sinking.",
-      "last_qa_date": "2026-07-23"
+      "notes": "136 ft freighter, built Netherlands 1950 (Scottish owner), sunk Aug 1996 by BVI Dive Operators Association south of Cooper Island. Depth reports 26-29 m (85-95 ft); masts ~14 m. Marine life reports conflict.",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -905,12 +903,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,wikipedia.org,bvidiving.com,bviscuba.org",
+    "validation_source": "wikipedia.org,divernet.com,bvinationalparkstrust.org",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Features the anchor from the RMS Rhone, dragged around a coral head during the hurricane of 29 October 1867. Captain cut the chain to attempt escape. Anchor still wrapped around same coral head, covered in colorful coral growth.",
-      "last_qa_date": "2026-07-23"
+      "notes": "The RMS Rhone's anchor, lost in the hurricane of 29 October 1867. Wikipedia places it in Great Harbour, Peter Island, chain wrapped around the coral head that trapped it; BVI National Parks Trust reports about 55 ft (17 m). Accounts differ on how it was lost (ordered cut loose per Wikipedia; shackle parted in hawse pipe per Divernet).",
+      "last_qa_date": "2026-12-11"
     }
   },
   {
@@ -924,14 +922,14 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvidiving.com,bviscuba.org,dreamwrecks.com,bvi-dive-map.com,bviwreckweek.com",
+    "validation_source": "dreamwrecks.com,moorings.com,dive-the-world.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "notes": [
-        "246-foot refrigerator vessel (some sources report 240 feet - dreamwrecks.com; most sources including bviscuba.org, bvidiving.com, and bvi-dive-map.com report 246 feet; treat length as 240-246 ft / 73-75m) based in St. Maarten, serviced Japanese fishing fleets. Deliberately set ablaze and cast adrift by owners in early 1981 when hurricane threatened St. Maarten harbor. Drifted toward Marina Cay; tugboat tow line snapped injuring crew member; sank 7.5 miles NW of Tortola. Lies on port side, starboard rail at ~15m (50ft), bottom at 23m (75ft). Three accessible cargo holds. Resident Goliath grouper documented. One confirmed whale shark encounter at site (Cuan Law dive). Note: some sources say built in Japan 1960 as Seujo Maru No. 1, but this is from a single source and unverified by a second independent source - re-confirmed 2026-07-23, still unverified, do not state as fact."
+        "Refrigerator vessel based in St. Maarten; length reported as 240 ft (dreamwrecks.com) or 246 ft (moorings.com), 269 ft in one other source; origin reported as Korean (dreamwrecks.com) or Japanese (moorings.com). Set on fire and cast adrift in early 1981 when a hurricane threatened St. Maarten; sank near Tortola. Lies on port side, starboard rail ~15 m, bottom ~23 m. Three cargo holds with open hatches. No verified build year or tonnage."
       ],
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2026-12-11"
     }
   },
   {

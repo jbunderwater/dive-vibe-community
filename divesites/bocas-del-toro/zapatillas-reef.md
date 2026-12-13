@@ -2,7 +2,7 @@
 name: Zapatillas Reef
 lat: 9.265
 lng: -82.055
-difficulty: Beginner
+difficulty: Intermediate
 maxDepth: 14
 entryType: boat
 siteType: reef
@@ -13,54 +13,25 @@ addedBy: osm_import
 
 # Zapatillas Reef
 
-A pristine reef surrounding the Isla Zapatillas within Bastimentos National Marine Park — two protected cays with excellent coral coverage, a confirmed 200+ tropical fish species, and cavern formations on the exposed side.
+Reefs around the Zapatilla Cays in the Bastimentos National Marine Park, on the outer side of the archipelago.
 
 ## Overview
 
-Zapatillas Reef surrounds the Isla Zapatillas (Zapatilla Cays) at the southern end of the Bocas del Toro archipelago, within the Bastimentos National Marine Park, which therealdealtours.com states covers roughly 28,000 protected acres. The cays are uninhabited and receive significantly less boat traffic than inner sites closer to Bocas Town — the distance preserves reef quality. Zapatillas Dive Center at Al Natural Resort operates small-group diving at the protected reefs around the cays.
-
-The site features "pristine" reef conditions, with over 200 confirmed tropical fish species. The reef descends from the beach to approximately 12–14 meters. Cavern formations are present on the more exposed side of the cay system — independently corroborated by bocas-del-toro.org, which separately lists "Zapatillas Keys (Caves)" as challenging to access during north winds. The park protection status restricts fishing and anchoring. Visibility is 20–25 meters on the exposed side.
+The Real Deal Tours describes the Zapatilla Cays as a pristine area of mangroves, coral and caverns within the Bastimentos National Marine Park, rated Intermediate/Advanced, with an average depth of about 12 m; maximum depth varies by dive site. Bocas Dive Center describes the Zapatillas as protected waters, often combined with a day trip. Al Natural Resort describes the reefs around the cays as protected reefs in the national marine park and offers small-group dives there. A ScubaBoard thread lists Zapatillo Cayo among the eastern-side sites that are doable only in September and October because of current and swell.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 2–14 m |
-| Difficulty | Beginner |
+| Depth Range | Average about 12 m; maximum varies by site |
+| Difficulty | Intermediate (The Real Deal Tours: Intermediate/Advanced) |
 | Entry Type | Boat |
 | Site Type | Reef |
-| Visibility | 20–25 m |
-| Current | Light |
-| Water Temp | 27–29°C |
+| Visibility | Not reported |
+| Current | Not reported |
 
 ## Marine Life
 
-Over 200 tropical fish species confirmed at the site. Sea turtles are present — the Zapatilla Cay beaches are confirmed nesting grounds. Rays and tropical fish schools are reported by therealdealtours.com. The cavern sections provide habitat for species sheltering from the open reef.
+The Real Deal Tours reports over 200 species of tropical fish; Bocas Dive Center lists turtles, rays and schools of tropical fish.
 
-## Dive Profile
-
-Boat drop at the reef edge, navigation along the outer reef face at 8–14 meters. Cavern sections on the exposed side can be explored where accessible. The protected park setting means the full reef can be explored at a leisurely pace. Total dive: 50–60 minutes.
-
-## Entry and Exit
-
-Boat dive requiring 30–45 minutes from Bocas Town and a national park entry fee for Bastimentos National Marine Park. The Zapatillas Dive Center at Al Natural Resort operates on-site. Beach surface intervals available on the cay.
-
-## Tips and Recommendations
-
-The Zapatillas are a full-day destination from Bocas Town given travel time. The improved visibility relative to inner sites makes this the best beginner-accessible photography site in the region. The park rules are enforced — no fishing or collecting. Turtle nesting season (April–October) may restrict certain beach areas.
-
-## Safety Considerations
-
-National Marine Park rules prohibit fishing, collecting, and anchoring. The exposed southern position means swells are possible in trade wind conditions — check conditions before the trip. DSMB recommended.
-
-## Photography
-
-The pristine coral, 200+ fish species diversity, and superior visibility create outstanding wide-angle reef photography conditions. Sea turtles on the reef and nesting beaches are primary subjects. The cavern sections provide opportunities for lit cavern photography.
-
-## Additional Resources
-
-- Zapatillas Dive Center (Al Natural Resort): on-site operator at the cays
-- Bastimentos National Marine Park: permits and visitor information
-
----
-*Sources: [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [bocas-del-toro.org - Scuba Diving](https://www.bocas-del-toro.org/activities/scuba-diving.htm), [Al Natural Resort - Zapatillas Dive Center](https://www.alnaturalresort.com/zapatillas-dive-center/). Last updated 2026-07-19.*
+*Sources: [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [Bocas Dive Center - Best Dive Sites](https://bocasdivecenter.com/best-dive-sites/), [Al Natural Resort - Zapatillas Dive Center](https://www.alnaturalresort.com/zapatillas-dive-center/), [ScubaBoard - Bocas del Toro Dive Sites](https://scubaboard.com/community/threads/bocas-del-toro-panama-dive-sites.627586/). Last updated 2026-12-11.*

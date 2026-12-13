@@ -4,7 +4,7 @@ lat: 12.0940583
 lng: -68.2280778
 difficulty: Advanced
 maxDepth: 15
-entryType: shore
+entryType: both
 siteType: reef
 ref: 
 osmId: 663869411
@@ -13,16 +13,16 @@ addedBy: jbunderwater_ai
 
 # White Hole
 
-*An east-coast Bonaire site near Sorobon — Advanced despite shallow depth due to exposed Atlantic conditions and tidal current. Access via gravel road.*
+*An east-coast Bonaire site in front of Lac Bay, noted for a large sand-bottomed hole in the reef and rated advanced by the sources consulted.*
 
 ## Overview
 
-White Hole is on Bonaire's Atlantic-facing east coast, near the Sorobon windsurfing area south of Lac Bay. The site is shallow — only 15 metres — but carries an Advanced difficulty rating because the east coast is open to Atlantic swell, tidal current, and unpredictable conditions that make it fundamentally different from the calm leeward western sites. Like Cai to the north, White Hole should only be dived in calm weather windows and ideally with guidance from a local operator familiar with east-coast conditions.
+White Hole is on Bonaire's Atlantic-facing east coast, in front of Lac Bay. Sources describe it as named for its white sand bottom, with an enormous hole in the reef (one source gives about 120 by 75 meters). It is not listed on InfoBonaire's dive-site map. Dive Planner Pro lists it as an advanced boat dive on the eastern windward coast with strong currents and wave action, and other sources advise diving with a local guide, preferably by boat. Depth figures vary by source (one gives 9–30 meters, another about 12 meters). Wading access through Lac Bay is mentioned by one source but is not confirmed.
 
 ## Site Information
 
-- **Location**: East coast Bonaire, near Sorobon
-- **Entry Type**: Shore entry
+- **Location**: East coast Bonaire, in front of Lac Bay
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 15 meters
@@ -32,33 +32,32 @@ White Hole is on Bonaire's Atlantic-facing east coast, near the Sorobon windsurf
 
 ## Marine Life
 
-East coast reef with Atlantic-influenced species mix. Turtles are seen. The sheltered reef structure supports parrotfish and typical Caribbean reef species.
+Sources consulted most often mention tarpon at White Hole, including one diver report of a school of more than 60; another source adds rays and, very occasionally, sharks. These are anecdotal reports rather than confirmed survey data.
 
 ## Dive Profile
 
-Shore entry. The reef is shallow and relatively compact. The challenge is not the depth but the conditions: assess surface current and swell carefully before committing.
+Not confirmed in the sources consulted. Reported depth varies between sources (roughly 12 to 30 meters).
 
 ## Entry and Exit
 
-Access via the gravel road to Sorobon. Shore entry over sand and rocky bottom. An SMB is advisable given the potential for surface drift.
+Sources conflict on access: Dive Planner Pro lists it as a boat dive, while another source mentions wading a good distance through Lac Bay. Use a local operator for current entry information.
 
 ## Tips
 
 - Only dive in calm weather — east-coast conditions can change quickly
 - A local operator's guidance on conditions is valuable for this site
-- Combine with Cai (further north) for an east-coast day trip
 
 ## Safety
 
-Advanced rating despite 15m depth is real: Atlantic swell, tidal current, and limited nearby exit options make this site hazardous in poor conditions. Carry an SMB. Never dive solo on the east coast.
+Sources describe strong currents and wave action on the windward coast and recommend experienced divers. Carry an SMB and dive with a local guide.
 
 ## Photography
 
-Unique east-coast reef environment. If conditions are good, the clear water and different species mix make for interesting photography distinct from the standard west-coast sites.
+No site-specific photography information was found.
 
 ## Nearby Sites
 
 Cai is the other main east-coast dive site, to the north at the mouth of Lac Bay. Western sites are across the island.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – White Hole](https://www.divers-guide.com/en/white-hole), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Dive Planner Pro – White Hole](https://www.diveplannerpro.com/spots/bq/bonnaire-south/white-hole-bonnaire-south-bq), [Duikersgids – White Hole](https://www.duikersgids.nl/en/white-hole). Fewer than three independent sources could be confirmed for this site. Last updated 2026-12-11.*

@@ -13,11 +13,11 @@ addedBy: jbunderwater_ai
 
 # La Machaca
 
-*A small intentionally-sunk fishing boat resting upside-down at 14 metres off Captain Don's Habitat dock — Bonaire's most beginner-friendly wreck and a reliable macro subject site.*
+*A small locally built boat lying upside down near Captain Don's Habitat, described by InfoBonaire as a chance for novice divers to do a wreck dive in relatively shallow water.*
 
 ## Overview
 
-La Machaca (BNMP #27) is a 14-metre (45-foot) locally-built fishing boat that was intentionally sunk as a dive target off the dock of Captain Don's Habitat, one of Bonaire's pioneering dive resorts. The vessel rests upside-down on a sandy bottom approximately 30 metres from shore at around 14 metres depth, surrounded by fringing reef. The site is one of Bonaire's most accessible wreck dives: the entry is straightforward, the depth is well within recreational limits, and the wreck is small enough to fully explore in a single dive. It is popular as a training dive, a first-morning orientation dive, and a night-dive destination.
+La Machaca (BNMP #27) is a small boat wreck off Habitat. InfoBonaire describes it as a 45-foot, locally built boat lying at 50 feet about 30 yards from shore, within a site depth range of 6–23 meters (20–70 feet). Other sources describe it as roughly 14 meters long, lying upside down, and report it as deliberately sunk as a dive target. Reported depths differ by source: about 14 meters (Divers-Guide/Duikersgids), about 15 meters (InfoBonaire), and about 11 meters or less (a ScubaBoard thread gives roughly 35 feet). No source consulted gave the vessel's original name, its build date, or the date it was sunk. One source states that access is from the Captain Don's Habitat pier and that resort permission is required, so confirm access before diving.
 
 ## Site Information
 
@@ -32,34 +32,32 @@ La Machaca (BNMP #27) is a 14-metre (45-foot) locally-built fishing boat that wa
 
 ## Marine Life
 
-Divers-Guide.com and DreamWrecks both report site-specific sightings at the wreck itself: tarpon, groupers (including a resident tiger grouper per DreamWrecks), common octopus, moray eels, seahorses, stingrays, and cubera snappers. Sergeant majors are regularly seen guarding eggs on the hull. The wreck structure is encrusted with corals and sponges, and the surrounding sandy/reef bottom adds the usual central-Bonaire reef-fish community. Night dives are known to bring out octopus and lobster.
+DreamWrecks reports a group of snappers and a tiger grouper at the overturned boat. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
-Enter from shore near the Captain Don's Habitat dock and swim the short distance to the wreck on a sandy and rocky bottom. Descend to the hull at around 14 metres and explore around and beneath the inverted structure. The surrounding reef provides additional interest on the same dive. The shallow depth makes for generous bottom time and easy safety stops.
+Reported depth of the hull ranges from roughly 11 to 15 meters depending on the source, with the surrounding site depth range listed as 6–23 meters. InfoBonaire advises approaching the site with caution.
 
 ## Entry and Exit
 
-Sandy and rocky shore entry near the dock. The wreck is within easy swimming distance of shore. Exit at the same point. The short profile and shallow depth make this one of Bonaire's most convenient dives.
+Sources describe the wreck as about 30 meters (30 yards per InfoBonaire) from shore, off the Habitat pier. Confirm current access arrangements with Captain Don's Habitat before diving.
 
 ## Tips
 
 - Pair this dive with Bari Reef or Buddy's Reef on the same morning — all are within a short drive
-- Night dives are productive and very manageable given the depth and proximity to shore
-- Look for macro subjects on the encrusted hull surfaces
 - Good buoyancy practice site for those developing wreck-diving technique
 
 ## Safety
 
-The site is shallow and calm — among Bonaire's easiest dives. The inverted hull provides overhead environment; stay aware of your position relative to the structure. Do not penetrate the enclosed spaces without appropriate training and a dive light.
+InfoBonaire recommends approaching with caution. The inverted hull provides overhead environment; stay aware of your position relative to the structure. Do not penetrate the enclosed spaces without appropriate training and a dive light.
 
 ## Photography
 
-The small wreck makes framing easy — wide-angle compositions of the full hull with a diver for scale are achievable. The encrusted surfaces reward close-up work. Natural light is good at this depth throughout the day.
+No site-specific photography information was found.
 
 ## Nearby Sites
 
 Buddy's Reef is adjacent to the north. Bari Reef (Sand Dollar Resort house reef) lies immediately north. Cliff and Something Special are a short drive away.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [123 Car Rental Bonaire – Dive Sites](https://123carrentalbonaire.com/bonaire-dive-sites/), [Bonaireisland.com – La Machaca](https://bonaireisland.com/experiences/diving/sites/), [Divers-Guide – La Machaca](https://www.divers-guide.com/en/la-machaca), [DreamWrecks – La Machaca](https://dreamwrecks.com/la-machaca-bonaire-wreck). Last updated 2026-07-19.*
+*Sources: [InfoBonaire – La Machaca](https://infobonaire.com/la-machaca/), [DreamWrecks – Bonaire wrecks](https://dreamwrecks.com/la-machaca-bonaire-wreck), [Duikersgids – La Machaca](https://www.duikersgids.nl/en/la-machaca), [ScubaBoard – Bonaire wrecks thread](https://scubaboard.com/community/threads/wreck-dive.532470/). Sources conflict on depth (about 11–15 m) and no source gives the vessel's original name or sinking date. Last updated 2026-12-11.*

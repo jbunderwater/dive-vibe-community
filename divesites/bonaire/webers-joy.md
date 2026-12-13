@@ -13,11 +13,11 @@ addedBy: jbunderwater_ai
 
 # Weber's Joy
 
-*Also known as Witches Hut — a northern Bonaire reef site with a deep outer slope reaching 40 metres, healthy coral cover, and good fish diversity in a quieter, less-visited setting.*
+*Also known as Witches Hut — a northern Bonaire shore dive that InfoBonaire describes as having lots of fish life and being a great spot for wide-angle photos.*
 
 ## Overview
 
-Weber's Joy (also called Witches Hut by some operators and dive guides) is a northern Bonaire shore site located near the junction where the coastal road curves toward the national park area. The site offers a classic Bonaire reef profile with a gradual inner shelf transitioning to a steeper outer slope reaching 40 metres. The northern location and the distance from Kralendijk mean this site sees less traffic than the popular central and southern sites, giving it a quieter character. It is frequently combined with Jeff Davis Memorial and Boka di Tolo as part of a northern shore-dive day.
+Weber's Joy (also called Witches Hut by some operators and dive guides) is a northern Bonaire shore site located near the junction where the coastal road curves toward the national park area. The site offers a classic Bonaire reef profile with a gradual inner shelf transitioning to a steeper outer slope. InfoBonaire lists a depth range of 6–30 meters (20–100 feet), while earlier data for this site recorded 40 meters, so treat depths beyond 30 meters as unconfirmed. The northern location and the distance from Kralendijk mean this site sees less traffic than the popular central and southern sites, giving it a quieter character. It is frequently combined with Jeff Davis Memorial and Boka di Tolo as part of a northern shore-dive day.
 
 ## Site Information
 
@@ -32,7 +32,7 @@ Weber's Joy (also called Witches Hut by some operators and dive guides) is a nor
 
 ## Marine Life
 
-Northern Bonaire reefs support healthy fish populations typical of lightly-visited sites: parrotfish, angelfish, grunts, snappers, and groupers. Turtles are regularly seen. Barracuda patrol the outer slope. The coral cover includes hard coral formations and soft coral on the deeper sections.
+InfoBonaire reports lots of fish life, including rock beauties, angelfish, and butterflyfish, and a large lavender stovepipe sponge just south of the mooring. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -61,4 +61,4 @@ The healthy coral cover and good visibility in the north make this productive fo
 Jeff Davis Memorial is immediately to the south along the same coastal road. Boka di Tolo is nearby. Karpata is a short drive further north.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Weber's Joy](https://www.divers-guide.com/en/dive-spots/webers-joy), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Weber's Joy / Witch's Hut](https://infobonaire.com/webers-joywitchs-hut/). Last updated 2026-12-11.*

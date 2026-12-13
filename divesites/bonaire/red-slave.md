@@ -17,7 +17,7 @@ addedBy: jbunderwater_ai
 
 ## Overview
 
-Red Slave takes its name from the small slave huts that still stand on the shoreline, built around 1850 (13 years before abolition in 1863) as overnight shelters for enslaved workers from the southern salt pans. Despite the site's name, the huts here are consistently described by regional sources as orange or yellow-ochre rather than pure red — one commonly cited explanation is a historical paint-ordering mix-up — so don't expect to see bright red buildings onshore; the name distinguishes this southern set from the white-painted huts up the coast at White Slave. There is no shipwreck at this site. What lies beneath the surface is a steep, sponge-covered reef slope that drops past 60 meters (200 feet), so abrupt in places that it dives like a wall. Located near the southern tip of the island, roughly 3.3 km west of Willemstoren Lighthouse, Red Slave sits exposed to swell and current sweeping around the point. It is widely rated as Bonaire's most challenging shore dive and is recommended for experienced divers only.
+Red Slave sits beside the southern set of Bonaire's slave huts, built in the mid-19th century as shelters for enslaved workers at the southern salt pans. Sources differ on the origin of the Red and White Slave names (huts versus colored salt-pan obelisks) and on the huts' colors. There is no shipwreck at this site. What lies beneath the surface is a steep, sponge-covered reef slope that dives like a wall. Located near the southern tip of the island, Red Slave sits exposed to swell and current sweeping around the point. InfoBonaire recommends it for experienced divers only and lists a depth range of 6–25 meters (20–80 feet); the maximum depth recorded here (40 meters) comes from earlier data and is unconfirmed.
 
 ## Site Information
 
@@ -32,7 +32,7 @@ Red Slave takes its name from the small slave huts that still stand on the shore
 
 ## Marine Life
 
-The reef face is covered in soft corals and sponges, making it one of the more colorful slopes on the south end. Horse-eye jacks, barracuda, tuna, and large grouper are reported here, drawn by the proximity to deeper water and the point. Turtles are seen along the slope. In the shallows over the sandbar, divers in the early morning sometimes encounter stingrays and eagle rays. Offshore schools of baitfish pass through, occasionally trailed by larger predators.
+InfoBonaire reports horse-eye jacks, turtles, and schools of baitfish offshore, including big-eye scad (masbangos in Papiamentu) pursued by larger predatory fish. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -56,11 +56,11 @@ Red Slave's current can be both strong and unpredictable — it can switch on or
 
 ## Photography
 
-The dense sponge and soft coral cover photographs well on wide-angle, particularly when the slope drops away into blue. Schooling jacks and barracuda against the wall make strong silhouette shots. Macro subjects shelter throughout the sponge-encrusted slope. A strobe is essential below 15 meters to restore color in the sponges.
+The dense sponge and soft coral cover photographs well on wide-angle, particularly when the slope drops away into blue. Schooling jacks are reported at the site. Macro subjects shelter throughout the sponge-encrusted slope. A strobe is essential below 15 meters to restore color in the sponges.
 
 ## Nearby Sites
 
 White Slave lies a short drive north along the same southern coast, near the second set of slave huts. Willemstoren Lighthouse marks the southern tip of the island east of the site.
 
 ---
-*Sources: [InfoBonaire – Red Slave](https://infobonaire.com/red-slave/), [Divers-Guide – Red Slave](https://www.divers-guide.com/en/red-slave), [Bonaire Island – Red Slave](https://bonaireisland.com/experiences/diving/sites/red-slave/), [PADI – Red Slave](https://www.padi.com/dive-site/bonaire/red-slave/). Re-audited 2026-07-19: dropped Bonaire Digital as a source (its site now serves an expired TLS certificate and could not be re-verified); slave-hut construction date and hut-color nuance confirmed via independent regional-history sources. Last updated 2026-07-19.*
+*Sources: [InfoBonaire – Red Slave](https://infobonaire.com/red-slave/). Last updated 2026-12-11.*

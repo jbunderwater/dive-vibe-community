@@ -13,51 +13,27 @@ addedBy: jbunderwater_ai
 
 # The Rock
 
-*A southwest-coast Bonaire pinnacle dive — a distinct coral formation rising from the sandy bottom, intermediate depth and current exposure, with good fish life around the structure.*
+*An unmarked rock formation on Bonaire's west coast, beyond the main reef — reached from shore, with a top at about 18 meters.*
 
 ## Overview
 
-The Rock is a named pinnacle on Bonaire's southwest coast, positioned between Pink Beach and the Salt Pier area. Unlike the standard fringing reef profile of most Bonaire west-coast sites, The Rock is a distinct pinnacle formation — a coral-encrusted structure rising from a sandy bottom — which concentrates marine life and creates more varied topography than a typical shore dive. The intermediate difficulty reflects the current exposure and the 27-metre maximum depth.
+The Rock is an unmarked west-coast site described in a 2016 ScubaBoard thread: drive south past the Salt Pier and past the Invisibles site, then a few hundred meters on to a spot marked by manually placed rocks in a moon shape, where divers park. After entering, the main reef ends and, in good visibility, the rock formation can be seen beyond a stretch of white sand. The poster describes a formation rising like a small mountain with its top at about 18 meters and its front face at about 27 meters, a back side that drops deeper, and a double reef to the north mostly at 18–26 meters. Commenters on the thread noted it takes some effort to find and that similar rock piles are common on Bonaire. The thread is from 2016, so conditions may have changed.
 
 ## Site Information
 
-- **Location**: Southwest Bonaire west coast, south of Salt Pier
+- **Location**: West coast, south of Salt Pier and just past the Invisibles site (unmarked)
 - **Entry Type**: Shore entry
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 27 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Light to moderate
-- **Best Time**: Morning
 
 ## Marine Life
 
-Pinnacle structures in Bonaire typically attract schooling fish that use the current breaks around the formation. Parrotfish, snapper, groupers, and barracuda are common around coral pinnacles.
+The ScubaBoard poster reported flounders, anemone shrimp, juvenile fish, several species of moray eel and a large porcupinefish.
 
 ## Dive Profile
 
-Shore entry with a swim to the pinnacle structure. The pinnacle provides a reference point for circling at different depths. Most productive at 10–22 metres around the structure.
-
-## Entry and Exit
-
-Shore entry from the road. Exit at the same point.
-
-## Tips
-
-- Swim around the full structure to see all aspects of the pinnacle
-- Check current direction before entry — the pinnacle can accelerate flow around it
-
-## Safety
-
-Intermediate depth and current exposure. Standard precautions. Carry an SMB.
-
-## Photography
-
-The pinnacle provides a more varied photographic subject than a flat reef slope — good for wide-angle around the structure.
-
-## Nearby Sites
-
-Pink Beach is nearby. Salt Pier is to the north. Angel City is accessible to the north.
+The poster's suggested route is to circle the formation, return to the main reef, swim north to the double reef, then loop back past the edge of the Invisibles site.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [ScubaBoard – The Rock (west coast) thread](https://scubaboard.com/community/goto/post?id=7826690), [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-12-11.*

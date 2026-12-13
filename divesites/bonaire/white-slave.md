@@ -13,11 +13,11 @@ addedBy: jbunderwater_ai
 
 # White Slave
 
-*A soft-coral reef on Bonaire's southern coast named for the white-painted slave huts on shore, fronted by a long sandy approach where eagle rays and stingrays patrol.*
+*A soft-coral reef on Bonaire's southern coast named, per InfoBonaire, for the white pinnacle and the slave huts on the shore opposite the mooring.*
 
 ## Overview
 
-White Slave is the counterpart to Red Slave on Bonaire's southern leeward coast. Both sites take their names from the small slave huts built around 1850 to shelter enslaved workers from the southern salt pans — color-coded so that occupants could find the right hut on dark nights. White Slave sits adjacent to the white-painted set of huts; Red Slave lies further south near the red huts. The dive itself is a sloping soft-coral reef accessed after a substantial swim out across a shallow white-sand expanse.
+White Slave is the counterpart to Red Slave on Bonaire's southern leeward coast. InfoBonaire says the site is named for the white pinnacle and slave huts on the shore opposite the mooring; sources differ on the origin of the Red and White Slave names and on the colors of the huts. Red Slave lies further south. The dive itself is a sloping soft-coral reef accessed after a substantial swim out across a shallow white-sand expanse.
 
 ## Site Information
 
@@ -32,7 +32,7 @@ White Slave is the counterpart to Red Slave on Bonaire's southern leeward coast.
 
 ## Marine Life
 
-The long sandy approach is itself a feature here — eagle rays and stingrays are regularly seen cruising the shallows, particularly in the early morning. Once at the reef, expect soft corals, sponges, surgeonfish schools, turtles, and the usual Caribbean reef fish (parrotfish, butterflyfish, angelfish, snappers). Moray eels and lobster shelter in the reef structure. Larger pelagics occasionally pass by, drawn by the deeper water just offshore.
+InfoBonaire reports that turtles are nearly always seen here. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -45,7 +45,6 @@ A marked dirt-track turn leads off the southern coast road to the white huts. Th
 ## Tips
 
 - The long sand swim is unavoidable — surface-kick out to save air
-- Watch for rays in the shallows on the way out and back, especially at dawn
 - This is not a protected cove; current can come up unexpectedly, particularly later in the day
 - Bring an SMB given the open exposure
 
@@ -55,11 +54,11 @@ The exposure here is similar in character to Red Slave but somewhat less severe.
 
 ## Photography
 
-Wide-angle works well across the sand-to-reef transition, particularly with rays in the frame. The soft corals and sponges on the slope photograph well with strobes once below 10 meters. Late afternoon light over the white sand can be striking from below.
+Wide-angle works well across the sand-to-reef transition, The soft corals and sponges on the slope photograph well with strobes once below 10 meters. Late afternoon light over the white sand can be striking from below.
 
 ## Nearby Sites
 
 Red Slave lies further south along the same coast near the red slave huts. Willemstoren Lighthouse marks the southern tip of the island. Sweet Dreams and the southern double-reef sites lie north along the same coastline.
 
 ---
-*Sources: [InfoBonaire – White Slave](https://infobonaire.com/white-slave/), [PADI – White Slave](https://www.padi.com/dive-site/bonaire/white-slave/), [Divers-Guide – White Slave](https://www.divers-guide.com/en/white-slave). Re-audited 2026-07-19: 1850 slave-hut construction date reconfirmed via independent regional-history sources; no other changes. Last updated 2026-07-19.*
+*Sources: [InfoBonaire – White Slave](https://infobonaire.com/white-slave/). Last updated 2026-12-11.*

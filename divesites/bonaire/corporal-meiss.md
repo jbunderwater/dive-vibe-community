@@ -32,7 +32,7 @@ Corporal Meiss (alt. name: North Belnem) is a central Bonaire shore site on the 
 
 ## Marine Life
 
-Standard central Bonaire reef community: parrotfish, angelfish, grunts, snapper, and groupers on the reef slope. Turtles are seen along this stretch of coast. Macro subjects in the encrusting reef.
+InfoBonaire reports large schools of blue tang here. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -59,4 +59,4 @@ Standard fringing reef photography opportunity in good visibility.
 Windsock is to the north. Bachelor's Beach is to the south. Salt Pier and Angel City are further south.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Corporal Meiss](https://www.divers-guide.com/en/dive-spots/corporal-meiss), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Corporal Meiss (listed as North Belnem)](https://infobonaire.com/north-belnam/). InfoBonaire also lists the alternate name Dick's Place. Last updated 2026-12-11.*

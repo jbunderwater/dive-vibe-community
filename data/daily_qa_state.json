@@ -10,12 +10,6 @@
     "barbados",
     "belize",
     "belize-barrier-reef",
-    "bermuda",
-    "bocas-del-toro",
-    "bonaire",
-    "british-columbia",
-    "british-virgin-islands",
-    "cabo-pulmo",
     "california-channel-islands",
     "canada",
     "cape-town",
@@ -182,7 +176,13 @@
     "ambon",
     "andaman-islands",
     "antigua-and-barbuda",
-    "aruba"
+    "aruba",
+    "bermuda",
+    "bocas-del-toro",
+    "bonaire",
+    "british-columbia",
+    "british-virgin-islands",
+    "cabo-pulmo"
   ],
   "history": [
     {
@@ -4088,6 +4088,104 @@
       },
       "errors": [],
       "pr_url": "https://github.com/jbunderwater/dive-vibe-community/pull/182"
+    },
+    {
+      "date": "2026-12-11",
+      "slugs": [
+        "bermuda",
+        "bocas-del-toro",
+        "bonaire",
+        "british-columbia",
+        "british-virgin-islands",
+        "cabo-pulmo"
+      ],
+      "deferred_slugs": [
+        "australia",
+        "azores",
+        "bahamas",
+        "bali",
+        "banda-sea",
+        "barbados",
+        "belize",
+        "belize-barrier-reef"
+      ],
+      "notes": "The eight slugs at the head of the queue (australia through belize-barrier-reef) are covered by PR #183 (2026-12-04), which was still open when this run started, so they were left in the queue here and the next six real destinations were audited instead. When #183 merges, its state-file changes will need a trivial reconcile with this entry. bonaire, british-columbia and british-virgin-islands were split across several agents because of size. Perplexity MCP was unavailable; research used WebSearch/WebFetch. Many operator and database domains were unreachable from the run environment (DNS failures, 403s, bot checks), so pages whose cited sources could not be reached were left untouched rather than edited; this applies to most of british-columbia (about 150 of 172 sites not re-audited) and british-virgin-islands (44 of 59). british-columbia is marked completed for this cycle but would benefit from a dedicated follow-up pass. Counts are approximate, per agent reports.",
+      "summary": {
+        "sites_total": 332,
+        "sites_validated_today": 2,
+        "sites_re_audited": 123,
+        "hallucinations_removed": "~305",
+        "marine_life_stripped": "~130 pages",
+        "wreck_conflicts_flagged": 41,
+        "sites_unresolved": "~265",
+        "by_destination": {
+          "bermuda": {
+            "sites_total": 15,
+            "sites_validated_today": 0,
+            "sites_re_audited": 15,
+            "hallucinations_removed": "~35",
+            "marine_life_stripped": "7 pages",
+            "wreck_conflicts_flagged": 11,
+            "sites_unresolved": 0,
+            "notes": "All 15 re-confirmed with 3+ domains. Coordinates for Montana, Constellation, Lartington and Taunton aligned to the Government of Bermuda wreck table; depths updated for Taunton, Darlington and Southwest Breaker."
+          },
+          "bocas-del-toro": {
+            "sites_total": 13,
+            "sites_validated_today": 0,
+            "sites_re_audited": 7,
+            "hallucinations_removed": "~17",
+            "marine_life_stripped": "12 pages",
+            "wreck_conflicts_flagged": 2,
+            "sites_unresolved": 6,
+            "notes": "Cayo Coral set to unvalidated (2 domains; possible duplicate of Crawl Cay - needs a manual merge decision) with depth/entry/difficulty updated. Dark Wood Reef, Punta Juan, Long Cay Wall, Wreck Rock and Dolphins Bay remain unvalidated."
+          },
+          "bonaire": {
+            "sites_total": 61,
+            "sites_validated_today": 0,
+            "sites_re_audited": 53,
+            "hallucinations_removed": "~85",
+            "marine_life_stripped": "48 pages",
+            "wreck_conflicts_flagged": 3,
+            "sites_unresolved": 49,
+            "notes": "9 sites re-confirmed with 3+ domains (Bari Reef, Hilma Hooker, La Machaca, Angel City, Oil Slick Leap, Boka di Tolo, Karpata, La Denia's Leap, Windjammer). White Hole set to unvalidated. 44 validated sites had only 1-2 reachable domains this pass and keep their validated tag, with confirmed domains recorded in qa_note. Bise Morto updated to boat entry, 30 m, Advanced. Boy Scout, English Garden, Hidden Beach, Yellow Hut and Soft Coral Garden remain unvalidated."
+          },
+          "british-columbia": {
+            "sites_total": 172,
+            "sites_validated_today": 2,
+            "sites_re_audited": 21,
+            "hallucinations_removed": "~80",
+            "marine_life_stripped": "17 pages",
+            "wreck_conflicts_flagged": 17,
+            "sites_unresolved": 151,
+            "notes": "Wrecks prioritised. G.B. Church and Ogden Point confirmed with 4 domains each. Set to unvalidated: Barnard Castle, S. F. Tolmie, South Bedford Island, Race Rocks - West and Central, Pope Rocks, Osprey, Fort Langley Wreck. Osprey coordinates appear to lie in Washington State waters. The Ready Shipwreck updated to shore entry, 21 m. Remaining sites not reached or sources unreachable; Village Reef, Verbeke Reef and Miller Reef cite an operator page that does not name them and should be reviewed."
+          },
+          "british-virgin-islands": {
+            "sites_total": 59,
+            "sites_validated_today": 0,
+            "sites_re_audited": 15,
+            "hallucinations_removed": "~48",
+            "marine_life_stripped": "15 pages",
+            "wreck_conflicts_flagged": 6,
+            "sites_unresolved": 44,
+            "notes": "15 sites re-confirmed with 3+ domains, including RMS Rhone, Wreck Alley, Fearless and Willy T, Inganess Bay, Chikuzen and Rhone's Anchor. Depth/type/difficulty updated on The Indians, Painted Walls, West Seal Dog and others. 44 sites left untouched (fewer than 3 reachable domains); Paul's Grotto and Blackbeard's returned no search results at all and Coral Gardens (aircraft wreck) still needs its wreck cross-check."
+          },
+          "cabo-pulmo": {
+            "sites_total": 12,
+            "sites_validated_today": 0,
+            "sites_re_audited": 12,
+            "hallucinations_removed": "~40",
+            "marine_life_stripped": "~35 species attributions",
+            "wreck_conflicts_flagged": 1,
+            "sites_unresolved": 4,
+            "notes": "8 sites re-confirmed with 3+ domains. Meros, Las Casitas, Los Chopitos and Las Navajas set to unvalidated (1-2 confirming domains). El Islote difficulty set to Intermediate."
+          }
+        }
+      },
+      "errors": [
+        "british-columbia: first slice agent bulk-stripped pages whose sources were merely unreachable; those pages were restored to their previous content and only its sourced rewrites were kept.",
+        "british-columbia: second slice agent reached only 3 of 64 sites."
+      ],
+      "pr_url": "https://github.com/jbunderwater/dive-vibe-community/pull/185"
     }
   ]
 }

@@ -32,7 +32,7 @@ Jeff Davis Memorial is a northern Bonaire shore site located near Weber's Joy an
 
 ## Marine Life
 
-Northern Bonaire reef species: parrotfish, angelfish, grunts, groupers, and snapper on a well-maintained reef. Turtles are seen along the northern coast. Moray eels and lobsters in reef crevices.
+InfoBonaire reports a turtle and a seahorse (species not specified) and shallows covered with gorgonians, with large coral accumulations forming chutes that lead to a sandy bottom. No other species were confirmed at this specific site in the sources consulted.
 
 ## Dive Profile
 
@@ -59,4 +59,4 @@ Reef photography in good visibility. The uncrowded northern sites allow relaxed 
 Weber's Joy is immediately adjacent. Boka di Tolo and Oil Slick Leap are a short drive south. Karpata is further north.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Jeff Davis Memorial](https://www.divers-guide.com/en/jeff-davis-memorial), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Jeff Davis Memorial](https://infobonaire.com/jeff-davis-memorial/). Last updated 2026-12-11.*

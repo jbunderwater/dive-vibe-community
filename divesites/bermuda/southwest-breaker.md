@@ -3,7 +3,7 @@ name: Southwest Breaker
 lat: 32.2309
 lng: -64.8656
 difficulty: Beginner
-maxDepth: 9
+maxDepth: 11
 entryType: boat
 siteType: reef
 ref: null
@@ -13,51 +13,35 @@ addedBy: osm_import
 
 ## Southwest Breaker
 
-A lone outer reef two miles off Bermuda's southwest corner, built on prehistoric worm fossils rather than typical coral, featuring vertical walls, overhangs, and a central tunnel — and selected by Peter Benchley for the opening scene of the 1977 film *The Deep*.
+The southernmost breaker reef in Bermuda, built of fossilized worm remains, with a central tunnel and a maximum depth around 11 meters.
 
 ## Overview
 
-Southwest Breaker sits approximately two miles off the southwest corner of Bermuda, a lone reef break at the edge of the Bermuda platform where shallow water meets the deep Atlantic. Unusually, the formation is built on prehistoric fossil worms rather than typical coral or volcanic rock, making it extremely durable against winter storms. The reef features vertical wall-like structures and overhangs sheltering diverse marine life, plus a central tunnel system that fills with silversides in summer. With an average depth of around 28 feet (9 meters) and visibility frequently exceeding 100 feet, this is one of Bermuda's most productive shallow reef dives. Author Peter Benchley selected Southwest Breaker for the opening scene of the 1977 film adaptation of *The Deep*, and also referenced it in his novel *The Beast*.
+South West Breaker is described by the Bermuda 100 Project as the southernmost breaker reef in Bermuda, a protected, buoyed site made of prehistoric fossilized worm remains (an algal vermetid cup reef) rather than coral. A tunnel runs through the centre of the breaker, with vertical walls and overhangs; the complex includes the In Betweens protected area and Champagne Boilers. Depth is reported as averaging 28 feet with a 35-foot maximum (Bermuda 100 Project, Dive Bermuda Somerset, Go To Bermuda); Frommer's gives 20-30 feet. Typical visibility is reported to exceed 100 feet. Go To Bermuda and the Bermuda 100 Project identify the site as the setting for the opening scene of The Deep.
 
 ## Site Information
 
-- **Location**: Southwest outer reef, approximately 2 miles off southwest Bermuda
+- **Location**: Southern outer reef, off Bermuda's south shore
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 9 meters
-- **Typical Visibility**: 20–40 meters (65–130+ feet)
-- **Current**: Light to moderate
-- **Water Temperature**: 18–28°C (64–82°F)
-- **Best Time**: May–October
+- **Maximum Depth**: 11 meters
 
 ## Marine Life
 
-Southwest Breaker supports rich and diverse reef life. Schools of snappers, grunts, and hogfish inhabit the area year-round. The central tunnel hosts green moray eels, spiny lobster, glassy-eyed sweepers, and groupers. In summer, silversides fill the tunnel in enormous numbers. Eagle rays, sea turtles, and barracuda are regularly sighted at this outer site. Sea fans, cowries, trumpet tritons, and leopard flatworms are found on the reef structure.
+The Bermuda 100 Project reports snappers, grunts and hogfish around the breaker, and green moray eels, spiny lobsters, glass-eyed sweepers and giant groupers in the tunnel, with silversides filling the tunnel in summer, brain corals and cleaner wrasse. Dive Bermuda Somerset and Go To Bermuda also report glassy sweepers, large snappers and groupers, and barracuda gathering overhead at certain times.
 
 ## Dive Profile
 
-This site divides naturally into two zones: the upper reef crest in the 3–5 meter range, and the deeper reef face with walls and overhangs dropping to 9 meters. Spend time in the central tunnel to observe the sweeper schools and resident eels. Finish with extended time on the shallow reef crest. The very shallow maximum depth allows unlimited bottom time and makes this comfortable for newer divers and snorkelers.
+Swimming through the central tunnel is the feature operators highlight.
 
 ## Entry and Exit
 
-Boat dive. The offshore location means conditions can be rougher than sheltered North Shore sites — assess wind and swell before departure. Giant stride entry. The shallow reef crest in calm conditions allows comfortable surface swimming if needed. Always deploy an SMB on ascent given the offshore location.
-
-## Tips and Recommendations
-
-- This site is best dived in calm morning conditions before afternoon Atlantic swell builds
-- The central tunnel is the key feature — enter from the deeper side and exit shallow for a natural dive profile
-- Summer silversides in the tunnel create spectacular light-filtered swarms
-- The outer edge location means better chances of eagle ray and pelagic fish encounters
-- Hawksbill turtle sightings are regular here — observe from a distance without pursuing
+Boat dive; buoyed protected site.
 
 ## Safety Considerations
 
-The Southwest Breaker's offshore location exposes it to Atlantic swell more than central or North Shore sites. Check marine forecasts specifically for this area before departure. In deteriorating conditions, abort the dive and return to calmer water. The site is accessible to Beginner divers in calm conditions but should not be dived in rough seas.
-
-## Photography
-
-Excellent visibility at this outer reef site makes it ideal for natural light photography throughout the water column. The tunnel with silversides creates stunning ambient light images, especially in summer. Coral formations, sea fans, and the reef crest photograph beautifully with sunlight. Eagle ray and turtle encounters reward patient positioning.
+Dive within your certification and training, with a local operator familiar with conditions at the site. Swim-throughs and overhangs call for good buoyancy control.
 
 ---
-*Sources: [Bermuda Attractions - Southwest Breaker](https://www.bermuda-attractions.com/bermuda_00005e.htm), [Bermuda 100 Project - South West Breaker](https://bermuda100.ucsd.edu/south-west-breaker/index.php), [PADI - South West Breaker](https://www.padi.com/dive-site/bermuda/south-west-breaker/), [Blue Water Divers Bermuda](https://www.divebermuda.com/shipwrecks/), [Bermuda Dive Bermuda at Somerset](https://www.bermudascubasomerset.com/bermuda-dive-sites). Re-audited 2026-07-19 (previously validated 2026-05-18) — marine life (snapper, grunt, hogfish, green moray eel, glass-eyed sweepers, giant grouper, barracuda, spiny lobster, cowries, trumpet tritons, sea fans, leopard flatworms, eagle rays, turtles) and the vermetid worm-reef geology fully reconfirmed; no changes required.*
+*Sources: [Bermuda 100 Project (UCSD)](https://chei.ucsd.edu/bermuda100/south-west-breaker/), [Dive Bermuda Somerset](https://www.bermudascubasomerset.com/bermuda-dive-sites), [Go To Bermuda - Where to Go Diving](https://gotobermuda.com/inspiration/article/where-go-diving-bermuda-best-locations-all-skill-levels), [Frommer's - Best Dive Sites in Bermuda](https://www.frommers.com/destinations/bermuda/things-to-do/the-best-dive-sites/). Last updated 2026-12-11.*

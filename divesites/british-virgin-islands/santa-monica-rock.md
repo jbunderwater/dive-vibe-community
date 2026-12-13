@@ -3,7 +3,7 @@ name: Santa Monica Rock
 lat: 18.35
 lng: -64.6333
 difficulty: Advanced
-maxDepth: 31
+maxDepth: 30
 entryType: boat
 siteType: pinnacle
 ref: null
@@ -13,55 +13,27 @@ addedBy: osm_import
 
 # Santa Monica Rock
 
-Santa Monica Rock is one of the BVI's deepest accessible pinnacle dives — a submerged seamount rising from 31 meters to just below the surface, located in the channel between Salt Island and Cooper Island. Like Blonde Rock, it is a current-exposed site for experienced divers.
+Santa Monica Rock is an offshore pinnacle southeast of Norman Island that is dived mainly in calm conditions.
 
 ## Overview
 
-Santa Monica Rock rises steeply from the channel floor to within a few meters of the surface, its exposed position in the Sir Francis Drake Channel making it one of the BVI's most current-influenced sites. The rock's sides are covered with dense encrustation — black coral, gorgonian sea fans, and large sponge communities develop richly at depth where the current delivers nutrients continuously. The shallower sections are dominated by hard coral and sea fans. Visibility is outstanding, frequently exceeding 30 meters in the open-channel water. The deep profile (31 meters) means careful dive planning is required.
+Zentacle places Santa Monica Rock about 1.5 miles southeast of the tip of Norman Island, reachable by boat only, with a mooring ball placed by the national parks. It describes a pinnacle whose top varies in height, with valleys, ridges and ledges to explore. Sail Caribbean Divers rates it Advanced, describes ledges, overhangs and a small cave, and says it is only diveable on calm days. Zentacle adds that currents can get strong and visibility low in the colder months.
 
 ## Site Information
 
-| Detail | Value |
-|--------|-------|
-| Depth Range | 3–31 m |
-| Difficulty | Advanced |
-| Entry Type | Boat |
-| Site Type | Pinnacle |
-| Visibility | 25–35 m |
-| Current | Moderate to strong |
-| Water Temp | 26–28°C |
+- **Entry Type**: Boat dive
+- **Site Type**: Pinnacle/seamount
+- **Difficulty Level**: Advanced
+- **Maximum Depth**: 30 meters
+- **Reported Depths**: Depth reports differ: Sail Caribbean Divers lists 30 m (100 ft), BVI Diving lists 6-21 m (20-70 ft) and Zentacle describes the pinnacle rising from just under 100 ft to about 20 ft below the surface.
 
 ## Marine Life
 
-Santa Monica Rock's deep, current-swept character concentrates a wide range of species. Atlantic spadefish, horse-eye jacks, amberjacks, barracuda, mackerel, and kingfish are consistently reported. Spotted eagle rays cruise the current lanes around the pinnacle. Nurse sharks, groupers, queen angelfish, black durgons, fairy basslets, and tarpons are regularly sighted. The black coral and gorgonian sections at depth host large spiny lobsters and invertebrates. Note: claims of hammerhead sharks, bull sharks, and manta rays at this specific site could not be confirmed by current sources (bvi-dive-map.com, bvidiving.com, Sail Caribbean Divers) and should not be assumed.
+Sail Caribbean Divers lists large pelagic fish, sharks and great barracudas. Zentacle lists sharks, moray eels, lobster, turtles and grouper. Dive.site lists sea turtles, horse-eye jacks, barracudas, queen angelfish, groupers and nurse sharks.
 
-## Dive Profile
+## Notes
 
-Descend to the top of the pinnacle (approximately 3–5 meters) and work down the rock face in a planned pattern. Bottom time at 30–31 meters is limited — plan for 10–12 minutes at maximum depth before ascending the pinnacle to shallower zones. Spend the majority of the dive in the 10–20 meter range where the rock is most richly encrusted and current-borne species are most active. Deploy SMB in open water for ascent.
-
-## Entry and Exit
-
-Experienced operators familiar with tidal timing in the Salt Island channel. Live-boat pickup standard. Giant stride entry; plan exit carefully before descending.
-
-## Tips and Recommendations
-
-- Santa Monica Rock should only be attempted by divers with significant experience diving in current at depth
-- Timing the dive to coincide with slack water or predictable current direction is essential
-- The black coral and gorgonian community at depth is among the most impressive in the BVI
-- Do not exceed planned bottom time at the 31-meter depth section
-
-## Safety Considerations
-
-Current and depth combined make this an advanced-level site with real risk if not managed properly. All divers must carry SMBs and a dive computer. Only dive with an operator who knows the site's tidal patterns. Stay within NDL limits and ascend conservatively.
-
-## Photography
-
-Santa Monica Rock offers the BVI's best opportunities for deep-reef photography. The dense black coral and gorgonian forest at 25–31 meters, combined with exceptional visibility, creates dramatic blue-water compositions. Wide-angle pelagic shots at the top of the pinnacle capture schooling fish behaviour that is rare at shallower sites.
-
-## Additional Resources
-
-- Road Town operators with open-ocean site experience: required for this tidal-dependent site
-- Best combined with Blonde Rock for a two-tank advanced channel pinnacle day
+Sources describe the site as suited to intermediate to advanced divers.
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/), [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/), [ScubaBoard – BVI Diving Guide](https://scubaboard.com/community/threads/rhone-mans-british-virgin-islands-diving-guide.255722/), [Dive BVI](https://divebvi.com/dive-sites/). Last updated 2026-05-20.*
+*Sources: [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/), [Zentacle - Santa Monica Rock](https://www.zentacle.com/Beach/2511/santa-monica-rock), [BVI Diving - Santa Monica Rock](https://www.bvidiving.com/diving-santa-monica-rock.html), [Dive.site - Santa Monica Rock](https://dive.site/explore/site/santa-monica-qlvG). Last updated 2026-12-11.*

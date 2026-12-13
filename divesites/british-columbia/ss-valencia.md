@@ -3,7 +3,7 @@ name: SS Valencia
 lat: 48.7057607
 lng: -125.0070774
 difficulty: Advanced
-maxDepth: 30
+maxDepth: 12
 entryType: boat
 siteType: wreck
 ref: null
@@ -17,7 +17,7 @@ SS Valencia is a historic wreck dive in British Columbia, North America.
 
 ## Overview
 
-The SS Valencia was a 252-foot iron-hulled passenger steamer that struck a reef south of Pachena Point on the west coast of Vancouver Island on January 22, 1906, killing 136 people in one of the worst maritime disasters in the history of the "Graveyard of the Pacific." The bow section remains on the seabed flanked by its anchors, and the wreck has been left largely undisturbed within Pacific Rim National Park Reserve — a powerful and eerie site that has inspired ghost stories and local legends for over a century. The remote, exposed location means the dive is only feasible in ideal conditions, as the same treacherous currents and jagged rocks that caused the disaster remain very much present.
+The SS Valencia was an iron-hulled passenger steamer lost on the west coast of Vancouver Island on 22 January 1906, in one of the worst maritime disasters of the "Graveyard of the Pacific." Her remains lie in shallow water near Pachena Point, within Pacific Rim National Park Reserve. The site is exposed to open-ocean swell, strong currents, sharp rocks and surf, and sources describe it as a dive for experienced divers only. Heritage wrecks in BC are protected, and permission may be required before diving.
 
 ## Site Information
 
@@ -25,31 +25,27 @@ The SS Valencia was a 252-foot iron-hulled passenger steamer that struck a reef 
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 30 meters
+- **Maximum Depth**: 12 meters
 
 ## Marine Life
 
-The rocky reef surrounding the Valencia wreck supports the cold-water species typical of western Vancouver Island's outer coast. Rockfish (china, copper, and quillback) shelter among iron hull sections, and lingcod hold station on exposed structure. Giant Pacific octopus den in crevices between scattered wreckage. Plumose anemones, encrusting sponges, and nudibranchs colonise metal surfaces. The open-Pacific exposure brings ratfish, wolf eels, and seasonal Steller's sea lion visits; humpback and grey whales pass through the area offshore.
+The UASBC page on the Valencia mentions a kelp forest surrounding the engine area. No other site-specific marine-life reports were found; the outer coast's regional fauna applies, but no species are attributed to this site.
 
 ## Dive Profile
 
-The wreck is distributed across a shallow reef at approximately 4 fathoms (roughly 7–8 m) in the shallowest sections, with deeper structure extending to around 20–30 m in places. The site is entirely exposed to Pacific swells and the full fetch of the open ocean. Visibility is highly variable; calm summer days can produce 15 m+ visibility, while swell or surge can drop it to near zero. Bottom time is limited by conditions rather than depth. This is not a penetration dive — the wreck is largely disintegrated.
+Sources describe a shallow, scattered wreck. Shipwreckworld gives a depth of 25 feet (7.6 m); a Globe and Mail article is reported to place the wreck about 6.5 fathoms (roughly 12 m) down. The UASBC page describes the bow as lying upside-down, wedged between two rocks about 100 m from shore, with the anchors inshore of the bow and the propeller shaft less than 20 m from shore; Shipwreckworld instead describes the bow as upright. The engine is broken and tangled, and brass shell casings and bullets from the cargo are scattered in hollows on the bottom. This is not a penetration dive.
 
 ## Wreck History
 
-The SS Valencia was an iron-hulled passenger steamer, 252 feet (77 m) long, displacing 1,598 tons, built in 1882 by William Cramp & Sons of Philadelphia. She departed San Francisco on 20 January 1906 with 9 officers, 56 crew, and at least 108 passengers, bound for Seattle via Victoria. Forced to rely on dead reckoning in fog and storm, the crew missed the entrance to the Strait of Juan de Fuca. Shortly before midnight on 22 January 1906, Valencia struck a reef 11 miles (18 km) off Cape Beale on the southwest coast of Vancouver Island. The official death toll was 136 persons; only 37 men survived, and every woman and child aboard perished — making it one of the worst maritime disasters in the history of the "Graveyard of the Pacific." The disaster prompted the construction of the West Coast Lifesaving Trail (now the West Coast Trail). The wreck has remained largely undisturbed within Pacific Rim National Park Reserve.
+Sources agree the Valencia was built in 1882 by William Cramp & Sons of Philadelphia as an iron-hulled passenger steamer. Wikipedia gives her length as 252 ft (77 m) and tonnage as 1,598 tons; Parks Canada gives about 80 m (252 ft). She left San Francisco on 20 January 1906 for Seattle via Victoria with nine officers, 56 crew and at least 108 passengers (Wikipedia; Parks Canada reports 108 passengers and a crew of 65). In fog and storm she missed the entrance to the Strait of Juan de Fuca and struck a reef shortly before midnight on 22 January 1906. Wikipedia places the strike about 11 miles (18 km) off Cape Beale and notes the ship came to rest less than 100 yards from shore; Parks Canada places it at Walla Walla Reef, south of Pachena Point. The federal report gives 136 dead; other sources cite different totals (117 and 181 appear in Wikipedia's discussion, and one dive page gives 144). Thirty-seven men survived and no women or children did. The disaster led to the lifesaving trail later known as the West Coast Trail, completed in 1911.
 
 ## Entry and Exit
 
-Boat access only; no shore approach is possible given the exposed cliff coastline. Charter from Bamfield or Ucluelet. The site should only be attempted in flat-calm conditions — surge and swell over even 0.5 m make it dangerous. Anchor well clear and use a shot line to the structure. A surface marker buoy is essential.
-
-## Tips and Recommendations
-
-Contact local Bamfield or Ucluelet charter operators for current conditions before committing — weather windows are rare and narrow on this coast. Dive the site at slack tide if tidal flow is running. A dry suit is required; water temperatures hover around 8–10°C year-round. The shallow nature of the wreck means nitrox offers extended bottom time, though depth is rarely the limiting factor. Treat this as a sensitive archaeological site — nothing should be removed or disturbed.
+Access is difficult. Shipwreckworld notes the site is hard to reach and recommends experience; boat access from Bamfield or Ucluelet is the usual approach to this coast, but confirm with local operators. Check current permit requirements with Parks Canada and BC's Archaeology Branch before planning a dive.
 
 ## Safety Considerations
 
-This is a remote, exposed, expert-only dive. Pacific swell can arrive with little warning and make re-boarding a boat extremely difficult. Cold water (8–10°C) makes a well-fitted dry suit and appropriate undergarments non-negotiable. Strong tidal rips occur off the point — verify the tidal window with local operators. Emergency services are far from this location; dive with a conservative plan and have emergency oxygen aboard the charter.
+Shipwreckworld warns of strong currents, sharp rocks and surf. This is a remote, exposed site far from emergency services, and cold water requires appropriate thermal protection and a conservative plan. Do not remove artifacts; doing so is illegal.
 
 ---
-*Sources: [SS Valencia — Wikipedia](https://en.wikipedia.org/wiki/SS_Valencia), [The Sinking of the SS Valencia — Parks Canada](https://www.canada.ca/en/parks-canada/news/2017/06/the_sinking_of_thessvalencia.html), [Wreck of the SS Valencia — Atlas Obscura](https://www.atlasobscura.com/places/wreck-of-the-ss-valencia), [Scuba Diving Barkley Sound — Scuba Diver Life](https://scubadiverlife.com/scuba-diving-barkley-sound/). Last updated 2026-05-17.*
+*Sources: [SS Valencia — Wikipedia](https://en.wikipedia.org/wiki/SS_Valencia), [The Sinking of the SS Valencia — Parks Canada](https://www.canada.ca/en/parks-canada/news/2017/06/the_sinking_of_thessvalencia.html), [Valencia (1906) — UASBC](https://uasbc.com/?p=6316), [SS Valencia — Shipwreckworld](https://www.shipwreckworld.com/maps/ss-valencia), [Wreck of the SS Valencia — Atlas Obscura](https://www.atlasobscura.com/places/wreck-of-the-ss-valencia). Last updated 2026-12-11.*

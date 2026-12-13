@@ -11,56 +11,33 @@ osmId: null
 addedBy: osm_import
 ---
 
-## Inganess Bay
+# Inganess Bay
 
-A 136-foot steel inter-island freighter deliberately sunk in 1996 by the BVI Dive Operators Association, resting upright south of Cooper Island with cargo holds, corridors, and intact glass windowpanes to explore.
+The Inganess Bay is a 136 ft freighter deliberately sunk in 1996 south of Cooper Island.
 
 ## Overview
 
-The Inganess Bay was a steel-hulled inter-island cargo freighter that plied Caribbean trade routes between Puerto Rico and Trinidad. Built in Holland in 1950 for a Scottish company (per bvidiving.com), the vessel was sold to Captain Cosmos Sealey in 1988 and continued working Caribbean routes. In 1996 the ship was damaged — some sources cite grounding at The Moorings charter yacht base after a storm snapped its anchor cable, while BVI Wreck Week attributes the damage to Hurricane Bertha in July 1996; the two accounts may describe the same event. Rather than salvage the damaged ship, the BVI Dive Operators Association deliberately sank it in August 1996 to create an artificial reef dive site. The wreck rests upright and flat on the sandy bottom south of Cooper Island. The mastheads are visible from the surface at around 14 meters (45 feet), with the wreck bottom at approximately 29 meters (95 feet). Before sinking, crews removed the main engine, fuel tanks, loose wood, and most doors, making the structure relatively safe for exploration. The hull is now encrusted with corals and colorful sponges, and some windows still retain their glass panes.
+BVI Diving and Virgin Islands Charter Yachts describe a 136 ft island freighter built in the Netherlands in 1950 for a Scottish company and sunk by the BVI Dive Operators Association in August 1996; Wikipedia's list of ships sunk for diving also gives 1996. Before sinking, the fuel was removed and the engine, loose wood and most doors were stripped. One account says the ship grounded during a storm in July 1996 before being sunk. BVI Diving places the wreck just south of Cooper Island, flat on the bottom with mastheads at about 14 m (45 ft). Zentacle says mooring balls are placed on the wreck and describes the site as adjacent to Wreck Alley, and Wikivoyage describes a largely broken-up vessel.
 
 ## Site Information
 
-- **Location**: South of Cooper Island, between Cooper and Salt Islands
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 29 meters
-- **Typical Visibility**: Good
-- **Current**: Low
-- **Best Time**: Year-round
+- **Reported Depths**: BVI Diving and Virgin Islands Charter Yachts give 29 m (95 ft), Zentacle gives 26 m (85 ft), Wikivoyage gives about 27 m (90 ft) and another charter listing gives 18-27 m (60-90 ft).
 
 ## Marine Life
 
-Lizardfish are commonly observed on and around the wreck. Schools of snappers and grunts congregate throughout the structure. Southern stingrays are found on the sandy bottom around the wreck perimeter. The corals and sponges encrusting the hull attract invertebrates and smaller reef fish. The cargo hold and corridors provide shelter for resident species.
+Sources conflict on marine life: BVI Diving describes a wide variety of fish and invertebrates, while Zentacle says the wreck sits on sand with no nearby reef, is dived much less often than other wrecks and has comparatively little marine life. No species are attributed here.
 
-## Dive Profile
+## Notes
 
-Descend to the mastheads at around 14 meters, which are often used as a landmark and orientation point. From here, work down the exterior of the hull toward the sandy bottom at 29 meters. The upright orientation makes it straightforward to navigate the exterior. Divers can enter the cargo hold and move through the corridors — the removal of most doors before sinking allows relatively easy passage through the interior. The eerie creaking of the bow from surge movement is a notable atmospheric feature. Ascend along the exterior back to the mastheads, then complete a 5-meter safety stop.
-
-## Entry and Exit
-
-Access is by dive boat from Cooper Island, Tortola, or Peter Island operators. Entry via giant stride or back roll. Wreck penetration requires proper overhead environment training; do not enter confined spaces without it. Deploy an SMB for boat pickup.
-
-## Tips and Recommendations
-
-- A dive torch is essential — interior sections are dark and the coral encrustation on walls is colorful up close
-- Maintain good buoyancy to avoid stirring up silt inside the wreck
-- Wreck penetration is possible here but requires proper training and equipment
-- Check for lizardfish on the open sandy sections around the hull
-- The intact windows are a distinctive feature worth photographing
+Mooring balls are in place per Zentacle; the site is reached by boat.
 
 ## Safety Considerations
 
-Maximum depth is nearly 30 meters — plan your dive carefully to stay within recreational limits and no-decompression time. Interior penetration requires proper training. Maintain neutral buoyancy to avoid disturbing silt. Carry an SMB. Dive with a buddy.
-
-## Photography
-
-The upright orientation of the wreck allows dramatic exterior wide-angle shots framing the full hull profile. The coral and sponge encrustation on interior surfaces rewards macro work. Windows retaining their glass panes are unusual and photogenic. A torch significantly improves color rendition inside.
-
-## Additional Resources
-
-- **Last Updated**: 2026-07-23
+Wreck penetration requires proper training and equipment. This page does not describe interior routes, and nothing here should be read as saying that entering the wreckage is safe.
 
 ---
-*Sources: [BVI Diving – Inganess Bay](https://www.bvidiving.com/diving-wreck-of-the-inganess-bay.html), [BVI Dive Map](https://bvi-dive-map.com/site/inganess-bay/), [BVI Wreck Week – Wreck Alley](https://bviwreckweek.com/tours/wreck-alley/), [BVI Scuba](https://bviscuba.org/destinations/wreck-alley/). Last updated 2026-07-23.*
+*Sources: [BVI Diving - Wreck of the Inganess Bay](https://www.bvidiving.com/diving-wreck-of-the-inganess-bay.html), [Virgin Islands Charter Yachts - Inganess Bay](http://www.virgin-islands-charter-yachts.com/British_Virgin_Islands/Cooper_Island_Wreck_of_the_Inganess_Bay_dive_site.html), [Zentacle - Inganess Bay Wreck](https://www.zentacle.com/Beach/3968/inganess-bay-wreck), [Wikipedia - Sinking ships for wreck diving sites](https://en.wikipedia.org/wiki/Sinking_ships_for_wreck_diving_sites), [Wikivoyage - Scuba diving in the BVI](https://en.wikivoyage.org/wiki/Scuba_diving_in_the_British_Virgin_Islands). Last updated 2026-12-11.*

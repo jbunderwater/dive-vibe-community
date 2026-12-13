@@ -13,56 +13,27 @@ addedBy: osm_import
 
 # Crawl Cay
 
-A productive shallow-to-intermediate reef on the southeast side of Isla Bastimentos — a mix of vibrant coral, sea sponges, and the open water above that occasionally yields barracuda sightings.
+A small mangrove-ringed islet in the Bocas del Toro lagoon with a buoyed dive area over coral and sponges.
 
 ## Overview
 
-Crawl Cay (also called Coral Cay, after the small restaurant on the islet) is located on the southeast side of Isla Bastimentos, approximately 20 minutes by boat from Bocas Town. The small islet is surrounded by mangroves. The dive site features a maximum depth of 18 meters, with a reef of small but vibrant hard coral and a variety of sea sponges. The protected position in the inner archipelago delivers reliable, calm conditions.
+The Real Deal Tours lists the site as "Coral Cay (Crawl Cay)", a small mangrove-ringed islet with a maximum depth of 18 m (60 ft), where "the actual dive site is protected with a boundary of buoys". It describes the dive as open to all skill levels and suited to beginner-to-intermediate divers, with small but vibrant coral and a variety of sponges.
 
-The site is described as a beginner-to-intermediate site — suitable for new divers while offering enough variety for more experienced divers. Giant jellyfish are occasionally encountered in the water column. Barracuda have been reported at the site. Visibility is 15–20 meters in typical conditions.
-
-**Note on naming:** this entry sits roughly 46 meters from the separate "Cayo Coral" entry in this database (a shallow 8m shore-entry site). The two are very likely the same physical islet, referenced under different names by different sources — tourismpanama.com's own "Cayo Coral" listing (60ft/18m max, caves/tunnels, giant jellyfish, sponges, barracudas) matches this site's profile more closely than the separate shallow entry. Treat the two database entries as possibly duplicative pending a manual review.
+Tourism Panama lists a "Cayo Coral" with a maximum depth of 60 ft (18 m), underwater caves and tunnels, and a 20-minute boat ride from Isla Bastimentos. Because the name and depth match, this entry and the separate "Cayo Coral" entry in this database very likely describe the same site. Al Natural Resort describes "very colorful soft coral gardens" at Crawl Cay.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 3–18 m |
-| Difficulty | Intermediate |
+| Depth Range | Up to 18 m |
+| Difficulty | Intermediate (The Real Deal Tours: open to all skill levels) |
 | Entry Type | Boat |
 | Site Type | Reef |
-| Visibility | 15–20 m |
-| Current | Light to moderate |
-| Water Temp | 28–30°C |
+| Visibility | Not reported |
+| Current | Not reported |
 
 ## Marine Life
 
-Reef fish are abundant throughout — small reef species, parrotfish, and the characteristic inner-reef community. Giant jellyfish are present in the water column. Barracuda have been observed at the site. Sea sponges are a feature of the reef structure. Sea turtles are present in the wider area.
+Small reef fish, giant jellyfish and possibly barracuda (The Real Deal Tours); Tourism Panama lists reef fish, giant jellyfish, sponges and barracuda for Cayo Coral.
 
-## Dive Profile
-
-Boat drop at the reef edge, descent to working depth on the outer reef face at 12–18 meters. Navigate along the reef before ascending to the shallow coral sections. Total dive: 45–60 minutes.
-
-## Entry and Exit
-
-Boat dive from Bocas Town operators. Entry by giant stride. Calm conditions typical. DSMB recommended.
-
-## Tips and Recommendations
-
-Crawl Cay is a solid second dive after a morning at Cayo Coral or Hospital Point. The mangrove setting of the cay itself provides an interesting contrast to the open reef.
-
-## Safety Considerations
-
-Current can develop on the outer reef face at tidal changes. Fire coral present on reef crest. DSMB required.
-
-## Photography
-
-The sea sponge diversity at the reef provides strong close-focus subjects. Any barracuda encountered in the water column make striking subjects against the blue water. Giant jellyfish are unusual and photogenic when conditions bring them through.
-
-## Additional Resources
-
-- Bocas del Toro dive operators: Crawl Cay is a standard inclusion in multi-dive day trips
-- La Buga and Bocas Dive Center offer regular guided dives here
-
----
-*Sources: [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [bocas-del-toro.org - Scuba Diving](https://www.bocas-del-toro.org/activities/scuba-diving.htm), [ScubaBoard - Bocas del Toro Dive Sites](https://scubaboard.com/community/threads/bocas-del-toro-panama-dive-sites.627586/). Last updated 2026-07-19.*
+*Sources: [The Real Deal Tours - Popular Dive Sites](https://www.therealdealtours.com/blog/blog/popular-dive-sites-in-bocas-del-toro-panama/), [Tourism Panama - Bocas del Toro Dive Sites](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/), [Al Natural Resort - Zapatillas Dive Center](https://www.alnaturalresort.com/zapatillas-dive-center/). Last updated 2026-12-11.*

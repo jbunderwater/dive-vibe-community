@@ -13,52 +13,34 @@ addedBy: jbunderwater_ai
 
 # Nukove
 
-*Also known as Doblet — a northern Bonaire shore reef south of Washington-Slagbaai, accessible by paved road with excellent reef health and a narrow channel entry.*
+*Also listed as Doblet — a northwest-coast site (BNMP #7) with well-preserved coral and light dive traffic, best suited to experienced divers.*
 
 ## Overview
 
-Nukove (also called Doblet by some operators) is one of the northernmost accessible shore dives on Bonaire's paved coastal road — south of the Washington-Slagbaai National Park area. The site is notable for a narrow channel cut through the ironshore that serves as the entry point, leading divers directly onto the reef. The northern location means less traffic and reliably excellent water quality. The reef here is typical of northern Bonaire: high coral diversity, good fish populations, and clear water.
+Nukove is marked site #7 in the Bonaire National Marine Park, on the northwest coast near Washington-Slagbaai. InfoBonaire says it is best suited to experienced divers, who can see some of Bonaire's most intact coral and many of the larger fish species. Bonaire.com describes a shallow reef with staghorn and other hard corals sloping toward deeper water with large sponges and coral heads, seeing much less diving pressure than sites near Kralendijk.
+
+Depth is listed as 15–100 feet (5–30 meters) by InfoBonaire and about 5–30 meters by Bonaire.com. Bonaire.com recommends Advanced Open Water certification or equivalent plus shore diving experience (its header lists the level as intermediate).
 
 ## Site Information
 
-- **Location**: Northern Bonaire, south of Washington-Slagbaai National Park
+- **Location**: Northwest Bonaire (BNMP #7)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning
+- **Current**: Weak to moderate; usually mild but can be stronger on some days (Bonaire.com)
 
 ## Marine Life
 
-Northern Bonaire reef species with good diversity: parrotfish, angelfish, groupers, snappers, turtles, and grunts. The healthy reef supports the typical Caribbean assemblage with some larger individuals compared to the busier southern sites.
-
-## Dive Profile
-
-Enter through the ironshore channel and immediately reach the reef. Standard fringing reef slope to 30 metres. Most of the reef life is in the 8–20 metre zone.
+Bonaire.com lists parrotfish, queen and French angelfish, blue and yellow tangs, chromis, wrasse and octopus in the shallows; southern stingrays on sandy patches; and Nassau groupers, barracuda, jacks and occasional nurse sharks on the deeper reef. InfoBonaire names frogfish (photo caption).
 
 ## Entry and Exit
 
-The ironshore channel entry requires care — enter feet-first and be aware of the narrow sides. Exit at the same point.
-
-## Tips
-
-- The channel entry is the distinctive feature — take care on entry with tank and fins
-- The paved road access makes this one of the easier northern sites to reach without 4WD
-- Combine with Carel's Vision or Taylor Made for a northern coast dive day
-
-## Safety
-
-The channel entry requires attention. Standard fringing reef dive otherwise.
-
-## Photography
-
-Good reef photography in excellent northern water clarity.
+Bonaire.com describes a shore dive from a small sandy beach with stones at the waterline, so dive boots are recommended. Parking is unpaved, about 50 meters from the water, with no toilets, showers or shade. Mobile coverage may be limited.
 
 ## Nearby Sites
 
-Carel's Vision and Taylor Made are nearby. Boka Slagbaai is further north (inside the park). Karpata is to the south.
+Boka Slagbaai (#6) precedes it on the marked-site list; Carel's Vision (#8) follows.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Nukove/Doblet](https://www.divers-guide.com/en/dive-spots/nukove-doblet), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire – Nukove](https://infobonaire.com/nukove/), [Bonaire.com – Nukove](https://bonaire.com/en/dive-sites/nukove/), [Divers-Guide – Nukove/Doblet](https://www.divers-guide.com/en/dive-spots/nukove-doblet), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-12-11.*

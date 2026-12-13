@@ -11,46 +11,29 @@ osmId: 12592552419
 addedBy: osm_import
 ---
 
-## Ansell Point Dive Site
+# Ansell Point Dive Site
 
-Ansell Point is a well-known shore wall dive in West Vancouver, reached via a steep 65-step descent just north of the Horseshoe Bay ferry terminal on Howe Sound.
+A shore wall dive on the Howe Sound shoreline of West Vancouver, reached by a steep walk from the Ansell Place exit, about a mile before Whytecliff Park going north.
 
 ## Overview
 
-Ansell Point is a sheer wall dive site off the Sea-to-Sky Highway corridor, accessed via the Ansell Place exit just north of Horseshoe Bay in West Vancouver — on the Howe Sound shoreline, not the Sunshine Coast (a previous version of this page misstated the location; the Sunshine Coast is reached by ferry across the sound). The wall drops steeply from the entry point and, per diver reports, continues past 90 metres (300 feet) at its base, though divers typically stay well shallower. A wall cut or undercut around 20 metres runs several metres back into the cliff and is a noted gathering spot for fish. Divers can work the wall to the left, to the right, or descend straight down at the entry point; the left route ends at a rubble slope turnaround.
+Ansell Point is a wall dive reached from the Ansell Place exit off the Sea-to-Sky Highway in West Vancouver. A ScubaBoard poster says the wall drops to over 300 ft of water and that another diver noted it appears to drop off a little faster to the right of the entry point. Divers on a second ScubaBoard thread describe going left along the wall to a rubble slope, going right, or dropping straight down, where there is an undercut in the rock. Reported depths vary widely between divers; most stay far shallower than the base of the wall.
 
 ## Site Information
 
-- **Location**: Ansell Place exit, Sea-to-Sky Highway, West Vancouver (Howe Sound), British Columbia, Canada
+- **Location**: Ansell Place exit, Sea-to-Sky Highway, West Vancouver (Howe Sound), British Columbia
 - **Entry Type**: Shore entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 30 meters
-- **Current**: Reports note strong tidal effects on Howe Sound; plan around slack water
-- **Best Time**: Year-round; good fitness required for the access trail
 
 ## Marine Life
 
-Diver trip reports from this exact site describe cloud sponges and chimney/boot sponges on the wall, tiger rockfish, lingcod, squat lobsters, and golf ball crabs. A resident pair of wolf eels is repeatedly reported sheltering under a large rock on the right-hand wall route, at roughly 20-22 metres. Harbour seals are frequently seen and are occasionally described as inquisitive around divers. These are the species specifically documented at Ansell Point across multiple independent dive reports — not a generic regional list.
+ScubaBoard reports from this site mention cloud sponges, chimney sponges, tiger rockfish and harbour seals, including a seal known at Ansell for nipping at fins. A wolf eel is reported on the right-hand side of the wall at about 65 ft (about 20 m).
 
-## Dive Profile
+## Entry and Conditions
 
-From the entry point, divers typically choose one of three routes: left along the wall (ending at a rubble slope), right along the wall (toward the wolf eel den around 20-22m), or straight down at the entry (where an undercut/overhang is present). Depth is diver-selected since the wall continues far past recreational limits — conservative gas and depth planning is essential.
-
-## Entry and Exit
-
-Park near the Ansell Place cul-de-sac and follow the trail down: wooden stairs at the start, a wooded trail, then a scramble over large rocks to the water (a rope is reportedly rigged from an overhanging tree to assist on the final rocks). The descent is steep but not technical; good fitness is needed to carry gear back up. Time entry/exit around calmer water — surge on the rocks can make footing difficult.
-
-## Tips and Recommendations
-
-- This is a physically demanding shore entry — pace yourself and consider staging gear
-- The wolf eel den (right-hand route, ~20-22m) is the site's signature sighting, though it is not guaranteed on every dive
-- Plan the dive around slack water given Howe Sound's tidal currents
-- Dry suit is standard for BC's cold water; this is not a beginner site
-
-## Safety Considerations
-
-Because the wall continues far past recreational limits, careful depth and gas management is critical — it is easy to descend deeper than planned on a featureless wall. The steep, uneven shore access adds physical demands before and after the dive. Always dive with a buddy, monitor tidal current predictions for Howe Sound, and carry a means to signal boat traffic on the surface.
+ScubaBoard posters describe a somewhat tiring trek from the parking area to the water, steps, and a climb back out in gear. One poster estimated visibility at about 70 ft; another warned of possibly horrible visibility. A search result for another listing reports a slippery entry at low tide and a strong current at times near the entry bay; this is a single report. Plan gas and depth conservatively because the wall continues well past recreational limits.
 
 ---
-*Sources: [ScubaBoard — Ansell Point, BC](https://scubaboard.com/community/threads/ansell-point-bc.162463/), [ScubaBoard — Ansell Point](https://scubaboard.com/community/threads/ansell-point.354464/), [Zentacle — Ansell Place](https://www.zentacle.com/Beach/4461/ansell-place). Last updated 2026-07-19.*
+*Sources: [ScubaBoard - Ansell Point, BC](https://scubaboard.com/community/threads/ansell-point-bc.162463/), [ScubaBoard - Ansell Point](https://scubaboard.com/community/threads/ansell-point.354464/), [Zentacle - Ansell Place](https://zentacle.com/Beach/4461/ansell-place). Last updated 2026-12-11.*

@@ -366,7 +366,7 @@
     "lng": -68.2280778,
     "difficulty": "Advanced",
     "maxDepth": 15,
-    "entryType": "shore",
+    "entryType": "both",
     "siteType": "reef",
     "ref": "",
     "osmId": 663869411
@@ -664,9 +664,9 @@
     "filename": "bisé-morto.md",
     "lat": 12.2935303,
     "lng": -68.4132212,
-    "difficulty": "Intermediate",
-    "maxDepth": 18,
-    "entryType": "shore",
+    "difficulty": "Advanced",
+    "maxDepth": 30,
+    "entryType": "boat",
     "siteType": "reef",
     "ref": "",
     "osmId": 4200486589
