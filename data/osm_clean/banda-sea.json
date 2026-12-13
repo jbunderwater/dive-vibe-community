@@ -11,8 +11,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, allstarliveaboards.com, merapitours.com, alovelyplanet.com, dive-the-world.com, researchgate.net"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, allstarliveaboards.com, alovelyplanet.com, bluewaterdivetravel.com, idntimes.com, neptuneliveaboards.com"
     }
   },
   {
@@ -27,15 +27,15 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, dive-the-world.com, merapitours.com, bluewaterdivetravel.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, bluewaterdivetravel.com, neptuneliveaboards.com, calicojackcharters.com"
     }
   },
   {
     "name": "Batu Belanda",
     "lat": -4.532,
     "lon": 129.898,
-    "depth": 30,
+    "depth": 24,
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -43,8 +43,9 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "merapitours.com, bottles-up-diving.com, dive-the-world.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, idntimes.com",
+      "qa_note": "maxDepth set to 24 per dive-the-world.com (previously 30)."
     }
   },
   {
@@ -59,8 +60,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, merapitours.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, calicojackcharters.com, neptuneliveaboards.com"
     }
   },
   {
@@ -75,8 +76,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, xray-mag.com, dive-the-world.com, bluewaterdivetravel.com, calicojackcharters.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, bluewaterdivetravel.com, calicojackcharters.com, neptuneliveaboards.com"
     }
   },
   {
@@ -91,8 +92,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "xray-mag.com, bottles-up-diving.com, dive-the-world.com, merapitours.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com"
     }
   },
   {
@@ -107,9 +108,9 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "xray-mag.com, originaldiving.com, dive-the-world.com, bottles-up-diving.com",
-      "qa_note": "Sources conflict on which island hosts the site named 'Jackpot' (X-Ray Mag: Suanggi Island; Original Diving: Serua Island). Recorded coordinates match the Suanggi/Pulau Pisang cluster near Banda Neira; description discloses the conflict rather than asserting one location."
+      "last_qa_date": "2026-12-04",
+      "validation_source": "xray-mag.com, oceanearthtravels.com",
+      "qa_note": "Only 2 independent sources found (xray-mag.com, oceanearthtravels.com); below 3-source bar. Depth, current and season not documented; maxDepth 40 unverified."
     }
   },
   {
@@ -124,8 +125,9 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "merapitours.com, bottles-up-diving.com, scubaboard.com, allstarliveaboards.com, alovelyplanet.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, scubaboard.com, alovelyplanet.com, calicojackcharters.com",
+      "qa_note": "Name 'Mandarin City' not used by sources; site identified as the Hotel Maulana frontage. maxDepth 12 unverified."
     }
   },
   {
@@ -140,8 +142,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "merapitours.com, bottles-up-diving.com, dive-the-world.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, idntimes.com"
     }
   },
   {
@@ -156,8 +158,9 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "dive-the-world.com, bottles-up-diving.com, indonesia.greatestdivesites.com, calicojackcharters.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, calicojackcharters.com, en.wikipedia.org",
+      "qa_note": "Recorded latitude -4.431 appears north of Pulau Ai (approx -4.52); verify coordinates."
     }
   },
   {
@@ -172,8 +175,9 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, merapitours.com, dive-the-world.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com, en.wikipedia.org",
+      "qa_note": "Only 1 dive-specific source (bottles-up-diving.com) plus Wikipedia for location; below 3-source bar. Recorded longitude 129.622 looks west of Pulau Run (Nailaka lies NE of Run) - verify."
     }
   },
   {
@@ -188,8 +192,9 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "merapitours.com, bottles-up-diving.com, dive-the-world.com"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "bottles-up-diving.com",
+      "qa_note": "Only 1 dive-specific source (bottles-up-diving.com); below 3-source bar."
     }
   },
   {
@@ -204,8 +209,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "xray-mag.com, allstarliveaboards.com, solitude.world, originaldiving.com, bluewaterdivetravel.com, simonmustoe.blog"
+      "last_qa_date": "2026-12-04",
+      "validation_source": "dive-the-world.com, xray-mag.com, allstarliveaboards.com, bluewaterdivetravel.com, solitude.world, simonmustoe.blog, divehappy.com, oceanearthtravels.com"
     }
   }
 ]

@@ -13,47 +13,29 @@ addedBy: osm_import
 
 # Folkestone Marine Park
 
-Barbados's only designated marine reserve and the island's most accessible shore dive — a protected reef complex at Holetown incorporating four fringing reefs, patch reefs, and an offshore bank reef, with an underwater snorkel trail, reliable turtle encounters, and the SS Stavronikita wreck within the park boundary.
+A marine park at Holetown established in 1981, with an inshore snorkelling reef, a near-shore barge and the SS Stavronikita wreck offshore.
 
 ## Overview
 
-Folkestone Marine Park and Reserve is a protected marine area on Barbados's west coast at Holetown, established and managed by the Barbados government. The reserve encompasses four fringing reefs, several patch reefs, and an offshore bank reef extending from the Stavronikita wreck site to the Bellairs Fringing Reef. The inshore snorkel trail operates at 1.5–9 metres (5–30 feet), while the outer reef extends to 10 metres. Hard coral formations (finger coral) and Venus sea fans (Gorgonia ventalina) are characteristic of the reef structure. The park has visitor facilities including changing rooms, picnic areas, and a marine museum. Folkestone is the most visited shore dive in Barbados. Visibility averages 15–20 metres. Water temperature is 26–28°C.
+Folkestone Marine Park, at Holetown on the west coast, was established in 1981 under the Designation of Restricted Areas Order 1981 (Folkestone Marine Park). It has an inshore reef in the recreational zone, reported about a third of a mile (Barbados.org) or about 500 m (Scubaverse) from shore, an artificial reef created by the SS Stavronikita, and a smaller sunken barge closer to shore. The park states that the Stavronikita lies about 400 m offshore, is reached by licensed dive charters, and that swimming out to it is unsafe and prohibited. Visit Barbados describes reefs including Dottins, Fishermans and Church Point in fairly shallow water.
+
+For shore access the park advises entering at the northern stretch of Folkestone Beach near the Bellairs Research Institute boundary, avoiding the rocky limestone shelf at the southern end, and using water shoes. Removing coral or marine life is prohibited.
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 1–10 m |
-| Difficulty | Beginner |
-| Entry Type | Shore |
-| Site Type | Reef |
-| Visibility | 15–20 m |
-| Current | Light |
-| Water Temp | 26–28°C |
+- **Location**: West coast, Holetown
+- **Entry Type**: Shore entry
+- **Site Type**: Reef
+- **Difficulty Level**: Beginner
+- **Maximum Depth**: 10 meters
 
 ## Marine Life
 
-Folkestone's marine park status supports a reliable and approachable community. Hawksbill turtles are a signature species — the park's seagrass beds are primary grazing habitat, and the Barbados Marine Trust mandates a 10-foot buffer zone around individuals. Schools of blue tangs and sergeant majors dominate the reef. Parrotfish, queen triggerfish, and French angelfish are resident. Rare sea lilies (crinoids) have been recorded within the park. Caribbean spiny lobster shelter under reef overhangs. The sandy areas at the reef edge support southern stingrays and garden eels.
+Reported by Folkestone Marine Park: sergeant major fish, green and hawksbill sea turtles (often visible from shore between about 08:00 and 10:30), brain coral heads, elkhorn coral and black sea urchins. Barbados.org reports colourful fish, sea anemones, corals, sponges and sea lilies on the inshore reef; Scubaverse reports marine life "from anemones to sea turtles".
 
-## Dive Profile
+## Notes for Divers
 
-Shore entry from the Folkestone Park beach at Holetown. Follow the underwater trail markers through the snorkel trail zone at 1–4 metres before proceeding to the outer reef at 6–10 metres. The park boundary is well-defined. Safety stop on the inner reef crest before returning to the beach.
-
-## Entry and Exit
-
-Shore entry from Folkestone Park beach. Facilities include changing rooms, freshwater showers, and parking. Entry fee for park access. The Barbados Marine Trust and Folkestone Park staff manage access.
-
-## Tips and Recommendations
-
-Visit early morning before the peak snorkel tour boat traffic arrives — the reef is significantly more peaceful before 9am. The park museum has informative displays about Barbados's marine ecology and reef conservation. The Barbados Marine Trust's turtle protocol (10-foot buffer, no touching) should be followed — the turtles here are calm and comfortable with patient, non-intrusive divers. The SS Stavronikita wreck is within the park boundary, making Folkestone an excellent base for combined reef and wreck days.
-
-## Safety Considerations
-
-The park sees significant boat, water taxi, and submarine traffic. Deploy SMB or surface well clear of boat lanes. Do not remove any organisms from the protected park area. DSMB recommended for outer reef sections.
-
-## Photography
-
-Folkestone's shallow, clear water and habituated turtle population make it one of Barbados's best natural-light shore photography sites. Turtle portraits in the seagrass and reef zones in morning light are the defining images. Crinoid close-ups and school-of-fish compositions over the coral also work well.
+- Stay clear of boat lanes; the park sees boat traffic.
+- Remove nothing from the park.
 
 ---
-*Sources: [Folkestone Marine Park](https://folkestonemarinepark.com/activities/), [Barbados.org](https://barbados.org/folkstone.htm), [Scubaverse](https://scubaverse.com/dive-guide/caribbean/barbados/). Last updated 2026-07-17.*
+*Sources: [Folkestone Marine Park](https://www.folkestonemarinepark.com), [Barbados.org Folkestone](https://www.barbados.org/folkstone.htm), [Scubaverse](https://scubaverse.com/dive-guide/caribbean/barbados/), [Visit Barbados](https://visitbarbados.org/diving-20-reasons-to-dive-in-barbados), [Divernet (Rum, Reefs & Wrecks)](https://divernet.com/world-dives/rum-reefs-wrecks/), [Ins and Outs of Barbados](https://www.insandoutsbarbados.com/articles/the-shipwreck-capital-of-the-caribbean). Last updated 2026-12-04.*

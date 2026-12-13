@@ -13,47 +13,29 @@ addedBy: osm_import
 
 # Eillon
 
-A 110-foot (33-metre) former drug-smuggling vessel seized by the Barbados Coast Guard and deliberately sunk on 8 June 1996 — the deepest of Carlisle Bay's regularly dived wrecks, with a penetrable engine room, spiral staircase, and an accessible air pocket in the bow.
+A 110-foot steel freighter, a former drug-running vessel, sunk in 1996 as the largest and deepest wreck of the Carlisle Bay circuit.
 
 ## Overview
 
-The Eillon was a Colombian freighter caught carrying contraband into Barbadian waters. Seized by the Barbados Coast Guard, she was held at the Bridgetown Careenage for several years before being scuttled in Carlisle Bay Marine Park on 8 June 1996. The 110-foot vessel rests at a maximum depth of 17 metres (55 feet) and is one of the more structurally intact and complex wrecks in the bay. The engine room and a spiral staircase are among the features that draw divers ready to move beyond the shallowest bay wrecks. The bow section contains an air pocket accessible at approximately 8 metres. The site is typically accessed by boat rather than as a shore dive due to its slightly offshore position. Visibility averages 15–25 metres. Water temperature is 26–28°C.
+The Eillon (also spelled Eilon, Ellion) is a freighter reported at 110 ft (Barbados Blue, Barbados Pocket Guide, Caribbean Beat, Ins and Outs of Barbados) or about 33 m (Divernet). She was reportedly seized for drug-running and tied up for about six years in the Bridgetown careenage before being sunk on 8 June 1996 (Barbados Blue, Dive Hightide, The Dive Shop Ltd, Divernet, Barbados Pocket Guide); Caribbean Beat says spring 1996. Ins and Outs of Barbados says the Coast Guard sank her after a large contraband seizure.
+
+Depth is reported at about 55 ft (Barbados Blue, Dive Hightide, The Dive Shop Ltd, Caribbean Beat) or 16 m (Divernet, Wikivoyage). Divernet describes her sitting at a jaunty angle on sand with an air pocket in the bow at 7.5 m large enough for divers to surface in; Barbados Blue also reports a bow air pocket. Several sources describe her as easy to penetrate; any entry into the hull requires wreck training and equipment.
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 5–17 m |
-| Difficulty | Beginner |
-| Entry Type | Boat |
-| Site Type | Wreck |
-| Visibility | 15–25 m |
-| Current | Very light |
-| Water Temp | 26–28°C |
+- **Location**: Carlisle Bay Marine Park, Bridgetown
+- **Entry Type**: Boat dive
+- **Site Type**: Wreck dive
+- **Difficulty Level**: Beginner
+- **Maximum Depth**: 17 meters
 
 ## Marine Life
 
-The Eillon supports a diverse community. Large schools of glassy sweepers fill partially enclosed sections. Spotted moray eels and green morays occupy crevices throughout the hull. Hawksbill turtles visit the wreck — Carlisle Bay's resident turtle population is reliable and visits all the bay wrecks. Southern stingrays rest on the sandy floor around the wreck. The exterior hull carries substantial sponge growth and encrusting corals.
+Reported sightings: lobster around the keel and a resident school of schoolmaster snappers (Caribbean Beat). Divernet says there is "plenty of marine life to see inside and outside" without naming species.
 
-## Dive Profile
+## Notes for Divers
 
-Descent via dive boat mooring line to the wreck deck. Explore the superstructure before descending to the sandy base at 17 metres. The engine room and spiral staircase reward careful exploration. The bow air pocket at approximately 8 metres is accessible with care. The wreck's full length can be covered in a relaxed circuit. Safety stop at deck level before ascending to the boat.
-
-## Entry and Exit
-
-Boat dive from Carlisle Bay operators. Giant stride or backward roll entry. DSMB recommended for the ascent.
-
-## Tips and Recommendations
-
-The Eillon's engine room and spiral staircase are the architectural highlights — carry a torch and take your time. The bow air pocket is a novel feature, but enter carefully and ensure you have an easy exit route. Best combined with the Berwyn and Ce-Trek for a comprehensive Carlisle Bay wreck day.
-
-## Safety Considerations
-
-Do not penetrate enclosed sections without wreck training. The air pocket in the bow is accessible but ensure a clear exit before entering. DSMB required. Fire coral is present.
-
-## Photography
-
-At 17 metres in Carlisle Bay's clear water, the Eillon offers good natural light for deck and hull photography. Moray portraits, school-of-sweepers compositions, and the structural details of the engine room are the main subjects.
+- The bow air pocket is a confined space; do not use it or enter the hull without proper training and equipment.
+- Mind boat traffic in the bay.
 
 ---
-*Sources: [Barbados Snorkeling Tours](https://barbadossnorkelingtours.org/shipwreck-exploration-guide/), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://www.divebarbadosblue.com/about-us/dive-sites/), [Caribbean Warehouse](https://caribbeanwarehouse.co.uk/blog/2022/11/shipwrecks-sites-in-barbados/), [The Dive Shop Ltd](http://www.divebds.com/divesites.html). Last updated 2026-07-17.*
+*Sources: [Barbados Blue (shipwreck diving)](https://www.divebarbadosblue.com/scuba-diving/barbados-dive-sites/shipwreck-diving/), [Dive Hightide](https://www.divehightide.com/dive-sites/), [The Dive Shop Ltd](http://www.divebds.com/divesites.html), [Caribbean Beat](https://www.caribbean-beat.com/issue-44/shipwrecks-ahoy), [Divernet (Stavronikita and Carlisle Bay wrecks)](https://divernet.com/scuba-diving/barbados-diving-ss-stavronikita-carlisle-bay-wrecks/), [Ins and Outs of Barbados](https://www.insandoutsbarbados.com/articles/the-shipwreck-capital-of-the-caribbean), [Barbados Pocket Guide](https://www.barbadospocketguide.com/barbados-attractions/shipwrecks.html), [Wikivoyage: Diving in Barbados](https://en.wikivoyage.org/wiki/Diving_in_Barbados). Last updated 2026-12-04.*

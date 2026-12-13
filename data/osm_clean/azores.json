@@ -5,7 +5,7 @@
     "lon": -29.9476204,
     "osm_id": 5875583620,
     "osm_type": "node",
-    "depth": 35,
+    "depth": 60,
     "site_type": "pinnacle",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -13,8 +13,8 @@
       "name": "princess alice bank",
       "sport": "scuba_diving",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,cwazores.com,wikipedia.org,deeperblue.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,cwazores.com,wikipedia.org,deeperblue.com,xray-mag.com,azoresgetaways.com",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -31,8 +31,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,portugaldive.com,turismo.azores.gov.pt",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,portugaldive.com,xray-mag.com,turismo.azores.gov.pt",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -49,8 +49,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,wikipedia.org,portugaldive.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,wikipedia.org,portugaldive.com,tos.org",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -67,8 +67,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,wikipedia.org,turismo.azores.gov.pt",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,wikipedia.org,azoressub.com",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -85,8 +85,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,scubaboard.com,vesselhistory.marad.dot.gov",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,api.visitazores.com,wikipedia.org,vesselhistory.marad.dot.gov,azoressub.com,yachtway.com,xray-mag.com",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -103,8 +103,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,portugaldive.com,scubadiving.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,portugaldive.com,azoressub.com",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -121,8 +121,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,diveazores.net,diveworldwide.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,portugaldive.com,diveazores.net",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -139,8 +139,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,portugaldive.com,azoresgetaways.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,portugaldive.com,wikipedia.org",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -157,8 +157,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,turismo.azores.gov.pt,explorefloresisland.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,turismo.azores.gov.pt,geocaching.com,allaboutportugal.pt",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -167,7 +167,7 @@
     "lon": -31.17,
     "osm_id": null,
     "osm_type": null,
-    "depth": 18,
+    "depth": 15,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Intermediate",
@@ -175,8 +175,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "wikipedia.org,dive.visitazores.com,ggarchives.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "wikipedia.org,ggarchives.com,api.visitazores.com",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -191,7 +191,7 @@
       "name": "Santa Iria",
       "sport": "scuba_diving",
       "source": "external_csv_import",
-      "last_qa_date": "2026-08-25"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -206,7 +206,7 @@
       "name": "Bahia de Capelas",
       "sport": "scuba_diving",
       "source": "external_csv_import",
-      "last_qa_date": "2026-08-25"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -221,7 +221,7 @@
       "name": "Lagoa",
       "sport": "scuba_diving",
       "source": "external_csv_import",
-      "last_qa_date": "2026-08-25"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -236,7 +236,7 @@
       "name": "Rostro de Cao",
       "sport": "scuba_diving",
       "source": "external_csv_import",
-      "last_qa_date": "2026-08-25"
+      "last_qa_date": "2026-12-04"
     }
   }
 ]

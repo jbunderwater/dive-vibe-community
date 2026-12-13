@@ -13,41 +13,38 @@ addedBy: osm_import
 
 ## Goa Hatta
 
-Goa Hatta (also known as "Hatta Goa" or "Hole in the Wall") is a wall dive on the north coast of Pulau Hatta, roughly 25 km from Banda Neira. The site takes its name from a sinkhole in the reef flat that drops roughly 4 m and then bursts through to the seaward wall, forming a dramatic archway. Sources vary on the exact width of the gap, reporting figures between approximately 5 and 6 m.
+Goa Hatta (also written Hatta Goa, and described by X-Ray Mag as "Hole in the Wall") is a dive on the north coast of Pulau Hatta built around a sinkhole in the reef that leads to a seaward wall.
 
 ## Overview
 
-The dive begins with a descent through the sinkhole gap on the reef flat, which opens immediately onto a spectacular seaward wall. A slope of brown soft corals and leather corals transitions to a vertical wall at around 14 m, where the largest sponges begin. Soldierfish peer from every overhang, and the wall is decorated with large sea fans, barrel sponges, black sun corals, and colonies of leather corals.
-
-Giant clams are embedded in the shallower sections. Blacktip sharks and red snappers circle in the depths. On the drift along the shallow reef flat at the end of the dive, triggerfish, wrasse, striped catfish, and damselfish are abundant, living in association with anemones.
+Bottles Up Diving reports that the sinkhole drops about 4 m and forms an archway where many orangutan crabs can be found. Dive The World gives the sinkhole as about 6 m across, dropping about 4 m, with walls that start close to the surface and fall beyond recreational limits. X-Ray Mag describes a vertical descent through a gap in the reef, opening onto a wall with large sea fans, barrel sponges, black sun corals and leather coral colonies.
 
 ## Dive Profile
 
-Entry through the sinkhole gap (reef flat, approximately 4 m drop) opening onto the seaward wall. Vertical wall begins at approximately 14 m and drops to 50 m+. Most marine life concentrated in the 14–35 m range. Currents are generally mild at this site. Visibility is typically excellent — 20–30 m. Rated Advanced overall, consistent with the destination's remote, liveaboard-only character.
+Descent through the sinkhole (about 4 m) onto the wall; walls continue beyond recreational depths (Dive The World). No source consulted gives a site-specific current rating, visibility or maximum depth. Distance from Banda Neira is given as 25 km (Bottles Up Diving, 1 to 1.5 hours by boat) while Wikipedia places Hatta 19 km from Banda Neira.
 
 ## Marine Life
 
-- Giant clams on shallower reef sections
-- Soldierfish (abundant in overhangs on the wall)
-- Blacktip sharks and red snappers in the depths
-- Large sea fans and barrel sponges
-- Black sun corals on wall overhangs
-- Leather coral colonies and soft corals
-- Triggerfish, wrasse, striped catfish, damselfish on reef flat
+Site-specific reports (Dive The World, Bottles Up Diving):
+
+- Orangutan crabs (both sources)
+- Giant clams, hawksbill turtles
+- Triggerfish, wrasse, striped catfish, damselfish
+- Featherstars and anemones
+- Large sea fans, barrel sponges, black sun corals and leather corals (X-Ray Mag)
 
 ## Entry / Exit
 
-Boat dive from liveaboard or day-trip vessel from Banda Neira. The site is on the north coast of Hatta Island. Currents are typically mild.
+Boat dive off the north coast of Pulau Hatta.
 
 ## Tips
 
-- Best combined with Karang Hatta for a full day on Hatta Island
-- The sinkhole entry is the defining feature — position the group for the descent through the gap
-- The shallow reef flat at the end of the dive is rewarding — slow down for the anemone and damselfish associations
+- The sinkhole descent is the defining feature; brief the group on positioning
+- Hatta also has other sites, such as Karang Hatta, that operators combine in a day
 
 ## Photography
 
-The sinkhole/archway provides a natural frame for wide-angle photography. The wall's sea fan gardens and soldierfish overhangs make this one of the more photogenic Hatta sites. Bring a wide-angle setup; the archway light at the right time of day is dramatic.
+The archway suits wide-angle framing.
 
 ---
-*Sources: [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [Merapi Tours - Banda Archipelago Dive Spots](https://www.merapitours.com/indonesia/moluccas/dive-spots-banda-archipelago), [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html). Last updated 2026-07-17.*
+*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Wikipedia - Banda Islands](https://en.wikipedia.org/wiki/Banda_Islands). Last updated 2026-12-04.*

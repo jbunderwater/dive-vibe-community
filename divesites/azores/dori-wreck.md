@@ -13,15 +13,19 @@ addedBy: osm_import
 
 # Dori Wreck
 
-A Liberty-ship-type cargo steamer that sank 800 metres off Ponta Delgada in 1964 — now São Miguel's most popular wreck dive, though her wartime identity is disputed.
+A Second World War Liberty ship, built in 1943 as the Edwin L. Drake, that sank 800 metres off Ponta Delgada on 16 January 1964 and is now an underwater archaeological reserve.
 
 ## Overview
 
-The Dori Wreck is considered by many local operators the best dive site on São Miguel. She was a Liberian-flagged cargo steamer of Liberty-ship (EC2-S-C1) type construction — the standard 441-foot/134-metre WWII-era hull built in large numbers in US shipyards. On 16 January 1964, while en route from Emden to New Orleans with a cargo of steel coils, she developed a leak and was beached/sank approximately 800 metres off the Ponta Delgada coast; no loss of life is reported in the sources reviewed.
+The Dori is described by dive.visitazores.com as considered by many the best dive site on São Miguel. According to the Azores underwater heritage guide, she was built as a Liberty ship (type EC2-S-C1) at the Bethlehem-Fairfield Shipyard in Baltimore: keel laid 26 June 1943, launched 31 July 1943, delivered 10 August 1943 as the *Edwin L. Drake*. The US Maritime Administration (MARAD) vessel record confirms a 1943 build at Bethlehem-Fairfield and a later sale to a foreign flag.
 
-**A note on her wartime identity**: Many dive-tourism sources (including operator sites and general dive-site listings) state that the Dori was originally the WWII Liberty ship SS Thomas Donaldson — torpedoed by U-968 during Arctic Convoy JW-65 in March 1945, then later raised, repaired, and renamed. That story could not be confirmed here. The US Maritime Administration's official Vessel History Database record for Thomas Donaldson documents that ship's total loss in the Barents Sea in March 1945, with no name change or subsequent disposition recorded — directly conflicting with a "raised and renamed" narrative. A separate MARAD record for a same-class, same-year (1943, Bethlehem-Fairfield) Liberty ship, the Edwin L. Drake, shows a "Sold – Foreign Flag Op." disposition, which is at least consistent with continued commercial service under a new name, and a Portuguese maritime-history researcher has published a paper specifically addressing the Edwin L. Drake/Dori identity question — but its text could not be accessed to confirm the conclusion. Given the conflict, this description omits any specific WWII-service claim rather than asserting either identity as fact.
+**Wartime service**: The heritage guide traces convoy voyages including Arctic convoys to Murmansk and Molotovsk (JW 56 and JW 64) and a call at Le Havre on 17 June 1944, eleven days after D-Day; dive.visitazores.com says she took part in Operation Overlord off the Normandy coast. **Later names**: the guide says that after sales in 1947 and later, she was apparently renamed *Seadrake* (1952), *Phoenix* (1954), *Anassa* (1957, Liberian flag), *Praxiteles* (1960) and *Dori* (1962), and notes that the research after 1947 is less complete. MARAD lists only the original name.
 
-Now an Underwater Archaeological Park and no-take marine reserve, the wreck rests on a sandy seabed. The stern top sits at 9 metres — accessible to snorkellers — with the bow at 20–21 metres.
+**Dimensions**: sources conflict. The heritage guide and Xray Mag give about 130 m; MARAD lists 441.5 ft (about 134.6 m). The figure of 7,176 is given as gross tons by MARAD and as cargo tonnage by the heritage guide.
+
+**Loss**: the heritage guide states that on a voyage from Emden to New Orleans carrying steel coils, the Dori sank on 16 January 1964 "800 metres from the church of São Roque", almost within sight of Ponta Delgada. It does not state a cause. Wikipedia's list of shipwrecks of 1964 says the Liberian-flagged ship sprang a leak and was beached near Ponta Delgada, then later exploded and sank, and lists the entry under 16 January while its table caption reads 18 January. The cause and exact sequence therefore remain reported inconsistently.
+
+The wreck lies on sand. The Azores government protected it as an underwater archaeological reserve by Regional Regulatory Decree 12/2012/A of 8 May 2012 (heritage guide); fishing is prohibited. Depths are reported differently: dive.visitazores.com gives the top of the stern at about 9 m and the bow at about 20 m (maximum 21 m, average 16 m); Azores Sub gives 9–20 m; the heritage guide gives 25 m; Xray Mag gives about 16 m. The stern is the most intact part, with larger structures, pipes and stairways toward the bow. She is about 5 minutes by boat from Ponta Delgada Marina or about 45 minutes from Vila Franca do Campo Marina.
 
 ## Site Information
 
@@ -30,23 +34,20 @@ Now an Underwater Archaeological Park and no-take marine reserve, the wreck rest
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 21 meters
-- **Typical Visibility**: 10–25 meters
+- **Typical Visibility**: Not reported by the sources reviewed
 - **Current**: Weak
-- **Best Time**: May to October
+- **Best Time**: June to October (Yachtway)
 
 ## Marine Life
 
-Clouds of small fish surround the stern; Moroccan white seabreams (*Diplodus cervinus*/*sargus*, spelling varies by source) gather around the boilers. Moray eels, octopuses, and nudibranchs inhabit the structure. Schools of pelagic fish are reported in the water column. The no-take reserve status supports denser populations than surrounding unprotected reef.
+dive.visitazores.com reports small fish around the stern with occasional shoals of pelagic fish, and schools of Moroccan white seabream (*Diplodus sargus cadenati*) gathering around the boilers; Azores Sub also reports seabreams around the boilers. Yachtway lists barracuda, dusky grouper and rays around the wreck.
 
 ## Tips and Recommendations
 
-- Considered the best dive on São Miguel by multiple local operators
-- Her exact WWII-era identity is disputed between sources — see note above
-- Only 5 minutes by boat from Ponta Delgada — convenient day-dive access
-- Underwater Archaeological Park and no-take marine reserve
-- Stern at 9 m is excellent for snorkelling; bow at 21 m for deeper exploration
-- Suitable for night dives
+- Listed as suitable for night dives and photography
+- Atlantic swell can close the site; the broken wreck has entanglement points (Yachtway)
 - Wreck penetration requires proper training and equipment
+- Water temperature of 16–24 °C reported by Yachtway
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/dori), [ScubaBoard](https://scubaboard.com/community/threads/ss-dori-sao-miguel-azores.638098/), [MARAD Vessel History Database – Thomas Donaldson](https://vesselhistory.marad.dot.gov/ShipHistory/Detail/11222), [MARAD Vessel History Database – Edwin L. Drake](https://vesselhistory.marad.dot.gov/ShipHistory/Detail/7751). Last updated 2026-08-25.*
+*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/dori), [Azores Underwater Heritage Guide (visitazores.com)](https://api.visitazores.com/sites/default/files/brochures/Guia%20Patrimonio%20Subauatico%20dos%20A%C3%A7ores..pdf), [MARAD Vessel History Database – Edwin L. Drake](https://vesselhistory.marad.dot.gov/ShipHistory/Detail/7751), [Wikipedia – List of shipwrecks in 1964](https://en.wikipedia.org/wiki/List_of_shipwrecks_in_1964), [Azores Sub](https://www.azoressub.com/en/dive-locations/), [Yachtway](https://yachtway.com/places-to-go/dori-sao-miguel/), [Xray Mag – Azores](https://old.xray-mag.com/content/azores). Last updated 2026-12-04.*

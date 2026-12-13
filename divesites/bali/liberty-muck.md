@@ -13,11 +13,11 @@ addedBy: osm_import
 
 # Liberty Muck
 
-A black sand muck dive adjacent to the famous USAT Liberty wreck in Tulamben, offering an entirely different experience from the wreck itself with outstanding critter diversity on the volcanic sand.
+A muck dive site in the Bali area.
 
 ## Overview
 
-Liberty Muck is the black sand area adjacent to the USAT Liberty wreck at Tulamben on Bali's northeast coast. While most divers visiting Tulamben head straight for the Liberty wreck, this neighbouring muck site offers exceptional critter diving on the volcanic sand bottom. The terrain consists of sand ridges running perpendicular to the shore, descending to approximately 28 meters. The dark sand provides habitat for an impressive array of small, unusual marine life that thrives independently of the wreck.
+Listed as a muck site with a reported maximum depth of 28 m and Intermediate difficulty. Terrain, access, conditions and marine life were not confirmed against site-specific sources, so none are described here.
 
 ## Site Information
 
@@ -26,37 +26,14 @@ Liberty Muck is the black sand area adjacent to the USAT Liberty wreck at Tulamb
 - **Site Type**: Muck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 28 meters
-- **Typical Visibility**: 15-25 meters
-- **Water Temperature**: 27-29°C
-- **Current**: Generally mild
-- **Best Time**: April to November (dry season)
 
 ## Marine Life
 
-The black sand at Liberty Muck supports remarkable critter diversity. Mimic octopus are found here -- masters of disguise that can imitate flatfish, lionfish, and sea snakes. Ornate ghost pipefish drift among debris and sea grass. Orangutan crabs cling to bubble corals, their hairy bodies providing effective camouflage. Garden eels form colonies in the sand, swaying in the current while feeding on plankton. The site hosts a wide variety of nudibranchs across the sand ridges and coral patches.
-
-## Dive Profile
-
-Enter from shore and descend onto the black sand slope away from the Liberty wreck. The bottom is characterized by sand ridges running perpendicular to the shoreline. Work along these ridges, scanning carefully for critters on and between them. The best critter hunting is typically in the 12-28 meter range. Move slowly and methodically -- the most rewarding subjects are well camouflaged against the dark sand.
-
-## Entry and Exit
-
-Shore entry from the beach at Tulamben, near the USAT Liberty wreck entry point. Walk into the water carrying fins and gear, and put fins on once waist-deep. Head away from the wreck toward the muck area. Exit at the same beach.
-
-## Tips and Recommendations
-
-- This dive is best done with a local guide who knows where the current critter residents are hiding
-- Move slowly and keep your eyes on the sand -- the best subjects are often the hardest to spot
-- Consider doing this as an alternative to a second Liberty wreck dive for variety
-- Night dives on the muck can be exceptional, with different species active after dark
+Bali's regional marine fauna applies to this area, but no site-specific marine-life reports were found for this site, so no species are listed here.
 
 ## Safety Considerations
 
-The entry over the rocky beach requires care, especially when carrying camera equipment. Maintain careful buoyancy control over the sand to avoid silt disturbance. The maximum depth of 28 meters limits bottom time on air, so plan gas management accordingly. The site is generally sheltered with mild currents.
-
-## Photography
-
-Liberty Muck is outstanding for macro photography. The black volcanic sand creates clean, dark backgrounds that highlight small, colourful subjects. Mimic octopus, ghost pipefish, and nudibranchs are the primary photographic targets. A macro lens (60mm or 100mm) and a focus light are essential. The garden eel colonies also make excellent subjects if approached slowly and patiently.
+Dive within your certification and training limits, and check current, surge and conditions with a local operator before diving.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving Web Site](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=880), [Bali AQua - Tulamben Diving](https://baliaqua.com/bali-dive-sites/tulamben-diving/). Last updated 2026-07-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-04.*

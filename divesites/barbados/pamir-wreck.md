@@ -13,47 +13,33 @@ addedBy: osm_import
 
 # Pamir Wreck
 
-A 160-foot (49-metre) former freighter sunk in 1985 off Barbados's north coast near Speightstown — sitting upright and intact at 15 metres, with an accessible air pocket inside and dense schools of Bermuda chub and blue chromis swarming the hull.
+A freighter of roughly 160-170 feet scuttled in 1985 off the northwest coast as an artificial reef, sitting upright and intact in about 15-18 m.
 
 ## Overview
 
-The Pamir is a former inter-island freighter and the sister ship of the Friars Craig (see separate entry). She was deliberately sunk in 1985 as an artificial reef off the northwest coast of Barbados near Almond Beach Village in St Peter parish — some distance north of Carlisle Bay. Sources give her length as approximately 160–165 feet (49–50 metres). She rests upright and intact on the sandy bottom; Caribbean Beat and Dive Hightide put her maximum depth at roughly 55–60 feet (17–18 metres), somewhat deeper than earlier figures used on this page, so the depth range below has been widened accordingly. The wreck has developed productive colonisation: gorgonians and whip corals have established on the hull, and large fish schools congregate around the structure. The upright position makes navigation straightforward. Visibility averages 15–25 metres. Water temperature is 26–28°C.
+The Pamir is a freighter deliberately sunk as an artificial reef off the northwest coast of Barbados. Caribbean Beat places her a few hundred yards off Almond Beach Village, St Peter; Scuba Diving Earth describes her as scuttled on the NW coast and notes that the area near Speightstown suits night dives. She is described as a sister ship of the Friars Craig (Dive Hightide, Caribbean Beat, Totally Barbados).
+
+**Sinking date.** Caribbean Beat, Totally Barbados and Scuba Diving Earth give 1985 (purposely scuttled); Reefers and Wreckers says the early 1980s and Ins and Outs of Barbados the 1980s.
+
+**Length.** Reported as 160 ft (Caribbean Beat), 165 ft (Dive Hightide, Barbados.org, Barbados Pocket Guide, Reefers and Wreckers), 170 ft (Totally Barbados) and 52 m / about 171 ft (Scuba Diving Earth).
+
+**Depth.** Reported as 55 ft (Caribbean Beat), 60 ft (Dive Hightide, Barbados.org, Barbados Pocket Guide), 40-50 ft (Totally Barbados), 9-15 m (Scuba Diving Earth) and 18 m (Wikivoyage). She is reported to rest upright and intact on sand near the reef edge (Caribbean Beat). Scuba Diving Earth reports large holes in the hull and a small air pocket inside that allows one diver at a time to surface.
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 9–18 m |
-| Difficulty | Beginner |
-| Entry Type | Boat |
-| Site Type | Wreck |
-| Visibility | 15–25 m |
-| Current | Light |
-| Water Temp | 26–28°C |
+- **Location**: Northwest coast, off Almond Beach Village near Speightstown
+- **Entry Type**: Boat dive
+- **Site Type**: Wreck dive
+- **Difficulty Level**: Beginner
+- **Maximum Depth**: 18 meters
 
 ## Marine Life
 
-The Pamir is particularly noted for its fish aggregations. Hundreds of Bermuda chub and blue chromis school around the wreck, creating dramatic fish-in-motion photographs. Gorgonians and whip corals cover sections of the hull. Garden eels inhabit the sandy bottom around the wreck. The surrounding reef edge attracts the reef fish community typical of Barbados's north coast. Hawksbill turtles patrol the area.
+Reported sightings at the wreck: huge gorgonians and whip corals on the hull and hundreds of Bermuda chub and blue chromis schooling around her (Caribbean Beat); spotted eagle rays, garden eels on the sand and encrusting sponges and corals (Scuba Diving Earth). Totally Barbados reports a black coral colony, sea fans, sergeant majors, white frogfish, squid and large pelagic fish; these accounts were not corroborated by the other sources.
 
-## Dive Profile
+## Notes for Divers
 
-Descent to the wreck deck at 5–8 metres and systematic exploration from bow to stern, dropping to the sandy base at 15 metres. The upright position makes navigation intuitive. Bottom time is very comfortable at this depth. Safety stop at the upper deck.
-
-## Entry and Exit
-
-Boat dive from north coast Barbados operators. The Pamir is typically paired with its sister ship Friars Craig (further south) for two-tank north/south wreck days, or combined with nearby reef sites.
-
-## Tips and Recommendations
-
-The Bermuda chub schools are the visual highlight — approach slowly to avoid scattering them. Dive Hightide, operating from the north coast, includes the Pamir regularly on dive programs and knows current wreck conditions. Combine with a nearby reef site for a two-tank day.
-
-## Safety Considerations
-
-Standard wreck diving precautions apply. Do not enter enclosed spaces without wreck training. DSMB required. Light currents are possible on the north coast.
-
-## Photography
-
-The dense chub and chromis schools swarming the Pamir hull are the defining photographic image — wide-angle shots of the school against the hull in the blue water are possible at this depth. Gorgonian close-ups and garden eel portraits on the sandy bottom are secondary subjects.
+- Dive Hightide and Totally Barbados rate her suitable for beginners through advanced divers; she is described as a favourite with newer divers (Ins and Outs of Barbados).
+- Do not enter the hull or the air pocket without wreck training and equipment.
 
 ---
-*Sources: [Caribbean Beat](https://www.caribbean-beat.com/issue-44/shipwrecks-ahoy), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Scuba Diving Earth](https://www.scubadivingearth.com/blogs/blog/is-barbados-good-for-scuba-diving-7-great-dive-sites-for-beginners). Last updated 2026-07-17.*
+*Sources: [Caribbean Beat](https://www.caribbean-beat.com/issue-44/shipwrecks-ahoy), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Scuba Diving Earth](https://www.scubadivingearth.com/blogs/blog/is-barbados-good-for-scuba-diving-7-great-dive-sites-for-beginners), [Totally Barbados (wrecks)](https://totallybarbados.com/articles/sports/scuba-diving/wreck), [Barbados Pocket Guide](https://www.barbadospocketguide.com/barbados-attractions/shipwrecks.html), [Barbados.org dive sites](https://barbados.org/divesite.htm), [Reefers and Wreckers](https://scubadiving.bb/dive/), [Ins and Outs of Barbados](https://www.insandoutsbarbados.com/articles/the-shipwreck-capital-of-the-caribbean), [Wikivoyage: Diving in Barbados](https://en.wikivoyage.org/wiki/Diving_in_Barbados). Last updated 2026-12-04.*

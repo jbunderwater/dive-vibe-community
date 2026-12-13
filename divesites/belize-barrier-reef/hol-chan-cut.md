@@ -13,13 +13,13 @@ addedBy: osm_import
 
 ## Hol Chan Cut
 
-Hol Chan Cut is a drift dive through the natural break in Belize's barrier reef at the heart of Hol Chan Marine Reserve, established in 1987 as Belize's first protected marine area.
+Hol Chan Cut is a shallow channel through the barrier reef in Hol Chan Marine Reserve off Ambergris Caye, Belize's first marine reserve (established 1987).
 
 ## Overview
 
-Hol Chan is Mayan for "little channel," and the Cut is exactly that: a natural break in the barrier reef approximately 23 metres wide and 9 metres deep, near the southern tip of Ambergris Caye. The channel connects the open Caribbean to the inner lagoon, and tidal currents flow through it continuously — divers enter at the seaward end and let the current carry them through the cut, making this primarily a drift dive despite its shallow maximum depth of 9 metres. Depending on the tide, the current ranges from a gentle push to a strong flow that requires confident buoyancy control. The mandatory reserve guide leads divers through the best of the site.
+Hol Chan is Mayan for "little channel." Wikipedia gives the Cut as about 23 metres wide and 9 metres deep, and Dive The World and Duikersgids.nl likewise give a depth of about 9 metres. Dive The World describes gorgonian sea fans and sponges on the channel walls and notes that strong currents can occur, advising weaker swimmers to dive at slack tide; Duikersgids.nl rates the current as limited, so conditions evidently vary with the tide. Duikersgids.nl states that all dives must be made with a guide. Dive The World places the site about 4 miles from San Pedro. More experienced divers can follow the drop-off at the seaward side (Dive The World).
 
-Nearly four decades of no-take protection have produced exceptional marine density. Over 160 species of fish have been recorded in the reserve alongside 40 types of coral, three species of sea turtle, three marine mammals (including West Indian manatees), and five species of sponge. The channel walls are covered with elkhorn, staghorn, brain, and star coral, and rocky grottos along the edges shelter creatures seeking respite from the current.
+Reserve-wide figures from Wikipedia: over 160 fish species, 40 types of coral, 5 sponge species, three sea turtle species and three marine mammal species (short-beaked common dolphin, pantropical spotted dolphin and West Indian manatee, the manatee a rare visitor).
 
 ## Site Information
 
@@ -31,7 +31,7 @@ Nearly four decades of no-take protection have produced exceptional marine densi
 
 ## Marine Life
 
-Confirmed sightings in the Cut include nurse sharks, green sea turtles, hawksbill turtles, loggerhead turtles, spotted eagle rays, southern stingrays, green moray eels, horse-eye jacks, blue-striped grunts, yellowtail snappers, Bermuda chubs, black groupers, queen parrotfish, and spiny lobster. The channel's current concentrates baitfish, which in turn draws barracuda.
+Species reported specifically for the Cut: spotted eagle rays and southern stingrays at the bottom of the channel, lobsters, moray eels and sea anemones among the rocky outcrops, plus jacks, groupers, snappers and barracuda (Wikipedia). Dive The World adds turtles, crabs, permit and tarpon in the mid-water flow, and grunts, sailor's choice, dog and cubera snapper, black grouper and schoolmasters along the walls. Duikersgids.nl diver logs record nurse sharks, green moray eels, parrotfish, striped reef octopus and tube worms.
 
 ---
-*Sources: [Wikipedia – Hol Chan Marine Reserve](https://en.wikipedia.org/wiki/Hol_Chan_Marine_Reserve), [Hol Chan Marine Reserve Official Site](https://www.holchanmarinereserve.org/zones/), [Atlas & Boots – Diving Hol Chan](https://www.atlasandboots.com/travel-blog/diving-hol-chan-marine-reserve-belize/), [Dive The World – Ambergris Caye](https://www.dive-the-world.com/diving-sites-belize-ambergris-caye.php). Re-checked 2026-07-19: all facts (cut dimensions, 1987 establishment, species counts) reconfirmed against current Wikipedia text, no changes required. Last updated 2026-07-19.*
+*Sources: [Wikipedia – Hol Chan Marine Reserve](https://en.wikipedia.org/wiki/Hol_Chan_Marine_Reserve), [Dive The World – Ambergris Caye](https://www.dive-the-world.com/diving-sites-belize-ambergris-caye.php), [Duikersgids.nl – Hol Chan Cut](https://www.duikersgids.nl/en/dive-spots/hol-chan-cut). Last updated 2026-12-04.*

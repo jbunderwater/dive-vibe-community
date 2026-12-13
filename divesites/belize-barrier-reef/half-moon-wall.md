@@ -3,7 +3,7 @@ name: Half Moon Wall
 lat: 17.2082863
 lng: -87.5358197
 difficulty: Advanced
-maxDepth: 40
+maxDepth: 42
 entryType: boat
 siteType: wall
 ref: null
@@ -13,13 +13,11 @@ addedBy: osm_import
 
 ## Half Moon Wall
 
-Half Moon Wall is a dramatic drop-off on the southeast corner of Lighthouse Reef Atoll, widely cited by dive operators as one of the best wall dives in Belize.
+Half Moon Wall is a drop-off beside Half Moon Caye on the southern end of Lighthouse Reef Atoll, widely rated among the best wall dives in Belize.
 
 ## Overview
 
-Half Moon Wall at Lighthouse Reef Atoll is widely regarded as one of the best wall dives in Belize. The reef crest is crowned with a thick forest of staghorn coral above a sandy shelf, PADI records a typical recreational maximum around 18 metres, while the wall face itself — draped in gorgonian sea fans and sponges — continues far deeper; broader Lighthouse Reef sources describe the site's full depth range as roughly 6–42 metres. Garden eels burrow in the sandy shelf, and PADI notes neck crabs camouflaged on the sea fans along with nudibranchs on the wall face.
-
-Caribbean reef sharks, sea turtles, groupers, and spotted eagle rays are reported regularly by PADI's own site listing, and Scuba.com notes occasional white tip and bull sharks passing in deeper water off the wall. Manta rays are occasionally sighted at the sandy flats (per Scuba.com), though sources disagree on seasonality: a Dive The World guide to Half Moon Caye's seasonal marine life reports peak manta activity November through April at a location it calls "Manta Wall" within the Half Moon Caye area — it is not confirmed whether this refers to this exact site or a separate nearby wall, so treat the November–April season as regional rather than site-specific. Whale sharks are more reliably documented: the Belize Whale Shark Monitoring Program (supported by ECOMAR) and Dive The World both report whale sharks passing Lighthouse Reef during the April and May full-moon periods when snapper spawn draws them to the atoll.
+The dive begins over sand flats near 15 metres; a band of staghorn coral crowns the reef top, which rises to within about 6 metres of the surface, above a sandy shelf and a second staghorn barrier at roughly 40-50 feet (12-15 m) where gaps lead to the seaward drop-off (Scuba.com, Dive The World). Scuba.com gives a depth range of 6-42 metres; ourbelizevacation.com describes the wall as running to "unlimited" depth. Spurs and grooves, tunnels and swim-throughs are reported along the wall (ourbelizevacation.com, Dive The World). Sources place the site on the south side of Half Moon Caye (Scuba.com) or the east side (ourbelizevacation.com). Current is none to minimal and visibility around 30 metres or more (Scuba.com, ourbelizevacation.com). Both Scuba.com and ourbelizevacation.com rate the site Intermediate. Dive The World pairs it with nearby Chain Wall, about 500 m to the west.
 
 ## Site Information
 
@@ -27,11 +25,11 @@ Caribbean reef sharks, sea turtles, groupers, and spotted eagle rays are reporte
 - **Entry Type**: Boat dive
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 40 meters
+- **Maximum Depth**: 42 meters
 
 ## Marine Life
 
-Caribbean reef sharks, sea turtles, groupers, and spotted eagle rays are the marine life most consistently reported at this site (PADI). Garden eels inhabit the sandy shelf at the top of the wall, and neck crabs and nudibranchs are found along the wall face. White tip and bull sharks are occasionally seen in deeper water off the wall (Scuba.com). Whale sharks pass through Lighthouse Reef in April and May during snapper spawn events (Dive The World, ECOMAR-supported monitoring program). Manta rays are occasionally sighted at the sandy flats, but their reported November–April peak season is documented for the broader Half Moon Caye area rather than confirmed for this specific site — confirm current manta activity with local operators before visiting specifically for that encounter.
+Sand flats and shelf: garden eels, conch, sea hares, torpedo rays and occasional spotted eagle rays (Dive The World, Scuba.com, ourbelizevacation.com), with nurse sharks and large stingrays in the sandy valleys (ourbelizevacation.com). Reef and wall: grouper, angelfish and butterflyfish (Scuba.com), black groupers, green and hawksbill turtles and Caribbean reef sharks (Dive The World). Scuba.com and ourbelizevacation.com report occasional manta rays, and Scuba.com mentions white tip and bull sharks in deeper water.
 
 ---
-*Sources: [PADI - Half Moon Wall](https://www.padi.com/dive-site/belize/half-moon-wall/), [Scuba.com - Half Moon Caye Wall](https://www.scuba.com/blog/moon-caye-wall-lighthouse-reef-belize/), [Dive the World - Lighthouse Reef](https://www.dive-the-world.com/diving-sites-belize-lighthouse-reef.php), [Dive the World - Half Moon Caye Seasonal Marine Life](https://www.dive-the-world.com/posts/lighthouse/belize-half-moon-caye-seasonal-marine-life.php). Re-checked 2026-07-19: removed Hamanasi Resort as a source (that page describes Hamanasi's own South Water Caye dive sites, not Lighthouse Reef, and does not mention this site) and ScubaBoard (no site-specific thread located); softened the manta ray seasonality claim after direct source review found it not clearly tied to this exact site; added neck crab, nudibranch, and white tip/bull shark details confirmed directly by PADI and Scuba.com. Last updated 2026-07-19.*
+*Sources: [Scuba.com – Half Moon Caye Wall](https://www.scuba.com/blog/moon-caye-wall-lighthouse-reef-belize/), [Dive The World – Lighthouse Reef](https://www.dive-the-world.com/diving-sites-belize-lighthouse-reef.php), [Our Belize Vacation](http://www.ourbelizevacation.com/divinglighthousereefatoll.html). Last updated 2026-12-04.*

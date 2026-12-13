@@ -13,40 +13,38 @@ addedBy: osm_import
 
 ## Lava Flow
 
-Lava Flow is a coral reef site on the northern flank of Gunung Api, the active volcano that rises from the Banda Sea. The 1988 eruption sent lava cascading into the ocean, and the coral recovery on the volcanic substrate is one of the most studied reef regeneration events in the region. A peer-reviewed survey of the site found coral colonies — including tabulate Acropora ("table" corals) — reaching over 90 cm in diameter and covering more than 60% of the substrate within just five years of the eruption, an exceptionally fast colonization rate for reef-building coral.
+Lava Flow is a reef dive on Gunung Api, the volcano that rises beside Banda Neira. Bottles Up Diving, Dive The World and X-Ray Mag all describe a 1988 eruption that sent lava into the sea and coral that has since regrown over the lava. Bottles Up Diving describes a lava flow about 200 m wide. IDN Times places it north of Gunung Api, about 25 minutes by boat.
 
 ## Overview
 
-The black volcanic substrate has been colonised by fast-growing coral. The site showcases staghorn, plate, table, and cabbage-leaf corals at densities that drew the original scientific survey of the lava flow; a dive operator guide describes the coral here as having grown roughly three times faster than typical post-disturbance recovery. Table corals reach notable size across the shallower sections, while deeper areas (20–30 m) feature fusilier aggregations. The dark lava rock creates a striking visual contrast against the coral growth.
-
-Mandarinfish (*Synchiropus splendidus*) are reported in the coral rubble at Lava Flow by one liveaboard operator, which schedules dusk dives here to catch the mating display — though Mandarin City in Banda Neira harbour remains the far better-documented and more reliable site for this behaviour, with multiple independent sources confirming mandarinfish there. Napoleon wrasse, batfish, and mobula rays are reported at Lava Flow by multiple sources.
+Dive The World reports table, finger, bottlebrush and acropora corals in the shallows, with cabbage-leaf corals taking over from about 20 to 35 m. X-Ray Mag describes immense fields of staghorn coral, plate coral formations and large pink barrel sponges. A Lovely Planet reports coral that grew about three times as fast after the eruption, attributed there to nutrients in volcanic ash. Calico Jack Charters describes the terrain under the volcano as unusual lava-burned topography and lists it as a muck-style dive; Neptune Liveaboards describes plate corals from 5 to 30 m. Neptune Liveaboards also says some operators treat Lava Flow and Pohon Miring as the same site, whereas other sources list them separately.
 
 ## Dive Profile
 
-A gently sloping reef from the shallows to around 30 m. The shallower sections (3–15 m) hold the densest coral formations. Deeper areas transition to more open substrate with scattered coral blocks and fusilier schools. The site is accessible as both a day dive from Banda Neira and as a liveaboard stop, but — like all Banda Sea sites — is rated Advanced in line with the destination's remote, liveaboard-only character.
+Shallows with dense coral, then deeper reef to about 35 m (Dive The World). Pelagics visit during upwelling (Bottles Up Diving). Current is described as calm by Neptune Liveaboards; other sources do not state a current.
 
 ## Marine Life
 
-- Fusiliers (dense schools, multiple sources)
-- Napoleon wrasse, batfish (round and pinnate species reported)
-- Mobula rays, dogtooth tuna, blue trevally
-- Clown and black triggerfish, green-snout parrotfish
-- Cuttlefish
-- Mandarinfish (reported by one source at Lava Flow; Mandarin City in Banda Neira harbour is the primary, best-documented mandarinfish site)
-- No site-specific reports of additional species beyond those listed above were found; regional Banda Sea fauna (see destination overview) may also be present but is not confirmed for this specific site
+Site-specific reports (Bottles Up Diving, Dive The World, X-Ray Mag, All Star Liveaboards):
+
+- Slender fusiliers, anthias, damselfish
+- Green-snout parrotfish, slingjaw wrasse, large Napoleon wrasse
+- Clown and black triggerfish, cuttlefish, longnose hawkfish
+- Round and pinnate batfish, mobula rays, dogtooth tuna, blue trevally
+- Chromis (X-Ray Mag)
+- Mandarinfish (All Star Liveaboards names Lava Flow as one of the best places for them; the well-known mandarinfish site in Banda Neira is the harbour frontage)
 
 ## Entry / Exit
 
-Boat dive from liveaboard or from Banda Neira-based operators. The site is within reach of day-trip boats from Banda Neira.
+Boat dive, reachable as a day trip from Banda Neira.
 
 ## Tips
 
-- Schedule a dusk or late-afternoon dive if hoping to see mandarinfish, though Mandarin City is the more reliable choice for that behaviour
-- The shallow sections (3–10 m) have the densest coral and reward slow, careful exploration to avoid contact with the fast-growing formations
+- Keep clear of the coral; the formations are fast-growing and fragile
 
 ## Photography
 
-One of the Banda Sea's premier wide-angle reef photography sites — the black lava contrasts vividly with colourful coral formations. Dusk dives offer macro opportunities if mandarinfish are present.
+Dark lava against colourful coral suits wide-angle reef photography.
 
 ---
-*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [All Star Liveaboards - Banda Sea Guide](https://allstarliveaboards.com/banda-sea-dive-liveaboard-forgotten-islands/), [Merapi Tours - Banda Archipelago Dive Spots](https://www.merapitours.com/indonesia/moluccas/dive-spots-banda-archipelago), [A Lovely Planet - Banda Islands Diving Guide](https://www.alovelyplanet.com/banda-islands-diving-guide/), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [Tomascik et al., "Rapid coral colonization of a recent lava flow following a volcanic eruption, Banda Islands, Indonesia," Coral Reefs (via ResearchGate)](https://www.researchgate.net/publication/225976451_Rapid_coral_colonization_of_a_recent_lava_flow_following_a_volcanic_eruption_Banda_Islands_Indonesia). Last updated 2026-07-17.*
+*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [All Star Liveaboards - Banda Sea](https://allstarliveaboards.com/banda-sea-dive-liveaboard-forgotten-islands/), [A Lovely Planet - Banda Islands Diving Guide](https://www.alovelyplanet.com/banda-islands-diving-guide/), [Bluewater Dive Travel - Banda Sea](https://www.bluewaterdivetravel.com/banda-sea-diving), [IDN Times - Spot Diving Banda Neira](https://www.idntimes.com/travel/destination/spot-diving-paling-populer-di-banda-neira-00-8dwnx-8xhcjd), [Neptune Liveaboards - Best Dive Sites Banda Sea](https://www.neptuneliveaboards.com/blog/best-dive-sites-banda-sea/), [Calico Jack Charters - Diving Banda](https://www.calicojackcharters.com/diving-banda/). Last updated 2026-12-04.*

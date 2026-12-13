@@ -3,7 +3,7 @@ name: Bell Buoy Reef
 lat: 13.11
 lng: -59.61
 difficulty: Intermediate
-maxDepth: 22
+maxDepth: 21
 entryType: boat
 siteType: reef
 ref: null
@@ -13,47 +13,28 @@ addedBy: osm_import
 
 # Bell Buoy Reef
 
-A large dome-shaped reef on Barbados's southwest coast named for the navigation buoy above — featuring impressive 8-foot brown coral tree forests, gorgonians, and good fish populations in a well-lit, photogenic setting.
+A dome-shaped reef with brown coral "tree forests", described by operators as suitable for a range of experience levels.
 
 ## Overview
 
-Bell Buoy Reef is a large, rounded reef structure on Barbados's southwest coast, named for the navigation bell buoy that marks its position. Dive Hightide describes it as a dome-shaped reef ranging from 35 to 70 feet (10 to 22 metres), featuring "huge 8ft brown coral tree forests" and gentle sloping coral formations — among the most distinctive reef structures on Barbados's west coast. Barbados.org notes "brown coral forests, sloping corals and schools of fish." The site has educational value and is used by dive operators for reef ecology instruction. Visibility averages 20–30 metres. Water temperature is 26–28°C.
+Bell Buoy is described as an almost round, dome-shaped reef with brown coral "tree forests" up to 8 ft (Dive Hightide) and "brown coral forests, sloping corals and schools of fish" (Barbados.org). Dive Hightide lists depths as 20-60 ft in one entry and 35-70 ft in another; Barbados.org gives 20-60 ft. The sources consulted do not agree on where the reef lies, and the coordinates in this record have not been confirmed against a chart.
+
+Only two sources that were checked directly (Dive Hightide and Barbados.org) describe this site; it is not listed on the Barbados Blue reef-diving page.
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 10–22 m |
-| Difficulty | Intermediate |
-| Entry Type | Boat |
-| Site Type | Reef |
-| Visibility | 20–30 m |
-| Current | Light to moderate |
-| Water Temp | 26–28°C |
+- **Location**: Not consistently placed by sources
+- **Entry Type**: Boat dive
+- **Site Type**: Reef
+- **Difficulty Level**: Intermediate
+- **Maximum Depth**: 21 meters
 
 ## Marine Life
 
-Bell Buoy Reef is known for its assemblage of smaller reef fish and invertebrates rather than large pelagic encounters. The brown coral tree forests and gorgonian growth host brown and blue chromis in large numbers. Angelfish, parrotfish, and chromis school throughout the structure. The dome's crevices and overhangs shelter lobsters and morays. Hawksbill turtles patrol the upper reef sections. The abundant gorgonian growth and good natural light at this depth make it a noted photography site.
+Dive Hightide reports brown and blue chromis, angelfish, parrotfish and gorgonian trees; Barbados.org reports schools of fish. No other site-specific marine life reports were found.
 
-## Dive Profile
+## Notes for Divers
 
-Descent to the reef top at 10 metres and exploration of the dome structure, working outward and downward through the coral tree formations to 18–22 metres. The circular reef shape allows complete circumnavigation. Safety stop at the reef crest.
-
-## Entry and Exit
-
-Boat dive from Bridgetown-area operators. Giant stride entry; DSMB required. Often combined with Carlisle Bay wrecks or Dottin's Reef for a two-tank day.
-
-## Tips and Recommendations
-
-The bell buoy above the site acts as a surface reference throughout the dive. The coral tree forests are the signature feature — take time to explore their structure and the fish sheltering within. Photography benefits from the abundant natural light at moderate depth.
-
-## Safety Considerations
-
-DSMB required for open-water ascent. Moderate current is possible on the exposed southwest side. Monitor depth on the outer rim of the dome.
-
-## Photography
-
-Bell Buoy Reef's combination of dramatic coral tree formations, gorgonian growth, and good natural light makes it one of Barbados's better reef photography sites. Coral tree close-ups and chromis schools against the reef structure are the defining images. Natural light is excellent throughout the depth range.
+- A third independent source was not found; verify conditions with a local operator.
 
 ---
-*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados.org](https://barbados.org/divesite.htm), [Barbados Blue](https://divebarbadosblue.com/scuba-diving/barbados-dive-sites/reef-diving). Re-confirmed on re-audit — all three sources independently list "Bell Buoy." Last updated 2026-07-17.*
+*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados.org dive sites](https://barbados.org/divesite.htm). Last updated 2026-12-04.*

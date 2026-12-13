@@ -13,36 +13,32 @@ addedBy: osm_import
 
 # Baixa da Barca
 
-One of three submerged reefs in the Pico–Faial Channel — massive schools of blue jack mackerel draw devil rays and ocean sunfish to 55 metres of open-Atlantic water.
+One of three submerged reefs in the Pico–Faial Channel, reserved for experienced divers, with schools of blue jack mackerel that attract larger pelagic species.
 
 ## Overview
 
-Baixa da Barca is one of three submerged rocky reefs in the Pico–Faial Channel, located 2 nautical miles north of the Madalena Islets and approximately 20 minutes by boat from Porto da Madalena. The shallowest peak sits at 20 metres; corridors and platforms extend from 30 to 50 metres, with a maximum depth of 55 metres. The site is reserved for experienced divers due to depth and moderate-to-strong currents.
-
-The defining feature is massive schools of blue jack mackerel (*Trachurus picturatus*) which aggregate over the reef and attract devil rays (*Mobula tarapacana*), ocean sunfish (*Mola mola*), and pelagic predators. The volcanic geology offers interesting swim-throughs and corridors alongside the main pelagic action.
+dive.visitazores.com describes Baixa da Barca as a coastal reef, one of three in the Pico–Faial Channel, about 2 nautical miles north of the Madalena Islets and about 20 minutes by boat from Porto da Madalena. Average depth is 30 m and maximum depth 55 m. The shallowest peak is about 20 m, and corridors and platforms lie along the flank at 30–50 m. DiveAzores gives a different profile, describing a pinnacle with a large plateau starting at 17 m and a depth range of 17–40 m. Currents are moderate to strong (dive.visitazores.com) and Portugal Dive reports strong currents; the site is described as challenging and reserved for the most experienced divers, with Advanced Open Water listed as the required level.
 
 ## Site Information
 
-- **Location**: Pico–Faial Channel, 2 NM north of Madalena Islets, Azores
+- **Location**: Pico–Faial Channel, 2 nautical miles north of the Madalena Islets, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 55 meters
-- **Typical Visibility**: 20–40 meters
+- **Typical Visibility**: Not reported by the sources reviewed
 - **Current**: Moderate to strong
-- **Best Time**: June to October
+- **Best Time**: Not reported by the sources reviewed (Portugal Dive notes that pelagic sightings depend on the time of year)
 
 ## Marine Life
 
-Yellowmouth barracudas (*Sphyraena viridensis*), Almaco jacks (*Seriola rivoliana*), Atlantic bonitos (*Sarda sarda*), dusky groupers (*Epinephelus marginatus*), forkbeards (*Phycis phycis*), barred hogfish (*Bodianus scrofa*), island groupers (*Mycteroperca fusca*), and red scorpionfish (*Scorpaena scrofa*). The highlight is massive schools of blue jack mackerel attracting devil rays and ocean sunfish.
+dive.visitazores.com reports, near the peak and seasonally, yellowmouth barracudas, Almaco jacks and Atlantic bonitos; along the flank at 30–50 m, dusky groupers, forkbeards, barred hogfish, island groupers and red scorpionfish. Large schools of blue jack mackerel (*Trachurus picturatus*) draw devil rays (*Mobula tarapacana*), ocean sunfish (*Mola mola*) and other pelagic species. DiveAzores reports large shoals of jacks and barracudas plus dusky groupers.
 
 ## Tips and Recommendations
 
-- Advanced Open Water minimum required — depth and currents
-- The blue jack mackerel schools are the main attraction; they draw pelagics from the open water column
-- Devil rays and ocean sunfish are the headline encounters
-- 20 minutes by boat from Porto da Madalena, Pico
-- Combine with other Pico–Faial Channel dives (Baixa do Sul, Baixa do Norte) for a full day
+- Technical diving is listed as suitable (Portugal Dive, dive.visitazores.com)
+- Pelagic encounters vary by season
+- Water temperature of 16–24 °C reported by Portugal Dive
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/baixa-da-barca), [DiveAzores](https://www.diveazores.net/dive-sites/), [Dive Worldwide – Pico](https://www.diveworldwide.com/locations/pico). Last updated 2026-08-25.*
+*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/baixa-da-barca), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/baixa-da-barca-69.html), [DiveAzores](https://www.diveazores.net/dive-sites/). Last updated 2026-12-04.*

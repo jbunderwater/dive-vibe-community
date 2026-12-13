@@ -13,11 +13,11 @@ addedBy: osm_import
 
 ## Bat Cave
 
-Arguably the finest dive at Menjangan Island — a dramatic wall with cave entrances at 9–12 m sheltering diverse reef life.
+A coral and sponge reef with caves and crevices at Bat Cave Point, Menjangan Island.
 
 ## Overview
 
-Bat Cave Point sits on the eastern wall of Menjangan Island, inside West Bali National Park, and is widely regarded as the island's best dive. Small bats inhabit the caves at the waterline, giving the site its name; the underwater cave crevasses begin at around 9 metres and are a haven for invertebrates and critters. The wall drops vertically to beyond 40 metres and is draped in gorgonian sea fans, whip corals, and large barrel sponges. Strong head-on currents sweep in nutrient-rich water, producing dense fish aggregations throughout the water column. The site typically serves as the continuation dive from Pos 2, with divers drifting west along the wall until they reach the cave entrances.
+Bali Fun Diving gives 3 m to around 40 m, with crevices and caves at 9 to 12 m and strong currents; another search result cites depths up to 60 m, so the depth range varies by source. PADI lists Bat Cave among Menjangan's most popular sites.
 
 ## Site Information
 
@@ -26,37 +26,14 @@ Bat Cave Point sits on the eastern wall of Menjangan Island, inside West Bali Na
 - **Site Type**: Cave/cavern
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 40 meters
-- **Typical Visibility**: 15–30 m
-- **Current**: Moderate to strong; head-on current from the east
-- **Best Time**: April to November (dry season, best visibility)
 
 ## Marine Life
 
-Cave crevasses shelter nudibranchs, electric clams, moray eels, and small crustaceans. The open wall hosts schools of bluefin trevally, bigeye trevally, and fusiliers. Blacktip reef sharks patrol the deeper sections, and octopus are commonly spotted in overhangs. Pygmy seahorses hide in the gorgonians between 20–30 m, and the occasional whale shark has been reported drifting past during certain seasons.
-
-## Dive Profile
-
-Begin the dive at Pos 2 and drift southwest along the wall to Bat Cave Point. The wall starts at 3 m and plunges beyond recreational limits; most divers stay between 10–25 m where coral density and fish life are greatest. The cave entrances at 9–12 m are the highlight — explore them safely without penetrating beyond the light zone. Ascend slowly along the wall and conduct a 3-minute safety stop at 5 m before surfacing.
-
-## Entry and Exit
-
-Access by traditional jukung boat from Labuhan Lalang jetty in West Bali National Park. Entry via giant stride or back roll. Currents can run strong; follow the dive briefing on entry timing relative to the current direction. Deploy an SMB during ascent for boat pickup in open water.
-
-## Tips and Recommendations
-
-- Dive this site as a continuation from Pos 2 for a long, memorable drift along the wall
-- Bring a torch to illuminate the cave recesses and reveal cryptic critters
-- Check pygmy seahorse colonies on gorgonians around 22–25 m
-- Nitrox is available from most Menjangan operators and extends bottom time
-- Visit in the morning for the best light angles on the wall and clearest water
+Bali Fun Diving names bigeye and bluefin trevallies and sometimes blacktip reef sharks, with sea fans, soft corals and sponges.
 
 ## Safety Considerations
 
-Currents can be strong and unpredictable, particularly on incoming tides. Do not penetrate the cave beyond natural light. Always dive with a buddy and carry an SMB. Down-currents are possible near the deep wall sections — maintain positive buoyancy and do not chase depth. Dive within your certification limits.
-
-## Photography
-
-The cave entrances provide dramatic silhouette shots with ambient light streaming from above. Wide-angle lenses suit the wall sections with large gorgonians, while macro photographers will find electric clams, nudibranchs, and pygmy seahorses inside the cave crevasses. Morning dives produce the best water column colour.
+Strong currents are reported at this point. Dive within your certification and training limits, and check current, surge and conditions with a local operator before diving.
 
 ---
-*Sources: [Dive Concepts - Bat Cave Menjangan](https://diveconcepts.com/bali/spot-bat-cave.php), [Geko Dive Bali - Menjangan](https://gekodivebali.com/en/bali-dive-sites/menjangan), [Bali Fun Diving - Menjangan](https://www.balifundiving.com/bali-diving-site/menjangan-island/), [PADI - Menjangan Island](https://www.padi.com/diving-in/indonesia/menjangan-island/). Last updated 2026-07-17.*
+*Sources: [Bali Fun Diving - Menjangan Island](https://balifundiving.com/bali-dive-sites/menjangan-island/), [PADI - Menjangan Island](https://padi.com/diving-in/indonesia/menjangan-island). Last updated 2026-12-04.*

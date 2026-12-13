@@ -13,40 +13,41 @@ addedBy: osm_import
 
 ## Batu Kapal
 
-Batu Kapal ("Boat Rock" or "Ship Rock") is a pinnacle dive site north of Pulau Pisang in the Banda Islands. The main rock breaks the surface in a shape resembling a boat hull. Submerged pinnacles extend below — a plateau at around 5 m gives way to further pinnacles at 12 m and 15 m, then drops beyond 50 m — making this one of the deeper and more current-exposed sites in the Banda archipelago.
+Batu Kapal ("Ship Rock") is a pinnacle dive near Banda Neira. A rock breaks the surface in the shape of a boat hull, hence the name (Calico Jack Charters), and a series of pinnacles continues below. Sources describe it as strongly current-swept.
 
 ## Overview
 
-One operator (Merapi Tours) describes a roughly 15-metre-long swim-through lined with gorgonians at the site; this feature is not corroborated by the other sources consulted, so it should be treated as a single-source report rather than confirmed fact. What is consistently reported across sources is a series of pinnacles draped in orange gorgonians, barrel sponges, and deep-purple ellisella whip coral fans. Strong, shifting currents concentrate fish life on the pinnacle tops and flanks.
+Operators describe pinnacles and walls dressed in large gorgonian fans, barrel sponges and orange soft corals (Bottles Up Diving, Dive The World, Calico Jack Charters, X-Ray Mag). Bottles Up Diving also reports leather corals in the shallows and a colourful channel wall; X-Ray Mag mentions large colonies of black sun corals.
 
-Visibility at Batu Kapal is exceptional — sources report 40–50 m on good days, particularly between February and May. Strong and unpredictable currents mean diving is impossible at certain tidal states, and the site demands advanced diving skills.
+Dive The World says that when the current is running, Batu Kapal "acts like a magnet and pulls in the big pelagics". Bottles Up Diving describes it as known for strong currents, with visibility of about 30 m in November and 40 m or more from February to May. Neptune Liveaboards lists it as an Advanced pinnacle dive with strong current.
 
 ## Dive Profile
 
-Reef flat and plateau from 5 m, pinnacles at 12 m and 15 m dropping beyond 50 m. The 10–35 m range has the densest life. Currents change direction unpredictably — timing dives around slack water is recommended. Best visibility: February–May (40–50 m reported). Typical visibility: 20–30 m. Water temperature: 27–29°C.
+Depths differ between sources. Bottles Up Diving reports the main western pinnacle starting at about 8 m, with both pinnacles dropping beyond 50 m and an eastern channel at about 22 m. Dive The World reports the main pinnacle sloping to about 22 m, with other pinnacles reaching about 34 m and 40 m. Neptune Liveaboards gives a 10-30 m range. Current is strong.
 
 ## Marine Life
 
-- Redtooth triggerfish and blacklip butterflyfish (multiple sources)
-- Grey reef sharks and banded sea kraits (multiple sources)
-- Midnight snappers and bigeye bream
-- Giant and honeycomb moray eels in crevices
-- Napoleon wrasse (reported by Merapi Tours)
-- Potato cod, longnose emperors, yellow-tail barracuda, rainbow runners, anemonefish, surgeonfish (Dive The World)
-- Orange gorgonians, barrel sponges, and ellisella whip coral fans on the pinnacle flanks
-- No source consulted confirms bumphead parrotfish, eagle rays, or turtles specifically at this site — those species are reported at other nearby Banda sites but not documented here, so they have been removed from this listing
+Site-specific reports (Bottles Up Diving, Dive The World, Bluewater Dive Travel):
+
+- Grey reef sharks and banded sea kraits
+- Giant and honeycomb moray eels; potato cod
+- Redtooth triggerfish, blacklip butterflyfish
+- Midnight snappers, bigeye bream, longnose emperors, rainbow runners, yellowtail barracuda
+- Red fire gobies, blue goldtail demoiselles, anemonefish, surgeonfish
+- Octopus (Bottles Up Diving)
+- Neptune Liveaboards reports seasonal hammerheads, giant trevally and Napoleon wrasse
 
 ## Entry / Exit
 
-Boat dive from liveaboard or Banda Neira day-trip vessel. Strong currents mean entry and exit timing must be planned with the guide. Negative entries may be required on some dives.
+Boat dive. Entry and exit timing depends on the current; plan with a local guide.
 
 ## Safety
 
-Strong and unpredictable currents — this site is rated Advanced. A surface marker buoy (SMB) is essential. Dive with an experienced local guide who knows the current patterns. Diving may be impossible at some tidal states.
+Strong currents mean diving may not be possible at some tidal states. Carry a surface marker buoy and dive with a guide who knows the site.
 
 ## Photography
 
-The gorgonian- and sponge-covered pinnacles are a classic wide-angle subject. High-visibility periods (Feb–May) are ideal for wide-angle open-water work with schooling fish.
+The gorgonian- and sponge-covered pinnacles suit wide-angle photography, particularly in the high-visibility months reported by Bottles Up Diving.
 
 ---
-*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [Merapi Tours - Banda Archipelago Dive Spots](https://www.merapitours.com/indonesia/moluccas/dive-spots-banda-archipelago), [Bluewater Dive Travel - Banda Sea](https://www.bluewaterdivetravel.com/banda-sea-diving). Last updated 2026-07-17.*
+*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Bluewater Dive Travel - Banda Sea](https://www.bluewaterdivetravel.com/banda-sea-diving), [Neptune Liveaboards - Best Dive Sites Banda Sea](https://www.neptuneliveaboards.com/blog/best-dive-sites-banda-sea/), [Calico Jack Charters - Banda Dive Spots](https://calicojackcharters.com/dive-spots-banda/). Last updated 2026-12-04.*

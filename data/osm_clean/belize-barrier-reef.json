@@ -10,14 +10,14 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "wikipedia.org,holchanmarinereserve.org,atlasandboots.com,dive-the-world.com",
+    "validation_source": "wikipedia.org,dive-the-world.com,duikersgids.nl",
     "tags": {
       "name": "Hol Chan Cut",
       "sport": "scuba_diving",
       "tourism": "attraction",
       "validated": "true",
-      "validation_source": "wikipedia.org,holchanmarinereserve.org,atlasandboots.com,dive-the-world.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,dive-the-world.com,duikersgids.nl",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -26,12 +26,12 @@
     "lon": -87.6075978,
     "osm_id": 5484628121,
     "osm_type": "node",
-    "depth": 18,
+    "depth": 42,
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "belizedivehaven.com,divers-guide.com,padi.com,dive-the-world.com,itravelbelize.com",
+    "validation_source": "belizedivehaven.com,divers-guide.com,itravelbelize.com,ourbelizevacation.com",
     "tags": {
       "name": "Long Caye Aquarium",
       "name:es": "Acuario de Cayo Largo",
@@ -39,8 +39,8 @@
       "sport": "scuba_diving",
       "tourism": "attraction",
       "validated": "true",
-      "validation_source": "belizedivehaven.com,divers-guide.com,padi.com,dive-the-world.com,itravelbelize.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "belizedivehaven.com,divers-guide.com,itravelbelize.com,ourbelizevacation.com",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -49,20 +49,20 @@
     "lon": -87.5358197,
     "osm_id": 5484628122,
     "osm_type": "node",
-    "depth": 40,
+    "depth": 42,
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "padi.com,scuba.com,dive-the-world.com",
+    "validation_source": "scuba.com,dive-the-world.com,ourbelizevacation.com",
     "tags": {
       "name": "Half Moon Wall",
       "scuba_diving:divespot": "yes",
       "sport": "scuba_diving",
       "tourism": "attraction",
       "validated": "true",
-      "validation_source": "padi.com,scuba.com,dive-the-world.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "scuba.com,dive-the-world.com,ourbelizevacation.com",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -82,7 +82,7 @@
       "natural": "reef",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -96,7 +96,7 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "ambergriscaye.com",
+    "validation_source": "ambergriscaye.com,ourbelizevacation.com,tflats.com",
     "tags": {
       "access": "yes",
       "historic": "wreck",
@@ -109,9 +109,9 @@
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "ambergriscaye.com",
+      "validation_source": "ambergriscaye.com,ourbelizevacation.com,tflats.com",
       "validation_note": "Only 1 independent domain confirmed as of 2026-07-19 QA pass (ambergriscaye.com). Prior validation_source citing 7newsbelize.com and belize.com was incorrect - neither source mentions this wreck. No Wikipedia article or independent maritime record found; tonnage/length figures are single-sourced and unconfirmed.",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -125,7 +125,7 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "ambergriscaye.com,7newsbelize.com",
+    "validation_source": "channel5belize.com,i-law.com,7newsbelize.com",
     "tags": {
       "access": "yes",
       "historic": "wreck",
@@ -138,9 +138,9 @@
       "wreck:visible_at_low_tide": "yes",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "ambergriscaye.com,7newsbelize.com",
+      "validation_source": "channel5belize.com,i-law.com,7newsbelize.com",
       "validation_note": "Only 2 independent domains confirmed as of 2026-07-19 QA pass. Prior validation_source citing belize.com was incorrect - that page does not mention this wreck. Ship name, length (225ft), grounding date (2005-01-06), and cause (autopilot failure) cross-checked across both remaining sources.",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -160,7 +160,7 @@
       "natural": "reef",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -174,15 +174,15 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "padi.com,wikipedia.org,dive-the-world.com",
+    "validation_source": "wikipedia.org,dive-the-world.com,dan.org",
     "tags": {
       "name": "Belize Barrier Reef",
       "natural": "reef",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "padi.com,wikipedia.org,dive-the-world.com",
-      "last_qa_date": "2026-07-19"
+      "validation_source": "wikipedia.org,dive-the-world.com,dan.org",
+      "last_qa_date": "2026-12-04"
     }
   },
   {
@@ -191,21 +191,21 @@
     "lon": -88.0374381,
     "osm_id": 9993288817,
     "osm_type": "node",
-    "depth": 33,
+    "depth": 21,
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "ecomarbelize.org,padi.com,scubaboard.com",
+    "validation_source": "ecomarbelize.org,diveplannerpro.com,padi.com",
     "tags": {
       "name": "Gallows Point Reef",
       "natural": "reef",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
       "validated": "true",
-      "validation_source": "ecomarbelize.org,padi.com,scubaboard.com",
+      "validation_source": "ecomarbelize.org,diveplannerpro.com,padi.com",
       "validation_note": "Prior validation_source citing seasportsbelize.com was incorrect - that page does not mention Gallows Point. Replaced with confirmed scubaboard.com thread. PADI lists a shallower profile (max ~21m) for the named dive entry point vs. 33m for the outer wall face; both are plausible parts of the same 5-mile reef section.",
-      "last_qa_date": "2026-07-19"
+      "last_qa_date": "2026-12-04"
     }
   },
   {

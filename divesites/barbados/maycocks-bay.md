@@ -3,7 +3,7 @@ name: Maycocks Bay
 lat: 13.2925
 lng: -59.6632
 difficulty: Advanced
-maxDepth: 38
+maxDepth: 40
 entryType: boat
 siteType: reef
 ref: null
@@ -13,41 +13,26 @@ addedBy: scubadiving_bb_corroboration
 
 # Maycocks Bay
 
-The northernmost dive site on Barbados's west coast, featuring a "jigsaw puzzle" pattern of large coral formations separated by corridors of white sand, with moderate to strong currents making it suitable for experienced divers.
+Several large coral reefs separated by white sand channels on the northwest coast, with depths reported from about 15 m to 40 m.
 
 ## Overview
 
-Maycocks Bay is located off the island's northwest coast near Speightstown and is among the most northerly regularly dived sites on Barbados's west coast. Dive Hightide describes the site as featuring "large coral reefs separated by corridors of white sand" — the distinctively segmented reef topography that makes Maycocks visually striking. Scuba Diving Earth describes a similar "jigsaw puzzle" pattern. The reef slopes from around 15 metres at the top to approximately 38–40 metres on the deeper edges. Strong currents are characteristic of this exposed northern position, making it more demanding than the central west coast sites. Most of the marine life activity occurs between 15–25 metres where the reef structure is densest.
+Maycocks is on the northwest coast past Speightstown (Totally Barbados). Sources describe several large coral reefs separated by white sand corridors (Dive Hightide, Barbados.org, Active Caribbean Travel). Reported depths: 50-125 ft / 15-38 m (Active Caribbean Travel), 15-40 m (Scuba Diving Earth) and 50-130 ft (Totally Barbados). Scuba Diving Earth describes a drift dive large enough to need more than one dive, using a surface marker buoy. Dive Hightide and Reefers and Wreckers rate it Intermediate to Advanced and note coral and barrel sponge formations.
 
 ## Site Information
-- **Location**: Northwest coast, off Maycocks Bay near Speightstown
+- **Location**: Northwest coast, past Speightstown
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 38 meters
-- **Typical Visibility**: 15–30 metres
-- **Current**: Moderate to strong
-- **Best Time**: December to April (calmest seas)
+- **Maximum Depth**: 40 meters
 
 ## Marine Life
 
-The distinctive finger reef formations attract varied marine life. Dive Hightide notes large schools of Bermuda chub patrolling the sand corridors, with barracuda along the reef edges. Southern stingrays and eagle rays glide over the sandy channels between reef fingers. Parrot fish are present. Scuba Diving Earth cites blue-headed wrasse, creole wrasse, hogfish, rays, and turtles at the reef system. Hawksbill turtles are commonly reported by operators.
+Rays and barracuda are reported by Dive Hightide, Barbados.org, Totally Barbados and Scuba Diving Earth; Bermuda chub by Dive Hightide, Reefers and Wreckers and Totally Barbados; parrotfish by Dive Hightide and Reefers and Wreckers. Individual sources also report creole wrasse and trigger fish (Reefers and Wreckers), hogfish (Totally Barbados) and blue-headed wrasse, hamlets, squirrelfish and turtles (Scuba Diving Earth).
 
-## Dive Profile
+## Notes for Divers
 
-Descend to the reef top at approximately 15 metres and explore the finger formations, working through the sand corridors between them. Most activity occurs between 15–25 metres where the reef is densest. The deeper edges slope to 38 metres. Plan ascent carefully given the depth and current.
-
-## Entry and Exit
-
-Boat access from Speightstown-based operators including Reefers & Wreckers. Longer boat ride from operators based further south. Always carry an SMB — essential at this exposed northern site.
-
-## Tips and Recommendations
-
-Best dived on calm days when currents are manageable. The sand corridors are the unique feature — work them slowly for ray sightings. Often paired with Spawnee or Brightledge as a two-tank dive. Not recommended for inexperienced divers due to current exposure.
-
-## Safety Considerations
-
-Currents can be strong and unpredictable at this exposed northern site. Depth reaches recreational limits on the deeper sections — monitor air supply carefully. Always carry an SMB for drift scenarios.
+- Deeper sections exceed recreational limits; use a surface marker buoy.
 
 ---
-*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Scuba Diving Earth](https://www.scubadivingearth.com/blogs/blog/is-barbados-good-for-scuba-diving-7-great-dive-sites-for-beginners), [Barbados.org](https://barbados.org/divesite.htm). Re-confirmed on re-audit — all three sources independently list "Maycocks Bay." Last updated 2026-07-17.*
+*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados.org dive sites](https://barbados.org/divesite.htm), [Active Caribbean Travel](https://activecaribbeantravel.com/barbados-diving/barbados-diving-west-coast-dive-sites/), [Scuba Diving Earth](https://www.scubadivingearth.com/blogs/blog/is-barbados-good-for-scuba-diving-7-great-dive-sites-for-beginners), [Reefers and Wreckers](https://scubadiving.bb/dive/), [Totally Barbados (top dive spots)](https://www.totallybarbados.com/articles/sports/scuba-diving/top-ten-dive-spots/), [Wikivoyage: Diving in Barbados](https://en.wikivoyage.org/wiki/Diving_in_Barbados). Last updated 2026-12-04.*

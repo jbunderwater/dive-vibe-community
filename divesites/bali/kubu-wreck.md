@@ -2,7 +2,7 @@
 name: Kubu Wreck
 lat: -8.250966
 lng: 115.577012
-difficulty: Intermediate
+difficulty: Advanced
 maxDepth: 40
 entryType: shore
 siteType: wreck
@@ -13,51 +13,27 @@ addedBy: osm_import
 
 # Kubu Wreck
 
-A Dutch-built patrol vessel (the Boga) intentionally sunk in 2012 as an artificial reef off Kubu village, sitting at 18–40 meters depth with a VW car, Buddha statues, and decorative props on deck.
+The Boga, a vessel intentionally sunk in 2012 as an artificial reef off Kubu village, with a Volkswagen car, Buddha statues and a wooden steering wheel placed on and in it.
 
 ## Overview
 
-The Kubu Wreck (officially named the Boga) is a former Dutch-built vessel, intentionally sunk in 2012 to create an artificial reef off Kubu village on Bali's northeast coast. Most operator sources (Let's Dive Tulamben, Go Diving Tulamben, No Fear Diving) describe it as a former Indonesian government patrol vessel; one source (Bali Dive Cove) instead describes it as a former cargo ship, so the vessel's original role is not fully settled across sources. Reported length also varies between roughly 40 and 45 metres depending on the source. The wreck sits on a sloping sandy bottom with the bow at approximately 18 metres and the stern extending to 38–40 metres. Over time the wreck has slowly settled deeper than originally planned. The deck has been decorated with props — a (non-original) wooden steering wheel, Buddha statues, scuba tanks, and a Volkswagen car — giving the wreck a distinctive, theatrical character. The site is located approximately 400 metres southeast of Kubu Reef.
+Operators call the wreck the Boga or Kubu Wreck. Most sources date the intentional sinking to 2012 (Let's Dive Tulamben, Go Diving Tulamben, Ecodive Bali, Bali Dive Cove, Indonesia Expat reports September 2012), while one source gives 2011. No Wikipedia article or maritime-registry entry for the vessel was found, and its builder, build date and original name were not located. Descriptions of the vessel conflict. Let's Dive Tulamben, Go Diving Tulamben and Ecodive Bali describe a former patrol vessel (Let's Dive and Go Diving say an Indonesian government patrol vessel); Bali Dive Cove calls it a cargo ship; Evolution Diver says a cargo-patrol vessel; Indonesia Expat says a former 150-tonne cargo ship; Dune World says a coast guard vessel. Ecodive Bali and Bali Dive Cove describe it as Dutch-built, which Evolution Diver also states; no source gave a shipyard. Length is reported as about 40 m (Bali Dive Cove, Evolution Diver, Indonesia Expat), nearly 45 m (Let's Dive Tulamben, Go Diving Tulamben) and 45 m (Dune World). Depth ranges reported are 14 to 40 m (Ecodive Bali), 18 to 40 m (Let's Dive Tulamben, Go Diving Tulamben), 18 to 45 m (Bali Dive Cove), 13 to 32 m (Indonesia Expat) and 35 m (Dune World); Bali Dive Cove says it was meant to rest at a maximum of 32 m but sank deeper. Distance from shore is given as about 60 m (Let's Dive Tulamben, Jukung Dive Bali). The bow faces the shore and the propeller extends down into the sea (Let's Dive Tulamben, Go Diving Tulamben). Props reported on or in the wreck are a wooden steering wheel (not original), Buddha statues, used scuba tanks and a Volkswagen car. Go Diving Tulamben rates the site Advanced and recommends it only for advanced divers; Bali Dive Cove and Jukung Dive Bali also list it as Advanced.
 
 ## Site Information
 
-- **Location**: Kubu Village, East Bali, Indonesia (400 m SE of Kubu Reef)
+- **Location**: Kubu Village, East Bali, Indonesia
 - **Entry Type**: Shore entry
 - **Site Type**: Wreck dive
-- **Difficulty Level**: Intermediate
+- **Difficulty Level**: Advanced
 - **Maximum Depth**: 40 meters
-- **Typical Visibility**: 15-25 meters
-- **Water Temperature**: 27-29°C
-- **Current**: Generally mild
-- **Best Time**: April to November (dry season)
 
 ## Marine Life
 
-Gorgonian fans and soft corals have colonised the wreck structure in the years since sinking. Confirmed species at the site include moray eels, barracuda, batfish, lionfish, nudibranchs, octopuses, and turtles. Reef fish — surgeonfish, fusiliers, angelfish, and damselfish — shelter around the structure. The wreck prop items (Volkswagen car, Buddha statues) have become focal points for marine life and unusual photographic subjects. The surrounding sand supports the same critter diversity found along the broader Tulamben–Kubu coast.
-
-## Dive Profile
-
-Enter from shore and descend to the wreck. The bow at approximately 18 metres is the shallowest point and a good place to begin exploration. Work aft along the deck, observing the decorative props — Buddha statues, Volkswagen car, wooden steering wheel, and scuba tanks placed along the deck. The stern descends to 38–40 metres, so monitor depth and bottom time carefully when exploring the aft sections. Penetration of the wreck is possible but requires appropriate training, a clear exit plan, and redundant lights — never enter an overhead environment without proper wreck penetration training and equipment. Plan gas management carefully given the depth range.
-
-## Entry and Exit
-
-Shore entry at Kubu village, the same access point used for Kubu Reef. Local porters can assist with carrying equipment from the road to the beach entry point. Enter over the rocky shoreline and navigate to the wreck site. Exit at the same location.
-
-## Tips and Recommendations
-
-- Start at the bow (~18 m) and work deeper to manage bottom time efficiently
-- Bring a torch to illuminate the wreck interior and highlight the prop decorations
-- Nitrox extends bottom time significantly at the 18–25 metre deck level
-- The prop items — VW car, Buddha statues — make for unusual and entertaining photographs
-- The wreck has settled deeper than originally planned; verify current depths with your operator before diving
+Species named as seen at the wreck: barracuda, octopus, surgeonfish, fusiliers, angelfish, batfish, damselfish, nudibranchs and triggerfish (Let's Dive Tulamben, Go Diving Tulamben); moray eels, lionfish, barracuda, batfish, nudibranchs and octopuses (Ecodive Bali); lobsters, octopus and nudibranchs (Bali Dive Cove). Jukung Dive Bali additionally lists snapper, sweetlips, trevally, white-tip reef sharks, leaf scorpionfish and pipefish.
 
 ## Safety Considerations
 
-The stern depth of 38–40 metres makes this a deeper dive that limits bottom time on air. Plan gas management carefully and avoid spending too long at the deepest sections. Wreck penetration requires dedicated wreck penetration training, a guideline or clear exit plan, and redundant lights — never enter an overhead environment without proper equipment and training. The shore entry over rocks requires care, particularly with camera equipment.
-
-## Photography
-
-The Kubu Wreck offers unique photographic opportunities. The prop decorations on the deck -- statues, the old-style helm, portholes -- create distinctive compositions unlike any other wreck dive. The adjacent artificial reef with motorbikes and pushbikes draped in gorgonias provides surreal wide-angle subjects. A wide-angle lens is recommended for wreck exteriors and artificial reef structures. Bring a torch to bring out colours and illuminate details in the wreck's darker areas.
+The wreck reaches 35 to 45 m depending on the source, which limits bottom time. Wreck penetration requires proper training and equipment and is not covered by a standard recreational certification. Check the current depth profile with your operator.
 
 ---
-*Sources: [Let's Dive Tulamben - Boga Wreck](https://letsdivetulamben.com/dive-sites/boga-wreck/), [Bali Dive Cove - Kubu Wreck Boga](https://www.balidivecove.com/dive-sites/kubu-wreck-boga/), [Ecodive Bali - Boga Wreck](https://ecodivebali.com/boga-wreck/), [Go Diving Tulamben - Boga Wreck](https://godivingtulamben.com/boga-wreck/). Last updated 2026-07-17.*
+*Sources: [Let's Dive Tulamben - Boga Wreck](https://letsdivetulamben.com/dive-sites/boga-wreck/), [Bali Dive Cove - Kubu Wreck Boga](https://www.balidivecove.com/dive-sites/kubu-wreck-boga/), [Ecodive Bali - Boga Wreck](https://ecodivebali.com/boga-wreck/), [Go Diving Tulamben - Boga Wreck](https://godivingtulamben.com/boga-wreck/), [Jukung Dive Bali - Amed Dive Sites](https://www.jukungdivebali.com/amed-scuba-diving-sites-jukung-dive-bali/), [Evolution Diver - Kubu Boga Wreck](https://evolutiondiver.com/en/dive-site/kubu-the-boga-wreck), [Indonesia Expat - Boga wreck](https://indonesiaexpat.id/?p=9714), [Dune World - Boga Wreck](https://dune-world.com/fr/wrecks/boga-wreck), [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/). Last updated 2026-12-04.*

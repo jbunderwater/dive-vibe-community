@@ -13,44 +13,29 @@ addedBy: scubadiving_bb_corroboration
 
 # Lord Combermere
 
-A 60-foot steel-hulled water carrier scuttled near Batt's Rock, named after a former Governor of Barbados and now a shallow, coral-encrusted wreck that also appears in Atlantis Submarine tours.
+A small wreck of about 60 feet off the west coast, reported as a steel-hulled water carrier or barge, surrounded by fringing reef.
 
 ## Overview
 
-The Lord Combermere is a 60-foot (18-metre) steel-hulled water carrier that, along with her sister ship the Lord Willoughby, ferried water and supplies to cargo vessels before Bridgetown Harbour was developed. When the pair became obsolete, they were scuttled — the Lord Combermere off Batt's Rock on the west coast (also described in one source as near Prospect, St James, which is the same general stretch of coast). On re-audit, two independent sources (Caribbean Beat and Dive Hightide) now agree on a 1974 scuttling date for the Lord Combermere, which supersedes an earlier, unverified "1961" figure that had been attributed to the sister ship. Dive Hightide separately dates the Lord Willoughby's sinking to 1976. The vessel now sits in approximately 12–15 metres of water, surrounded by fringing coral reef. She is cited as one of the main underwater viewing attractions on Atlantis Submarine tours. Dive Hightide describes her as an excellent site for beginners and refresher training. Caribbean Beat notes that hundreds of copper sweepers inhabit the holds. Visibility is 15–25 metres. Water temperature is 26–28°C.
+The Lord Combermere is a small wreck on Barbados's west coast. Caribbean Beat describes her as a 60-foot steel-hulled water carrier lying upright and intact in about 50 ft (15 m) off Prospect, St James; Dive Hightide calls her a small barge surrounded by a fringing coral reef, and Wikivoyage lists her as a 12 m deep barge from the 1980s. Ins and Outs of Barbados reports that she and the Lord Willoughby carried water and supplies to cargo vessels before Bridgetown Harbour was built and are visited by the Atlantis Submarine.
+
+**Sinking date.** Sources conflict: Caribbean Beat says 1974; Dive Hightide, Reefers and Wreckers and Wikivoyage say the early 1980s (1980s); Ins and Outs of Barbados says 1961, when the vessels became obsolete. The sister ship Lord Willoughby is dated 1976 by Dive Hightide and 1961 by Ins and Outs of Barbados. Only one source (Caribbean Beat) gives her length; no source consulted gives her build date or tonnage.
 
 ## Site Information
-- **Location**: West coast, near Batt's Rock between Bridgetown and Holetown
+- **Location**: West coast, off Prospect, St James
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 15 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light
-- **Best Time**: Year-round; calmest December to April
 
 ## Marine Life
 
-Hundreds of copper sweepers fill the holds — a signature feature of this wreck. The coral and sponge growth covering the hull attracts parrotfish, angelfish, and other grazers. Groupers, snappers, and soldierfish shelter in and around the hull. Glassy sweepers form clouds inside shaded areas. Moray eels inhabit crevices. The surrounding sand and reef areas produce turtle sightings and the occasional stingray.
+Reported sightings: copper sweepers filling the holds, described by Caribbean Beat as "hundreds, if not thousands". No other site-specific marine life reports were found.
 
-## Dive Profile
+## Notes for Divers
 
-Descend to the wreck at 12–15 metres. The compact 60-foot barge can be fully explored in a single dive with time remaining for the surrounding coral reef. The shallow depth allows extended bottom times of 45–60+ minutes. Well suited as a confidence-building wreck dive before tackling the deeper Stavronikita.
-
-## Entry and Exit
-
-Boat dive from Bridgetown or Holetown operators. Short boat ride from most west coast departure points. Often combined with reef dives or the Stavronikita for a two-tank trip.
-
-## Tips and Recommendations
-
-- Bring a torch to illuminate the hold sections where copper sweepers congregate
-- The surrounding coral reef is worth exploring after the wreck circuit
-- The Atlantis Submarine passes this site regularly — an unusual underwater encounter
-- Two independent sources now agree on a 1974 sinking date; the Lord Willoughby sister ship, dated separately to 1976, rests about a mile further north
-
-## Safety Considerations
-
-Accessible wreck dive. Shallow depth and calm west coast conditions pose minimal risk. Avoid entering confined spaces without wreck diving training. Be aware of the Atlantis Submarine passing nearby.
+- Described as suitable for beginners (Dive Hightide, Reefers and Wreckers).
+- Do not enter enclosed spaces without wreck training.
 
 ---
-*Sources: [Caribbean Beat](https://www.caribbean-beat.com/issue-44/shipwrecks-ahoy), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Ins and Outs of Barbados](https://www.insandoutsbarbados.com/articles/the-shipwreck-capital-of-the-caribbean). Last updated 2026-07-17.*
+*Sources: [Caribbean Beat](https://www.caribbean-beat.com/issue-44/shipwrecks-ahoy), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Ins and Outs of Barbados](https://www.insandoutsbarbados.com/articles/the-shipwreck-capital-of-the-caribbean), [Wikivoyage: Diving in Barbados](https://en.wikivoyage.org/wiki/Diving_in_Barbados), [Reefers and Wreckers](https://scubadiving.bb/dive/). Last updated 2026-12-04.*

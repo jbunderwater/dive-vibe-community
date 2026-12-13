@@ -13,33 +13,31 @@ addedBy: osm_import
 
 # Santa Iria
 
-A protected bay on São Miguel's north coast — volcanic lava reef with a no-fishing designation.
+A dive site on the north coast of São Miguel; few site-specific dive sources are available.
 
 ## Overview
 
-Santa Iria is a bay on the north coast of São Miguel near Rabo de Peixe, designated as a no-fishing area. The bay features a sheltered lagoon with a narrow inlet from the sea, with one side comprising a lava flow and the other reinforced with large boulders. The volcanic underwater landscape — lava reef and rocky seafloor — is typical of the Azores north coast. The protected status supports higher fish densities than surrounding areas. North coast visibility is variable and generally lower than the south coast.
+Santa Iria is listed as a dive site on São Miguel's north-east coast. DivePlannerPro describes it as more exposed than the island's sheltered southern sites and suited to intermediate divers, while Zentacle lists it as a beginner-level site with no ratings, so difficulty is unconfirmed. Depth, entry type and conditions in this database are not confirmed by site-specific dive sources.
 
 ## Site Information
 
-- **Location**: North coast, São Miguel, Azores (near Rabo de Peixe)
+- **Location**: North coast, São Miguel, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
-- **Typical Visibility**: 5–15 meters (variable, north coast)
-- **Current**: Light inside bay
-- **Best Time**: June to October
+- **Typical Visibility**: Not confirmed by site-specific sources
+- **Current**: Not confirmed by site-specific sources
+- **Best Time**: Not confirmed by site-specific sources
 
 ## Marine Life
 
-No site-specific marine life records found. The rocky lava reef and no-fishing protection support typical Azorean species including groupers, wrasse, octopus, and moray eels. Regional species data should not be attributed specifically to this site.
+The destination's regional Azorean fauna applies, but no site-specific marine life reports were found for this site.
 
 ## Tips and Recommendations
 
-- No-fishing protected area — healthier fish populations than surrounding areas
-- Volcanic lava reef landscape typical of the Azores
-- North coast visibility can be limited — check sea conditions before diving
-- Also used as a snorkelling destination
+- Confirm depth, entry and conditions with a local São Miguel dive operator before diving
+- Exposed north-coast conditions can differ from the sheltered south coast
 
 ---
-*Description based on general north-coast São Miguel diving characteristics and protected area status. No site-specific dive sources found. Last updated 2026-07-17.*
+*Sources: [DivePlannerPro](https://www.diveplannerpro.com/spots/pt/sao-miguel/santa-iria-sao-miguel-xx), [Zentacle – Azores](https://www.zentacle.com/loc/pt/azores). Only generic listings were found; no site-specific operator sources. Last updated 2026-12-04.*

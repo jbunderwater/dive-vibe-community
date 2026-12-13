@@ -13,11 +13,11 @@ addedBy: osm_import
 
 ## Catalan Rocks
 
-Catalan Rocks is a spur-and-groove reef site in the northern section of the Belize Barrier Reef off Ambergris Caye.
+Catalan Rocks is a reef site recorded in OpenStreetMap in the northern part of the Belize Barrier Reef, north of Ambergris Caye.
 
 ## Overview
 
-Catalan Rocks is listed among the dive sites along the northern Ambergris Caye barrier reef, featuring the spur-and-groove topography characteristic of this section of the reef — coral fingers running perpendicular to the reef line, creating gullies and sandy channels at 15-20 metres. The site is typical of the Ambergris Caye reef complex: warm, clear water year-round with the spur-and-groove formations offering varied structure for divers to explore. No site-specific dive operator descriptions were found during this QA pass; the description above reflects regional characteristics typical of northern Ambergris Caye spur-and-groove sites.
+No dive operator, forum or dive-database page describing Catalan Rocks was found, so its reef structure, depth and conditions are unconfirmed. The site type, depth and difficulty shown here are unverified placeholders from the underlying map data. Local operators on Ambergris Caye are the best source for current site details.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ Catalan Rocks is listed among the dive sites along the northern Ambergris Caye b
 
 ## Marine Life
 
-Typical Ambergris Caye barrier reef species include nurse sharks, spotted eagle rays, parrotfish, angelfish, grunts, snappers, moray eels, spiny lobsters, and hawksbill turtles. No species have been confirmed at this specific site by site-level sources; the above reflects regional sightings common along the northern Belize barrier reef.
+Belize Barrier Reef regional fauna applies, but no site-specific marine life reports were found for Catalan Rocks.
 
 ---
-*Description based on regional diving characteristics of northern Ambergris Caye spur-and-groove reef sites. No site-specific sources found despite a renewed search on 2026-07-19 (checked ambergrisdivers.com, dive-the-world.com, caribbean-diving.com — none list this site by name). Last updated 2026-07-19.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-04.*

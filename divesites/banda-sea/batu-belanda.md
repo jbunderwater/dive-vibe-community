@@ -3,7 +3,7 @@ name: Batu Belanda
 lat: -4.532
 lng: 129.898
 difficulty: Advanced
-maxDepth: 30
+maxDepth: 24
 entryType: boat
 siteType: wall
 ref: null
@@ -13,41 +13,41 @@ addedBy: osm_import
 
 ## Batu Belanda
 
-Batu Belanda ("Dutch Rock") is a wall dive on the western side of Banda Besar, named after the Dutch landing in the Banda Islands in 1599. The wall is distinguished by a large cave and an unusual mix of low-light-adapted marine life, and is one of the few Banda Islands sites where the rare Lembeh sea dragon has been recorded.
+Batu Belanda ("Dutch Rock") is a wall dive on the western side of Banda Besar, where a rock sticks out from the coastal wall. Bottles Up Diving reports a local tradition that this is where the Dutch first set foot in the Banda Islands, arriving in 1599; this comes from a single source and is recorded here as local history.
 
 ## Overview
 
-The western Banda Besar wall receives limited direct sunlight. Large barrel sponges, cup corals, and sea fans cover the wall face. A cave, reported at around 13 m depth by two independent sources, features a ceiling shaft that channels light onto soldierfish and moontail bullseyes sheltering inside. Orangutan crabs and black-spotted moray eels are also reported in and around the cave.
+The wall receives little sunlight and Bottles Up Diving notes that it does not carry a lot of coral growth. Barrel sponges and green cup corals are reported, along with a cave at about 13 m where sun rays come through a shaft in the ceiling. Dive The World calls it a cavern at 13 m and describes the site as "by no means a spectacular wall". IDN Times reports visibility of roughly 30-40 m, with barrel sponges, small caves and crevices to explore.
 
-The Lembeh sea dragon — a pipehorse with the elongated body of a pipefish and head of a seahorse — has been recorded here by two independent sources, making this one of the few confirmed Banda sites for the species. Scorpionfish (species not specified by sources), red-fire gobies, and nudibranchs are also reported on this wall. Napoleon wrasse and bullethead parrotfish inhabit the wall and cave surrounds.
+The Lembeh sea dragon, a hard-to-find pipehorse, is reported at this site by both Bottles Up Diving and Dive The World.
 
 ## Dive Profile
 
-Wall diving to around 30 m, with a cave feature at approximately 13 m. Currents are typically mild on this sheltered western face. Visibility averages 20–30 m. Rated Advanced in line with the destination's remote, liveaboard-only character.
+Sources report the wall dropping to about 24 m (Dive The World), with a cave or cavern at about 13 m (Bottles Up Diving and Dive The World). Divers can follow the wall in a northerly direction. No source consulted gives a current rating for this site. Rated Advanced in line with the destination's remote character.
 
 ## Marine Life
 
-- Soldierfish and moontail bullseyes (inside the cave)
-- Lembeh sea dragon / pipehorse (rare; recorded at this site by two independent sources)
-- Scorpionfish (species not specified by sources)
-- Orangutan crabs, black-spotted moray eels
+Site-specific reports (Bottles Up Diving, Dive The World):
+
+- Soldierfish and moontail bullseyes (cave); bigeyes (Dive The World)
+- Lembeh sea dragon (both sources)
+- Scorpionfish (species not specified), black-spotted morays, orangutan crabs
 - Red-fire gobies and nudibranchs
-- Napoleon wrasse, bullethead parrotfish
-- Large barrel sponges, cup corals, and sea fans on the wall face
+- Napoleon wrasse; bullethead parrotfish (Dive The World)
+- Barrel sponges and green cup corals
 
 ## Entry / Exit
 
-Boat dive from liveaboard or Banda Neira day-trip vessel. The site is on the western coast of Banda Besar, a short transit from Banda Neira harbour.
+Boat dive off the western coast of Banda Besar. Banda Neira-based operators and liveaboards both visit the Banda Islands; confirm access with your operator.
 
 ## Tips
 
-- The cave at approximately 13 m is the highlight — bring a torch for the interior to illuminate the soldierfish and any nudibranchs
-- Low-light conditions suit photographers interested in sponge and cup coral macro work
-- The Lembeh sea dragon is cryptic; alert your guide to watch for it on black crinoids
+- Bring a torch for the 13 m cave interior
+- The Lembeh sea dragon is cryptic; ask your guide where to look
 
 ## Photography
 
-Well-suited to natural-light and strobe-lit sponge photography. The cave shaft creates atmospheric light-ray images when conditions are right. A macro setup is rewarding for pipehorse and scorpionfish.
+The cave shaft offers light-ray compositions, and the sponge and cup coral cover suits close-focus work.
 
 ---
-*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [Merapi Tours - Banda Archipelago Dive Spots](https://www.merapitours.com/indonesia/moluccas/dive-spots-banda-archipelago). Last updated 2026-07-17.*
+*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [IDN Times - Spot Diving Banda Neira](https://www.idntimes.com/travel/destination/spot-diving-paling-populer-di-banda-neira-00-8dwnx-8xhcjd). Last updated 2026-12-04.*

@@ -4,7 +4,7 @@ lat: -8.3376207
 lng: 115.6610709
 difficulty: Intermediate
 maxDepth: 29
-entryType: boat
+entryType: both
 siteType: reef
 ref: null
 osmId: 2969866045
@@ -13,50 +13,27 @@ addedBy: osm_import
 
 ## Underwater Shrine
 
-Jemeluk Bay's iconic marked temple sculpture on the sandy bottom — batfish gather beneath it in a scene unique to Amed diving.
+An artificial-reef area of sunken statues and a small temple in Jemeluk Bay, Amed.
 
 ## Overview
 
-The Underwater Shrine sits in Jemeluk Bay near Amed, where a traditional Balinese temple sculpture has been placed on the sandy seabed and is marked with a visible surface buoy. The shrine has become a gathering point for batfish, which hover in loose groups beneath the structure creating an atmospheric underwater scene. Jemeluk Bay itself is packed with diverse soft and hard corals along its perimeter, and the reef hosts lionfish, clownfish in anemones, butterflyfish, triggerfish, stingrays, and reliable schools of big-mouth mackerel. The bay is relatively sheltered with good visibility, making it a comfortable intermediate dive.
+Amed Dive Explorer describes Jemeluk Bay as a bay with coral reef, wall and an artificial reef made of sunken statues, a small temple and pyramid structures, entered directly from the beach over a gentle sandy slope to about 20 to 25 m. Bali Aqua also describes Jemeluk Bay as reef with artificial reef structures. Site-specific depth and conditions for the shrine itself were not found.
 
 ## Site Information
 
 - **Location**: Jemeluk Bay, Amed, northeast Bali
-- **Entry Type**: Boat dive
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 29 meters
-- **Typical Visibility**: 15–25 m
-- **Current**: Variable; generally mild inside the bay
-- **Best Time**: April to November
 
 ## Marine Life
 
-Batfish hover in groups beneath the shrine structure. Clownfish and their anemones are throughout the bay reef. Lionfish, stingrays, triggerfish, and butterflyfish are common. Dense schools of big-mouth mackerel patrol the bay in reliable formations. The sandy bottom around the shrine hosts garden eels and occasional octopus.
-
-## Dive Profile
-
-Descend and navigate to the surface buoy marking the shrine. Spend time photographing the batfish and the shrine before exploring the surrounding reef. The bay reef runs at 10–25 m with occasional deeper sandy patches. Ascend gradually via the reef and complete a 3-minute safety stop at 5 m.
-
-## Entry and Exit
-
-Boat dive with Amed operators. Short trip from the main Amed beach. The buoy marking the shrine is visible from the surface. Entry via back roll or giant stride. Ascend away from the buoy line to avoid entanglement.
-
-## Tips and Recommendations
-
-- Locate the surface buoy first to orient yourself, then descend directly to the shrine
-- The batfish are accustomed to divers — approach slowly and they will remain in position
-- Combine the shrine visit with a full Jemeluk Bay circuit to see the mackerel schools
-- The Jemeluk Wall nearby is worth a second dive for its deeper reef and gorgonians
-- Good site for an afternoon dive after morning dives at Pyramids or Batu Kelebit
+Bali's regional marine fauna applies to this area, but no site-specific marine-life reports were found for this site, so no species are listed here.
 
 ## Safety Considerations
 
-Be cautious of boat traffic near the surface buoy when ascending. Maintain good buoyancy to avoid damaging the coral around the shrine base. Lionfish resting under overhangs near the shrine are venomous — observe from a safe distance. Current can pick up in the afternoon as tide changes.
-
-## Photography
-
-The shrine with batfish hovering beneath it is the signature subject of Jemeluk Bay. Wide-angle captures the full scene with the structure and fish together. Macro photographers will find clownfish, nudibranchs, and critters on the surrounding reef corals. The mackerel schools can produce stunning wide-angle action shots.
+Dive within your certification and training limits, and check current, surge and conditions with a local operator before diving.
 
 ---
-*Sources: [Bali AQua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [Atlantis Bali Diving - Amed](https://www.atlantis-bali-diving.com/dive_site/amed/), [Dive Concepts - Jemeluk Bay](https://diveconcepts.com/dive-site-spot-amed-jemeluk-bay). Last updated 2026-07-17.*
+*Sources: [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/), [Bali Aqua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [Jukung Dive Bali - Amed Dive Sites](https://www.jukungdivebali.com/amed-scuba-diving-sites-jukung-dive-bali/). Last updated 2026-12-04.*
