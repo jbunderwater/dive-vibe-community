@@ -13,36 +13,32 @@ addedBy: osm_import
 
 # Gruta dos Enxaréus
 
-Narrow cave corridors on Flores Island where groups of six or more large stingrays regularly shelter — two 30-metre passages barely over a metre wide.
+A sea cave on Flores where common stingrays are often seen at the entrance and in the corridors.
 
 ## Overview
 
-Gruta dos Enxaréus on Flores Island is a dramatic coastal cave system situated at the base of sea cliffs on the headland of Ponta da Caveira, between Santa Cruz and Caveira. The site features two corridors, each approximately 30 metres long and in places barely over 1 metre wide, with an average depth of 15 metres and a maximum of 23 metres. Access is by boat, 10 minutes from Santa Cruz Quay.
+Gruta dos Enxaréus is a volcanic sea cave in the Caveira parish of Santa Cruz das Flores (Lifecooler). Visit Azores describes two corridors of about 30 metres each, in places a little over 1 metre wide, with an average depth of 15 metres and a maximum of 23 metres; Azores Guide gives the same depths. Access is by boat, about 10 minutes from Santa Cruz Quay. Lifecooler describes the cavity as roughly 50 metres deep and 25 metres wide, a different measure from the dive listings; dimensions vary by source.
 
-The defining feature is common stingrays (*Dasyatis pastinaca*) that regularly use the cave as shelter; divers frequently encounter groups of six or more large stingrays at the wide entrance or inside the corridors. Despite modest depths, the narrow passage exploration restricts the site to Advanced Open Water certified divers.
+Exploring the long corridors is restricted to experienced divers (Visit Azores lists Advanced Open Water).
 
 ## Site Information
 
-- **Location**: Ponta da Caveira, Flores Island, Azores
+- **Location**: Near Caveira, Flores Island, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Cave/cavern
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 23 meters
-- **Typical Visibility**: 15–25 meters
 - **Current**: Weak
-- **Best Time**: June to September
 
 ## Marine Life
 
-Common stingrays (*Dasyatis pastinaca*) in groups of six or more inside the cave corridors — the defining feature. Outside in the sheltered bay: grey triggerfish, white trevallies (*Pseudocaranx dentex*), and Almaco jacks (*Seriola rivoliana*).
+- Common stingrays (*Dasyatis pastinaca*) at the wide entrance and inside the corridors, often in groups of more than half a dozen (Visit Azores; Azores Guide also reports rays passing through the cave).
+- In the small bay outside: grey triggerfish (*Balistes carolinensis*), white trevallies (*Pseudocaranx dentex*) and Almaco jacks (*Seriola rivoliana*) (Visit Azores).
 
 ## Tips and Recommendations
 
-- Groups of 6+ large stingrays regularly shelter inside the narrow corridors
-- Two 30 m-long corridors barely over 1 m wide — requires controlled buoyancy and a slender profile
-- Advanced certification required; the cave environment is the primary challenge, not depth
-- 10 minutes by boat from Santa Cruz, Flores
-- Flores is one of the most remote Azores islands — plan logistics carefully (ferry or small aircraft from Faial)
+- Cave diving needs appropriate training and equipment; the narrow corridors call for good buoyancy control.
+- Recommended for underwater photography (Visit Azores).
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/gruta-dos-enxareus), [turismo.azores.gov.pt](https://turismo.azores.gov.pt/en/pin/gruta-dos-enxareus/), [Explore Flores Island](https://www.explorefloresisland.com/en/mapa-interativo/local/gruta-dos-enxareus-2/). Last updated 2026-08-25.*
+*Sources: [Visit Azores Dive](https://dive.visitazores.com/en/divespots/gruta-dos-enxareus), [Azores Guide](https://en.azoresguide.net/top-10-dive-spots-in-the-azores), [Lifecooler](https://lifecooler.com/artigo/atividades/gruta-dos-enxarus/387848/). Last updated 2026-12-18.*

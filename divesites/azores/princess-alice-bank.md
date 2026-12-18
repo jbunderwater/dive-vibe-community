@@ -13,36 +13,40 @@ addedBy: osm_import
 
 # princess alice bank
 
-One of the world's best seamount dives — massive aggregations of mobula rays, giant mantas, and Galapagos sharks 45–50 nautical miles from land.
+A remote seamount southwest of Pico and Faial, best known for summer aggregations of sicklefin devil rays (mobula rays).
 
 ## Overview
 
-Princess Alice Bank is consistently ranked among the world's best seamount dives and is the most famous dive site in the Azores. The seamount rises from over 2,500 metres of open Atlantic to its shallowest point; sources report the least depth at the western peak as 29 metres (Wikipedia) to 35 metres (CW Azores, dive.visitazores.com), with an average diving depth around 35 metres and the surrounding platform dropping to 60 metres. Visibility commonly reaches 30–40 metres.
+Princess Alice Bank rises from waters more than 1,000 metres deep (CW Azores, DeeperBlue). Sources report the shallowest point differently: 29 metres at the western area (Wikipedia), 32 metres (DiveAzores), and about 35 metres (CW Azores, DeeperBlue); Visit Azores describes the dive area as 30-40 metres, with an average depth of 35 metres and a listed maximum of 60 metres. Distance from land is reported as about 45 nautical miles from Faial and 50 from Pico (Wikipedia), and the boat trip takes roughly 2.5 to 3 hours each way.
 
-The site is renowned for massive aggregations of mobula rays (*Mobula tarapacana*) that form 'carousels' of golden wingtips during summer. Giant manta rays and Galapagos sharks are also regularly encountered. Most diving is done while descending the mooring line, where mobulas frequently approach within metres. The 2.5–3 hour boat ride from Pico or Faial is an expedition; the crossing often yields whale, dolphin, turtle, and seabird sightings. Most operators require a minimum of 50 logged dives, a check dive, and Advanced Open Water certification or equivalent.
+Dives are made with a descent line because of strong currents; operators allow leaving the line only in weak current and with guide approval (CW Azores). Rough seas can postpone or cancel trips, and DeeperBlue advises leaving spare days in the schedule.
 
 ## Site Information
 
-- **Location**: Open Atlantic, 45–50 NM from Pico/Faial, Azores
+- **Location**: Open Atlantic, about 45-50 NM southwest of Faial/Pico, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 35 meters
-- **Typical Visibility**: 20–40 meters
+- **Depth**: Dive depth around 35 meters; one operator listing gives a maximum of 60 meters
+- **Visibility**: Reported as up to 40 meters (Visit Azores) and 15-30+ meters (CW Azores)
 - **Current**: Moderate to strong
-- **Best Time**: July to September (mobula aggregations)
+- **Water Temperature**: 20-24 C in season (CW Azores)
+- **Season**: Early July to end of September (CW Azores)
 
 ## Marine Life
 
-Mobula rays (*Mobula tarapacana*) in large summer aggregations — the primary draw. Giant manta rays, Galapagos sharks, Atlantic bonito (*Sarda sarda*), Almaco jacks (*Seriola rivoliana*), greater amberjacks, triggerfish, wahoos, and large tunas have all been observed at this site. Blue sharks and occasional shortfin mako sharks are reported seasonally by some operators.
+- Sicklefin devil rays (*Mobula tarapacana*) form the main attraction in summer (Visit Azores, CW Azores, DiveAzores, DeeperBlue).
+- Giant/oceanic manta rays and Galapagos sharks (Visit Azores); CW Azores describes oceanic mantas as occasionally seen.
+- Atlantic bonito (*Sarda sarda*) and Almaco jacks near the surface; island groupers (*Mycteroperca fusca*), dusky groupers (*Epinephelus marginatus*), barred hogfish (*Bodianus scrofa*), ornate wrasses, Mediterranean rainbow wrasses and blacktail combers on the reef from about 35 metres (Visit Azores).
+- Greater amberjacks, wahoos and occasionally whale sharks (DiveAzores); moray eels and large stingrays on the reef (DeeperBlue).
+- On the crossing, operators report whales, dolphins, turtles and seabirds (Visit Azores, DeeperBlue).
 
 ## Tips and Recommendations
 
-- July to September for the mobula ray aggregations — they form coordinated carousels and frequently approach divers at close range
-- Most operators require 50+ logged dives, Advanced Open Water certification, and a check dive before the trip
-- 2.5–3 hour crossing from Pico or Faial — carry seasickness medication; the journey is weather-dependent
-- Currents can be several knots; buoyancy control and awareness of bottom time are essential
-- Trip cancellations are common — build flexibility into your schedule
+- Operators typically require a check dive, Advanced Open Water (or equivalent) and at least 50 logged dives; CW Azores also sets age and medical conditions, so confirm with the operator.
+- Princess Alice cannot be a diver's first dive with CW Azores.
+- Open-water conditions with few visual references: monitor depth carefully (DeeperBlue).
+- Build flexibility into the schedule in case of weather cancellations.
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/princesa-alice), [CW Azores](https://www.cwazores.com/princess-alice), [Wikipedia – Princess Alice Bank](https://en.wikipedia.org/wiki/Princess_Alice_Bank), [DeeperBlue](https://www.deeperblue.com/exploring-azores-princess-alice-bank/). Last updated 2026-08-25.*
+*Sources: [Visit Azores Dive](https://dive.visitazores.com/en/divespots/princesa-alice), [CW Azores](https://www.cwazores.com/princess-alice), [Wikipedia - Princess Alice Bank](https://en.wikipedia.org/wiki/Princess_Alice_Bank), [DeeperBlue](https://www.deeperblue.com/exploring-azores-princess-alice-bank/), [DiveAzores](https://www.diveazores.net/dive-sites/). Last updated 2026-12-18.*

@@ -10,7 +10,7 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "baaa-acro.com,aviation-safety.net,bahamasairtours.com,wikipedia.org",
+    "validation_source": "en.wikipedia.org,aviation-safety.net,baaa-acro.com",
     "tags": {
       "access": "yes",
       "aircraft:type": "transport",
@@ -28,7 +28,7 @@
       "wreck:visible_at_high_tide": "no",
       "wreck:visible_at_low_tide": "yes",
       "year_of_construction": "1940-1945",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -42,7 +42,7 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "en.wikipedia.org,bahamas.com,dreamwrecks.com,thevintagenews.com",
+    "validation_source": "en.wikipedia.org,bahamas.com,powerandmotoryacht.com,shipwreckworld.com",
     "tags": {
       "access": "yes",
       "building": "yes",
@@ -60,7 +60,7 @@
       "wreck:visible_at_high_tide": "yes",
       "wreck:visible_at_low_tide": "yes",
       "note": "Built 1919 by Liberty Shipbuilding Co for US Shipping Board WWI Emergency Fleet. NOT built for Henry Ford. Purchased 1924 by Carl G. Fisher, then Bruce Bethell. Wrecked in 1926 hurricane. Used for WWII bombing practice by US Army/Navy. Hemingway target practice claim is unverified. Length 281 ft 10 in; 3,500 DWT. RE-AUDIT 2026-07-17: Wikipedia figures (281 ft 10 in length, 2,795 GRT / 3,500 DWT, Fisher purchase price $4,000, Bethell Prohibition liquor-storage use, 1926 hurricane grounding) re-confirmed directly from en.wikipedia.org. Flight 19 proximity/target-practice-ceased claim independently corroborated (allatsea.net, dankosmayer.com, Smithsonian coverage of Flight 19) \u2014 retained in markdown. Hemingway target-practice claim remains unverified and stays excluded.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -69,17 +69,17 @@
     "lon": -79.0333,
     "osm_id": null,
     "osm_type": null,
-    "depth": 9,
+    "depth": 6,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "padi.com,epicdiving.com,dive-the-world.com,bluewaterdivetravel.com",
+    "validation_source": "dive-the-world.com,bluewaterdivetravel.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "Located 32km (20 miles) off west end of Grand Bahama. Tiger sharks year-round, peak Oct-Jan. Great hammerheads Dec-Mar. Depth 6-12m.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -92,12 +92,13 @@
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
-    "validated": true,
-    "validation_source": "stuartcove.com,scubadiving.com,bluewaterdivetravel.com",
+    "validated": false,
+    "validation_source": "stuartcove.com,bluewaterdivetravel.com,dan.org,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18",
+      "note": "UNRESOLVED 2026-12-18: sources describe Stuart Cove's walls generally (Heineken Wall, Razorback Wall, Shark Wall) but none documents a single dive site named \"Stuart Cove Wall\"; validated set to false."
     }
   },
   {
@@ -111,12 +112,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "stuartcove.com,scubadiving.com,bahamastourcenter.com",
+    "validation_source": "stuartcove.com,dan.org,scubaboard.com,bluewaterdivetravel.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "CORRECTED 2026-07-17 (independently re-verified): previous note framed 'The Arena' and 'The Runway' as if both were aliases of this single site; re-checked sources (stuartcove.com, ScubaBoard, Bahamas Tour Center) show Stuart Cove's actually runs two distinct day-rotation pairings \u2014 Shark Wall + The Arena, or Shark Wall North + The Runway. This record corresponds specifically to 'The Arena' (paired with the non-feeding Shark Wall dive), not to 'The Runway', which is a different feeding site paired with 'Shark Wall North'. Primary species: Caribbean reef sharks, Stuart Cove's own materials describe them as 5-6ft with dozens present per session (Bluewater Dive Travel gives 30-40 sharks). Depth reported inconsistently: Stuart Cove's cites ~45ft (14m), a third-party dive blog (Scuba Hank NYC) gives 40-45ft (12-14m) \u2014 both noted rather than picking one.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -130,12 +131,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bahamasairtours.com,stanielcayadventures.com,nassaubahamasguide.com,sandals.com",
+    "validation_source": "bahamasairtours.com,stanielcayadventures.com,bahamas.com,dive-the-world.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "Filmed for Thunderball (1965) and Never Say Never Again (1983). Multiple underwater entrances. Best visited at low/slack tide.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -149,12 +150,12 @@
     "entry_type": "shore",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "en.wikipedia.org,atlasobscura.com,bahamasairtours.com,scuba.com",
+    "validation_source": "en.wikipedia.org,scuba.com,suunto.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "World's THIRD deepest known ocean blue hole (not second) \u2014 after Taam Ja' Blue Hole (Mexico) and Dragon Hole (South China Sea). Surface diameter ~30m, widens to ~100m. William Trubridge world record 101m in Dec 2010. Hosts annual Vertical Blue competition.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -168,12 +169,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "discover-eleuthera-bahamas.com,eleuthera.me,zentacle.com,dive-the-world.com",
+    "validation_source": "discover-eleuthera-bahamas.com,eleuthera.me,dive-the-world.com,diveoneclub.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "This is the same as the Current Cut OSM entry. Both entries reference the same channel between North Eleuthera and Current Island.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -182,16 +183,16 @@
     "lon": -77.4917,
     "osm_id": null,
     "osm_type": null,
-    "depth": 12,
+    "depth": 30,
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "stuartcove.com,scubadiving.com,bluewaterdivetravel.com",
+    "validation_source": "stuartcove.com,bluewaterdivetravel.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-17",
+      "last_qa_date": "2026-12-18",
       "note": "CORRECTED 2026-07-17 (independently re-verified): site_type changed from reef to wall \u2014 Stuart Cove's own materials describe a wall starting at ~35ft (11m) and dropping vertically. This is the NON-feeding, free-swim half of Stuart Cove's 2-tank Shark Adventure, paired with the feeding dive at the adjacent Shark Arena/'The Arena' (see shark-arena-nassau.md); the previous description of a divemaster-run feeding session here was not supported by sources re-checked today and was corrected in the markdown. Depth is genuinely disputed across sources: operator marketing figures suggest roughly 11m, while a ScubaBoard trip report logged an actual dive here to 18-30m with cooler water (~24C) than the operator's stated 25-28C \u2014 both figures are presented in the markdown rather than one being silently chosen. Retained validated=true because the underlying site is real and well-attested; the corrections above are improvements to a previously miscategorized/mischaracterized record, not evidence the site itself is unverified."
     }
   },
@@ -205,12 +206,13 @@
     "site_type": "cave",
     "entry_type": "boat",
     "difficulty": "Intermediate",
-    "validated": true,
-    "validation_source": "scubadiving.com,discovery.com,explorersweb.com,myoutislands.com",
+    "validated": false,
+    "validation_source": "hoteles.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18",
+      "note": "UNRESOLVED 2026-12-18: only one travel listing (hoteles.com) places a \"Lost Blue Hole\" at Andros; other sources use similar names for a hole near Nassau. Location, depth and species unconfirmed; validated set to false."
     }
   },
   {
@@ -219,17 +221,17 @@
     "lon": -77.4667,
     "osm_id": null,
     "osm_type": null,
-    "depth": 19,
+    "depth": 21,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "dreamwrecks.com,wannadive.net,scubadiverlife.com,ashunderwater.com",
+    "validation_source": "dreamwrecks.com,ashunderwater.com,wannadive.net,dan.org",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "130ft (39.6m) steel freighter built Netherlands 1966. Served as Bahamas mailboat from 1980. Sank in 1988 during tow at Clifton Pier. Stuart Cove's refloated and resank in current position. NOT a passenger ferry. NOT deliberately sunk as artificial reef initially \u2014 accidental sinking then repositioned. RE-AUDIT 2026-07-17: Build (Netherlands, 1966) and 1988 Clifton Pier sinking/Stuart Cove's refloat/resink confirmed directly via dreamwrecks.com. Max depth source conflict noted: most sources (aggregate search results, wannadive.net-linked coverage) cite 18m/59ft, but dreamwrecks.com states 50ft (~15m). Retained 19m as max depth (consistent with majority of sources); flagging the conflict rather than treating either figure as certain. BUILD-ORIGIN CONFLICT CONFIRMED 2026-07-17 (independently re-verified via direct fetch): dreamwrecks.com and scubadiverlife.com state Netherlands/1966/130ft/mailboat; wannadive.net and ashunderwater.com both independently state Denmark/1907, with ashunderwater.com additionally giving 140ft and describing her as a barge rather than a mailboat. This is a genuine, unresolved 2-vs-2 conflict between four separately-domained sources \u2014 not resolved to one version. Do not treat build origin/date/type as settled fact; markdown presents both.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -243,12 +245,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "epicdiving.com,scubadiverlife.com,southernboating.com,bigfishexpeditions.com",
+    "validation_source": "southernboating.com,bigfishexpeditions.com,divemagazine.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "Oceanic whitetip sharks primary April-May (following tuna migration). Not year-round. Depth up to 12m (40ft). Caribbean reef sharks year-round.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -257,17 +259,17 @@
     "lon": -75.1167,
     "osm_id": null,
     "osm_type": null,
-    "depth": 40,
+    "depth": 27,
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "seadragonbahamas.com,geoffschultz.org,dive-the-world.com,tripadvisor.com",
+    "validation_source": "geoffschultz.org,dive-the-world.com,wetpixel.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "Wall top at 15-24m, drops to 40m+ into abyss. Swim-throughs and tunnels on south wall in 21-30m. Conception Island is Bahamas National Trust national park.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -281,12 +283,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "dreamwrecks.com,deeperblue.com,scubadiving.com,stuartcove.com",
+    "validation_source": "dreamwrecks.com,deeperblue.com,stuartcove.com,dan.org",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "note": "200ft Haitian cargo freighter. Sunk 2003 by Stuart Cove's as artificial reef. Bow at 12m, stern at 18m (40-60ft). Sits next to Bahama Mama wreck. 16th wreck on New Providence SW side. PREVIOUS depth of 50m was WRONG \u2014 corrected to 18m. RE-AUDIT 2026-07-17: Confirmed via dreamwrecks.com and deeperblue.com (cross-referenced) \u2014 sunk 7 July 2003 by Stuart Cove's team (Eads/Lessard/Paul), donated by Nassau port authorities. Vessel's last registration was Haitian; hull side-plate shows a prior Belize registration, per deeperblue.com. CONSTRUCTION ORIGIN 2026-07-17 (independently verified via WebSearch): placards in the wreck's office and engine room reportedly indicate German construction, per Stuart Cove's own account as reported in secondary coverage; her last legal registration was Haitian with an earlier Belize registration evident on a hull side plate. Full build history (exact year, original name) is not documented in any source found.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -297,15 +299,16 @@
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
-    "validated": true,
-    "validation_source": "diveboard.com,dive-the-world.com,yachtsbahamacharters.com",
+    "validated": false,
+    "validation_source": "dive-the-world.com,februarypoint.com,thescubadirectory.com",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
-      "validated": "true",
-      "validation_source": "diveboard.com, dive-the-world.com, yachtsbahamacharters.com",
-      "last_qa_date": "2026-07-17"
+      "validated": "false",
+      "validation_source": "dive-the-world.com, februarypoint.com, thescubadirectory.com",
+      "last_qa_date": "2026-12-18",
+      "note": "UNRESOLVED 2026-12-18: three sources describe a coral-encrusted Jeep wreck reef with current, but place it at February Point/Great Exuma (thescubadirectory coords 23.533,-75.833) or loosely in the Exuma Cays Land & Sea Park; this entry's coordinates are in the Exuma Cays. Location unconfirmed; validated set to false."
     }
   },
   {
@@ -317,14 +320,14 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "uncommoncaribbean.com,zentacle.com,dive-the-world.com",
+    "validation_source": "uncommoncaribbean.com,zentacle.com,dive-the-world.com,februarypoint.com",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
       "validated": "true",
-      "validation_source": "uncommoncaribbean.com, zentacle.com, dive-the-world.com",
-      "last_qa_date": "2026-07-17"
+      "validation_source": "uncommoncaribbean.com, zentacle.com, dive-the-world.com, februarypoint.com",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -344,7 +347,7 @@
       "validated": "false",
       "validation_source": "scubaweather.com",
       "note": "Insufficient sources for validation (only 1 source found). Needs 2 additional independent sources. RE-AUDIT 2026-07-17: Re-searched for additional independent sources (WebSearch across zentacle.com, scubaboard.com, dive-exuma.com/diveguana.com site listings, thescubadirectory.com); still only the single previously-cited source could be found. Remains unvalidated pending a 2nd/3rd independent source.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -364,7 +367,7 @@
       "validated": "false",
       "validation_source": "scubaboard.com",
       "note": "Insufficient sources for validation (only 1 source found). Needs 2 additional independent sources. RE-AUDIT 2026-07-17: Re-searched for additional independent sources (WebSearch across zentacle.com, scubaboard.com, dive-exuma.com/diveguana.com site listings, thescubadirectory.com); still only the single previously-cited source could be found. Remains unvalidated pending a 2nd/3rd independent source.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -384,7 +387,7 @@
       "validated": "false",
       "validation_source": "scubaweather.com",
       "note": "Insufficient sources for validation (only 1 source found). Needs 2 additional independent sources. RE-AUDIT 2026-07-17: Re-searched for additional independent sources (WebSearch across zentacle.com, scubaboard.com, dive-exuma.com/diveguana.com site listings, thescubadirectory.com); still only the single previously-cited source could be found. Remains unvalidated pending a 2nd/3rd independent source.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -396,15 +399,15 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": false,
-    "validation_source": "divein.com,dive-the-world.com,zentacle.com",
+    "validation_source": "",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
       "validated": "false",
-      "validation_source": "divein.com, dive-the-world.com, zentacle.com",
-      "last_qa_date": "2026-07-17",
-      "note": "Site existence at these coordinates is unconfirmed. 2026-07-17 re-audit found no source documenting a dive site under this name at Normans Cay; the previously-cited washing-machine-style channel narrative appears to describe a different, real site (Highbourne Cay/Long Cay area, ~12-14km north) per dive-the-world.com. Two of three cited sources (zentacle.com, divein.com) could not independently confirm this site. Left unvalidated pending clarification."
+      "validation_source": "",
+      "last_qa_date": "2026-12-18",
+      "note": "Site existence at these coordinates is unconfirmed. 2026-07-17 re-audit found no source documenting a dive site under this name at Normans Cay; the previously-cited washing-machine-style channel narrative appears to describe a different, real site (Highbourne Cay/Long Cay area, ~12-14km north) per dive-the-world.com. Two of three cited sources (zentacle.com, divein.com) could not independently confirm this site. Left unvalidated pending clarification. UNRESOLVED 2026-12-18: no source found for a dive site by this name; previously listed domains could not be verified and were removed."
     }
   },
   {
@@ -416,14 +419,14 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "zentacle.com,yachtsbahamacharters.com,dive-the-world.com",
+    "validation_source": "zentacle.com,yachtsbahamacharters.com,myoutislands.com",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
       "validated": "true",
-      "validation_source": "zentacle.com, yachtsbahamacharters.com, dive-the-world.com",
-      "last_qa_date": "2026-07-17",
+      "validation_source": "zentacle.com, yachtsbahamacharters.com, myoutislands.com",
+      "last_qa_date": "2026-12-18",
       "note": " RE-AUDIT 2026-07-17: Hammerhead shark claim was NOT confirmed as site-specific \u2014 sources describe hammerheads at other named Exuma walls (Blacktip Wall, Pillar Wall) and regionally Nov-Feb, not specifically at Highborne Cay Wall. Removed the site-specific hammerhead claim from markdown per marine-life accuracy rule."
     }
   },
@@ -435,15 +438,16 @@
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
-    "validated": true,
-    "validation_source": "zentacle.com,allstarliveaboards.com,capeeleuthera.com",
+    "validated": false,
+    "validation_source": "zentacle.com",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
-      "validated": "true",
-      "validation_source": "zentacle.com, allstarliveaboards.com, capeeleuthera.com",
-      "last_qa_date": "2026-07-17"
+      "validated": "false",
+      "validation_source": "zentacle.com",
+      "last_qa_date": "2026-12-18",
+      "note": "UNRESOLVED 2026-12-18: only zentacle.com describes this site (aka CEI Offshore Cage; 15 m, Beginner); allstarliveaboards.com and capeeleuthera.com do not mention it. Depth/type/difficulty here conflict with zentacle; validated set to false."
     }
   },
   {
@@ -454,15 +458,16 @@
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
-    "validated": true,
-    "validation_source": "capeeleuthera.com,scubadiving.com,dive-the-world.com",
+    "validated": false,
+    "validation_source": "dive-the-world.com",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
-      "validated": "true",
-      "validation_source": "capeeleuthera.com, scubadiving.com, dive-the-world.com",
-      "last_qa_date": "2026-07-17"
+      "validated": "false",
+      "validation_source": "dive-the-world.com",
+      "last_qa_date": "2026-12-18",
+      "note": "UNRESOLVED 2026-12-18: sources describe Cape Eleuthera walls generally but none documents a named site \"Off Cape Eleuthera\"; validated set to false."
     }
   },
   {
@@ -474,15 +479,15 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "oceanfoxbahamas.com,zentacle.com,projecteleuthera.org,tribune242.com",
+    "validation_source": "oceanfoxbahamas.com,projecteleuthera.org,tribune242.com,dive-the-world.com",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
       "validated": "true",
-      "validation_source": "oceanfoxbahamas.com, zentacle.com, projecteleuthera.org, tribune242.com",
+      "validation_source": "oceanfoxbahamas.com, projecteleuthera.org, tribune242.com, dive-the-world.com",
       "note": "Site type changed from 'reef' to 'wreck' \u2014 primary draw is the multiple historic wrecks (Cienfuegos 1895, Carnarvon 1916, Train Wreck 1865, Vanaheim 1969). Depth 5-10m. RE-AUDIT 2026-07-17: All four sub-wrecks cross-checked against 2+ sources: Cienfuegos (292ft, 2,332 tons, launched 1883 Chester PA, wrecked 4 Feb 1895 ~5mi N of Harbour Island) confirmed via projecteleuthera.org and tribune242.com reporting; Carnarvon (186ft Welsh freighter, British Admiralty lighthouse tender, wrecked 1916) confirmed via projecteleuthera.org/naval-history sources; Train Wreck (1865 Confederate railway barge bound for Cuba, storm loss) confirmed via bahamaschartercenter.com and projecteleuthera.org; Vanaheim (86ft coastal freighter, Feb 1969, potato/onion cargo, wrecked adjacent to Cienfuegos) confirmed via projecteleuthera.org and dive-the-world.com. First recorded Devil's Backbone wreck (the William, 1648, Eleutheran Adventurers) also confirmed. No conflicting facts found requiring correction.",
-      "last_qa_date": "2026-07-17"
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -493,15 +498,16 @@
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
-    "validated": true,
-    "validation_source": "zentacle.com,bahamas.com,dive-the-world.com",
+    "validated": false,
+    "validation_source": "shorediving.com,divebuddy.com,myoutislands.com",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
-      "validated": "true",
-      "validation_source": "zentacle.com, bahamas.com, dive-the-world.com",
-      "last_qa_date": "2026-07-17"
+      "validated": "false",
+      "validation_source": "shorediving.com, divebuddy.com, myoutislands.com",
+      "last_qa_date": "2026-12-18",
+      "note": "UNRESOLVED 2026-12-18: only shorediving.com was readable and describes the dive (8 m, Beginner); divebuddy.com listing (search result) gives 19-21 m; myoutislands.com lists it as a snorkel spot; bahamas.com covers the bridge only. Fewer than 3 confirming sources and a depth conflict; validated set to false."
     }
   },
   {
@@ -513,14 +519,14 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "eleuthera.me,zentacle.com,dive-the-world.com",
+    "validation_source": "eleuthera.me,discover-eleuthera-bahamas.com,dive-the-world.com,diveoneclub.com",
     "tags": {
       "source": "community_contribution",
       "addedBy": "JaiBar",
       "contribution_ref": "github_issue_52",
       "validated": "true",
-      "validation_source": "eleuthera.me, zentacle.com, dive-the-world.com",
-      "last_qa_date": "2026-07-17"
+      "validation_source": "eleuthera.me, discover-eleuthera-bahamas.com, dive-the-world.com, diveoneclub.com",
+      "last_qa_date": "2026-12-18"
     }
   }
 ]

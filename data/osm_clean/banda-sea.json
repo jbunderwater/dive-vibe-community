@@ -3,7 +3,7 @@
     "name": "Lava Flow",
     "lat": -4.523,
     "lon": 129.868,
-    "depth": 30,
+    "depth": 35,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -11,8 +11,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, allstarliveaboards.com, merapitours.com, alovelyplanet.com, dive-the-world.com, researchgate.net"
+      "last_qa_date": "2026-12-18",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, allstarliveaboards.com, yachtway.com"
     }
   },
   {
@@ -27,8 +27,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, dive-the-world.com, merapitours.com, bluewaterdivetravel.com"
+      "last_qa_date": "2026-12-18",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, bluewaterdivetravel.com, divernet.com, emperordivers.com"
     }
   },
   {
@@ -42,9 +42,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "merapitours.com, bottles-up-diving.com, dive-the-world.com"
+      "validated": "false",
+      "last_qa_date": "2026-12-18",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com"
     }
   },
   {
@@ -59,8 +59,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, merapitours.com"
+      "last_qa_date": "2026-12-18",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, divernet.com"
     }
   },
   {
@@ -75,8 +75,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, xray-mag.com, dive-the-world.com, bluewaterdivetravel.com, calicojackcharters.com"
+      "last_qa_date": "2026-12-18",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com, xray-mag.com, bluewaterdivetravel.com, divernet.com, dan.org"
     }
   },
   {
@@ -90,9 +90,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "xray-mag.com, bottles-up-diving.com, dive-the-world.com, merapitours.com"
+      "validated": "false",
+      "last_qa_date": "2026-12-18",
+      "validation_source": "xray-mag.com, dive-the-world.com"
     }
   },
   {
@@ -106,9 +106,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "xray-mag.com, originaldiving.com, dive-the-world.com, bottles-up-diving.com",
+      "validated": "false",
+      "last_qa_date": "2026-12-18",
+      "validation_source": "xray-mag.com, divernet.com",
       "qa_note": "Sources conflict on which island hosts the site named 'Jackpot' (X-Ray Mag: Suanggi Island; Original Diving: Serua Island). Recorded coordinates match the Suanggi/Pulau Pisang cluster near Banda Neira; description discloses the conflict rather than asserting one location."
     }
   },
@@ -123,9 +123,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "merapitours.com, bottles-up-diving.com, scubaboard.com, allstarliveaboards.com, alovelyplanet.com"
+      "validated": "false",
+      "last_qa_date": "2026-12-18",
+      "validation_source": "scubaboard.com, divernet.com, dan.org, emperordivers.com"
     }
   },
   {
@@ -139,9 +139,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "merapitours.com, bottles-up-diving.com, dive-the-world.com"
+      "validated": "false",
+      "last_qa_date": "2026-12-18",
+      "validation_source": "bottles-up-diving.com, dive-the-world.com"
     }
   },
   {
@@ -155,9 +155,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "dive-the-world.com, bottles-up-diving.com, indonesia.greatestdivesites.com, calicojackcharters.com"
+      "validated": "false",
+      "last_qa_date": "2026-12-18",
+      "validation_source": "dive-the-world.com, bottles-up-diving.com"
     }
   },
   {
@@ -172,8 +172,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "bottles-up-diving.com, merapitours.com, dive-the-world.com"
+      "last_qa_date": "2026-12-18",
+      "validation_source": "bottles-up-diving.com, dan.org, divernet.com"
     }
   },
   {
@@ -187,9 +187,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "merapitours.com, bottles-up-diving.com, dive-the-world.com"
+      "validated": "false",
+      "last_qa_date": "2026-12-18",
+      "validation_source": "bottles-up-diving.com"
     }
   },
   {
@@ -204,8 +204,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "last_qa_date": "2026-07-17",
-      "validation_source": "xray-mag.com, allstarliveaboards.com, solitude.world, originaldiving.com, bluewaterdivetravel.com, simonmustoe.blog"
+      "last_qa_date": "2026-12-18",
+      "validation_source": "dive-the-world.com, xray-mag.com, bottles-up-diving.com, bluewaterdivetravel.com, divernet.com, dan.org, divehappy.com, diveplanit.com, solitude.world, allstarliveaboards.com"
     }
   }
 ]

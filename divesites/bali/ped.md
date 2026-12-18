@@ -5,58 +5,37 @@ lng: 115.5160285
 difficulty: Intermediate
 maxDepth: 30
 entryType: boat
-siteType: wall
+siteType: drift
 ref: null
 osmId: 4742534378
 addedBy: osm_import
 ---
 
-## Ped
 
-A drift dive along Nusa Penida's sheltered north coast — sloping reefs, resident turtles, and frequent pelagic encounters.
+# Ped
+
+A drift dive over a sloping reef off Ped temple on Nusa Penida's north coast.
 
 ## Overview
 
-Pura PED is one of a string of north-coast Nusa Penida dive sites — alongside SD, Sental, and Buyuk — that line the more sheltered northern coastline of the island. The site features sloping coral reefs with consistent current that creates ideal conditions for drift diving through rich fish life. Unlike the dramatic, exposed southern sites, PED is more sheltered from the Indian Ocean swell, making it a reliable choice when conditions elsewhere are challenging. The current-swept slopes bring nutrient-rich water that supports dense populations of reef fish, turtles, and occasional pelagic visitors including giant trevally and, in season, mola mola.
+Ped is a drift dive off Ped temple on the north coast of Nusa Penida. Purple Dive Penida describes a gentle sloping reef, about 5 to 30+ m, usually a drift that can be slow or fairly fast and occasionally strong, with easy access to shallow reef. Aquamarine Diving describes the Sental, Ped and SD area as a steep reef slope drift on the north coast at 3-25 m, with stretches of deep wall between Ped and Sental and staghorn coral at Ped. Neptune Scuba Diving describes Ped as a drift site next to SD Point with coral reef and schools of fish, and cautions that fast drifts are not suited to beginners. DPM Diving describes Ped Village as a quieter, less-visited site with calm water.
 
 ## Site Information
 
-- **Location**: North coast of Nusa Penida, Bali region
+- **Location**: North coast of Nusa Penida, off Ped temple
 - **Entry Type**: Boat dive
-- **Site Type**: Wall dive
+- **Site Type**: Drift dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15–25 m
-- **Current**: Moderate; consistent drift current along the wall
-- **Best Time**: April to October
+- **Current**: Usually a drift; occasionally strong (Purple Dive Penida)
 
 ## Marine Life
 
-Green and hawksbill turtles are commonly found on the reef slope. Dense schools of fusiliers, anthias, and sweetlips follow the current along the wall. Giant trevally hunt in the blue water, and reef sharks are frequently sighted. During the July–October mola mola season, oceanic sunfish have been reported here. Macro life includes nudibranchs, shrimps, and small cephalopods in coral crevices.
-
-## Dive Profile
-
-Descend at the upstream end of the site and drift along the reef slope at 15–25 m. The gentle gradient allows divers to control depth easily while observing fish life. Watch for turtles feeding on the reef crest in the shallows. Ascend gradually and complete a 3-minute safety stop at 5 m before signalling the boat with an SMB.
-
-## Entry and Exit
-
-Boat access from Toyapakeh or Sanur. The north coast is more sheltered than the south, making crossings generally more comfortable. Entry via back roll. Drift toward the next site along the north coast if conditions and air allow.
-
-## Tips and Recommendations
-
-- PED can be linked with nearby SD or Sental for a two-site drift along the north coast
-- The north coast is the best option on days when southern sites have too much swell
-- Watch the reef crest in the shallows for resident turtles grazing on the coral
-- Mola mola are occasionally seen between July and October on this north slope
-- A 3 mm wetsuit is usually sufficient; the north coast is warmer than southern sites
+Purple Dive Penida reports turtles, butterflyfish, triggerfish and parrotfish at Ped. DPM Diving reports healthy coral, tropical fish and occasionally small reef sharks at Ped Village.
 
 ## Safety Considerations
 
-Drift currents can be strong and may accelerate unexpectedly. Stay aware of depth and avoid being swept deeper than planned. Always carry an SMB for drift dive ascents. Coordinate with the boat crew on the drift direction and pickup point before descending.
-
-## Photography
-
-Wide-angle suits the sloping reef with schools of fusiliers and turtles. Turtles grazing in the shallows offer portrait opportunities with good natural light. The current-swept character of the site means quick composition is needed — practice shooting on the move.
+Fast drifts are not suited to beginners (Neptune Scuba Diving); agree the drift direction and pickup with the boat crew.
 
 ---
-*Sources: [Nusa Penida.org - Ped, SD Point, Sental](https://nusapenida.org/ped-sd-point-sental-buyuk-tugu), [Purple Dive Penida - Ped](https://www.purpledivepenida.com/ped), [Aquamarine Diving - Sental, Ped, SD](https://www.aquamarinediving.com/bali-diving/dive-sites/nusa-penida-lembongan/sental-ped-sd/). Last updated 2026-07-17.*
+*Sources: [Purple Dive Penida - Ped](https://www.purpledivepenida.com/ped), [Aquamarine Diving - Sental, Ped, SD](https://www.aquamarinediving.com/bali-diving/dive-sites/nusa-penida-lembongan/sental-ped-sd/), [Neptune Scuba Diving - Nusa Penida Dive Sites](https://neptunescubadiving.com/scuba-diving-bali/nusa-penida-dive-sites/), [DPM Diving - Where to Dive in Nusa Penida](https://dpmdiving.com/discover-where-to-dive-in-nusa-penida/). Last updated 2026-12-18.*

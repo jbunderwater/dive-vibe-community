@@ -13,47 +13,31 @@ addedBy: osm_import
 
 # Bajan Queen
 
-A former Barbadian tugboat converted into a party cruiser, sunk on 19 May 2002 in Carlisle Bay Marine Park — lying at 11 metres with the deck, washrooms, hold, and captain's bridge all accessible.
+A former harbour tug and party boat sunk on 19 May 2002 in Carlisle Bay Marine Park, lying in roughly 10-12 metres with her upper decks close to the surface.
 
 ## Overview
 
-The Bajan Queen began her working life as the Pelican — Barbados's first tugboat, serving the harbour from the 1960s. She was later converted to a party cruise vessel operating out of Bridgetown. On 19 May 2002 she was deliberately sunk in Carlisle Bay Marine Park to add to the bay's growing artificial reef wreck cluster. The 120-foot vessel rests on the sandy bottom at 11 metres (35 feet), with her deck accessible at 4–6 metres. She is one of the larger wrecks in Carlisle Bay and features intact interior spaces including the captain's bridge, hold, and washrooms. Carlisle Bay's sheltered west coast conditions give consistent visibility of 15–20 metres. Water temperature is 26–28°C year-round.
+The Bajan Queen began as the tug *Pelican*, used during the 1960s construction of Bridgetown Harbour, and was later converted to a party boat (The Dive Shop Ltd, Divernet, Barbados Pocket Guide, Wanderlusters). She was donated to the Coastal Zone Management Unit and sunk on 19 May 2002 (Barbados Pocket Guide, A Bajan Tour Girl). **Reported length differs by source**: 120 ft per Wanderlusters, 36.5 m (about 120 ft) per Divernet, and 80 ft per Dive Training Magazine. Depth is reported at 35-40 ft (about 10-12 m), with the upper decks within about 3 m of the surface. Divernet and Dive Training Magazine describe swim-throughs including a well-lit engine room.
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 4–11 m |
-| Difficulty | Beginner |
-| Entry Type | Boat |
-| Site Type | Wreck |
-| Visibility | 15–20 m |
-| Current | Very light |
-| Water Temp | 26–28°C |
+- **Location**: Carlisle Bay Marine Park
+- **Entry Type**: Boat dive
+- **Site Type**: Wreck dive
+- **Difficulty Level**: Beginner
+- **Maximum Depth**: 11 meters
+- **Typical depth range**: About 3-12 m
 
 ## Marine Life
 
-The Bajan Queen's structure hosts a productive community. Schools of Atlantic spadefish congregate above the wreck. Large barrel sponges have established on the hull. Hawksbill turtles are reliably present in Carlisle Bay and visit this wreck. Schools of French grunts and sergeant majors occupy the deck and superstructure. Caribbean reef octopus are found in hull exterior crevices. Southern stingrays rest on the surrounding sandy bottom.
+Site-specific reports: barrel sponges and schools of Atlantic spadefish (Barbados Snorkeling Tours); schools of fish inside the hull (Ins and Outs of Barbados); tropical fish and coral colonising the wreck (The Dive Shop Ltd, A Bajan Tour Girl).
 
-## Dive Profile
+## Access
 
-Boat descent to the wreck top at 4–6 metres and circumnavigation at deck level before dropping to the sandy base at 11 metres. The captain's bridge, hold, and accessible interior spaces reward careful exploration. The full vessel can be explored in a single dive. Combine with adjacent bay wrecks on a multi-wreck boat tour for the best Carlisle Bay experience.
-
-## Entry and Exit
-
-Boat dive from Carlisle Bay operators. Giant stride or backward roll entry. DSMB recommended.
-
-## Tips and Recommendations
-
-The Bajan Queen is best experienced as part of a multi-wreck Carlisle Bay tour — the bay's cluster (Berwyn, Ce-Trek, Eilon, and the Stavronikita further offshore) together offer the full range of Barbados wreck diving. The intact interior spaces (hold, bridge, washrooms) reward exploration with a torch. Good site for night diving — the resident fish community is active after dark.
+Boat dive from Carlisle Bay.
 
 ## Safety Considerations
 
-Straightforward at 11 metres in calm bay conditions. Fire coral is present. DSMB required. Be alert for boat traffic in the active Carlisle Bay area. Do not enter fully enclosed spaces without wreck diving training.
-
-## Photography
-
-The accessible depth and calm bay conditions make the Bajan Queen suitable for natural-light photography. The intact superstructure, barrel sponges, spadefish schools, and turtle encounters are the main subjects.
+Boat traffic operates in the bay; use a surface marker buoy. Wreck penetration is not safe without proper wreck-diving training, equipment and a plan; sources that describe accessible interiors do not make entry safe for untrained divers.
 
 ---
-*Sources: [Barbados Snorkeling Tours](https://barbadossnorkelingtours.org/shipwreck-exploration-guide/), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://www.divebarbadosblue.com/about-us/dive-sites/), [Caribbean Warehouse](https://caribbeanwarehouse.co.uk/blog/2022/11/shipwrecks-sites-in-barbados/), [The Dive Shop Ltd](http://www.divebds.com/divesites.html). Last updated 2026-07-17.*
+*Sources: [Barbados Snorkeling Tours](https://barbadossnorkelingtours.org/shipwreck-exploration-guide/), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://www.divebarbadosblue.com/about-us/dive-sites/), [The Dive Shop Ltd](http://www.divebds.com/divesites.html), [Divernet](https://divernet.com/scuba-diving/barbados-diving-ss-stavronikita-carlisle-bay-wrecks/), [Wanderlusters](https://wanderlusters.com/barbados-best-wreck-dives-diving-carlisle-bay/), [Barbados Pocket Guide](https://www.barbadospocketguide.com/barbados-attractions/shipwrecks.html), [Ins and Outs of Barbados](https://www.insandoutsbarbados.com/articles/the-shipwreck-capital-of-the-caribbean), [Dive Training Magazine](https://dtmag.com/thelibrary/the-island-of-barbados-adventures-on-the-rock/), [A Bajan Tour Girl](https://abajantourgirlexploringbarbados.blogspot.com/2010/08/shipwrecks-of-barbados.html). Last updated 2026-12-18.*

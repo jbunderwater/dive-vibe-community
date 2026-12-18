@@ -3,60 +3,34 @@ name: Post I Jetty
 lat: -8.0963806
 lng: 114.5031276
 difficulty: Beginner
-maxDepth: 20
-entryType: boat
+maxDepth: 30
+entryType: both
 siteType: reef
 ref: null
 osmId: 4454995857
 addedBy: osm_import
 ---
 
-## Post I Jetty
 
-A pleasant sandy slope in front of Menjangan Island's ranger station — an often-overlooked site that rewards patient divers with critters under the jetty.
+# Post I Jetty
+
+A gentle Menjangan Island site by the small jetty, with sandy slopes and scattered coral.
 
 ## Overview
 
-Post I Jetty sits directly in front of the West Bali National Park ranger station on Menjangan Island and is a gentle sandy slope with a good variety of hard and soft corals reaching to around 30 m. While it lacks the dramatic vertical walls of other Menjangan sites, the shallow area beneath the jetty is genuinely special for critter hunters — ornate ghost pipefish, pipefish, frogfish, and various nudibranchs inhabit the structures and rubble. The site works well as a final dive of the day, providing a relaxed, lower-intensity experience to complement the deeper wall dives at Pos 2 or Bat Cave earlier in the day.
+Post I (Pos 1) is a Menjangan Island site by the small jetty. Bali AQua describes a sandy slope with scattered coral, 2 to 20+ m, entered from the beach or the small jetty, for beginner to intermediate divers. Bali Fun Diving describes mixed terrain of gentle slopes, flat sandy bottoms and drop-offs, suitable for all levels. Divearoo lists Pos I as a reef shelf with white-sand garden and wall at 5-35 m, also known as Eel Garden. Sources therefore differ on the layout and depth range.
 
 ## Site Information
 
 - **Location**: Menjangan Island, West Bali National Park, northwest Bali
-- **Entry Type**: Boat dive
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 20 meters
-- **Typical Visibility**: 10–25 m
-- **Current**: Minimal
-- **Best Time**: April to November
+- **Maximum Depth**: 30 meters
 
 ## Marine Life
 
-The jetty pilings host ornate ghost pipefish, pipefish, various nudibranch species, and small crustaceans. The sandy slope outside has garden eels, blue-spotted stingrays, and occasional cuttlefish. Lionfish rest under overhangs, and batfish congregate near the structure. Turtles are frequently seen on the reef.
-
-## Dive Profile
-
-Descend under the jetty and spend time searching the pilings and rubble for cryptic critters before moving onto the sandy slope. Dive the slope between 8–20 m exploring coral heads and sandy patches. The dive is typically 45–55 minutes at a comfortable pace. Ascend slowly and complete a 3-minute safety stop.
-
-## Entry and Exit
-
-Jukung boat from Labuhan Lalang. Entry at the jetty area. Currents are minimal at this site. Surface marker buoy recommended for boat pickup in open water.
-
-## Tips and Recommendations
-
-- Check jetty pilings carefully for ghost pipefish — they are masters of camouflage
-- Use this as the third dive of the day when bottom time budgets are tighter
-- The site is excellent for Open Water training dives due to its calm, predictable conditions
-- Garden eels are found in sandy patches at around 15 m
-- Carry a small torch for illuminating crevices beneath the jetty
-
-## Safety Considerations
-
-Currents are minimal but be aware of boat traffic around the jetty. Maintain good buoyancy near the jetty structure to avoid entanglement. Lionfish under overhangs are venomous — do not touch. Stingrays on the sandy bottom may be partially buried — shuffle feet if wading near shore.
-
-## Photography
-
-The jetty creates an interesting structural dive shot opportunity. Macro photographers will enjoy the ghost pipefish, pipefish, and nudibranchs on the pilings. Garden eels on the sand require slow, patient approach for close-up shots. Cuttlefish in mid-water make excellent wide-angle subjects.
+Bali AQua reports flounders, stingrays, crabs, juvenile batfish, turtles, lionfish, garden eels and nudibranchs. Bali Fun Diving reports schooling batfish. Divearoo reports masked garden eels, fusilier schools, titan triggerfish, whitetip reef sharks and pygmy seahorses.
 
 ---
-*Sources: [Menjangan Island Trip - Diving Sites](https://menjanganislandtrip.com/menjangan-island/), [Geko Dive Bali - Menjangan](https://gekodivebali.com/en/bali-dive-sites/menjangan), [Mimpi Resorts - Menjangan Dive Sites](https://mimpi.com/en/resort/boutique/bali/menjangan/dive-snorkeling/dive-sites/). Last updated 2026-07-17.*
+*Sources: [Bali AQua - Menjangan Island Diving](https://baliaqua.com/bali-dive-sites/menjangan-diving/), [Bali Fun Diving - Menjangan Island](https://balifundiving.com/bali-dive-sites/menjangan-island/), [Divearoo - Menjangan](https://divearoo.com/destinations/indonesia/bali/menjangan). Last updated 2026-12-18.*

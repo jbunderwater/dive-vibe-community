@@ -13,36 +13,31 @@ addedBy: osm_import
 
 # Baixa da Barca
 
-One of three submerged reefs in the Pico–Faial Channel — massive schools of blue jack mackerel draw devil rays and ocean sunfish to 55 metres of open-Atlantic water.
+A submerged reef in the Pico-Faial Channel where large schools of blue jack mackerel attract devil rays and ocean sunfish.
 
 ## Overview
 
-Baixa da Barca is one of three submerged rocky reefs in the Pico–Faial Channel, located 2 nautical miles north of the Madalena Islets and approximately 20 minutes by boat from Porto da Madalena. The shallowest peak sits at 20 metres; corridors and platforms extend from 30 to 50 metres, with a maximum depth of 55 metres. The site is reserved for experienced divers due to depth and moderate-to-strong currents.
-
-The defining feature is massive schools of blue jack mackerel (*Trachurus picturatus*) which aggregate over the reef and attract devil rays (*Mobula tarapacana*), ocean sunfish (*Mola mola*), and pelagic predators. The volcanic geology offers interesting swim-throughs and corridors alongside the main pelagic action.
+Baixa da Barca is one of three reefs in the Pico-Faial Channel, about 2 nautical miles north of the Madalena Islets and around 20 minutes by boat from Porto da Madalena (Visit Azores). Visit Azores reports an average depth of 30 metres and a maximum of 55 metres, with the shallowest peak about 20 metres down; DiveAzores gives a depth of 17-40 metres, describing a pinnacle with a large plateau starting at 17 metres. Currents are moderate to strong, and Visit Azores calls it a challenging dive reserved for the most experienced.
 
 ## Site Information
 
-- **Location**: Pico–Faial Channel, 2 NM north of Madalena Islets, Azores
+- **Location**: Pico-Faial Channel, about 2 NM north of the Madalena Islets, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 55 meters
-- **Typical Visibility**: 20–40 meters
 - **Current**: Moderate to strong
-- **Best Time**: June to October
 
 ## Marine Life
 
-Yellowmouth barracudas (*Sphyraena viridensis*), Almaco jacks (*Seriola rivoliana*), Atlantic bonitos (*Sarda sarda*), dusky groupers (*Epinephelus marginatus*), forkbeards (*Phycis phycis*), barred hogfish (*Bodianus scrofa*), island groupers (*Mycteroperca fusca*), and red scorpionfish (*Scorpaena scrofa*). The highlight is massive schools of blue jack mackerel attracting devil rays and ocean sunfish.
+- Peak (about 20 m): schools of yellowmouth barracudas (*Sphyraena viridensis*), Almaco jacks (*Seriola rivoliana*) and Atlantic bonitos (*Sarda sarda*), depending on season (Visit Azores).
+- Flanks (30-50 m): dusky groupers (*Epinephelus marginatus*), forkbeards (*Phycis phycis*), barred hogfish, island groupers (*Mycteroperca fusca*) and red scorpionfish (*Scorpaena scrofa*) (Visit Azores).
+- Large schools of blue jack mackerel (*Trachurus picturatus*) draw devil rays (*Mobula tarapacana*) and ocean sunfish (*Mola mola*) (Visit Azores); DiveAzores also notes shoals of jacks, barracudas and dusky groupers.
 
 ## Tips and Recommendations
 
-- Advanced Open Water minimum required — depth and currents
-- The blue jack mackerel schools are the main attraction; they draw pelagics from the open water column
-- Devil rays and ocean sunfish are the headline encounters
-- 20 minutes by boat from Porto da Madalena, Pico
-- Combine with other Pico–Faial Channel dives (Baixa do Sul, Baixa do Norte) for a full day
+- Advanced Open Water experience required; depth and current are the main factors.
+- Recommended for technical diving and underwater photography (Visit Azores).
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/baixa-da-barca), [DiveAzores](https://www.diveazores.net/dive-sites/), [Dive Worldwide – Pico](https://www.diveworldwide.com/locations/pico). Last updated 2026-08-25.*
+*Sources: [Visit Azores Dive](https://dive.visitazores.com/en/divespots/baixa-da-barca), [DiveAzores](https://www.diveazores.net/dive-sites/). Last updated 2026-12-18.*

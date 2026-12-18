@@ -13,41 +13,31 @@ addedBy: scubadiving_bb_corroboration
 
 # Spawnee
 
-A popular shallow reef on Barbados's northwest coast, favoured as a second dive for its relaxed conditions and the opportunity to observe species — including Caribbean reef squid — not commonly seen on deeper sites.
+A northwest-coast reef that Dive Hightide runs as a regular second dive of the morning.
 
 ## Overview
 
-Spawnee is a shallow reef site on Barbados's northwest coast near Weston and Gibbes Beach. Dive Hightide lists it as a "second dive option allowing inexperienced divers to see deep-water species" — a deliberately accessible site suited to all experience levels including beginners. It sits within the same offshore barrier reef system as Tropicana and Whitegates to the south. The reef ranges from approximately 12 to 21 metres. Light currents are typical. Visibility is 15–30 metres. Water temperature is 26–28°C.
+Dive Hightide describes Spawnee as a regular choice for the second of its morning dives. Active Caribbean Travel lists it as a shallow site good for beginners with a wide variety of marine life, and Wikivoyage lists it among the reefs up the west coast to Speightstown. Sources reviewed give no specific depth range or site layout.
 
 ## Site Information
-- **Location**: Northwest coast, offshore from Weston/Gibbes Beach
+- **Location**: Northwest coast, toward Speightstown
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 21 meters
-- **Typical Visibility**: 15–30 metres
-- **Current**: Light
-- **Best Time**: Year-round; calmest December to April
+- **Typical depth range**: Shallow (no figures in sources)
 
 ## Marine Life
 
-Spawnee is particularly noted for its resident population of Caribbean reef squid, which hover in small groups above the reef and are approachable for patient divers. Trumpetfish are a common sight, often hanging vertically among gorgonians. Schools of tropical fish populate the reef. Moray eels occupy reef crevices. No further site-specific marine life reports were found; the general reef species of Barbados's north coast are expected throughout.
+The Barbados regional fauna applies, but no site-specific marine-life reports were found for this site, so no species are named here.
 
-## Dive Profile
+## Access
 
-The reef ranges from about 12 to 21 metres — ideal for a comfortable second dive after a deeper morning site. The gentle profile allows extended bottom time. Follow the reef contours and observe marine life at a relaxed pace.
-
-## Entry and Exit
-
-Boat dive from local operators. Grouped with nearby sites like Tropicana and Whitegates for two-tank dive trips from Speightstown or Holetown.
-
-## Tips and Recommendations
-
-Approach the reef squid slowly — they are curious but will retreat if startled. Often scheduled as the second dive on a two-tank trip with Maycocks Bay or Tropicana. Excellent choice for newly certified divers.
+Boat dive.
 
 ## Safety Considerations
 
-Gentle conditions make this a low-stress dive. Light currents typical. Standard boat dive safety applies — carry an SMB and monitor air supply.
+Dive within your certification limits and use a surface marker buoy.
 
 ---
-*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Wikivoyage](https://en.wikivoyage.org/wiki/Diving_in_Barbados), [Scuba Diving Earth](https://www.scubadivingearth.com/blogs/blog/is-barbados-good-for-scuba-diving-7-great-dive-sites-for-beginners). On re-audit, Barbados.org does not actually mention "Spawnee," so that citation has been replaced with Wikivoyage, which independently confirms the site under the Speightstown-area reef listings. Last updated 2026-07-17.*
+*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Active Caribbean Travel (west coast)](https://activecaribbeantravel.com/barbados-diving/barbados-diving-west-coast-dive-sites/), [Wikivoyage (Diving in Barbados)](https://en.wikivoyage.org/wiki/Diving_in_Barbados). Last updated 2026-12-18.*

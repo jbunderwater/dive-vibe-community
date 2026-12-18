@@ -13,11 +13,11 @@ addedBy: osm_import
 
 ## Belize Barrier Reef
 
-Belize Barrier Reef is the longest unbroken barrier reef in the Western Hemisphere and the second-largest coral reef system in the world.
+This entry marks a general point on the Belize Barrier Reef, the longest unbroken barrier reef in the Western Hemisphere.
 
 ## Overview
 
-The Belize Barrier Reef stretches roughly 300 kilometers along the entire Belizean coastline as part of the larger Mesoamerican Barrier Reef System, and was designated a UNESCO World Heritage Site in 1996. Per Wikipedia, the reef supports over 500 fish species and more than 100 coral species (roughly 70 hard coral and 36 soft coral species). This general reef dive accesses the inner barrier reef near the cayes, where shallow coral gardens sit at 5-15 meters. Water temperature stays in the 26-29°C (79-84°F) range year-round per PADI and Dive The World, with visibility typically 10-40 meters. Divers regularly encounter hawksbill and green sea turtles, nurse sharks, southern stingrays, spotted eagle rays, and dense schools of reef fish including parrotfish, angelfish, and blue tangs. The calm, warm waters make this an accessible dive for all certification levels.
+Wikipedia describes the Belize section of the Mesoamerican Barrier Reef System as about 300 kilometres long, designated a UNESCO World Heritage Site in 1996, with roughly 70 hard coral species, 36 soft coral species and about 500 fish species across the reef system. Dive-the-World reports water temperatures of 26-29 C year-round, visibility of 10-40 metres and currents ranging from none to gentle. This entry is not tied to a specific named dive site, so site-specific depth and conditions are not available; named sites elsewhere in this destination are described on their own pages.
 
 ## Site Information
 
@@ -29,7 +29,7 @@ The Belize Barrier Reef stretches roughly 300 kilometers along the entire Belize
 
 ## Marine Life
 
-The shallow coral gardens support over 500 fish species (Wikipedia), with hawksbill and green sea turtles, nurse sharks, southern stingrays, and spotted eagle rays being regular sightings among the parrotfish, angelfish, and blue tangs. Large grouper and tarpon are common in the channels and deeper sections of the reef system. Note: the Whitespotted Toadfish (Sanopus astrifer), Belize's endemic toadfish species, is found specifically at Turneffe Atoll and is not confirmed at general inner barrier reef sites.
+No site-specific marine life reports were found for this entry. The regional fauna of the Belize Barrier Reef applies, but no species are attributed to this specific point.
 
 ---
-*Sources: [PADI - Diving in Belize](https://www.padi.com/diving-in/belize/), [Wikipedia - Belize Barrier Reef](https://en.wikipedia.org/wiki/Belize_Barrier_Reef), [Dive the World - Belize](https://www.dive-the-world.com/diving-sites-belize.php). Re-checked 2026-07-19: corrected coral species count from "60 types" to Wikipedia's sourced 70 hard + 36 soft coral species; removed an unsourced "350 mollusc species" figure that could not be traced to a specific reliable source; removed Hamanasi Resort as a source — that page describes Hamanasi's own South Water Caye dive sites, not general Belize Barrier Reef facts. Last updated 2026-07-19.*
+*Sources: [Wikipedia - Belize Barrier Reef](https://en.wikipedia.org/wiki/Belize_Barrier_Reef), [Dive the World - Belize](https://www.dive-the-world.com/diving-sites-belize.php). Last updated 2026-12-18.*

@@ -13,40 +13,27 @@ addedBy: osm_import
 
 ## Batu Kapal
 
-Batu Kapal ("Boat Rock" or "Ship Rock") is a pinnacle dive site north of Pulau Pisang in the Banda Islands. The main rock breaks the surface in a shape resembling a boat hull. Submerged pinnacles extend below — a plateau at around 5 m gives way to further pinnacles at 12 m and 15 m, then drops beyond 50 m — making this one of the deeper and more current-exposed sites in the Banda archipelago.
+Batu Kapal ("Boat Rock" or "Ship Rock") is a group of pinnacles around an exposed rock north of Pulau Pisang in the Banda Islands. The central rock is described as ship-shaped, which gives the site its name.
 
 ## Overview
 
-One operator (Merapi Tours) describes a roughly 15-metre-long swim-through lined with gorgonians at the site; this feature is not corroborated by the other sources consulted, so it should be treated as a single-source report rather than confirmed fact. What is consistently reported across sources is a series of pinnacles draped in orange gorgonians, barrel sponges, and deep-purple ellisella whip coral fans. Strong, shifting currents concentrate fish life on the pinnacle tops and flanks.
-
-Visibility at Batu Kapal is exceptional — sources report 40–50 m on good days, particularly between February and May. Strong and unpredictable currents mean diving is impossible at certain tidal states, and the site demands advanced diving skills.
+Divernet describes the main formation starting at about 8 m and linking to a second formation at about 15 m, with a valley between them more than 50 m deep and walls hung with large gorgonians and barrel sponges. Dive The World lists a series of pinnacles with walls (main pinnacle to about 22 m, a south-east pinnacle at 26-34 m, a north-west pinnacle at 10-40 m), and Bottles Up Diving mentions a channel on the eastern pinnacle at about 22 m. Depth figures differ between sources, so the profile should be confirmed with the guide. Dive The World notes that when currents run they draw in pelagic fish; Bottles Up Diving rates the current as strong.
 
 ## Dive Profile
 
-Reef flat and plateau from 5 m, pinnacles at 12 m and 15 m dropping beyond 50 m. The 10–35 m range has the densest life. Currents change direction unpredictably — timing dives around slack water is recommended. Best visibility: February–May (40–50 m reported). Typical visibility: 20–30 m. Water temperature: 27–29°C.
+Pinnacles from about 8 m, dropping past 50 m. Strong currents are reported; use a surface marker buoy and dive with a guide who knows the site.
 
 ## Marine Life
 
-- Redtooth triggerfish and blacklip butterflyfish (multiple sources)
-- Grey reef sharks and banded sea kraits (multiple sources)
-- Midnight snappers and bigeye bream
-- Giant and honeycomb moray eels in crevices
-- Napoleon wrasse (reported by Merapi Tours)
-- Potato cod, longnose emperors, yellow-tail barracuda, rainbow runners, anemonefish, surgeonfish (Dive The World)
-- Orange gorgonians, barrel sponges, and ellisella whip coral fans on the pinnacle flanks
-- No source consulted confirms bumphead parrotfish, eagle rays, or turtles specifically at this site — those species are reported at other nearby Banda sites but not documented here, so they have been removed from this listing
+- Giant and honeycomb moray eels (Bottles Up Diving, Dive The World, Divernet)
+- Redtooth triggerfish and a banded sea krait (Bottles Up Diving, Dive The World)
+- Grey reef sharks (Dive The World, Bluewater Dive Travel)
+- Midnight snapper, bigeye bream, potato cod, longnose emperor, yellowtail barracuda, rainbow runner, blacklip butterflyfish, anemonefish (Dive The World)
+- Gorgonian fans, barrel sponges, orange dendronephthya, ellisella whip coral, black sun coral (Bottles Up Diving, Dive The World, X-Ray Mag)
 
 ## Entry / Exit
 
-Boat dive from liveaboard or Banda Neira day-trip vessel. Strong currents mean entry and exit timing must be planned with the guide. Negative entries may be required on some dives.
-
-## Safety
-
-Strong and unpredictable currents — this site is rated Advanced. A surface marker buoy (SMB) is essential. Dive with an experienced local guide who knows the current patterns. Diving may be impossible at some tidal states.
-
-## Photography
-
-The gorgonian- and sponge-covered pinnacles are a classic wide-angle subject. High-visibility periods (Feb–May) are ideal for wide-angle open-water work with schooling fish.
+Boat dive. Timing of entry and exit around the current should be planned with the guide.
 
 ---
-*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [Merapi Tours - Banda Archipelago Dive Spots](https://www.merapitours.com/indonesia/moluccas/dive-spots-banda-archipelago), [Bluewater Dive Travel - Banda Sea](https://www.bluewaterdivetravel.com/banda-sea-diving). Last updated 2026-07-17.*
+*Sources: [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Bluewater Dive Travel - Banda Sea](https://www.bluewaterdivetravel.com/banda-sea-diving), [Divernet - Snake Island to Rhino City](https://divernet.com/2018/01/18/snake-island-to-rhino-city/). Last updated 2026-12-18.*

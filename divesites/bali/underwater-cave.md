@@ -11,52 +11,30 @@ osmId: 4454995855
 addedBy: osm_import
 ---
 
-## Underwater Cave
 
-A safe cavern dive on Menjangan Island's western wall, featuring a beautiful sandy-bottomed cave at 14 m lit by ambient light from above.
+# Underwater Cave
+
+A Menjangan Island drop-off with an underwater cave on the south coast.
 
 ## Overview
 
-Underwater Cave is located on the western side of Menjangan Island, where the coral wall is cut through with gullies and channels that create diverse micro-habitats. At 14 metres, a beautiful cavern opens with a sandy floor and light filtering down from above — an easy, non-penetration cave that divers of all levels can safely explore. The walls of the cavern are encrusted with sponges and small invertebrates, including electric clams that flash in the dim light. Outside the cave, the reef is a garden of soft and hard corals, with large grouper, frogfish, and anglerfish found in crevices. Currents are generally mild here, making it one of Menjangan's more relaxed diving environments.
+Abyss Ocean World describes an Underwater Cave site on Menjangan Island as a drop-off with an underwater cave about 18-20 m deep, on the middle of the south coast about 25 minutes from the park entrance, and says it is suitable for all levels. Other operators list a nearby site called Cave Point (shallow cave at 12-14 m per Bali AQua; caves at 9-12 m per Mimpi Resorts), but it is not confirmed that this is the same site, so those details are not applied here. Maximum depth and difficulty in this page's data are unverified.
 
 ## Site Information
 
-- **Location**: Menjangan Island, West Bali National Park, northwest Bali
+- **Location**: South coast of Menjangan Island, West Bali National Park, northwest Bali
 - **Entry Type**: Boat dive
 - **Site Type**: Cave/cavern
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 25 meters
-- **Typical Visibility**: 15–25 m
-- **Current**: Generally mild
-- **Best Time**: April to November
 
 ## Marine Life
 
-The cave interior hosts electric clams, small crustaceans, and invertebrates adapted to low-light conditions. Outside, large grouper, frogfish, and anglerfish reside in coral overhangs. Pygmy seahorses have been spotted in gorgonian fans near the cave entrance. Reef sharks, trevally, and tuna occasionally appear in the open water beyond the reef edge.
-
-## Dive Profile
-
-Descend along the wall from the boat and follow the reef to the cave entrance at approximately 14 m. Spend time in the cavern without penetrating beyond the light zone. Continue along the wall exploring channels and gullies between 15–25 m. Ascend gradually and complete a 3-minute safety stop at 5 m. Total dive time is typically 50–60 minutes.
-
-## Entry and Exit
-
-Access by jukung boat from Labuhan Lalang, West Bali. Entry via back roll or giant stride. The western side of Menjangan can have variable current; consult your dive guide for conditions on the day. Deploy SMB for ascent and surface pickup.
-
-## Tips and Recommendations
-
-- Bring a torch to see the cave walls clearly and to spot electric clams
-- Do not penetrate beyond natural daylight — the cavern is safe as a daylight dive only
-- Look for frogfish and anglerfish resting on coral rubble outside the cave
-- Combine with Coral Garden or Mangrove Point for a full Menjangan day
-- Check the sea fan colonies near the cave entrance for pygmy seahorses
+Bali's regional marine fauna applies, but no site-specific sighting reports were found for this site.
 
 ## Safety Considerations
 
-Do not penetrate the cave beyond daylight illumination — turn around when light from outside becomes insufficient. Be aware of swell surges near the cave entrance that can move divers unexpectedly. Stay neutrally buoyant to avoid disturbing the sandy floor and reducing visibility. Always dive with a buddy.
-
-## Photography
-
-The cave interior offers unique shots with light streaming through the entrance creating a natural halo effect. Electric clams provide dramatic close-up subjects in the dim cave walls. Outside, wide-angle shots of the gully formations and soft coral walls work well with strobe lighting.
+The cave is an overhead environment; entering it requires appropriate cave or cavern training and equipment.
 
 ---
-*Sources: [Menjangan Island Trip - Diving](https://menjanganislandtrip.com/menjangan-island/), [Geko Dive Bali - Menjangan](https://gekodivebali.com/en/bali-dive-sites/menjangan), [PADI - Menjangan Island](https://www.padi.com/diving-in/indonesia/menjangan-island/). Last updated 2026-07-17.*
+*Sources: [Abyss Ocean World - Safari Dive Menjangan](https://abyssoceanworld.com/bali-safari-dive-menjangan-island/). Fewer than three independent site-specific sources were found for this page. Last updated 2026-12-18.*

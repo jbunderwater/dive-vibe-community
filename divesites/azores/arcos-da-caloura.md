@@ -13,36 +13,34 @@ addedBy: osm_import
 
 # Arcos da Caloura
 
-An impressive lava cave system with four underwater entrances — the ceiling is packed with dozens of nudibranch species, making it one of the Azores' best macro sites.
+A sheltered coastal site on São Miguel's south coast with a cave whose ceiling is often covered in nudibranchs.
 
 ## Overview
 
-Arcos da Caloura is a cave system on São Miguel's south coast formed by ancient lava flows, situated only 300 metres from the coast in a sheltered bay. The reef top starts at 5 metres, dropping to 18 metres at the deepest cave entrance. There are four underwater entrances to the cave, the main one at 16 metres. The well-lit passages make this a welcoming cave dive despite its classification as a cave environment. Access is by boat only (15 minutes from Vila Franca do Campo Marina; 30 minutes from Ponta Delgada).
+Arcos da Caloura lies about 300 metres from the coast in a sheltered bay. Visit Azores and Portugal Dive give an average depth of 12 metres and a maximum of 18 metres, with the top starting around 5 metres. The main attraction is a cave with four entrances, one at about 16 metres; Visit Azores says its ceiling is often covered with dozens of nudibranch species, and Portugal Dive likewise describes a cave roof often covered in nudibranchs. Access is by boat, about 15 minutes from Vila Franca do Campo Marina or 30 minutes from Ponta Delgada Marina (Visit Azores). Visit Azores lists the site for all divers; currents are weak.
 
-The cave ceiling is covered with dozens of nudibranch species, making it one of the best macro diving sites in the Azores. Inside the cave, schools of large white trevallies and resident dusky groupers are regularly encountered.
+Another listing (DivePlannerPro) gives a different depth range of 12-25 metres and rates the site intermediate, so depth and rating are not settled across sources.
 
 ## Site Information
 
-- **Location**: Caloura, south coast São Miguel, Azores
+- **Location**: Caloura, south coast of São Miguel, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Cave/cavern
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 15–25 meters
 - **Current**: Weak
-- **Best Time**: May to October
+- **Water Temperature**: 16-24 C (Portugal Dive)
 
 ## Marine Life
 
-Inside the cave: schools of large white trevallies, resident dusky groupers (*Epinephelus marginatus*), and a ceiling packed with nudibranchs of many species. Outside: moray eels, Guinean puffers, Mediterranean rainbow wrasses (*Thalassoma pavo*), wide-eyed flounders, ornate wrasses, salema porgies, Azores chromis (*Chromis limbata*), parrotfish (*Sparisoma cretense*), and blacktail combers (*Serranus atricauda*).
+- Cave: schools of large white trevallies, resident dusky groupers (*Epinephelus marginatus*), and nudibranchs on the ceiling (Visit Azores).
+- Outside: moray eels, Guinean puffers (*Sphoeroides marmoratus*), Mediterranean rainbow wrasses (*Coris julis*), wide-eyed flounders (*Bothus podas*), ornate wrasses (*Thalassoma pavo*), salema porgies (*Sarpa salpa*), Azores chromis (*Chromis limbata*), parrotfish (*Sparisoma cretense*) and blacktail combers (*Serranus atricauda*) (Visit Azores).
+- Portugal Dive also mentions pufferfish, groupers and salemas.
 
 ## Tips and Recommendations
 
-- The cave ceiling covered in nudibranchs is one of the Azores' best macro sights
-- Four underwater entrances — well-lit and suitable for divers who have not done cave dives before
-- Access is by boat only — not a shore dive despite proximity to coast
-- Also excellent for night dives and snorkelling (reef top at 5 m)
-- 15 minutes from Vila Franca do Campo Marina, 30 minutes from Ponta Delgada
+- Visit Azores recommends the site for night dives, photography, introductory dives and snorkelling.
+- This is a boat dive, not a shore dive.
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/arcos-da-caloura), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/arcos-da-caloura-65.html), [Scuba Diving Magazine – Azores Guide](https://www.scubadiving.com/azores-scuba-diving-guide). Last updated 2026-08-25.*
+*Sources: [Visit Azores Dive](https://dive.visitazores.com/en/divespots/arcos-da-caloura), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/arcos-da-caloura-65.html), [DivePlannerPro](https://diveplannerpro.com/spots/pt/sao-miguel/arcos-da-caloura-sao-miguel-xx). Last updated 2026-12-18.*
