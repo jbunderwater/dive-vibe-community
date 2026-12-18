@@ -2,61 +2,40 @@
 name: Gili Tepekong North
 lat: -8.5326111
 lng: 115.58425
-difficulty: Intermediate
-maxDepth: 25
+difficulty: Advanced
+maxDepth: 30
 entryType: boat
-siteType: reef
+siteType: wall
 ref: null
 osmId: 4723444231
 addedBy: osm_import
 ---
 
-## Gili Tepekong North
 
-The more accessible face of Gili Tepekong — healthy hard and soft corals, turtles, and whitetip reef sharks with manageable current.
+# Gili Tepekong North
+
+The canyon side of Gili Tepekong, an islet with strong, sometimes downward currents, for experienced divers.
 
 ## Overview
 
-Gili Tepekong is the largest of the three volcanic islets in Amuk Bay off Candidasa, and its north face offers a more sheltered diving experience compared to the exposed southern sections. The northern reef features steep drop-offs, swim-throughs, and walls covered in blood-red sea fans, table corals, and various sponge species. Schools of sweetlips, bannerfish, and grouper are resident, and whitetip reef sharks are commonly found resting among the coral bommies. The site is accessible to intermediate divers on most days, though currents can still be significant and require monitoring throughout the dive.
+Gili Tepekong is a rocky islet about 1.5 km offshore (Neptune Scuba Diving) and roughly 15 minutes by boat from Padang Bai (OK Divers). Bali AQua describes the canyon as a deep crack between two rock formations on the north and east sides, with strong vertical currents and downcurrent risk, for highly experienced divers with senior guides. Padangbai Bali Dive gives the canyon entry at about 12 m descending to about 30 m, usually with strong currents pulling divers down, and Scuba Libre Bali gives a maximum of 30 m and calls it Bali's most dangerous dive site because of strong downward currents. Operators generally describe Gili Tepekong as a single rock with several dive sections (Padangbai Bali Dive lists a canyon, a blue hole and wall, and a slope) and do not use north and south labels; Bali AQua places the canyon on the north and east sides and a south wall route, and Neptune Scuba Diving places the shark cave overhang on the south side.
 
 ## Site Information
 
-- **Location**: Amuk Bay, Candidasa area, east Bali
+- **Location**: Gili Tepekong, off Candidasa and Padang Bai, east Bali
 - **Entry Type**: Boat dive
-- **Site Type**: Reef
-- **Difficulty Level**: Intermediate
-- **Maximum Depth**: 25 meters
-- **Typical Visibility**: 10–20 m
-- **Current**: Moderate; can increase significantly
-- **Best Time**: May to October
+- **Site Type**: Wall dive
+- **Difficulty Level**: Advanced
+- **Maximum Depth**: 30 meters
+- **Current**: Moderate to very strong, with downcurrents in the canyon (Bali AQua, Padangbai Bali Dive, Scuba Libre Bali)
 
 ## Marine Life
 
-Whitetip reef sharks, turtles, octopus, and cuttlefish are regular sightings. Schools of sweetlips, jacks, and grouper gather in the current-swept areas. Bargibanti pygmy seahorses are found nestled in the pink and yellow gorgonians, taking on their host's colour for camouflage. Nudibranchs, crabs, and shrimps inhabit the reef rubble. The cooler water occasionally brings mola mola in season (July–October).
-
-## Dive Profile
-
-Descend on the north face and follow the reef slope from 5–25 m. Swim-throughs between 10–18 m add variety to the dive. Spend time on the reef crest examining gorgonians for pygmy seahorses before dropping to the deeper sections. Ascend gradually and complete a 3-minute safety stop at 5 m, watching for current changes during ascent.
-
-## Entry and Exit
-
-Boat from Padangbai or Candidasa (approximately 20–25 minutes). Entry via back roll. Currents are more predictable on the north face than the south, but monitor throughout. SMB deployment essential for drift ascent.
-
-## Tips and Recommendations
-
-- Gili Tepekong North suits intermediate divers; save Tepekong South for when conditions and experience align
-- Look methodically at pink gorgonians for Bargibanti pygmy seahorses
-- The canyon and swim-throughs between boulders are a highlight — follow your guide
-- Mola mola are possible July–October on the current-swept sections
-- Combine with Gili Mimpang for a full Candidasa diving day
+Padangbai Bali Dive reports mola mola, dolphins, white-tip and black-tip reef sharks, a nurse shark, barracuda, tuna, jacks, surgeonfish and unicornfish in the canyon. Bali AQua reports white-tip reef sharks and occasional larger fish in the canyon, with mola mola seasonally. Scuba Libre Bali notes the site has no corals.
 
 ## Safety Considerations
 
-Currents can intensify quickly and may reverse without warning near the island. Down-currents are possible near rock faces. Always carry an SMB. Maintain sight of your buddy and guide throughout. Abort the dive and surface in a sheltered location if current exceeds your ability to control depth.
-
-## Photography
-
-The swim-throughs provide dramatic frame shots with divers silhouetted against the light. Pygmy seahorses in gorgonians require macro lens and careful focus. Wide-angle captures the schools of sweetlips and the coral wall character.
+Operators describe the currents as strong and unpredictable, with downcurrents that can pull divers deeper, and recommend Advanced Open Water certification with strong buoyancy and current control (Bali AQua) and about 50 logged dives (Neptune Scuba Diving). Dive with a guide who knows the site.
 
 ---
-*Sources: [Bali AQua - Gili Tepekong, Mimpang & Biaha](https://baliaqua.com/bali-dive-sites/gili-tepekong-mimpang-diving/), [Indopacific Images - Gili Tepekong](https://indopacificimages.com/indonesia/bali-anchor-page/diving-indonesia-bali-gili-tepekong/), [PADI - Gili Tepekong](https://www.padi.com/dive-site/indonesia/gili-tepekong-2/). Last updated 2026-07-17.*
+*Sources: [Bali AQua - Gili Tepekong, Mimpang & Biaha](https://baliaqua.com/bali-dive-sites/gili-tepekong-mimpang-diving/), [OK Divers - Gili Tepekong](https://www.okdiversbali.com/portfolio/gili-tepekong-bali/), [Neptune Scuba Diving - Padang Bai Guide](https://neptunescubadiving.com/blog/diving-padang-bai-bali-guide/), [Padangbai Bali Dive - Gili Tepekong](http://www.padangbaibalidive.com/programs/bali-fun-dives/gili-tepekong-dive.php), [Scuba Libre Bali - Dive Sites](https://www.scuba-libre-bali.com/dive-bali.php). Last updated 2026-12-18.*

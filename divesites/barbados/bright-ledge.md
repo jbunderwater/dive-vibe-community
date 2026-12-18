@@ -13,47 +13,31 @@ addedBy: osm_import
 
 # Bright Ledge
 
-Described by Dive Hightide as "one of the most spectacular dives in Barbados" — a ledge-forming reef on the west coast barrier system known for hawksbill turtles and large schools of tropical fish.
+A west-coast reef off Barbados's northern end near Speightstown, described as a popular reef for hawksbill turtles with bowls and ridges of coral.
 
 ## Overview
 
-Bright Ledge is part of Barbados's offshore barrier reef system on the west coast. Dive Hightide, which operates regularly at this site, characterises it as one of Barbados's most spectacular dives, noting hawksbill turtles and schooling tropical fish as the defining attractions. Scuba Diving Earth lists it as a drift dive site ranging from 17–40 metres, accessible for various certification levels. The site's name suggests a prominent ledge feature — a horizontal terrace that creates habitat diversity across the reef structure. Visibility averages 20–25 metres. Water temperature is 26–28°C.
+Totally Barbados places Bright Ledge off Almond Beach Village near Speightstown on the northwest coast, as a reef and drift dive at 60-120 ft. Scuba Diving Earth lists it as a gentle drift dive at 17-40 m and Active Caribbean Travel gives 65 to over 125 ft (20 to over 38 m). Dive Hightide calls it a popular reef for hawksbill turtles with excellent visibility and schools of tropicals. Dive Training Magazine describes alternating bowls and ridges with a wide variety of corals, and Wikivoyage lists it among the northwest-coast reefs.
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 8–20 m |
-| Difficulty | Intermediate |
-| Entry Type | Boat |
-| Site Type | Reef |
-| Visibility | 20–25 m |
-| Current | Light |
-| Water Temp | 26–28°C |
+- **Location**: Northwest coast, near Speightstown
+- **Entry Type**: Boat dive
+- **Site Type**: Reef
+- **Difficulty Level**: Intermediate
+- **Maximum Depth**: 20 meters
+- **Typical depth range**: About 17-40 m (sources vary)
 
 ## Marine Life
 
-Dive Hightide cites hawksbill turtles and schooling tropical fish as the primary marine life at Bright Ledge. Large schools of tropical species — typical of the west coast barrier reef — sweep through the site. The ledge and overhang structure provides shelter for invertebrates including lobsters and morays. Scuba Diving Earth notes yellowtail snapper, jacks, lionfish, barracuda, turtles, moray eels, and octopus at the reef system. The turtle encounter rate is noted as reliable.
+Site-specific reports: hawksbill turtles and schools of tropical fish (Dive Hightide); turtles, yellowtail snapper, horse-eye jack, trumpetfish, lionfish, spotted filefish, barracuda, moray eels and octopus (Scuba Diving Earth); barracuda, turtles, squirrelfish, parrotfish and lizardfish (Totally Barbados).
 
-## Dive Profile
+## Access
 
-Descent to the upper reef and follow the ledge structure down to 18–20 metres. Explore the ledge face and overhang sections. The gentle slope and ledge profile makes this suitable for multilevel dive planning. Safety stop at the reef crest.
-
-## Entry and Exit
-
-Boat dive from west coast operators in the St. James area. Giant stride entry; DSMB required. Often paired with Dottin's Reef or Barracuda Junction for a two-tank west coast day.
-
-## Tips and Recommendations
-
-Dive Hightide describes this as a "spectacular" site by Barbados standards — a notable endorsement from an operator with first-hand knowledge of the island's full dive inventory. Carry a torch for any ledge overhang sections. Best combined with Dottin's Reef for a varied two-tank morning.
+Boat dive.
 
 ## Safety Considerations
 
-DSMB required. Fire coral is present. Maintain buoyancy throughout. Monitor air on the outer reef edge where the reef drops deeper.
-
-## Photography
-
-The ledge structure, hawksbill turtle encounters, and schooling tropical fish provide strong photographic subjects. Natural light is good in the 8–18 metre range in morning conditions.
+Depths reach well beyond 30 m on the outer reef; plan depth and gas carefully and use a surface marker buoy on drift dives.
 
 ---
-*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Scuba Diving Earth](https://www.scubadivingearth.com/blogs/blog/is-barbados-good-for-scuba-diving-7-great-dive-sites-for-beginners), [Wikivoyage](https://en.wikivoyage.org/wiki/Diving_in_Barbados). On re-audit, Barbados.org does not actually mention "Bright Ledge," so that citation has been replaced with Wikivoyage, which independently confirms the site under the Speightstown-area reef listings. Last updated 2026-07-17.*
+*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Scuba Diving Earth](https://www.scubadivingearth.com/blogs/blog/is-barbados-good-for-scuba-diving-7-great-dive-sites-for-beginners), [Wikivoyage (Diving in Barbados)](https://en.wikivoyage.org/wiki/Diving_in_Barbados), [Totally Barbados (top ten dive spots)](https://totallybarbados.com/articles/sports/scuba-diving/top-ten-dive-spots), [Active Caribbean Travel (west coast)](https://activecaribbeantravel.com/barbados-diving/barbados-diving-west-coast-dive-sites/), [Dive Training Magazine](https://dtmag.com/thelibrary/the-island-of-barbados-adventures-on-the-rock/). Last updated 2026-12-18.*

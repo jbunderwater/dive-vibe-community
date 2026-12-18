@@ -3,7 +3,7 @@ name: Gili Tepekong South
 lat: -8.5316464
 lng: 115.586138
 difficulty: Advanced
-maxDepth: 35
+maxDepth: 40
 entryType: boat
 siteType: wall
 ref: null
@@ -11,52 +11,31 @@ osmId: 4723444232
 addedBy: osm_import
 ---
 
-## Gili Tepekong South
 
-An adrenaline dive on Tepekong's exposed south face — the site known as "The Toilet" for its powerful currents, and home to Black Hole canyon and resident whitetip reef sharks.
+# Gili Tepekong South
+
+The wall and shark cave side of Gili Tepekong, with strong currents, for experienced divers.
 
 ## Overview
 
-Gili Tepekong South is the dramatic, exposed face of the largest island in Amuk Bay off Candidasa. The canyon section — colloquially called "The Toilet" because of the swirling downcurrents it generates — is one of the most challenging dive environments in Bali, reserved for advanced divers with significant current experience. The wall drops to beyond 35 m and is covered in hard and soft corals, sea fans, and sponges. Schools of sweetlips, jacks, and large grouper congregate in the current-swept canyon, and whitetip and blacktip reef sharks are frequently observed. The Blue Hole, a distinctive chimney formation on the south face, adds to the dramatic topography.
+Bali AQua describes the south wall route at Gili Tepekong as a descent along the southwest drop-off to a swim-through between 28 m and 18 m, with strong surge common in the shallow final section and currents from moderate to very strong. Neptune Scuba Diving places a Shark Cave overhang on the south side at 18-22 m, with walls dropping into deep water and down-currents at the islet's corners. Amed Dive Center reports a permanent, occasionally strong current and a beach-facing slope reaching 60 m. Bali AQua gives a depth range of 10-40+ m. Operators generally describe Gili Tepekong as a single rock with several dive sections (Padangbai Bali Dive lists a canyon, a blue hole and wall, and a slope) and do not use north and south labels; Bali AQua places the canyon on the north and east sides and a south wall route, and Neptune Scuba Diving places the shark cave overhang on the south side.
 
 ## Site Information
 
-- **Location**: Amuk Bay, Candidasa area, east Bali
+- **Location**: Gili Tepekong, off Candidasa and Padang Bai, east Bali
 - **Entry Type**: Boat dive
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 35 meters
-- **Typical Visibility**: 10–20 m
-- **Current**: Strong to very strong; powerful down-currents possible
-- **Best Time**: May to October (slack tide only)
+- **Maximum Depth**: 40 meters
+- **Current**: Moderate to very strong with surge (Bali AQua); down-currents at the corners (Neptune Scuba Diving)
 
 ## Marine Life
 
-Whitetip and blacktip reef sharks are the signature species on the south face. Large schools of sweetlips, jacks, fusiliers, and grouper gather in the canyon. Mola mola appear on the exposed south wall during the July–October season. Turtles and barracuda are regular sightings. The walls host nudibranchs, pygmy seahorses in gorgonians, and large moray eels.
-
-## Dive Profile
-
-Enter on the upcurrent side and descend quickly to the canyon opening at approximately 15–20 m. Time the canyon entry for manageable current — dive briefings will specify conditions for the day. Explore the Blue Hole chimney if conditions allow. Ascend on the sheltered side of the island and conduct a 3-minute safety stop in calmer water.
-
-## Entry and Exit
-
-Boat from Padangbai or Candidasa. Entry timing is critical — experienced guides will select the entry point based on current direction and strength. Only dive with operators who have recent knowledge of the site conditions. SMB deployment mandatory.
-
-## Tips and Recommendations
-
-- This site is for experienced advanced divers with a minimum of 50 logged dives and recent drift experience
-- Only attempt The Toilet / canyon section on neap tides with slack current
-- Listen carefully to the dive briefing — conditions dictate the entire dive plan
-- If down-currents are present in the canyon, ascend immediately along the wall
-- The Blue Hole is worth the effort — an extraordinary chimney formation with clear water
+Neptune Scuba Diving reports 4-7 white-tip reef sharks in the shark cave, black-tip and grey reef sharks, green and hawksbill turtles, trevally, bumphead parrotfish in winter and mola mola in season. Bali AQua reports a shark nursery with white-tips resting under a boulder, trevally, tuna, frogfish and seasonal mola mola. Padangbai Bali Dive reports cuttlefish, turtles and sweetlips on the slope. Amed Dive Center reports grey, white-tip and black-tip reef sharks and black-banded sea snakes.
 
 ## Safety Considerations
 
-Down-currents in the canyon are the primary hazard and have caused incidents. Never enter the canyon alone. Follow your guide's instructions precisely regarding depth and exit timing. If swept deep, maintain neutral buoyancy and swim horizontally to exit the down-current zone. Always carry an SMB and a safety sausage.
-
-## Photography
-
-The canyon walls create dramatic frame shots. Schools of sweetlips in the current produce action shots that require fast shutter speeds. Reef sharks at rest on the wall are excellent subjects with wide-angle. The Blue Hole chimney with divers backlit by the opening is a signature image of Bali diving.
+Bali AQua recommends Advanced Open Water or higher with strong buoyancy and current control; Neptune Scuba Diving recommends a minimum of 50 logged dives. Strong surge in the shallows and down-currents at corners are the main hazards.
 
 ---
-*Sources: [Bali AQua - Gili Tepekong, Mimpang & Biaha](https://baliaqua.com/bali-dive-sites/gili-tepekong-mimpang-diving/), [Indopacific Images - Gili Tepekong](https://indopacificimages.com/indonesia/bali-anchor-page/diving-indonesia-bali-gili-tepekong/), [OK Divers - Gili Tepekong](https://www.okdiversbali.com/portfolio/gili-tepekong-bali/), [PADI - Gili Tepekong](https://www.padi.com/dive-site/indonesia/gili-tepekong-2/). Last updated 2026-07-17.*
+*Sources: [Bali AQua - Gili Tepekong, Mimpang & Biaha](https://baliaqua.com/bali-dive-sites/gili-tepekong-mimpang-diving/), [OK Divers - Gili Tepekong](https://www.okdiversbali.com/portfolio/gili-tepekong-bali/), [Neptune Scuba Diving - Padang Bai Guide](https://neptunescubadiving.com/blog/diving-padang-bai-bali-guide/), [Padangbai Bali Dive - Gili Tepekong](http://www.padangbaibalidive.com/programs/bali-fun-dives/gili-tepekong-dive.php), [Amed Dive Center - Candidasa & Nusa Penida Dive Sites](https://www.ameddivecenter.com/en/amed-dive-center-bali/candidasa-nusa-penida-dive-sites/). Last updated 2026-12-18.*

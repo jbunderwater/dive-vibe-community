@@ -13,15 +13,13 @@ addedBy: osm_import
 
 ## M/V Transfer
 
-M/V Transfer is a British cargo vessel that ran aground on Lighthouse Reef Atoll in 2005, now a developing artificial reef in Belize's most remote offshore atoll.
+M/V Transfer is a cargo ship that ran aground on Lighthouse Reef Atoll in January 2005 and remained on the reef for years afterward.
 
 ## Overview
 
-The M/V Transfer was a 225-foot British cargo vessel that ran aground on Lighthouse Reef Atoll at around 11:30pm on January 6, 2005 — roughly 4.2 miles south of Sandbore Caye — after a faulty autopilot directed the ship into the reef at night. This account (grounding date, cause, and length) is corroborated independently by both 7 News Belize and AmbergrisCaye.com's photo record of the wreck. When Hurricane Emily subsequently passed through the Caribbean, storm surge pushed additional sections of the hull further onto the shallow reef structure — 7 News Belize reports that only about a third of the vessel's length was initially aground, growing to roughly two-thirds after the hurricane. The owner of the vessel was identified as the Ariane Shipping Company in 7 News Belize reporting; this ownership detail appears in a single source and has not been independently confirmed. Belize's Department of the Environment, Port Authority, and Coast Guard have at various points discussed salvage options, including cutting the hull apart for scrap. No source reviewed for this site describes the specific marine life colonizing the wreck, so no species claims are made here.
+Channel 5 Belize reported the ship, a cargo vessel with Mobile, Alabama as its home port, grounding at about 11:30 pm on a Thursday night in January 2005, with the cause then described as unknown and under investigation. I-law reported in September 2006 that the vessel had been aground for 20 months, that attempts to remove it had failed, and that it had moved further onto the reef, causing extensive coral damage. 7 News Belize reported the ship was still on the reef years later, with removal for scrap under consideration. Vessel length, ownership and the exact grounding cause are not consistently reported across sources, so none are stated here.
 
-The remote location at Lighthouse Reef means fewer divers than mainland Belize sites, offering a quieter exploratory dive in waters with visibility regularly reaching 20–40 metres.
-
-Penetration diving into any wreck carries risk; interior exploration should only be undertaken by properly trained and equipped divers.
+No source reviewed describes this wreck as a dive site or gives a verified dive depth; the listed depth of 20 metres is unverified. Penetration diving into any wreck requires proper training and equipment; it should only be undertaken by suitably certified divers.
 
 ## Site Information
 
@@ -31,5 +29,9 @@ Penetration diving into any wreck carries risk; interior exploration should only
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
 
+## Marine Life
+
+No site-specific marine life reports were found. The regional fauna of Lighthouse Reef applies, but no species are attributed to this wreck.
+
 ---
-*Sources: [7 News Belize - Hulking Wreck on Lighthouse Reef](https://www.7newsbelize.com/sstory.php?nid=25580), [AmbergrisCaye.com - M/V Transfer Photo](https://ambergriscaye.com/photogallery/220516.html). Re-checked 2026-07-19: removed Belize.com as a source — direct review found its shipwrecks page covers only 18th–19th century vessels and does not mention the M/V Transfer. Removed unconfirmed "groupers, snappers, and reef fish" colonization claim, as no reviewed source describes the wreck's marine life. Only 2 independent domains currently confirm this site's facts (below the 3-domain bar); flagged for further sourcing. Last updated 2026-07-19.*
+*Sources: [Channel 5 Belize](https://archive.channel5belize.com/archives/12211), [i-law](https://i-law.com/ilaw/doc/view.htm?id=52734), [7 News Belize](https://www.7newsbelize.com/sstory.php?nid=25580). Last updated 2026-12-18.*

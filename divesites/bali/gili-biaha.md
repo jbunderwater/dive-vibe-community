@@ -10,36 +10,31 @@ ref: null
 addedBy: contributor
 ---
 
-## Gili Biaha
 
-The most remote of the three Amuk Bay islands — famous for its Shark Cave and strong currents that attract advanced divers seeking white-tip reef sharks and seasonal mola mola.
+# Gili Biaha
+
+A rock island with a steep wall and a shark cave where white-tip reef sharks rest, with strong currents and surge.
 
 ## Overview
 
-Gili Biaha is a small crescent-shaped island approximately 4 km northeast of Gili Tepekong, making it the outermost of the three islands off Padangbai in Amuk Bay. The island is surrounded by a dramatic black volcanic wall dropping to 40 meters, with a signature cave feature at around 10 meters where white-tip reef sharks rest. The site is exposed to open ocean swells and the Indonesian Throughflow, creating strong and unpredictable currents including downcurrents. Dense coral coverage on the wall includes hard and soft corals, gorgonians, and sponges. Best visibility and conditions are from June to October, which also coincides with mola mola season.
+Gili Biaha is a rock island with a grassy top, ringed by a steep drop-off reef with a blowhole and cave area at one end (OK Divers). Bali AQua says the dive reaches the shark cave on the northeast side first at 10-12 m, then heads south along the outer wall at 20-25 m, with currents converging at the southern tip. Nico Dives Cool Bali describes the Shark Cave and Biaha Slope as a coral wall dive with strong, unpredictable currents and difficult entry at times because of upward currents and swell. Scuba Libre Bali says the current is not very strong, and Amed Dive Center says currents are usually rather strong, so sources differ on current strength. All recommend experienced divers.
 
 ## Site Information
 
-- **Location**: Amuk Bay, east of Padangbai, east Bali
+- **Location**: Gili Biaha, off Padang Bai and Candidasa, east Bali
 - **Entry Type**: Boat dive
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 40 meters
-- **Typical Visibility**: 10–25 m
-- **Current**: Strong and unpredictable; downcurrents possible
-- **Best Time**: June to October
+- **Current**: Moderate to very strong with surge per most operators (Bali AQua, OK Divers, Nico Dives Cool Bali)
 
 ## Marine Life
 
-White-tip reef sharks are the main attraction, frequently found resting inside the Shark Cave at around 10 meters. Schools of glass fish fill the cave entrance. Outside the cave, lobsters, octopuses, nudibranchs, pufferfish, turtles, barracuda, and tuna patrol the wall. From June to October, mola mola (oceanic sunfish) may be encountered in the thermocline. The site shares many of the same pelagic visitors as neighboring Gili Tepekong and Gili Mimpang.
-
-## Dive Profile
-
-Descend along the wall on the sheltered side. The Shark Cave is located at approximately 10 meters on the western face. After visiting the cave, follow the wall along the reef slope from 15–30 meters where gorgonians and larger marine life are concentrated. Allow the current to drift you along the wall. Ascend gradually and deploy an SMB well away from the island.
+OK Divers, Bali AQua and Nico Dives Cool Bali report white-tip reef sharks in the cave. Bali AQua also reports rays, frogfish, octopus, anthias, fusiliers and moray eels, with mola mola seasonally. Nico Dives Cool Bali reports lobsters, crabs, lionfish, nudibranchs, turtles and leaf scorpionfish. Scuba Libre Bali reports sea snakes, frogfish and leaf fish.
 
 ## Safety Considerations
 
-This is one of Bali's most demanding dive sites. Strong, unpredictable currents and downcurrents are the primary hazards. Cold thermoclines can drop water temperature to 20°C without warning. Advanced Open Water certification and significant drift diving experience are required. Always dive with a local operator who knows the current conditions at Biaha.
+Operators recommend Advanced Open Water or higher; Nico Dives Cool Bali suggests Drift and Deep specialties and good fitness. Descend promptly where entry is affected by upward currents and swell.
 
 ---
-*Sources: [OK Divers - Gili Biaha](https://www.okdiversbali.com/portfolio/gili-biaha-bali/), [Nico Dives Cool Bali - Gili Biaha](https://nicodivescoolbali.com/go-diving/day-trips/candidasa/gili-biaha/), [PADI - Gili Biaha](https://www.padi.com/dive-site/indonesia/gili-biaha/). Last updated 2026-07-17.*
+*Sources: [Bali AQua - Gili Tepekong, Mimpang & Biaha](https://baliaqua.com/bali-dive-sites/gili-tepekong-mimpang-diving/), [OK Divers - Gili Biaha](https://www.okdiversbali.com/portfolio/gili-biaha-bali/), [Nico Dives Cool Bali - Gili Biaha](https://nicodivescoolbali.com/go-diving/day-trips/candidasa/gili-biaha/), [Scuba Libre Bali - Dive Sites](https://www.scuba-libre-bali.com/dive-bali.php), [Amed Dive Center - Candidasa & Nusa Penida Dive Sites](https://www.ameddivecenter.com/en/amed-dive-center-bali/candidasa-nusa-penida-dive-sites/). Last updated 2026-12-18.*

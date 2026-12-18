@@ -11,57 +11,26 @@ osmId: 6428015268
 addedBy: osm_import
 ---
 
+
 # Coral Garden Tulamben
 
-The reef adjacent to the famous USAT Liberty wreck at Tulamben -- one of the most popular dives in Bali, featuring varied hard coral formations, large barrel sponges, and a cast of charismatic reef residents from bumphead parrotfish to reef sharks.
+A shallow shore reef next to the Liberty wreck, with sunken Balinese statues and artificial reefs.
 
 ## Overview
 
-Coral Garden is the stretch of reef immediately alongside the USAT Liberty wreck site at Tulamben, on Bali's northeast coast. While most divers come to Tulamben for the Liberty, Coral Garden is a destination in its own right and one of the most-dived reef sites on the island. The reef begins in the shallows near shore and slopes down over varied hard coral formations -- table corals, staghorn thickets, massive Porites heads -- interspersed with large barrel sponges and sea fans. The site reaches a maximum depth of approximately 25 meters on the sandy slope below the reef edge.
-
-Shore entry over the black volcanic pebble beach makes this an accessible dive without the need for a boat, and the site can be dived at all levels. The shallow maximum depth of 15 metres means extended bottom times and easy profiles. The proximity to the Liberty wreck means that marine life moves freely between the two sites, and species attracted to the wreck's artificial reef structure are regularly encountered on the adjacent reef. Sunken Balinese statues — including Buddha figures and Hindu deity representations — have been placed on the reef over the years, serving as focal points for marine life.
+Coral Garden is a shore reef along Tulamben Bay next to the USAT Liberty wreck. Let's Dive Tulamben describes a shallow reef on black sand about 150 m long, with table corals, anemones and sponges and sunken Balinese statues of Buddha and Hindu figures acting as an artificial reef, for all levels. Bali AQua says it is a short swim from the Liberty with man-made Balinese-style statues and a stupa-shaped sculpture. Michael McFadyen describes a black sand slope with two artificial reefs near shore (a drum-shaped rebar structure and an aeroplane-shaped one) and sand ridges to over 30 m, about 600 m southeast of the Liberty, entered over large rocks. Depth ranges differ between sources.
 
 ## Site Information
 
-- **Location**: Tulamben, northeast Bali, Indonesia (between the Liberty Wreck and the Drop-off)
+- **Location**: Tulamben, northeast Bali
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 15 meters
-- **Typical Visibility**: 10-30 metres
-- **Current**: Generally mild; occasional moderate current possible
-- **Water Temperature**: 26-30°C
-- **Best Time**: April to November (dry season); diveable year-round
 
 ## Marine Life
 
-The Coral Garden is confirmed to host ghost pipefish, leaf scorpionfish, harlequin shrimp, and mantis shrimp — specialist critters on a reef that most visitors to Tulamben overlook while heading directly to the Liberty. Clownfish are abundant in large anemone patches. Blue and yellow ribbon eels inhabit sandy areas. Schools of trevally, sweetlips, and snapper are regular visitors. Reef sharks — predominantly blacktip and whitetip — are occasionally seen. Cuttlefish and squid hover over the coral heads. Spanish dancers (nudibranchs) are a night-dive highlight. Bumphead parrotfish move through in small groups, typically in early morning.
-
-## Dive Profile
-
-Enter from the black pebble beach at Tulamben — the same entry used for the Liberty Wreck — and swim out over the reef, which begins in just a few metres of water. The reef slopes gradually with the richest coral formations between 5 and 15 metres. Table corals, staghorn thickets, massive Porites heads, and anemone patches are concentrated in this range and reward slow, methodical searching.
-
-Work your way back toward shore along the reef at a shallower depth for the second half of the dive, finishing with a safety stop over the shallow reef top where natural light illuminates the coral colours without strobes. Night dives on the Coral Garden are particularly productive for Spanish dancers and other nocturnal species.
-
-## Entry and Exit
-
-This is a shore dive. Enter from the black volcanic pebble beach at Tulamben village -- the same beach used for Liberty wreck access. The pebbles are rounded but can be slippery, so booties with firm soles are recommended. Walk in until waist deep, don fins, and swim out over the reef. Exit the same way, removing fins in the shallows and walking up the pebble slope. Local porters are available to carry tanks to and from the beach for a small fee.
-
-## Tips and Recommendations
-
-- Dive early morning for the best chance of seeing bumphead parrotfish -- they tend to move through in the first hours of daylight
-- Combine with a Liberty wreck dive for a full morning of diving without moving sites
-- A macro lens rewards careful searching through the coral rubble and sponges for nudibranchs and small critters
-- Booties are essential for the pebble beach entry -- barefoot entry is painful and risks injury
-- The shallow reef top makes an excellent extended safety stop with plenty to see
-
-## Safety Considerations
-
-Coral Garden is a straightforward reef dive without significant hazards. The shore entry over pebbles requires care to avoid slipping, especially when wearing full equipment. Current is generally mild but can pick up on occasion -- if current is present, stay close to the reef and do not venture into open water beyond the slope. The maximum depth of 25 meters is within recreational limits but plan gas management for the return swim to shore. Be aware of boat traffic near the surface, particularly jukung outrigger boats transporting divers to other sites -- ascend close to the reef rather than in open water.
-
-## Photography
-
-Both macro and wide-angle photography are productive here. The table coral formations and barrel sponges provide excellent wide-angle subjects with good natural light in the shallows. Nudibranchs and small critters throughout the reef reward macro work. Bumphead parrotfish are challenging to photograph as they move steadily, but a wide-angle lens and patient positioning can yield dramatic shots. Cuttlefish are more cooperative subjects, often holding still or approaching curious photographers. The black volcanic sand creates a distinctive dark backdrop for close-focus wide-angle compositions of coral heads.
+Let's Dive Tulamben reports ghost pipefish, leaf scorpionfish, harlequin and mantis shrimp, clownfish among anemones, blue and yellow ribbon eels, squid, cuttlefish, trevally, sweetlips, snapper and black and white tip reef sharks, with Spanish dancers on night dives. Bali AQua reports wrasses, shrimp, crabs, ghost pipefish, cuttlefish, decorator crabs and nudibranchs. Michael McFadyen reports cleaner shrimp, moray and ribbon eels, ornate ghost pipefish, octopus and cuttlefish.
 
 ---
-*Sources: [Let's Dive Tulamben - Coral Garden](https://letsdivetulamben.com/dive-sites/coral-garden/), [Bali Dive Resort & Spa - Tulamben Sites](https://www.balidiveresortandspa.com/dive-sites-tulamben/), [Michael McFadyen's Scuba Diving Web Site](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=877). Last updated 2026-07-17.*
+*Sources: [Let's Dive Tulamben - Coral Garden](https://letsdivetulamben.com/dive-sites/coral-garden/), [Bali AQua - Tulamben Diving](https://baliaqua.com/bali-dive-sites/tulamben-diving/), [Michael McFadyen's Scuba Diving Web Site - Coral Gardens, Tulamben](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=877), [Bali Dive Resort & Spa - Tulamben Dive Sites](https://www.balidiveresortandspa.com/dive-sites-tulamben/), [Neptune Scuba Diving - Bali Dive Sites](https://neptunescubadiving.com/bali-diving/bali-dive-sites/). Last updated 2026-12-18.*

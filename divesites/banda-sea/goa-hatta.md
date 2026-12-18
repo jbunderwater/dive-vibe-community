@@ -13,41 +13,21 @@ addedBy: osm_import
 
 ## Goa Hatta
 
-Goa Hatta (also known as "Hatta Goa" or "Hole in the Wall") is a wall dive on the north coast of Pulau Hatta, roughly 25 km from Banda Neira. The site takes its name from a sinkhole in the reef flat that drops roughly 4 m and then bursts through to the seaward wall, forming a dramatic archway. Sources vary on the exact width of the gap, reporting figures between approximately 5 and 6 m.
+Goa Hatta ("Hatta Goa") is a wall dive at Pulau Hatta that begins with a descent through a gap in the reef. Only two site-specific sources were found, so details should be confirmed with a local guide.
 
 ## Overview
 
-The dive begins with a descent through the sinkhole gap on the reef flat, which opens immediately onto a spectacular seaward wall. A slope of brown soft corals and leather corals transitions to a vertical wall at around 14 m, where the largest sponges begin. Soldierfish peer from every overhang, and the wall is decorated with large sea fans, barrel sponges, black sun corals, and colonies of leather corals.
-
-Giant clams are embedded in the shallower sections. Blacktip sharks and red snappers circle in the depths. On the drift along the shallow reef flat at the end of the dive, triggerfish, wrasse, striped catfish, and damselfish are abundant, living in association with anemones.
-
-## Dive Profile
-
-Entry through the sinkhole gap (reef flat, approximately 4 m drop) opening onto the seaward wall. Vertical wall begins at approximately 14 m and drops to 50 m+. Most marine life concentrated in the 14–35 m range. Currents are generally mild at this site. Visibility is typically excellent — 20–30 m. Rated Advanced overall, consistent with the destination's remote, liveaboard-only character.
+X-Ray Mag describes a vertical descent through a gap in the reef onto a wall; Dive The World describes an archway through a reef sinkhole to a seaward wall, with a passage about 6 m wide and 4 m deep, and walls that start near the surface and drop past recreational limits. The wall is reported to carry large sea fans, barrel sponges, black sun corals and leather coral colonies. The gap is a confined entry and should be handled with a guide.
 
 ## Marine Life
 
-- Giant clams on shallower reef sections
-- Soldierfish (abundant in overhangs on the wall)
-- Blacktip sharks and red snappers in the depths
-- Large sea fans and barrel sponges
-- Black sun corals on wall overhangs
-- Leather coral colonies and soft corals
-- Triggerfish, wrasse, striped catfish, damselfish on reef flat
+- Orangutan crab, giant clam, hawksbill turtle, eagle ray, midnight snapper (Dive The World)
+- Triggerfish, wrasse, striped catfish, damselfish living among anemones (Dive The World)
+- Sea fans, barrel sponges, black sun coral, leather coral, feather stars and soft corals (X-Ray Mag, Dive The World)
 
 ## Entry / Exit
 
-Boat dive from liveaboard or day-trip vessel from Banda Neira. The site is on the north coast of Hatta Island. Currents are typically mild.
-
-## Tips
-
-- Best combined with Karang Hatta for a full day on Hatta Island
-- The sinkhole entry is the defining feature — position the group for the descent through the gap
-- The shallow reef flat at the end of the dive is rewarding — slow down for the anemone and damselfish associations
-
-## Photography
-
-The sinkhole/archway provides a natural frame for wide-angle photography. The wall's sea fan gardens and soldierfish overhangs make this one of the more photogenic Hatta sites. Bring a wide-angle setup; the archway light at the right time of day is dramatic.
+Boat dive. Current at this site is not described by either source.
 
 ---
-*Sources: [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [Merapi Tours - Banda Archipelago Dive Spots](https://www.merapitours.com/indonesia/moluccas/dive-spots-banda-archipelago), [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html). Last updated 2026-07-17.*
+*Sources: [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php). Last updated 2026-12-18. Only two site-specific sources were located.*

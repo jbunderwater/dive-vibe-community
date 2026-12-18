@@ -13,43 +13,28 @@ addedBy: osm_import
 
 ## Manuk Island
 
-Manuk Island is a remote, uninhabited volcanic island roughly 100 miles (approximately 160 km) south of the Banda Islands, accessible only by liveaboard. Known as "Snake Island," it is one of the most unusual dive destinations in the Banda Sea, combining active geothermal vents with extraordinary concentrations of sea snakes.
+Manuk Island is a remote, uninhabited volcanic island in the Banda Sea, often called "Snake Island". It is reached by liveaboard only, and only in favourable weather. Sources describe the distance from the Banda Islands as about 100 km (Emperor Divers) or about 100 nautical miles (Divernet, Dive Happy); treat the figure as approximate.
 
 ## Overview
 
-Manuk's walls and sandy volcanic seabed host thriving populations of banded sea kraits (*Laticauda colubrina*) and olive sea snakes, drawn to the reef by the warm geothermal environment. Divers routinely encounter numerous sea snakes on a single dive, coiling through corals, hunting in crevices, and swimming openly through the water column. Though venomous, sea kraits are not aggressive toward divers, but should not be handled or cornered. Multiple independent naturalist sources confirm cooperative hunting behaviour between trevally and sea snakes at Manuk: jacks flush small fish out of crevices for the snakes to strike, or the snakes drive prey out for the jacks — the roles vary by account, but the tandem hunting itself is well documented.
-
-Beyond the snakes, the reef walls are covered in cabbage corals, porites, and barrel sponges. Pelagic action includes chevron barracuda, jacks, rainbow runners, and large tuna. Hammerhead sharks have been reported at Manuk Ridge and Palm Point when upwelling currents are active.
-
-## Dive Profile
-
-Walls drop steeply from the surface. Most diving occurs in the 10–35 m range along volcanic rock walls and over dark volcanic sand at the base. Water temperatures can reach 28–31°C near geothermal vent areas; surface seas can be rough due to the island's exposed location. Visibility is typically 20–30 m.
+Sources describe a steaming, sulphur-smelling volcano with geothermal bubbling between rocks and in the sand at the entry points, warm water (about 31 C per Dive The World), and a seabed of black volcanic sand with coral and barrel sponges. Descriptions of the underwater terrain vary: vertical reef features (Dive The World), steep volcanic slopes with bommies in the shallows (Dive Happy), and lava canyons, coral fields and black sand patches (Divernet). Named dive areas include Coconut Corner (X-Ray Mag), Manuk Ridge (Divernet) and Tanjung Kelapa and Red Cliff (DAN). Rough seas can reduce visibility, and sources state no maximum depth.
 
 ## Marine Life
 
-- Banded sea kraits and olive sea snakes (exceptionally dense population)
-- Scalloped hammerhead sharks (Manuk Ridge, Palm Point; current-dependent)
-- Chevron barracuda, jacks, rainbow runners
-- Large tuna
-- Barrel sponges, cabbage corals, porites
+- Sea snakes in large numbers: banded sea kraits, olive sea snakes and Chinese sea snakes are all named across sources (Dive The World, X-Ray Mag, Divernet, DAN, Solitude World, Dive Happy)
+- Chevron and yellowtail barracuda, jacks, rainbow runner (Dive The World, Divernet, Dive Happy, Bluewater Dive Travel)
+- Mobula rays at Manuk Ridge (Divernet)
+- Hawksbill and green turtles at Coconut Corner (X-Ray Mag)
+- Occasional solitary scalloped hammerheads (Dive Planit, Bottles Up Diving)
+- Cabbage coral, porites, barrel sponges, plate and staghorn corals, sea fans (Dive The World, X-Ray Mag)
 
 ## Entry / Exit
 
-Boat dive from liveaboard. Manuk is approximately 100 miles from the Banda Islands — the sea conditions and distance make it an infrequent and weather-dependent stop on Banda Sea itineraries. Only liveaboard vessels reach this site.
-
-## Tips
-
-- Best season: October to April
-- Respect sea snakes — maintain distance, do not block their path to the surface to breathe
-- Excellent buoyancy control is essential to avoid disturbing the fragile coral formations and the snakes
+Boat dive from a liveaboard. Sea snakes are venomous; keep your distance and do not block their access to the surface.
 
 ## Safety
 
-Currents can be moderate to strong. Advanced diving skills required. Sea snakes are venomous; do not handle or corner them. The remote location has no emergency resources — liveaboard guide and DAN insurance essential.
-
-## Photography
-
-Exceptional for wide-angle sea snake photography. The dark volcanic sand provides strong contrast for close-focus wide-angle shots. Bring both wide-angle and macro setups.
+Remote location with no nearby emergency resources; currents are reported as potentially strong (Bottles Up Diving).
 
 ---
-*Sources: [Solitude World - Diving in Manuk Island](https://solitude.world/diving-in-manuk-island/), [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Original Diving - Mermaid II Banda Sea Trip Report](https://www.originaldiving.com/blog/just-back-emilys-trip-to-the-banda-sea-aboard-the-mermaid-ii), [All Star Liveaboards - Banda Sea Guide](https://allstarliveaboards.com/banda-sea-dive-liveaboard-forgotten-islands/), [Bluewater Dive Travel - Banda Sea](https://www.bluewaterdivetravel.com/banda-sea-diving), [Simon Mustoe - Manuk Island's Famous Sea Snakes](https://simonmustoe.blog/manuk-islands-famous-sea-snakes-their-infamous-home-in-indonesia/). Last updated 2026-07-17.*
+*Sources: [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html), [Divernet - Diving the Banda Sea, Indonesia's Kingdom of the Fish](https://divernet.com/world-dives/asia/indonesia-kingdom-of-the-fish-diving-the-banda-sea/), [Divernet - Snake Island to Rhino City](https://divernet.com/2018/01/18/snake-island-to-rhino-city/), [DAN Alert Diver - Banda Bound](https://dan.org/alert-diver/article/banda-bound/), [Dive Happy - Manuk, the other island of the sea snakes](https://divehappy.com/indonesia/manuk-the-other-island-of-the-sea-snakes/), [Dive Planit - Banda Sea report](https://www.diveplanit.com/?p=51297), [Bluewater Dive Travel - Banda Sea](https://www.bluewaterdivetravel.com/banda-sea-diving), [Solitude World - Banda Sea](https://solitude.world/where-is-the-banda-sea-explore-diving-liveaboard-options/). Last updated 2026-12-18.*

@@ -13,35 +13,34 @@ addedBy: osm_import
 
 # Caneiro dos Meros
 
-The only voluntary marine reserve in the Azores — the highest concentration of dusky groupers (*Epinephelus marginatus*) of any site in the archipelago.
+A coastal dive off Corvo known for its dusky groupers, in a site described as the Azores' only voluntary reserve.
 
 ## Overview
 
-Caneiro dos Meros ('Dusky Grouper Passageway') on Corvo Island is the only voluntary marine reserve in the Azores, established by agreement between local fishermen and divers more than a decade ago. Fishing is prohibited, and the result is the highest concentration of dusky groupers of any dive site in the archipelago — divers regularly encounter more than a dozen large, curious groupers simultaneously. Located about 150 metres from the coast, directly opposite the port of Vila do Corvo, and just 3 minutes by boat from the quay.
+Caneiro dos Meros lies about 150 metres offshore, in front of the Vila do Corvo quay, around 3 minutes by boat (Visit Azores). Visit Azores and Azores Guide describe it as the only voluntary reserve in the Azores, created through an agreement between fishermen and divers (Azores Guide: about ten years ago); fishing is forbidden there.
 
-The dive follows several large lava ravines ('caneiros') with sandy patches at 18–25 metres. The final ravine wall drops to a sandy seafloor at 40–45 metres, where dusky groupers and barred hogfish also congregate. The sheltered position provides weak currents despite the depth requirement.
+The dive follows several large lava-formed ravines (*caneiros*) with sandy patches at 18-25 metres. The wall of the last ravine drops to a sandy seafloor at 40-45 metres toward open sea. Average depth is 25 metres and maximum 45 metres (Visit Azores, Portugal Dive, Azores Guide). Currents are weak because the site is close to the coast.
 
 ## Site Information
 
-- **Location**: Corvo Island, Azores (3 min by boat from Vila do Corvo quay)
+- **Location**: Off Vila do Corvo, Corvo Island, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 45 meters
-- **Typical Visibility**: 15–30 meters
 - **Current**: Weak
-- **Best Time**: June to September
+- **Water Temperature**: 16-24 C (Portugal Dive)
 
 ## Marine Life
 
-Exceptional concentration of dusky groupers (*Epinephelus marginatus*) — the defining feature. More than a dozen large, curious groupers regularly encountered simultaneously. Barred hogfish (*Bodianus scrofa*) abundant at depth. A range of demersal and pelagic species not commonly seen at fished sites in the Azores thrive under the reserve's no-take protection.
+- Dusky groupers (*Epinephelus marginatus*): Visit Azores reports the highest concentration known in the Azores, with more than a dozen visible at once.
+- Barred hogfish at the deeper sandy seafloor (Visit Azores, Portugal Dive).
+- Visit Azores also reports a concentration of fish described as rare in the Azores, both demersal and pelagic; Azores Guide mentions dogfish as common.
 
 ## Tips and Recommendations
 
-- Highest concentration of dusky groupers in the Azores — the groupers approach divers closely
-- Only voluntary marine reserve in the Azores — created by fishermen and divers in partnership
-- Only 3 minutes by boat from Vila do Corvo, but reaching Corvo itself requires planning (inter-island ferry from Flores, or small aircraft)
-- Advanced Open Water required due to 45 m depth despite weak currents
+- Experienced divers only because of the depth.
+- Fishing is prohibited at the site.
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/caneiro-dos-meros), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/caneiro-dos-meros-94.html), [turismo.azores.gov.pt](https://turismo.azores.gov.pt/en/pin/caneiro-dos-meros/). Last updated 2026-08-25.*
+*Sources: [Visit Azores Dive](https://dive.visitazores.com/en/divespots/caneiro-dos-meros), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/caneiro-dos-meros-94.html), [Azores Guide](https://en.azoresguide.net/top-10-dive-spots-in-the-azores). Last updated 2026-12-18.*

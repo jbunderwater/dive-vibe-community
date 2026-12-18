@@ -13,8 +13,8 @@
       "name": "princess alice bank",
       "sport": "scuba_diving",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,cwazores.com,wikipedia.org,deeperblue.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,cwazores.com,wikipedia.org,deeperblue.com,diveazores.net",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -31,8 +31,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,portugaldive.com,turismo.azores.gov.pt",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,portugaldive.com,azoresguide.net",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -49,8 +49,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,wikipedia.org,portugaldive.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,wikipedia.org,portugaldive.com,tos.org",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -67,8 +67,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,wikipedia.org,turismo.azores.gov.pt",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,wikipedia.org,azoresguide.net,azoresgetaways.com",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -85,8 +85,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,scubaboard.com,vesselhistory.marad.dot.gov",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,scubaboard.com,wikipedia.org,portugaldive.com,azoresguide.net,yachtway.com",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -102,9 +102,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "validation_source": "dive.visitazores.com,portugaldive.com,scubadiving.com",
-      "last_qa_date": "2026-08-25"
+      "validated": "false",
+      "validation_source": "dive.visitazores.com,portugaldive.com,diveplannerpro.com",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -120,9 +120,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "validation_source": "dive.visitazores.com,diveazores.net,diveworldwide.com",
-      "last_qa_date": "2026-08-25"
+      "validated": "false",
+      "validation_source": "dive.visitazores.com,diveazores.net",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -139,8 +139,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,portugaldive.com,azoresgetaways.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,portugaldive.com,wikipedia.org",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -157,8 +157,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dive.visitazores.com,turismo.azores.gov.pt,explorefloresisland.com",
-      "last_qa_date": "2026-08-25"
+      "validation_source": "dive.visitazores.com,azoresguide.net,lifecooler.com",
+      "last_qa_date": "2026-12-18"
     }
   },
   {
@@ -174,9 +174,9 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "true",
-      "validation_source": "wikipedia.org,dive.visitazores.com,ggarchives.com",
-      "last_qa_date": "2026-08-25"
+      "validated": "false",
+      "validation_source": "wikipedia.org,ggarchives.com,jo.azores.gov.pt",
+      "last_qa_date": "2026-12-18"
     }
   },
   {

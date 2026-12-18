@@ -16,15 +16,15 @@ The island's diving is characterized by a combination of natural reefs, artifici
 
 Barbados offers a wide variety of diving experiences:
 
-**Wreck Diving**: The island is renowned for its wreck diving, with several notable sites including the SS Stavronikita, a 365-foot Greek freighter sunk in 1978 that is now one of the Caribbean's most famous artificial reefs. Carlisle Bay Marine Park features multiple shallow wrecks from World War II, making it ideal for beginners and snorkelers.
+**Wreck Diving**: Barbados has numerous dived wrecks, including the SS Stavronikita, a Greek freighter (reported at 355-365 ft) scuttled in 1978 as an artificial reef. Carlisle Bay Marine Park holds several shallow wrecks of differing ages (the Berwyn dates to 1919; the Ce-Trek, Eillon and Bajan Queen were sunk between 1986 and 2002), and the Pamir and Friar's Craig were sunk in 1985.
 
 **Reef Diving**: Healthy coral reefs surround the island, featuring both hard and soft corals that support diverse marine ecosystems. Reef sites range from shallow coral gardens to deeper formations and walls.
 
-**Marine Parks**: Carlisle Bay Marine Park is a protected area featuring six shallow wrecks and healthy reef systems, providing excellent opportunities for both diving and snorkeling.
+**Marine Parks**: Carlisle Bay Marine Park and Folkestone Marine Park (Holetown) are the two marine parks covered here; sources describe Carlisle Bay as holding six wrecks.
 
-**Wall Diving**: Advanced divers can explore dramatic wall dives along the island's deeper reef formations, with opportunities to encounter larger pelagic species.
+**Deeper Reefs**: Dive Hightide describes Shark Bank as the closest Barbados has to a coral wall, with reef depths of 60-145 ft.
 
-**Shore Diving**: Several sites offer shore access, allowing for flexible diving schedules and independent exploration.
+**Shore Diving**: Wikivoyage notes that diving is mostly boat-based; Folkestone Marine Park has a beach-access snorkel trail.
 
 ## Accessibility
 
@@ -32,31 +32,29 @@ Barbados offers a wide variety of diving experiences:
 
 **Dive Operators**: Numerous professional dive operators are located along the west and south coasts, offering guided dives, equipment rental, certification courses, and boat charters. Operators are generally well-equipped and follow international safety standards.
 
-**Facilities**: The island has excellent infrastructure supporting diving tourism, including dive shops, air fills, equipment rental, and hyperbaric facilities. Many dive operators are located near popular tourist areas and beaches.
+**Facilities**: The island has excellent infrastructure supporting diving tourism, including dive shops, air fills, and equipment rental. Many dive operators are located near popular tourist areas and beaches.
 
 **Shore Access**: Some dive sites are accessible from shore, though many of the best sites require boat access. Local knowledge is valuable for finding the best entry points and understanding current conditions.
 
 ## Marine Life & Environment
 
-**Marine Life**: Barbados' waters support a rich diversity of Caribbean marine life. Divers commonly encounter sea turtles (green and hawksbill), various species of rays (including spotted eagle rays), barracuda, and schools of tropical reef fish including parrotfish, angelfish, butterflyfish, and grunts. The reefs support numerous species of groupers, moray eels, and invertebrates including lobsters, crabs, and various shrimp species. Larger pelagic species including sharks can occasionally be spotted at deeper sites.
+**Marine Life**: Species are documented on each site page where a source reports them at that specific site. The island's regional fauna applies at sites without site-specific reports, but none are named here.
 
-**Coral Health**: Barbados' coral reefs feature a mix of hard and soft corals, with healthy formations supporting diverse ecosystems. The island's artificial reefs (wrecks) have become heavily encrusted with marine life, creating additional habitat.
+**Coral Health**: Folkestone Marine Park and Barbados.org describe hard corals, sponges and sea fans on inshore reefs, and the wrecks as artificial reefs; see individual pages for detail.
 
-**Water Conditions**: Water temperatures are consistently warm, ranging from 26-29°C (79-84°F) year-round. Visibility is generally excellent, typically ranging from 20-40 meters depending on weather conditions and location. The west and south coasts typically offer the calmest conditions, while the east coast experiences stronger Atlantic swells.
-
-**Visibility**: Excellent visibility is one of Barbados' main attractions, typically ranging from 25-35 meters on most sites. The clear, nutrient-rich waters support both excellent diving conditions and healthy marine ecosystems.
+**Water Conditions**: Wikivoyage reports typical visibility of 8-10 m island-wide, while individual operators and guides describe better visibility at some sites; the west and south coasts are generally the more sheltered dive areas.
 
 ## Additional Information
 
-**Best Time to Visit**: Barbados offers excellent diving year-round. The dry season (December through April) typically offers the best conditions with calm seas, maximum visibility, and minimal rainfall. However, diving is excellent throughout the year, with water temperatures remaining consistently warm. The island is located outside the main hurricane belt, though it can be affected by tropical weather systems.
+**Best Time to Visit**: Operators run boat dives year-round; confirm seasonal conditions with a local operator.
 
 **Entry Requirements**: Visitors from most countries can enter Barbados without a visa for stays up to 90 days. A valid passport is required. Check current entry requirements based on your nationality, as regulations may vary.
 
-**Safety**: Barbados is generally a safe destination for divers. The island has good medical facilities, and there is a hyperbaric chamber available for dive emergencies. Always dive within your certification limits, use proper dive planning, and follow standard safety protocols. Be aware of boat traffic, especially in popular areas like Carlisle Bay.
+**Safety**: Dive within your certification limits, use a surface marker buoy on drift dives, and be aware of boat traffic in Carlisle Bay. Wreck penetration requires proper training and equipment.
 
 **Conservation**: Barbados has established marine parks and conservation areas, including Carlisle Bay Marine Park. Divers should practice responsible diving, maintain proper buoyancy, avoid touching marine life, and follow local regulations. The island's dive operators are generally committed to conservation and can provide guidance on responsible diving practices.
 
 **Other Activities**: Beyond diving, Barbados offers excellent snorkeling, beautiful beaches, historic sites including Bridgetown (a UNESCO World Heritage site), vibrant nightlife, and a rich cultural scene featuring music, festivals, and local cuisine.
 
 ---
-*Sources: Barbados Tourism Board and official tourism websites, Dive site databases including dive.site, mydiveguide, and PADI dive site listings, Scuba diving forums and community resources, local dive operators, tourism resources, dive site databases. Last updated December 2024.*
+*Sources: [Wikivoyage](https://en.wikivoyage.org/wiki/Diving_in_Barbados), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://www.divebarbadosblue.com/about-us/dive-sites/), [Folkestone Marine Park](https://folkestonemarinepark.com/activities/), [Divernet](https://divernet.com/scuba-diving/barbados-diving-ss-stavronikita-carlisle-bay-wrecks/). Last updated 2026-12-18.*

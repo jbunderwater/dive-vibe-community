@@ -13,41 +13,31 @@ addedBy: scubadiving_bb_corroboration
 
 # Tropicana
 
-A standout multilevel reef on the west coast barrier system — the rare Barbados site where nurse sharks have been reported sheltering under ledges, with excellent visibility and a varied depth profile for intermediate divers.
+A long north-south ridge reef on the west coast, usually dived as a drift.
 
 ## Overview
 
-Tropicana is located on the offshore barrier reef along Barbados's west coast between Weston and Holetown. Dive Hightide describes it as an "excellent multilevel dive with great visibility." It is one of very few sites in Barbados where nurse sharks have been reported resting under ledges — the site's notable distinction. The reef features pronounced ledges at 18–24 metres with some sections dropping to 30 metres. Typically dived as a drift, the site offers rich coral coverage with both hard and soft species. Visibility regularly exceeds 20–30 metres. Water temperature is 26–28°C.
+Dive Training Magazine describes Tropicana as a long ridge reef running north to south at about 60 ft that slopes into deeper blue water, usually a drift dive with healthy coral and a good chance of turtles and cruising rays; it notes the site is used for hawksbill turtle research. Active Caribbean Travel gives 60-80 ft (18-24 m) and Dive Hightide cites great visibility, abundant fish life and gorgeous corals.
 
 ## Site Information
-- **Location**: West coast, offshore barrier reef between Weston and Holetown
+- **Location**: West coast
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 24 meters
-- **Typical Visibility**: 20–30+ metres
-- **Current**: Light to moderate (typically a drift dive)
-- **Best Time**: December to April (calmest seas)
+- **Typical depth range**: About 18-24 m
 
 ## Marine Life
 
-The headline sighting at Tropicana is the nurse shark — reported by multiple operators and sources resting beneath the reef ledges, an almost unheard-of occurrence at other southern Barbados sites. The reef supports hawksbill turtles, cleaner shrimp at cleaning stations, sea fans, and large schools of tropical fish. Coral coverage is healthy with extensive hard coral, sea fans, and colourful sponges lining the ledges. General reef fish typical of the west coast barrier reef are present throughout.
+Site-specific reports: turtles, shrimp and anemones (Active Caribbean Travel); turtles and cruising rays (Dive Training Magazine); abundant fish life (Dive Hightide).
 
-## Dive Profile
+## Access
 
-Descend to the reef top and work through the multilevel ledge system. Ranges from approximately 18 to 24 metres, with ledges reaching 30 metres. The multilevel profile is well suited to computer divers. Typically run as a gentle drift along the reef's length.
-
-## Entry and Exit
-
-Boat dive from Speightstown or Holetown operators. Usually paired with Whitegates or Spawnee for a two-tank trip.
-
-## Tips and Recommendations
-
-Check under the reef ledges for resting nurse sharks — they rest in the darker overhang sections. The multilevel profile optimises no-decompression time for computer divers. Carry an SMB — the drift can carry you some distance from the entry point.
+Boat dive, usually as a drift.
 
 ## Safety Considerations
 
-Moderate currents are common as this is typically a drift dive. Maintain visual contact with the group. The ledge edges drop below recreational limits at the outer reef — monitor depth carefully. Always carry and deploy an SMB for pickup.
+Use a surface marker buoy on drift dives and stay within planned depth limits.
 
 ---
-*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Active Caribbean Travel](https://activecaribbeantravel.com/barbados-diving/barbados-diving-west-coast-dive-sites/). On re-audit, the Barbados Blue dive-site pages previously cited here do not actually name "Tropicana," so that citation has been removed rather than padded — only two confirmed independent sources are currently available for this site. Last updated 2026-07-17.*
+*Sources: [Dive Hightide](https://www.divehightide.com/dive-sites/), [Active Caribbean Travel (west coast)](https://activecaribbeantravel.com/barbados-diving/barbados-diving-west-coast-dive-sites/), [Dive Training Magazine](https://dtmag.com/thelibrary/the-island-of-barbados-adventures-on-the-rock/). Last updated 2026-12-18.*

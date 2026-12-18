@@ -3,60 +3,34 @@ name: Amed wall
 lat: -8.337564
 lng: 115.6617295
 difficulty: Beginner
-maxDepth: 25
-entryType: shore
+maxDepth: 40
+entryType: both
 siteType: wall
 ref: null
 osmId: 4527419399
 addedBy: osm_import
 ---
 
-# Amed Wall
 
-A dramatic volcanic wall dive in Bali's quietest diving village.
+# Amed wall
+
+A wall and sloping reef in the Jemeluk Bay area of Amed, suitable for a range of experience levels.
 
 ## Overview
 
-Amed Wall is a shore-entry wall dive along the black-sand coastline of northeast Bali, dropping from a shallow reef top down to around 25 meters. The wall is covered in hard and soft corals, sea fans, and sponges, supported by the nutrient-rich upwellings characteristic of this stretch of coast. Visibility is generally good, reaching 15–25 meters, and currents are typically mild. The Amed area sits between the Tulamben USAT Liberty wreck site and the Gili Islands, making it a convenient stop on any Bali diving itinerary. Water temperatures range from 25–29°C year-round, occasionally dipping to 22°C during cold thermoclines in the dry season.
+Operators use the name Amed Wall for the wall and slope in and around Jemeluk Bay. Bali AQua lists Amed Wall / Jemeluk as a wall and coral plateau at 5-40+ m, entered by boat or a long shore swim, for all levels. Amed Dive Explorer describes Jemeluk Bay / Amed Wall as a bay with coral reef, wall, statues, a temple and pyramid artificial reefs, 0 to about 20-25 m, entered from the beach over a gentle sandy slope. Jukung Dive Bali describes the Bunutan and Amed Wall area as a drift along a reef slope at 5-40 m with a steeper wall nearby, and Bali Ocean Safari describes Amed Wall as a flat sloping reef that becomes a mini drop-off, about a 5-minute boat ride from Amed beach, that can turn into a drift. This site and Jemeluk Wall are at nearly the same coordinates and may describe overlapping areas.
 
 ## Site Information
 
-- **Location**: Amed, northeast Bali, Indonesia
-- **Entry Type**: Shore entry
+- **Location**: Jemeluk Bay area, Amed, northeast Bali
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 25 meters
-- **Typical Visibility**: 10–25 meters
-- **Current**: Generally mild; occasional light to moderate
-- **Best Time**: April to November (calm seas, best visibility)
+- **Maximum Depth**: 40 meters
 
 ## Marine Life
 
-The wall hosts a diverse array of reef fish including large schools of fusiliers, angelfish, and surgeonfish. Leaf scorpionfish and various nudibranch species are found in the rubble at the base of the wall. Hawksbill turtles regularly patrol the wall face, and reef whitetip sharks rest in crevices at depth. Macro enthusiasts will find ghost pipefish and robust ghost pipefish among the sea fans. The black-sand substrate at depth is classic Amed muck habitat, where frogfish and flamboyant cuttlefish occasionally appear.
-
-## Dive Profile
-
-Enter from the beach and snorkel out to the wall's edge. Descend the reef slope to find the wall face beginning at around 5 meters. Most interesting coral growth and fish life is concentrated between 8–20 meters. Descend along the wall to your target depth, then work back up for a gentle safety stop on the shallow reef top. The dive is straightforward with no complex navigation required.
-
-## Entry and Exit
-
-Walk from the beach into shallow water and surface-swim approximately 30–50 meters to reach the wall's edge. Entry over volcanic sand and small rocks — booties are strongly recommended. Exit the same way, watching for occasional surge near the shoreline. Local dive guides can direct you to the precise entry point for the best wall sections.
-
-## Tips and Recommendations
-
-- Dive the wall in the morning when plankton blooms attract more fish activity
-- Bring a torch to investigate crevices for lobsters, moray eels, and sleeping fish
-- The shallow reef top (3–5 m) is excellent for a long safety stop with rich coral cover
-- Combine with the nearby USAT Liberty wreck at Tulamben for a full day of diverse diving
-- Booties and a 3mm wetsuit are sufficient; consider a 5mm during July–August thermoclines
-
-## Safety Considerations
-
-Currents are usually light but can pick up unexpectedly — monitor direction and strength throughout the dive. Be careful entering and exiting over the volcanic rock and sand; footing can be unstable. Sea urchins are common in the shallow areas; avoid contact. Always conduct a safety stop at 5 meters for 3 minutes before surfacing.
-
-## Photography
-
-The wall face provides excellent ambient-light wide-angle shots, especially with sea fans as foreground subjects. The muck habitat at the base of the wall is productive for macro work — look for nudibranchs, pipefish, and frogfish. Shoot upward along the wall to capture divers silhouetted against the blue water column.
+Amed Dive Explorer reports clownfish, angelfish, fusiliers, parrotfish, sea turtles, moray eels, rays, cuttlefish, octopus, blacktip reef sharks, nudibranchs and seahorses at Jemeluk Bay / Amed Wall. Bali AQua reports white-tip reef sharks, trevally, moray eels, octopus and pygmy seahorses for Amed Wall / Jemeluk. Bali Ocean Safari reports blacktip reef sharks and large groupers on the Amed Wall, with manta rays or tuna occasionally.
 
 ---
-*Sources: [Bali AQua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [World Adventure Divers - Diving Amed](https://worldadventuredivers.com/diving-amed/), [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/). Last updated 2026-07-17.*
+*Sources: [Bali AQua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/), [Jukung Dive Bali - Amed Dive Sites](https://www.jukungdivebali.com/amed-scuba-diving-sites-jukung-dive-bali/), [Bali Ocean Safari - Amed Diving](https://www.baliocean.com/?p=22562). Last updated 2026-12-18.*
