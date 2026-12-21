@@ -13,47 +13,31 @@ addedBy: osm_import
 
 # Carlisle Bay - Ce-Trek
 
-An unusual ferro-cement vessel sunk in January 1986 on the northern edge of Carlisle Bay Marine Park — lying at 12 metres, structurally distinct from iron-hulled wrecks and notable for frogfish, long-snout seahorses, and audibly grazing parrotfish.
+A ferro-cement derelict boat sunk in January 1986 on the northern edge of Carlisle Bay Marine Park, lying in about 12-14 metres.
 
 ## Overview
 
-The Ce-Trek is a ferro-cement (concrete construction) vessel — a structural rarity among the Carlisle Bay wrecks. Sunk in January 1986, she rests at 12 metres on the northern edge of Carlisle Bay Marine Park. The concrete hull develops different encrustation characteristics from the iron-hulled wrecks nearby; its textured surfaces are excellent habitat for cryptic species. The wreck sits upright on a sandy bottom with accessible deck and interior sections suitable for beginner divers. Carlisle Bay's consistently calm west coast conditions give reliable visibility of 15–20 metres year-round. Water temperature is 26–28°C.
+The Ce-Trek (also written C-Trek) is described as a concrete, ferro-cement vessel (Barbados Snorkeling Tours, Divernet, Barbados Pocket Guide) that was sunk in January 1986 (Dive Hightide, Barbados Blue, The Dive Shop Ltd, Barbados Snorkeling Tours, Divernet, A Bajan Tour Girl). A Bajan Tour Girl places her in deeper water on the northern edge of the marine park. **Sources conflict on size and date**: Caribbean Beat describes a 40 ft fishing vessel deliberately sunk in 1985, while Barbados Snorkeling Tours gives about 45 ft; the January 1986 date is given by most sources. Depth is reported as 40-45 ft (12-14 m).
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 5–12 m |
-| Difficulty | Beginner |
-| Entry Type | Shore |
-| Site Type | Wreck |
-| Visibility | 15–20 m |
-| Current | Very light |
-| Water Temp | 26–28°C |
+- **Location**: Northern edge of Carlisle Bay Marine Park
+- **Entry Type**: Shore entry
+- **Site Type**: Wreck dive
+- **Difficulty Level**: Beginner
+- **Maximum Depth**: 12 meters
+- **Typical depth range**: About 12-14 m
 
 ## Marine Life
 
-The Ce-Trek is particularly noted for cryptic and macro species. Frogfish occupy the textured hull surfaces, relying on camouflage against the encrusted concrete. Long-snout seahorses shelter in the crevices and gorgonian growth. Large parrotfish graze the encrusted hull surfaces — their scraping on the concrete is audible underwater. Schools of French grunts and glassy sweepers fill the deck spaces. Hawksbill turtles visit the wreck. The sandy bottom hosts southern stingrays.
+Site-specific reports: large parrotfish grazing the hull, frogfish and long-snout seahorses (Barbados Snorkeling Tours); glasseye snappers, blackbar soldierfish and bigeyes (Caribbean Beat); coral, soft coral and sponge growth (Barbados Blue, Divernet).
 
-## Dive Profile
+## Access
 
-Shore entry and surface swim or immediate descent to the wreck at 12 metres. Explore deck to hull in a circumnavigation, looking carefully at the textured concrete surfaces for frogfish and seahorses. Multiple passes are possible in a single tank at this depth.
-
-## Entry and Exit
-
-Shore entry from the Carlisle Bay beach access. Surface swim to the wreck cluster mooring buoys. Exit at the same beach entry point.
-
-## Tips and Recommendations
-
-Look very carefully at the hull surfaces — frogfish are masters of camouflage and easily missed on first pass. The Ce-Trek is best experienced as part of a multi-wreck Carlisle Bay dive day, combined with the Berwyn (shallower, older) and the Eilon (similar depth) for a varied tour. Carry a torch for shaded sections.
+Listed as a shore entry in the dataset; sources do not describe the entry method for this wreck specifically. Confirm with a Carlisle Bay operator.
 
 ## Safety Considerations
 
-Do not penetrate fully enclosed compartments without wreck diving training. DSMB recommended for return to the beach. Fire coral may be present on hull surfaces.
-
-## Photography
-
-The Ce-Trek's concrete encrustation with its distinct texture is a strong macro photography subject — frogfish and seahorse portraits are the standout images. Natural light is adequate for the full depth range in morning conditions.
+Boat traffic operates in the bay; use a surface marker buoy. Wreck penetration is not safe without proper wreck-diving training, equipment and a plan; sources that describe accessible interiors do not make entry safe for untrained divers.
 
 ---
-*Sources: [Barbados Snorkeling Tours](https://barbadossnorkelingtours.org/shipwreck-exploration-guide/), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://www.divebarbadosblue.com/about-us/dive-sites/), [Wanderlusters](https://wanderlusters.com/barbados-best-wreck-dives-diving-carlisle-bay/), [The Dive Shop Ltd](http://www.divebds.com/divesites.html). Last updated 2026-07-17.*
+*Sources: [The Dive Shop Ltd](http://www.divebds.com/divesites.html), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://www.divebarbadosblue.com/about-us/dive-sites/), [Barbados Snorkeling Tours](https://barbadossnorkelingtours.org/shipwreck-exploration-guide/), [Wanderlusters](https://wanderlusters.com/barbados-best-wreck-dives-diving-carlisle-bay/), [Caribbean Beat](https://www.caribbean-beat.com/issue-44/shipwrecks-ahoy), [Divernet](https://divernet.com/scuba-diving/barbados-diving-ss-stavronikita-carlisle-bay-wrecks/), [Barbados Pocket Guide](https://www.barbadospocketguide.com/barbados-attractions/shipwrecks.html), [A Bajan Tour Girl](https://abajantourgirlexploringbarbados.blogspot.com/2010/08/shipwrecks-of-barbados.html). Last updated 2026-12-18.*

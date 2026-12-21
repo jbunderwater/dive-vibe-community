@@ -13,40 +13,36 @@ addedBy: osm_import
 
 # Dori Wreck
 
-A Liberty-ship-type cargo steamer that sank 800 metres off Ponta Delgada in 1964 — now São Miguel's most popular wreck dive, though her wartime identity is disputed.
+A Liberty-type cargo ship wrecked off Ponta Delgada in January 1964, now an underwater archaeological park and one of São Miguel's most popular dives.
 
 ## Overview
 
-The Dori Wreck is considered by many local operators the best dive site on São Miguel. She was a Liberian-flagged cargo steamer of Liberty-ship (EC2-S-C1) type construction — the standard 441-foot/134-metre WWII-era hull built in large numbers in US shipyards. On 16 January 1964, while en route from Emden to New Orleans with a cargo of steel coils, she developed a leak and was beached/sank approximately 800 metres off the Ponta Delgada coast; no loss of life is reported in the sources reviewed.
+The Dori is a Liberty ship (US-built, World War II type) that sprang a leak and was beached near Ponta Delgada on 16 January 1964. Wikipedia's list of shipwrecks for 1964 records her as a Liberian-flagged ship that "later exploded and sank"; Visit Azores, Azores Guide and Yachtway state that she sank or was wrecked in 1964, about 800 metres off Ponta Delgada. The wreck rests on a sandy seabed. Visit Azores reports that the stern to the north is still fairly intact, while toward the bow larger structures, large pipes and stairways remain; Yachtway describes a broken hull with entanglement points.
 
-**A note on her wartime identity**: Many dive-tourism sources (including operator sites and general dive-site listings) state that the Dori was originally the WWII Liberty ship SS Thomas Donaldson — torpedoed by U-968 during Arctic Convoy JW-65 in March 1945, then later raised, repaired, and renamed. That story could not be confirmed here. The US Maritime Administration's official Vessel History Database record for Thomas Donaldson documents that ship's total loss in the Barents Sea in March 1945, with no name change or subsequent disposition recorded — directly conflicting with a "raised and renamed" narrative. A separate MARAD record for a same-class, same-year (1943, Bethlehem-Fairfield) Liberty ship, the Edwin L. Drake, shows a "Sold – Foreign Flag Op." disposition, which is at least consistent with continued commercial service under a new name, and a Portuguese maritime-history researcher has published a paper specifically addressing the Edwin L. Drake/Dori identity question — but its text could not be accessed to confirm the conclusion. Given the conflict, this description omits any specific WWII-service claim rather than asserting either identity as fact.
-
-Now an Underwater Archaeological Park and no-take marine reserve, the wreck rests on a sandy seabed. The stern top sits at 9 metres — accessible to snorkellers — with the bow at 20–21 metres.
+Her earlier history is unresolved. Visit Azores, Yachtway and Portugal Dive say she took part in Operation Overlord, and Portugal Dive identifies her as the former SS Thomas Donaldson. The US Maritime Administration vessel history record for Thomas Donaldson, however, lists that ship as sunk by torpedo in the Barents Sea on 20 March 1945 with no renaming recorded, so the identification is not confirmed. Sources also do not agree on the sinking sequence (beached then exploded and sank, versus sank) or on depths (see below). Her length is given by only one source (130 m, Portugal Dive) and is not confirmed.
 
 ## Site Information
 
-- **Location**: 800 m off Ponta Delgada, São Miguel, Azores
+- **Location**: About 800 m off Ponta Delgada, São Miguel, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 21 meters
-- **Typical Visibility**: 10–25 meters
+- **Depth**: Stern top about 9 m, bow about 20 m; maximum reported as 20 m (Portugal Dive), 21 m (Visit Azores, Azores Guide) or 22 m (Yachtway)
 - **Current**: Weak
-- **Best Time**: May to October
+- **Water Temperature**: 16-24 C (Yachtway, Portugal Dive)
+- **Protection**: Described as an underwater archaeological park; fishing is prohibited (Visit Azores)
 
 ## Marine Life
 
-Clouds of small fish surround the stern; Moroccan white seabreams (*Diplodus cervinus*/*sargus*, spelling varies by source) gather around the boilers. Moray eels, octopuses, and nudibranchs inhabit the structure. Schools of pelagic fish are reported in the water column. The no-take reserve status supports denser populations than surrounding unprotected reef.
+- Clouds of small fish around the stern and occasional shoals of pelagic fish; schools of Moroccan white seabream (*Diplodus sargus cadenati*) around the boilers (Visit Azores).
+- Seabream are described as abundant because fishing is prohibited (Azores Guide).
+- Yachtway reports barracuda, dusky grouper and rays; Portugal Dive reports moray eels and octopuses.
 
 ## Tips and Recommendations
 
-- Considered the best dive on São Miguel by multiple local operators
-- Her exact WWII-era identity is disputed between sources — see note above
-- Only 5 minutes by boat from Ponta Delgada — convenient day-dive access
-- Underwater Archaeological Park and no-take marine reserve
-- Stern at 9 m is excellent for snorkelling; bow at 21 m for deeper exploration
-- Suitable for night dives
-- Wreck penetration requires proper training and equipment
+- Swell can close the site (Yachtway).
+- The broken wreck has entanglement points; wreck penetration requires proper training and equipment.
+- Visit Azores recommends the site for night dives, photography and snorkelling.
 
 ---
-*Sources: [dive.visitazores.com](https://dive.visitazores.com/en/divespots/dori), [ScubaBoard](https://scubaboard.com/community/threads/ss-dori-sao-miguel-azores.638098/), [MARAD Vessel History Database – Thomas Donaldson](https://vesselhistory.marad.dot.gov/ShipHistory/Detail/11222), [MARAD Vessel History Database – Edwin L. Drake](https://vesselhistory.marad.dot.gov/ShipHistory/Detail/7751). Last updated 2026-08-25.*
+*Sources: [Visit Azores Dive](https://dive.visitazores.com/en/divespots/dori), [ScubaBoard](https://scubaboard.com/community/threads/ss-dori-sao-miguel-azores.638098/), [Wikipedia - List of shipwrecks in 1964](https://en.wikipedia.org/wiki/List_of_shipwrecks_in_1964), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/dori-99.html), [Azores Guide](https://en.azoresguide.net/top-10-dive-spots-in-the-azores), [Yachtway](https://yachtway.com/places-to-go/dori-sao-miguel/), [MARAD Vessel History - Thomas Donaldson](https://vesselhistory.marad.dot.gov/ShipHistory/Detail/11222). Last updated 2026-12-18.*

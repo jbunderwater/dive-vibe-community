@@ -4,40 +4,25 @@ addedBy: osm_import
 
 ## Bahamas
 
-World-class diving destination famous for shark encounters, dramatic deep walls, historic wrecks, and mysterious blue holes in crystal-clear Caribbean waters.
+Dive destination known for shark dives, wall diving, blue holes, wrecks and tidal drift dives.
 
 ## Description
 
-The Bahamas is one of the world's premier dive destinations, offering diverse dive sites ranging from 5 to 202 meters depth. The archipelago is particularly renowned for three distinct diving experiences: legendary shark dives (Tiger Beach, Shark Wall, Shark Arena), dramatic wall diving (Stuart Cove, Conception Wall, Shark Wall New Providence), and unique blue hole exploration (Dean's Blue Hole, Lost Blue Hole, Thunderball Grotto). Historic wrecks add another dimension, including the Prohibition-era SS Sapona, the WWII-era Curtiss C-46 Commando aircraft, and artificial reefs like the Ray of Hope. Water temperatures range from 26-29°C (79-84°F) year-round, with visibility typically 20-40 meters, occasionally exceeding 100 feet at certain sites. Year-round diving is possible, with optimal conditions December to April.
+The sites in this database range from very shallow wrecks such as the S.S. Sapona to Dean's Blue Hole, which Wikipedia lists at 202 m. Documented dive types include:
 
-### Diving Opportunities
+- **Shark dives**: Tiger Beach off Grand Bahama (tiger, lemon, Caribbean reef and occasionally hammerhead sharks, per Dive the World), Stuart Cove's shark dives off New Providence (Caribbean reef sharks), and seasonal oceanic whitetip dives off Cat Island (Southern Boating).
+- **Wall diving**: Stuart Cove's walls off New Providence, Conception Island wall, and walls off Highborne Cay and Cape Eleuthera.
+- **Wrecks**: the Ray of Hope and Willaurie off Nassau, the Devil's Backbone wrecks off Eleuthera, the S.S. Sapona off Bimini and an aircraft wreck at Norman's Cay.
+- **Drift diving**: Current Cut, Eleuthera, where currents reach 6-10 knots.
+- **Blue holes and grottos**: Dean's Blue Hole, Long Island, and Thunderball Grotto near Staniel Cay.
 
-- **Shark Diving**: Encounter tiger sharks, oceanic whitetips, Caribbean reef sharks, and hammerheads at dedicated sites like Tiger Beach and Cat Island
-- **Wall Diving**: Dramatic vertical descents including the Tongue of the Ocean—a 60,000-foot canyon—and pristine walls surrounding remote islands
-- **Wreck Diving**: Historic shipwrecks, aircraft, and artificial reefs ranging from shallow snorkel-friendly depths to challenging deep dives
-- **Blue Hole Diving**: Unique underwater sinkholes and cavern systems, including the world's third-deepest blue hole
-- **Drift Diving**: High-speed drift through narrow channels with strong tidal currents and pelagic encounters
-
-### Accessibility
-
-- **Getting There**: Bahamas is accessible via international and regional flights to nearby airports. Check with airlines for current routes and connections.
-- **Dive Operators**: Professional dive operators offer equipment rental, guided dives, certification courses, and boat trips to offshore sites.
-- **Accommodation**: Options range from dedicated dive resorts to budget-friendly guesthouses, with many properties located near popular dive sites.
-- **Transportation**: Local transportation and dive operator transfers are the primary means of reaching dive sites.
-- **Facilities**: Dive sites vary in available amenities; operator-run sites typically provide comprehensive facilities while remote sites may have limited infrastructure.
-
-### Marine Life & Environment
-
-- **Water Conditions**: Water temperatures range from 26-29°C (79-84°F) with visibility of 20-40 meters (65-130 feet). Currents are generally light to moderate.
-- **Marine Biodiversity**: The waters support diverse marine ecosystems including tiger sharks, hammerhead sharks, Caribbean reef sharks, dolphins, grouper, sea turtles.
-- **Conservation**: Marine protected areas help preserve the reef ecosystems and regulate diving activities.
+Conditions vary by site and season; Dive the World reports 22-29 C water and 30-40 m visibility at Tiger Beach, and Geoff Schultz recorded 100-200 ft visibility at Conception Island. See individual site pages for sourced details.
 
 ## Additional Information
 
-- **Best Time to Visit**: December to April (dry season). Diving is possible year-round.
 - **Currency**: Bahamian Dollar (BSD)/US Dollar
 - **Language**: English
-- **Safety**: Always dive within certification limits. Be aware of boat traffic, fire coral, sea urchins. Verify the location of the nearest hyperbaric chamber before diving.
+- **Safety**: Dive within your certification. Several sites involve strong current, deep water or sharks; follow local operator briefings.
 
 ---
-*Sources: [Bahamas Tourism - Diving](https://www.bahamas.com/plan-your-trip/diving), [Bluewater Dive Travel - Bahamas Diving](https://www.bluewaterdivetravel.com/destination/bahamas-diving), [Dive The World - Best Diving in the Bahamas](https://www.dive-the-world.com/posts/bahamas/best-diving-in-the-bahamas-top-7-sites.php), [DiveIn - Best Diving in the Bahamas](https://www.divein.com/diving/destination/bahamas/), [PADI - Diving in the Bahamas](https://www.padi.com/diving-in/bahamas/). Last updated 2026-04-04.*
+*Sources: [Dive the World - Tiger Beach](https://www.dive-the-world.com/diving-sites-bahamas-grand-bahama-tiger-beach.php), [Wikipedia - Dean's Blue Hole](https://en.wikipedia.org/wiki/Dean%27s_Blue_Hole), [Southern Boating - Oceanic Whitetip Sharks](https://southernboating.com/destinations/bahamas/oceanic-whitetip-sharks/), [Stuart Cove's - Shark Diving](https://stuartcove.com/shark-diving/), [Geoff Schultz Dive Logs - Conception Island](https://geoffschultz.org/Log_Page.php?subjectid=Conception_Island_Diving_Sites). Last updated 2026-12-18.*

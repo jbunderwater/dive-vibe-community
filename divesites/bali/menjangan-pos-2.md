@@ -11,52 +11,26 @@ osmId: 10874989402
 addedBy: osm_import
 ---
 
-## Menjangan - Pos 2
 
-The signature wall dive at Menjangan Island — spectacular gorgonians, pygmy seahorses, and the occasional passing manta ray.
+# Menjangan - Pos 2
+
+Menjangan Island's best-known wall dive, with gorgonians, sea fans and a sandy slope above the drop-off.
 
 ## Overview
 
-Pos 2 (Post 2) sits on the southeast point of Menjangan Island and is one of the most renowned wall dives in Bali. The wall begins at 12 m and drops vertically to beyond 35 m, with the most spectacular coral growth concentrated between 15–25 m. This section is home to some of the largest sea fans in Bali, as well as forests of whip corals and multi-coloured sponges. Cold water upwellings from depth bring pelagic life close to the reef, including turtles and occasional manta rays and mola mola (oceanic sunfish). The site connects naturally to Bat Cave Point to the west, allowing for a long drift dive along the entire eastern wall.
+Pos 2 (Post II) is a wall dive at the southeastern tip of Menjangan Island. Bali Fun Diving says the wall starts at 12 m, and Bali Ocean Safari describes a sandy slope above the wall dropping to 25 m. Dive Concepts gives 5 m at the top of the drop to 40 m at the bottom, says it may become a slight drift east of the island, and describes it as suitable for all levels, with deeper parts requiring appropriate certification. Bali AQua gives 6-30+ m, entered near the jetty close to a natural crack in the reef, for Open Water divers and above. Mimpi Resorts describes a wall with gorgonians and fan corals, 3-40 m, with calm currents.
 
 ## Site Information
 
-- **Location**: Menjangan Island, West Bali National Park, northwest Bali
+- **Location**: Southeastern tip of Menjangan Island, West Bali National Park, northwest Bali
 - **Entry Type**: Boat dive
 - **Site Type**: Wall dive
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15–35 m
-- **Current**: Moderate; direction varies with tides
-- **Best Time**: April to November
 
 ## Marine Life
 
-Between 20–25 m, enormous sea fans host Denise pygmy seahorses — considered one of the best pygmy seahorse spots in Bali. Spotted eagle rays cruise past in mid-water. Fusiliers, triggerfish, and trevally form dense schools along the wall. Turtles feed on the corals, and sharks are occasionally seen at depth. During the right season (July–October), mola mola have been sighted in this area.
-
-## Dive Profile
-
-Descend along the wall from the dive boat and follow it at 15–25 m for the best coral life. Scan the large gorgonians carefully for pygmy seahorses. Watch into the blue for eagle rays and pelagics. Ascend the wall slowly and transition to a drift toward Bat Cave Point if conditions permit. Safety stop at 5 m for 3 minutes.
-
-## Entry and Exit
-
-Jukung boat from Labuhan Lalang, approximately 40 minutes. Entry via back roll. Current direction varies — follow your dive guide's briefing for correct orientation along the wall. SMB deployment during safety stop for boat pickup.
-
-## Tips and Recommendations
-
-- Scan the large pink and yellow gorgonians methodically for pygmy seahorses
-- Alternate attention between the wall and the open blue — eagle rays appear suddenly
-- Nitrox is worth using to extend bottom time at 20–25 m
-- Drift into Bat Cave for a two-site experience in one dive
-- Mornings offer the most settled current and clearest water
-
-## Safety Considerations
-
-Currents are moderate but can increase around the point. Stay aware of depth when studying the wall — it is easy to sink deeper than planned while focused on critters. Triggerfish can be territorial near nesting areas — give them space. Always carry an SMB for ascent signalling.
-
-## Photography
-
-Pos 2 is superb for both wide-angle and macro work. The enormous sea fans and clear water suit wide-angle with strobes. Pygmy seahorses require a macro lens and patience to photograph among the gorgonian polyps. Eagle rays in blue water make dramatic wide-angle subjects on clear days.
+Dive Concepts reports nudibranchs, scorpionfish, small crabs, parrotfish, angelfish, butterflyfish, clownfish, white-tip sharks and pygmy seahorses on giant gorgonians. Mimpi Resorts reports moray eels, lionfish, titan triggerfish, trevally, anthias, stonefish and crocodilefish. Bali AQua reports reef sharks, turtles, eagle rays, frogfish and lionfish. Divearoo reports pygmy seahorse, bluefin trevally, bumphead parrotfish and whitetip reef shark.
 
 ---
-*Sources: [Dive Concepts - Pos 2 Menjangan](https://diveconcepts.com/dive-site-pos-2-menjangan-bali), [Geko Dive Bali - Menjangan](https://gekodivebali.com/en/bali-dive-sites/menjangan), [PADI - Menjangan Island](https://www.padi.com/diving-in/indonesia/menjangan-island/), [Bali Fun Diving - Menjangan](https://www.balifundiving.com/bali-diving-site/menjangan-island/). Last updated 2026-07-17.*
+*Sources: [Dive Concepts - Pos 2 Menjangan](https://diveconcepts.com/dive-site-pos-2-menjangan-bali), [Mimpi Resorts - Menjangan Dive Sites](https://mimpi.com/en/resort/boutique/bali/menjangan/dive-snorkeling/dive-sites/), [Bali Ocean Safari - Menjangan Diving](https://www.baliocean.com/safari/safarimenjangan/menjangan-diving/), [Bali AQua - Menjangan Island Diving](https://baliaqua.com/bali-dive-sites/menjangan-diving/), [Bali Fun Diving - Menjangan Island](https://balifundiving.com/bali-dive-sites/menjangan-island/), [Divearoo - Menjangan](https://divearoo.com/destinations/indonesia/bali/menjangan). Last updated 2026-12-18.*

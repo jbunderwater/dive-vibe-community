@@ -13,47 +13,31 @@ addedBy: osm_import
 
 # Carlisle Bay - Berwyn
 
-The oldest wreck in Carlisle Bay — a 70-foot (21-metre) French tugboat scuttled in 1919 by her own crew, now lying in just 7 metres and accessible to snorkellers and divers of all levels.
+A small French tugboat scuttled in 1919 in Carlisle Bay Marine Park, lying in roughly 6-7 metres and described as the oldest wreck in the park.
 
 ## Overview
 
-The Berwyn is the cornerstone of Carlisle Bay Marine Park's wreck cluster and its oldest dive site. The vessel is a French tugboat that served during the First World War. In 1919, reportedly to avoid being returned to post-war Europe, her crew deliberately scuttled the boat in the shallow waters of Carlisle Bay off Barbados. She came to rest in approximately 7 metres — shallow enough that her outline is visible from the surface. After more than a century on the seabed, she is heavily encrusted with hard and soft corals, brain coral formations, and sponges. Carlisle Bay's consistently calm west coast conditions give the wreck excellent natural light throughout. Visibility averages 15–20 metres. Water temperature is 26–28°C year-round.
+The Berwyn (also spelled Berwind) is a World War I-era French tug that was sunk by her own crew in 1919. Accounts of the motive differ: Barbados Snorkeling Tours says the crew refused orders to return to Europe, Wanderlusters describes a mutiny against the captain's decision to leave Barbados, and A Bajan Tour Girl says the crew sank her after an argument. **Reported length differs by source**: 70 ft (about 21 m) per Dive Hightide, Barbados Blue, The Dive Shop Ltd, Wanderlusters and Barbados Snorkeling Tours; 60 ft per Caribbean Beat and A Bajan Tour Girl; 45 ft per Totally Barbados. Depth is reported at 20-25 ft (about 6-7.5 m), with the superstructure 2-3 m below the surface depending on tide. A Bajan Tour Girl places her about 100 yards from shore.
 
 ## Site Information
-
-| Detail | Value |
-|--------|-------|
-| Depth Range | 1–7 m |
-| Difficulty | Beginner |
-| Entry Type | Shore |
-| Site Type | Wreck |
-| Visibility | 15–20 m |
-| Current | Very light |
-| Water Temp | 26–28°C |
+- **Location**: Carlisle Bay Marine Park, south-west coast
+- **Entry Type**: Shore entry
+- **Site Type**: Wreck dive
+- **Difficulty Level**: Beginner
+- **Maximum Depth**: 7 meters
+- **Typical depth range**: About 2-7.5 m
 
 ## Marine Life
 
-The Berwyn's shallow, well-lit structure supports dense encrustation and a productive fish community. Schools of yellowtail snapper and French grunts congregate within the hull structure. Sergeant majors defend egg patches on the encrusted hull surfaces. Frogfish, glass-eye snappers, fireworms, and arrow crabs occupy crevices in the hull. Hawksbill turtles are a consistent presence in Carlisle Bay and visit the wreck to graze on encrusting sponges. The sandy bottom adjacent to the wreck hosts southern stingrays.
+Site-specific reports: sergeant majors, French grunts, copper sweepers, smallmouth grunts, frogfish, soapfish, glasseye snappers, fireworms, arrow crabs, anemones and feather dusters (Caribbean Beat); soft sponges, hard corals and large brain coral (Barbados Snorkeling Tours, Divernet); schooling fish inside the hull (Wanderlusters).
 
-## Dive Profile
+## Access
 
-Shore entry from the Carlisle Bay beach at Pebbles or Brownes Beach and surface swim or immediate descent to the wreck. The entire 70-foot vessel can be explored at 1–7 metres in a single unhurried dive. Multiple circumnavigations are possible in a single tank. The shallow depth allows very long bottom times, making it excellent for beginners and underwater photography. Combine with the adjacent Ce-Trek and Eilon wrecks for a multi-wreck Carlisle Bay dive.
-
-## Entry and Exit
-
-Shore entry from the Carlisle Bay beach access. The wrecks are marked by mooring buoys visible from the surface. Exit at the same beach.
-
-## Tips and Recommendations
-
-The Berwyn is an excellent first wreck experience — the depth is completely non-threatening and the wreck is small enough to navigate easily. Combine with the nearby Ce-Trek (12 m) or Eilon (17 m) wrecks for a multi-wreck Carlisle Bay tour. The bay's calm, protected conditions make this reliable year-round. Local guides at Barbados Blue and The Dive Shop Ltd. know the individual turtles by sight.
+Listed as a shore entry in the dataset; operators in the bay also run boat dives. Sources describe it as shallow enough to snorkel.
 
 ## Safety Considerations
 
-Very forgiving at 7 metres. Standard shore diving precautions apply. Boat traffic operates in Carlisle Bay — surface away from boat lanes. DSMB recommended. Fire coral is present on some hull sections.
-
-## Photography
-
-The Berwyn in ambient natural light is an accessible introduction to wreck photography. The heavily encrusted hull, turtle portraits over the wreck, and close-up coral and sponge detail all work well without strobes at this depth.
+Very shallow, but Carlisle Bay has boat traffic, so surface with a marker buoy. Wreck penetration is not safe without proper wreck-diving training, equipment and a plan; sources that describe accessible interiors do not make entry safe for untrained divers.
 
 ---
-*Sources: [Barbados Snorkeling Tours](https://barbadossnorkelingtours.org/shipwreck-exploration-guide/), [Wanderlusters](https://wanderlusters.com/barbados-best-wreck-dives-diving-carlisle-bay/), [Caribbean Beat](https://www.caribbean-beat.com/issue-44/shipwrecks-ahoy), [The Dive Shop Ltd](http://www.divebds.com/divesites.html), [Caribbean Warehouse](https://caribbeanwarehouse.co.uk/blog/2022/11/shipwrecks-sites-in-barbados/). Last updated 2026-07-17.*
+*Sources: [The Dive Shop Ltd](http://www.divebds.com/divesites.html), [Dive Hightide](https://www.divehightide.com/dive-sites/), [Barbados Blue](https://www.divebarbadosblue.com/about-us/dive-sites/), [Caribbean Beat](https://www.caribbean-beat.com/issue-44/shipwrecks-ahoy), [Barbados Snorkeling Tours](https://barbadossnorkelingtours.org/shipwreck-exploration-guide/), [Wanderlusters](https://wanderlusters.com/barbados-best-wreck-dives-diving-carlisle-bay/), [Totally Barbados (wrecks)](https://totallybarbados.com/articles/sports/scuba-diving/wreck), [Barbados Pocket Guide](https://www.barbadospocketguide.com/barbados-attractions/shipwrecks.html), [Divernet](https://divernet.com/scuba-diving/barbados-diving-ss-stavronikita-carlisle-bay-wrecks/), [A Bajan Tour Girl](https://abajantourgirlexploringbarbados.blogspot.com/2010/08/shipwrecks-of-barbados.html). Last updated 2026-12-18.*

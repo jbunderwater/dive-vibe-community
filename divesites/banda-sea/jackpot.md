@@ -13,38 +13,21 @@ addedBy: osm_import
 
 ## Jackpot
 
-Jackpot is an advanced pinnacle dive site known for deep-water pinnacles, large pink barrel sponges, and hammerhead shark potential. **Sources disagree on its exact location.** X-Ray Mag's trip itinerary places a site of this name at Suanggi Island, near Pulau Pisang and within reach of Banda Neira — this matches the coordinates recorded for this entry. A separate trip report (Original Diving) describes a differently-paired "Jackpot" near remote Serua Island, in the southern Banda Sea/Forgotten Islands. "Jackpot" may simply be a popular name reused at more than one Banda Sea pinnacle by different operators. This description covers the site as documented at the recorded coordinates (Suanggi/Pulau Pisang area) but notes overlapping detail from both accounts where they agree.
+Jackpot is a deep-water pinnacle site reported near Suanggi Island in the Banda Sea, known for hammerhead shark sightings. Only two sources name the site, so details should be confirmed with a guide or operator.
 
 ## Overview
 
-The site features deep-water pinnacles covered in coral formations and substantial pink barrel sponges. Strong currents sweep the pinnacle tops and flanks, concentrating fish. Divers commonly perform negative entries to get down quickly before positioning out of the current. Schooling fish and large grey reef sharks are reported by trip accounts of a site by this name.
-
-Scalloped hammerhead sharks are reported at "Jackpot" sites in both accounts, though sightings are described as a possibility rather than a guarantee. The broader Banda Sea hammerhead season runs approximately September–November, and both accounts describe hammerhead encounters as more likely, though not certain, during that period.
-
-## Dive Profile
-
-Pinnacle dive from the surface to 40+ m. Most action at 15–35 m on the pinnacle shoulders and in the water column above. Strong currents — negative entry is standard practice at sites of this name. Visibility variable but can reach 25–30 m in good conditions. Water temperature: 27–29°C.
+X-Ray Mag places Jackpot at Suanggi and describes deep-water pinnacles with large coral formations and huge pink barrel sponges. Divernet describes a chain of coral hills rising from the depths near Suanggi. Neither source states depth or current. Another report (Dive Planit) describes a pinnacle at Suanggi, not named Jackpot, with visibility of about 10 m and roughly nine scalloped hammerheads passing during the ascent, which shows sightings can be good but conditions variable.
 
 ## Marine Life
 
-- Scalloped hammerhead sharks (possible, not guaranteed; best chance September–November)
-- Grey reef sharks in the water column
-- Schooling fish (species not consistently specified across sources)
-- Large pink barrel sponges
-- Coral formations on pinnacle faces
-- No source consulted names additional species specific to this site; regional Banda Sea fauna (see destination overview) may be present but is not confirmed here
+- Scalloped hammerhead sharks (X-Ray Mag; hammerheads also in Divernet)
+- Manta rays and whale sharks (Divernet)
+- Pink barrel sponges and large coral formations (X-Ray Mag)
 
 ## Entry / Exit
 
-Boat dive from liveaboard only. Negative entry is standard. Drift exit with SMB pickup by tender.
-
-## Safety
-
-Advanced dive due to strong currents, depth, and remote/liveaboard-only access. Surface marker buoy mandatory. Liveaboard guide essential — local knowledge of current windows is critical for safe entry and positioning.
-
-## Photography
-
-Wide-angle pinnacle photography — the barrel sponge formations and schooling fish make strong subjects. Hammerhead encounters in clear water are exceptional but not guaranteed.
+Boat dive from a liveaboard.
 
 ---
-*Sources: [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Original Diving - Mermaid II Banda Sea Trip Report](https://www.originaldiving.com/blog/just-back-emilys-trip-to-the-banda-sea-aboard-the-mermaid-ii), [Dive The World - Banda Islands](https://www.dive-the-world.com/diving-sites-indonesia-banda-islands.php), [Bottles Up Diving - Banda Islands](https://www.bottles-up-diving.com/EN-pages/BU_divingother_banda_EN.html). Last updated 2026-07-17. Note: sources conflict on this site's exact island location — see description above.*
+*Sources: [X-Ray Mag - Indonesia's Banda Sea](https://xray-mag.com/content/indonesias-banda-sea), [Divernet - Diving the Banda Sea, Indonesia's Kingdom of the Fish](https://divernet.com/world-dives/asia/indonesia-kingdom-of-the-fish-diving-the-banda-sea/). Last updated 2026-12-18. Only two site-specific sources were located.*

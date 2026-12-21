@@ -4,38 +4,29 @@ addedBy: osm_import
 
 ## Azores
 
-Atlantic paradise with blue sharks, mobula rays, and pristine volcanic formations.
+Volcanic Atlantic archipelago with offshore seamounts, lava caves, wrecks and protected reserves.
 
 ## Description
 
-Azores is a notable diving destination in the Europe region, offering diverse dive sites with depths ranging from 35 to 35 meters. Water temperatures average 10-25°C (50-77°F), with visibility typically reaching 10-40 meters (30-130 feet). The diving season runs May to October, with the best conditions during May to October.
+The Azores offer boat diving at seamounts such as Princess Alice Bank and Dom João de Castro Bank, coastal caves, volcanic islets and wreck sites. Sites in the dataset range from sheltered south-coast São Miguel dives to remote expedition dives that need long boat transits. Operator listings give water temperatures of about 16-24 C. Princess Alice Bank is dived in summer (early July to end of September, per CW Azores); other seasons are given per site.
 
 ### Diving Opportunities
 
-- **Boat Diving**: Boat-accessible sites reached through local dive operators
-- **Wreck Diving**: Historic shipwrecks preserved in the region's waters
-- **Night Diving**: After-dark diving reveals nocturnal marine species and different reef behaviors
+- **Boat Diving**: All sites in this dataset are reached by boat through local dive operators.
+- **Wreck Diving**: The Dori (São Miguel) and the Slavonia (Flores) are protected underwater archaeological parks.
+- **Seamounts**: Princess Alice Bank and Dom João de Castro Bank are expedition dives for experienced divers.
+- **Caves**: Arcos da Caloura (São Miguel) and Gruta dos Enxaréus (Flores).
 
-### Accessibility
+### Conditions
 
-- **Getting There**: Azores is accessible via international and regional flights to nearby airports. Check with airlines for current routes and connections.
-- **Dive Operators**: Professional dive operators offer equipment rental, guided dives, certification courses, and boat trips to offshore sites.
-- **Accommodation**: Options range from dedicated dive resorts to budget-friendly guesthouses, with many properties located near popular dive sites.
-- **Transportation**: Local transportation and dive operator transfers are the primary means of reaching dive sites.
-- **Facilities**: Dive sites vary in available amenities; operator-run sites typically provide comprehensive facilities while remote sites may have limited infrastructure.
-
-### Marine Life & Environment
-
-- **Water Conditions**: Water temperatures range from 10-25°C (50-77°F) with visibility of 10-40 meters (30-130 feet). Currents are generally light to moderate.
-- **Marine Biodiversity**: The waters support diverse marine ecosystems including groupers, moray eels, octopus, barracuda, sea bream, amberjack, nudibranchs, seahorses, posidonia seagrass, red coral.
-- **Conservation**: Local conservation efforts help protect marine habitats and ensure sustainable diving practices.
+- Many offshore sites have moderate to strong currents and require Advanced Open Water certification or equivalent.
+- Weather can delay or cancel offshore trips.
 
 ## Additional Information
 
-- **Best Time to Visit**: May to October. Outside the main season, conditions may be less favorable.
 - **Currency**: Euro (EUR)
 - **Language**: Portuguese
-- **Safety**: Always dive within certification limits. Be aware of cold water (north), currents, boat traffic. Verify the location of the nearest hyperbaric chamber before diving.
+- **Safety**: Dive within certification limits and confirm conditions with a local operator.
 
 ---
-*Sources: [PADI - Diving in the Azores](https://www.padi.com/diving-in/azores/), [Visit Azores - Dive Spots](https://dive.visitazores.com/en/divespots), [Bluewater Dive Travel - Azores Diving](https://www.bluewaterdivetravel.com/destination/azores-diving), [SCUBA Travel - Portugal Diving (Azores)](https://www.scubatravel.co.uk/europe/portugal-diving.html), [Azores Getaways - Diving in the Azores](https://azoresgetaways.com/en-us/destination/azores/general-articles/diving-azores). Last updated 2026-04-04.*
+*Sources: [Visit Azores Dive](https://dive.visitazores.com/en/divespots), [CW Azores](https://www.cwazores.com/princess-alice), [Portugal Dive](https://www.portugaldive.com/best-dives/spot/dori-99.html). Last updated 2026-12-18.*

@@ -11,53 +11,37 @@ osmId: null
 addedBy: community_contribution
 ---
 
-## Devil's Backbone
+# Devil s Backbone
 
-The Devil's Backbone is a shallow, jagged reef extending across the northern tip of Eleuthera island — a site as notorious for wrecking ships as it is celebrated for the dive sites those wrecks have created.
+A long, shallow reef off the north tip of Eleuthera with a cluster of historic wrecks in 3-10 m of water.
 
 ## Overview
 
-Stretching approximately 1.4 miles northeast of Spanish Wells at the north end of Eleuthera, the Devil's Backbone has been documented as a navigational hazard since 1648. More ships have wrecked here than on any other reef in the Bahamas. The result is a remarkable collection of shallow wrecks layered atop one another in 8-11 meters of water, all now heavily colonised by coral and sponge and hosting abundant marine life. The reef itself is an intricate system of coral heads, archways, and channels. The surf here is rarely calm, making the site effectively boat-access only despite the shallow depths.
+Devil's Backbone is a shallow, ragged reef ridge off the northern end of Eleuthera near Preacher's Cave (Project Eleuthera, Ocean Fox). The Tribune says a local pilot is still required to pass, and Project Eleuthera notes surf there is rarely calm, making shore dives difficult. Dive the World calls it notorious for shipwrecks.
 
-## Notable Wrecks
-
-- **The Cienfuegos** (wrecked 1895): A 292-foot American steam passenger ship operated by the Ward Line — launched in 1883 from Chester, Pennsylvania. She measured 2,332 tons (iron hull, six watertight compartments) and, under Captain B. F. Hoyt Jr., ran aground near the far edge of Ridley Head, approximately 5 miles north of Harbour Island, during a strong northwest gale with heavy seas and hazy conditions. Two independent sources give slightly different dates for the wrecking — 4 February and 5 February 1895 — so both are noted here rather than picking one. All passengers and crew survived (one lifeboat capsized, but local Eleuthera residents rescued everyone aboard); part of her rice cargo was salvaged. Now flattened in roughly 3–10 metres of water; the bow, steam engine, boiler, two giant heat exchangers, and main driveshaft remain identifiable, with a ballast pile roughly 200 yards to the east. The wreck resembles an underwater junkyard at this point, spread across the reef.
-- **The Carnarvon** (wrecked 1916): A 186-foot steel-hulled Welsh freighter that serviced lighthouses in the Bahamas for the British Admiralty. Ran aground on a shallow coral head in 1916. Sits in roughly 5–8 metres of water on the southern edge of the Backbone, northeast of Preacher's Cave beach. Sources give the depth of the steering quadrant's top as either 2–3 metres or about 8 feet (2.4 metres) below the surface — consistent readings once converted, so this is treated as confirmed rather than conflicting. The steam engine and driveshaft are remarkably intact for a wreck over a century old, and divers can swim through part of the boiler.
-- **The Train Wreck** (wrecked 1865): A barge carrying a steam locomotive and rail cars — Confederate-era railway equipment reportedly arranged for shipment in 1865 to a Cuban sugar plantation — which struck the reef near Ridley Head in a violent storm. Lies in roughly 3–5 metres of water. Remaining artifacts include locomotive wheels, three-wheel trucks, boiler plate, wooden beams, brass spikes, coal, and ballast stones.
-- **The Vanaheim** (wrecked February 1969): An 86-foot coastal freighter whose cargo of potatoes and onions gave the site its informal name "Potato and Onion Wreck." Grounded during a storm in roughly 3–5 metres (10–15 feet) of water in the shallows near the Cienfuegos — notably, her metal rudder came to rest only about 5 feet from the Cienfuegos's bow, indicating both vessels struck the reef at essentially the same spot, 74 years apart.
+Wrecks reported by Project Eleuthera, The Tribune and Dive the World:
+- **Carnarvon**: a 186 ft steel-hulled Welsh freighter that ran aground on a coral head in 1916; the top of the wreck is roughly 8 ft down in 15-25 ft of water.
+- **Cienfuegos**: a steamer wrecked on a reef in February 1895. Sources give 4 February (The Tribune) and 5 February (Project Eleuthera); depth is reported as 10-35 ft. Project Eleuthera describes a flattened wreck with a boiler and engine that can be swum through.
+- **Vanaheim**: an 86 ft coastal freighter that grounded in a storm in February 1969, in the same spot as the Cienfuegos.
+- **Train Wreck**: a barge carrying a steam locomotive and rail cars, lost in a storm in 1865, in about 10-15 ft of water.
+- **USS Boston**: an 18-gun sloop of war (127 ft, about 700 tons) wrecked in a squall on 15 November 1846; all hands were saved and the wreck has not been located.
 
 ## Site Information
 
-- **Location**: North Eleuthera, Bahamas (near Spanish Wells and Preacher's Cave)
+- **Location**: North tip of Eleuthera, near Preacher's Cave
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Maximum Depth**: 8 meters
-- **Typical Visibility**: 5-6 meters (conditions can be variable due to surge and sand disturbance)
-- **Current**: Light to moderate
-- **Best Time**: November to May (calmer conditions)
+- **Reported Depth**: Roughly 3-11 m across the wrecks (10-35 ft for the Cienfuegos)
+- **Difficulty Level**: Beginner
 
 ## Marine Life
 
-Ocean Fox Bahamas, a Harbour Island operator that runs guided trips to this specific site, confirms snapper, grunts, parrotfish, angelfish, sharks (including nurse sharks), stingrays, Nassau grouper, moray eels, and brain coral formations at Devil's Backbone. Barracuda, elkhorn coral, and star coral — present in the prior version of this page — are plausible for this reef type but were not specifically confirmed by any site-specific source found during this audit; they are retained here as general Bahamian shallow-reef composition rather than confirmed site-specific sightings.
+Ocean Fox lists snapper, grunts, parrotfish, angelfish, sharks, stingrays, Nassau grouper, moray eels and brain coral on the reef. Dive the World adds spotted trunkfish, anemones, conch, nudibranchs, shrimps and crabs.
 
-## Dive Profile
+## Notes for Divers
 
-The entire site sits within recreational depth limits, making it suitable for newly certified divers. Begin on the shallower sections and move between wrecks. The Train Wreck at 5 meters makes an ideal end to the dive during the safety stop zone. Multiple dive profiles are possible — the wrecks are spread across the reef and require several dives to cover fully.
-
-## Entry and Exit
-
-Boat dive. Ocean Fox Dive Shop on Harbour Island and other local operators offer guided wreck tours. The reef requires local knowledge to navigate safely due to its shallow, complex structure.
-
-## Tips and Recommendations
-
-- The Carnarvon wreck is particularly photogenic — wide-angle shots of the engine room work well
-- The Train Wreck wheels and axles are unique subjects — found nowhere else in the Bahamas
-- Book multiple dives to cover the spread of wrecks; a single dive will not do the site justice
-- Check weather conditions — even moderate Atlantic swell makes the site difficult
-
-## Safety Considerations
-
-Boat traffic in the area can be significant — always use a dive flag. The shallow depths create surge in any swell. Sand and silt in the wreck structures reduce visibility when disturbed; maintain good buoyancy. The reef is fragile — do not penetrate unguided wreck interiors.
+Ocean Fox warns that the submerged ridges and coral heads are navigational hazards, particularly at low tide, and recommends local knowledge. Project Eleuthera reports no marine-life or GPS information for the individual wrecks. Penetrating wreck sections requires proper training and equipment.
 
 ---
-*Sources: [Ocean Fox Bahamas - Devil's Backbone](https://oceanfoxbahamas.com/devils-backbone/), [Project Eleuthera - Underwater Sites](https://www.projecteleuthera.org/underwater-sites), [The Tribune Bahamas - 200 Years of Wrecks Across the North Central Bahamas](https://www.tribune242.com/news/2026/jan/09/200-years-of-wrecks-across-the-north-central-bahamas-especially-the-devils-backbone/). Last updated 2026-07-17. All four wreck accounts (Cienfuegos, Carnarvon, Train Wreck, Vanaheim) were independently cross-checked against both Project Eleuthera and The Tribune.*
+*Sources: [Ocean Fox - Devil's Backbone](https://oceanfoxbahamas.com/devils-backbone/), [Project Eleuthera - Underwater Sites](https://www.projecteleuthera.org/underwater-sites), [The Tribune - 200 Years of Wrecks Across the North Central Bahamas](https://www.tribune242.com/news/2026/jan/09/200-years-of-wrecks-across-the-north-central-bahamas-especially-the-devils-backbone/), [Dive the World - Eleuthera](https://www.dive-the-world.com/diving-sites-bahamas-eleuthera.php). Last updated 2026-12-18.*

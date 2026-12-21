@@ -13,32 +13,19 @@ addedBy: osm_import
 
 # Bahia de Capelas
 
-A bay dive on São Miguel's north coast near the village of Capelas — volcanic rock formations in a former whale-processing town.
-
-## Overview
-
-Bahia de Capelas is a bay on the north coast of São Miguel near the village of Capelas, situated between Mosteiros to the west and Ribeira Grande to the east. The north coast features rugged cliffs, volcanic rock formations, and natural pools connected to the sea. The underwater terrain comprises volcanic basalt typical of the Azores, with rocky reef rather than coral structures. North coast conditions can be rougher than the more sheltered south coast, with variable visibility.
+Bahia de Capelas is a dive site recorded on the north coast of São Miguel near the village of Capelas. No dive-operator, forum or database descriptions of this site were found, so conditions, topography and access are unconfirmed.
 
 ## Site Information
 
-- **Location**: Capelas, north coast, São Miguel, Azores
+- **Location**: Capelas, north coast of São Miguel, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
-- **Typical Visibility**: 5–15 meters (variable)
-- **Current**: Variable
-- **Best Time**: June to October
 
 ## Marine Life
 
-No site-specific marine life records found. Typical north-coast Azorean reef species expected, including groupers, wrasse, parrotfish, octopus, and moray eels. Regional species data should not be attributed specifically to this site.
-
-## Tips and Recommendations
-
-- Volcanic rock formations rather than coral reef
-- North coast — check sea conditions and visibility forecast before diving
-- The village of Capelas has historical connections to whaling industry
+No site-specific marine-life reports were found for this site. The Azores' regional fauna applies, but no species are attributed to this location here.
 
 ---
-*Description based on general north-coast São Miguel diving characteristics. No site-specific dive sources found. Last updated 2026-07-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-18.*

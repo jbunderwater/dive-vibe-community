@@ -13,32 +13,19 @@ addedBy: osm_import
 
 # Rostro de Cao
 
-A small volcanic islet off São Miguel's south coast near São Roque — named for its dog-face rock profile above the waterline.
-
-## Overview
-
-Rostro de Cão (Dog's Face) is a coastal volcanic islet and rock formation on the south coast of São Miguel, located near São Roque between Ponta Delgada and Lagoa. The islet is named for a natural rock formation resembling a dog's face, visible from the coastline. The surrounding underwater terrain consists of basalt volcanic rock typical of the Azores south coast. The area is accessible by boat from Ponta Delgada.
+Rostro de Cão is a site recorded on the south coast of São Miguel near São Roque. No dive-operator, forum or database descriptions of this site were found, so conditions, topography and access are unconfirmed.
 
 ## Site Information
 
-- **Location**: Near São Roque, south coast, São Miguel, Azores
+- **Location**: Near São Roque, south coast of São Miguel, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
-- **Typical Visibility**: 10–25 meters
-- **Current**: Variable
-- **Best Time**: May to October
 
 ## Marine Life
 
-No site-specific marine life records found. Typical south-coast Azorean reef species expected — groupers, wrasse, octopus, and moray eels on the volcanic basalt reef. Regional species data should not be attributed specifically to this site.
-
-## Tips and Recommendations
-
-- Named for the dog-face profile visible in the rock formation above water
-- Close to Ponta Delgada — easy day-trip access
-- Volcanic basalt underwater landscape typical of the Azores south coast
+No site-specific marine-life reports were found for this site. The Azores' regional fauna applies, but no species are attributed to this location here.
 
 ---
-*Description based on general south-coast São Miguel diving characteristics. No site-specific dive sources found for this site. Last updated 2026-07-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-18.*

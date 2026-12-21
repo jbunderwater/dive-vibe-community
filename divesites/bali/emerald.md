@@ -11,52 +11,26 @@ osmId: 12052475969
 addedBy: osm_import
 ---
 
-## Emerald
 
-A sloping reef and drift site southeast of Tulamben Bay — accessible only by boat, with large gorgonian sea fans, pygmy seahorses, garden eels, and a submerged chair and table serving as additional artificial reef.
+# Emerald
+
+A sloping boat dive off Tulamben with sandy areas, occasional drift and a mix of reef and macro life.
 
 ## Overview
 
-Emerald (also called Batu Emerald) is a reef site located southeast of Tulamben Bay, past Batu Kelebit along the northeast Bali coastline, accessible by a short ~5-minute jukung boat ride from Tulamben. The site begins in a shallow sandy bay with scattered reef before transitioning to a sloping reef richer in hard corals, large barrel sponges, and gorgonian fans from approximately 12–30 metres. A submerged chair and table have been placed along the sandy slope as an additional artificial reef. Mild to moderate currents can create pleasant drift conditions on the right days. Due to its depth and drift potential, it is better suited to certified divers.
+Emerald is a sloping reef dive off Tulamben reached by traditional jukung boat; Bali Dive Cove gives a ride of about 5 minutes from the Tulamben drop-off and a depth of about 10-30+ m (FAQ 12-30 m), lists it as Advanced, and notes mild to moderate tide-dependent current that can carry divers gently along the reef. Bali AQua describes a slope and drift dive at 5-30+ m, with an easy descent suited to a warm-up, old artificial reef structures on the sand and some loss of former coral. Bali Dive Cove mentions a submerged chair and table on the sandy slope. Bali Dive Resort & Spa describes a calm white sand bay reached by jukung.
 
 ## Site Information
 
-- **Location**: Southeast of Tulamben Bay, northeast Bali
+- **Location**: Tulamben, northeast Bali
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15–25 m
-- **Current**: Mild to moderate; drift possible
-- **Best Time**: April to November
 
 ## Marine Life
 
-Confirmed at this site: garden eels in sandy areas, sweetlips, angelfish, bannerfish, turtles, groupers, cuttlefish, octopus, trevally, and bumphead parrotfish. Gorgonian sea fans at depth host pygmy seahorses — up to 10 per fan have been found. Reef sharks are occasionally seen at the 20–30 metre level. The submerged furniture on the sandy slope has become colonised and functions as a critter habitat.
-
-## Dive Profile
-
-Descend to the reef crest at 5–8 m and follow the sloping reef to 20–25 m, exploring coral heads along the way. The mid-depth zone at 10–18 m is most productive for fish diversity. Ascend gradually along the slope and complete a 3-minute safety stop in the shallow coral zone.
-
-## Entry and Exit
-
-Boat dive from Tulamben. Short boat transit. Entry via back roll or giant stride. Currents are mild on most days. SMB recommended for ascent signalling.
-
-## Tips and Recommendations
-
-- A good choice for a relaxed second or third dive of the day after the Liberty wreck
-- Explore the shallow reef between 5–10 m during the safety stop for the best fish density
-- Check coral crevices carefully for lionfish and moray eels
-- Combine with Pyramids and the Liberty wreck for a comprehensive Tulamben day
-- Morning dives typically offer better visibility and calmer conditions
-
-## Safety Considerations
-
-Currents are generally mild but can pick up in the afternoon. Lionfish in overhangs are venomous — maintain a safe viewing distance. Sea urchins on the reef rubble — avoid contact. Maintain good buoyancy to protect coral formations.
-
-## Photography
-
-Good natural light in the shallows suits wide-angle reef shots and fish portraits. Turtles on the reef provide accessible wide-angle subjects. The fish diversity makes for productive "reef scene" photography. Macro shooters will find nudibranchs and cleaner shrimps in the rubble zones.
+Bali AQua reports ribbon eels, moray eels, shrimp, snapper schools, batfish and leaf scorpionfish, with occasional pelagics. Bali Dive Resort & Spa reports garden eels, bumphead parrotfish, fusiliers, giant trevallies, eagle rays, baby sharks and stingrays. Bali Dive Cove reports sweetlips, angelfish, bannerfish, grouper, trevallies, turtles, cuttlefish, octopus and garden eels, with pygmy seahorses and reef sharks occasionally.
 
 ---
-*Sources: [Bali Dive Cove - Emerald](https://www.balidivecove.com/bali-dive-site/emerald/), [Bali AQua - Tulamben Diving](https://baliaqua.com/bali-dive-sites/tulamben-diving/), [Bali Dive Resort & Spa - Tulamben Sites](https://www.balidiveresortandspa.com/dive-sites-tulamben/). Last updated 2026-07-17.*
+*Sources: [Bali Dive Cove - Emerald](https://www.balidivecove.com/bali-dive-site/emerald/), [Bali AQua - Tulamben Diving](https://baliaqua.com/bali-dive-sites/tulamben-diving/), [Bali Dive Resort & Spa - Tulamben Dive Sites](https://www.balidiveresortandspa.com/dive-sites-tulamben/). Last updated 2026-12-18.*

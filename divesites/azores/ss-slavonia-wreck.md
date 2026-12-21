@@ -13,40 +13,34 @@ addedBy: osm_import
 
 # SS Slavonia Wreck
 
-A 155-metre Cunard liner that ran aground off Flores in 1909 — widely cited as the first ship to transmit an SOS distress signal.
+The wreck of the Cunard liner Slavonia, which ran aground off Flores in 1909 and is protected as an underwater archaeological park.
 
 ## Overview
 
-The RMS Slavonia (originally SS Yamuna) was built in 1902 by Sir J. Laing & Sons at Sunderland. Originally laid down as the *Yamuna* for the British India Steam Navigation Company, she was purchased by Cunard Line before completion and renamed. At 10,606 GRT and 155 metres (510 ft) in length, she carried up to 71 first-class, 74 second-class, and 1,954 steerage passengers.
+The Slavonia was built by Sir J. Laing & Sons at Sunderland; Wikipedia gives a launch on 15 November 1902 and completion in June 1903, and GG Archives gives 1903. GG Archives notes she was laid down as the *Yamuna* for the British India Steam Navigation Company. Length is reported as 510 feet (about 155 metres) by both sources. Tonnage is reported differently: Wikipedia lists 8,831 GRT initially and 10,606 GRT after a 1903 refit, while GG Archives gives 10,606 and, in its text, 10,605.
 
-On 10 June 1909, she ran aground in foggy conditions at Ponta dos Fenais (Baixa Rasa), Flores, while en route from New York to the Mediterranean. All passengers and crew were rescued without loss of life by the ships *Prinzess Irene* and *Batavia*; sources give the total aboard as approximately 410–635 (the 410 figure appears in some sources as passengers only, while Wikipedia records 110 cabin passengers, 300 steerage passengers, and 225 crew). She was declared a total loss on 15 June. Some cargo was recovered: 400 bags of coffee, 1,000 copper ingots, and 200 casks of oil. Rated passenger capacity is also reported inconsistently across sources: GG Archives lists 40 first-class and 800 third-class berths, while other sources put capacity at 71 first-class, 74 second-class, and 1,954 steerage — these likely reflect different points in the ship's configuration history, but neither figure could be confirmed as definitive.
+She ran aground in fog on 10 June 1909 at Ponta dos Fenais, Flores, on a voyage from New York, and was a total loss; GG Archives states there was no loss of life. Wikipedia says an SOS was sent and calls it the first use of that code, but tags the claim as needing a better source, so the claim should be treated as unverified.
 
-The SOS claim: multiple sources state the *Slavonia* sent the first maritime SOS signal in history. Wikipedia notes this claim requires a stronger source; the signal's use predated widespread adoption of SOS (CQD remained the Marconi standard in 1909). The claim is historically significant and widely cited but not yet conclusively verified by a primary source.
-
-The wreck lies at approximately 18 metres depth, less than 50 metres from the coast at Lajedo, Flores. It was designated an Underwater Archaeological Park in 2015. The wreck is substantially broken up after more than a century of wave action.
+A regional decree of 29 September 2015 created the Slavonia Underwater Archaeological Park, describing the site as lying in shallow water off the southwest coast of Flores, at Lajedo. No source consulted gives a verified dive depth, so the depth recorded in the dataset (18 metres) is unconfirmed.
 
 ## Site Information
 
-- **Location**: Lajedo, Flores Island, Azores
+- **Location**: Lajedo, southwest coast of Flores, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 10–20 meters
-- **Current**: Variable
-- **Best Time**: June to September
+- **Protection**: Underwater Archaeological Park (2015)
 
 ## Marine Life
 
-No site-specific marine life data available. The scattered wreck structure provides artificial reef habitat typical of Azorean rocky coastline.
+No site-specific marine-life reports were found for this site. The Azores' regional fauna applies, but no species are attributed to this location here.
 
 ## Tips and Recommendations
 
-- Historically notable: widely cited as the first ship to send an SOS signal (1909) — though this claim remains subject to historical debate
-- 155-metre Cunard liner, 10,606 GRT — significant maritime heritage site
-- Underwater Archaeological Park since 2015 — protected status
-- Flores is remote; most visitors arrive by inter-island ferry or small plane
-- The wreck is heavily broken up after 115+ years; remains scattered at 18 m
+- Confirm access and any park rules with a licensed local operator before diving.
+- Wreck penetration, where possible, requires proper training and equipment.
+- Flores is remote; plan inter-island travel in advance.
 
 ---
-*Sources: [Wikipedia – RMS Slavonia](https://en.wikipedia.org/wiki/RMS_Slavonia), [GG Archives – SS Slavonia](https://www.ggarchives.com/OceanTravel/ImmigrantShips/Slavonia.html), [dive.visitazores.com – Flores](https://dive.visitazores.com/en/islands/flores). Note: the visitazores.com Flores page does not itself name the Slavonia specifically; it is retained as a general source on Flores diving/archaeological park context only. Last updated 2026-08-25.*
+*Sources: [Wikipedia - RMS Slavonia](https://en.wikipedia.org/wiki/RMS_Slavonia), [GG Archives - SS Slavonia](https://www.ggarchives.com/OceanTravel/ImmigrantShips/Slavonia.html), [Diário da República / Jornal Oficial dos Açores (2015 park decree)](https://jo.azores.gov.pt/api/public/ato/f4d8d771-96ed-4955-a09a-34aae7ff9be2/pdfOriginal). Last updated 2026-12-18.*

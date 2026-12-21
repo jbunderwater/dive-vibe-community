@@ -2,61 +2,35 @@
 name: Lipah Bay
 lat: -8.35
 lng: 115.6835
-difficulty: Intermediate
+difficulty: Beginner
 maxDepth: 30
-entryType: shore
+entryType: both
 siteType: reef
 ref: null
 osmId: null
 addedBy: osm_import
 ---
 
+
 # Lipah Bay
 
-A relaxed sandy slope dive about 12 minutes from Amed, mixing artificial reefs with natural coral patches, large bommies, and resident turtles -- a pleasant, easy site if not the most dramatic in the area.
+A gentle coral reef and coral-restoration site in Lipah Bay, with baby white-tip sharks reported under table corals.
 
 ## Overview
 
-Lipah Bay is located approximately 12 minutes from Amed on Bali's northeast coast. The site features a sandy slope descending to around 40 meters, with a mix of artificial reef structures (now colonized with coral growth), natural coral patches, and large bommies decorated with gorgonias and barrel sponges. While described as "not the most exciting dive at Amed," the site offers pleasant, relaxed diving with reliable turtle sightings, large moray eels, and abundant reef fish. It is well-suited to less experienced divers looking for an easy, enjoyable dive in the Amed area.
+Lipah Bay is a reef site near Amed. Amed Dive Explorer describes a healthy coral reef entered directly from a black pebble beach over a gentle sandy slope, about 25-30 m offshore depth, with very weak currents, suitable for all levels. Bali Fab Dive describes a shark nursing site at 3-30 m with baby white-tip sharks resting under table corals, shore entry and none to moderate current, for beginners. Bali AQua lists a reef and coral restoration site at 5-30 m, by boat or shore, for all levels. Michael McFadyen dived it by boat from a mooring at the east end of the beach, over a sandy slope and coral with artificial reefs, and called it not the most exciting Amed dive.
 
 ## Site Information
 
-- **Location**: Lipah Bay, Amed, East Bali, Indonesia
-- **Entry Type**: Shore entry
+- **Location**: Lipah Bay, near Amed, northeast Bali
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Reef
-- **Difficulty Level**: Intermediate
+- **Difficulty Level**: Beginner
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15-25 meters
-- **Water Temperature**: 27-29°C
-- **Current**: Generally mild
-- **Best Time**: April to November (dry season)
 
 ## Marine Life
 
-Lipah Bay is confirmed by two independent dive-shop sources (Bali AQua and Bali Fab Dive) as a shark nursery area — juvenile white-tip reef sharks shelter under large table corals in the 5–30 m range, with adult reef sharks reported deeper (25–40 m) on the same site. Hawksbill and green sea turtles are regular sightings. Large moray eels inhabit the bommies and artificial reef structures. A note on one dive log (Michael McFadyen's Scuba Diving Web Site) recorded only a single "blind shark or similar species" on that particular visit rather than a nursery — individual dive reports don't always encounter every resident species. General reef fish are abundant across the varied habitats.
-
-## Dive Profile
-
-Enter from shore and descend onto the sandy slope. The site is a mix of terrain types -- navigate between artificial reef structures, natural coral patches, and the larger bommies. The bommies are decorated with gorgonias and barrel sponges and are worth circling for turtles and moray eels. The slope descends gradually to around 40 meters, but most of the interesting features are in the 5-25 meter range. This is a relaxed dive well suited to slow exploration.
-
-## Entry and Exit
-
-Shore entry from the beach at Lipah Bay, approximately 12 minutes by road from the main Amed area. The entry is straightforward over a sandy beach. Exit at the same point.
-
-## Tips and Recommendations
-
-- A good choice for newer divers or for a relaxed second dive of the day
-- Turtles are the highlight -- approach slowly and let them come to you
-- Check around the artificial reef structures carefully for moray eels and other residents
-- Combine with a dive at one of the more dramatic Amed sites for variety
-
-## Safety Considerations
-
-Lipah Bay is a straightforward dive with generally mild conditions. Currents are usually light. The sandy slope is easy to navigate, but maintain awareness of your depth as the bottom slopes gradually deeper. Standard safety practices apply -- maintain adequate air reserves and perform a safety stop.
-
-## Photography
-
-The turtles at Lipah Bay are the primary photographic attraction and are often cooperative subjects. The large moray eels in the bommies reward patient photographers. The artificial reef structures with their coral growth provide interesting compositions showing reef colonization. Wide-angle is recommended for turtles and reef-scape; macro for the invertebrates on the artificial structures.
+Bali Fab Dive reports baby white-tip sharks, turtles and coral reef. Bali AQua reports juvenile sharks, turtles, eagle rays, leopard morays and clown triggerfish. Amed Dive Explorer reports fusiliers, butterflyfish, angelfish, parrotfish, clownfish, nudibranchs, sea turtles, moray eels, cuttlefish and octopus. Michael McFadyen reports yellow-lined triggerfish, a large feeding turtle and large moray eels.
 
 ---
-*Sources: [Bali AQua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/), [Michael McFadyen's Scuba Diving Web Site](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=1096), [Bali Fab Dive - Lipah Bay](https://balifabdive.com/dive-site-bali-amed-tulamben-fab-dive-padi/lipah-bay-dive-site-description/). Last updated 2026-07-17.*
+*Sources: [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/), [Bali AQua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [Bali Fab Dive - Lipah Bay](https://balifabdive.com/dive-site-bali-amed-tulamben-fab-dive-padi/lipah-bay-dive-site-description/), [Michael McFadyen's Scuba Diving Web Site - Lipah Bay](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=1096). Last updated 2026-12-18.*

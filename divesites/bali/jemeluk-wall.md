@@ -3,60 +3,34 @@ name: Jemeluk Wall
 lat: -8.3373
 lng: 115.6621
 difficulty: Intermediate
-maxDepth: 30
-entryType: shore
+maxDepth: 40
+entryType: both
 siteType: wall
 ref: null
 osmId: null
 addedBy: osm_import
 ---
 
+
 # Jemeluk Wall
 
-A wall dive at the eastern end of Jemeluk Beach near Amed, where a slope steepens into a wall dropping over 40 meters, covered in gorgonias, barrel sponges, and hard coral.
+The wall at the edge of Jemeluk Bay in Amed, dropping to at least 40 m.
 
 ## Overview
 
-Jemeluk Wall is located at the eastern end of Jemeluk Beach in the Amed area of northeast Bali, running north from a point. The site begins as a slope that gradually steepens into a genuine wall dropping 40 meters or more. The wall and upper slope are covered with small gorgonias, barrel sponges, large pink gorgonia fans, various sponges, and hard coral formations. The site is conveniently located approximately 10 minutes from Hotel Uyah, making it one of the most accessible wall dives in the Amed area.
+Jemeluk Wall is the wall off Jemeluk Bay at Amed. Michael McFadyen describes a boat dive of about 10 minutes from Jemeluk Beach, with a slope that steepens into a wall running north, a mooring anchored by a concrete figure-eight block, and a wall reaching at least 40 m. Dive Concepts describes Jemeluk Bay drop-off diving, a vertical wall from 10 to 40 m, with Open Water certification or equivalent recommended and a Deep specialty for the plateau at the end. Bali AQua lists the wall at 5-40+ m entered by boat or a long shore swim, and Jukung Dive Bali describes Jemeluk Bay as a gradual slope of 5-30 m entered from the beach or by jukung. This site and Amed Wall are at nearly the same coordinates and may describe overlapping areas.
 
 ## Site Information
 
-- **Location**: Jemeluk Beach, Amed, East Bali, Indonesia
-- **Entry Type**: Shore entry
+- **Location**: Jemeluk Bay, Amed, northeast Bali
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15-25 meters
-- **Water Temperature**: 27-29°C
-- **Current**: Variable, generally mild to moderate
-- **Best Time**: April to November (dry season)
+- **Maximum Depth**: 40 meters
 
 ## Marine Life
 
-The wall supports a healthy mix of reef life. Moray eels occupy crevices and overhangs along the wall face. Nudibranchs are found on the coral-covered surfaces throughout the dive. Ribbon eels -- with their striking blue and yellow colouration -- inhabit sandy patches near the base of the slope. Clownfish nestle in anemones on the upper slope and reef top. The barrel sponges and gorgonias along the wall provide habitat for a variety of invertebrates, while the deeper wall sections attract passing pelagics.
-
-## Dive Profile
-
-Enter from shore at the eastern end of Jemeluk Beach and swim out to the point where the wall begins. The initial descent is along a slope that progressively steepens into a vertical wall. Work along the wall face, scanning crevices for moray eels and the coral surfaces for nudibranchs. The large pink gorgonias are found at depth along the wall. The wall drops well beyond recreational limits, so careful depth management is essential. Begin your ascent along the wall face and finish on the shallower slope for your safety stop.
-
-## Entry and Exit
-
-Shore entry from Jemeluk Beach. The entry is straightforward -- walk into the water from the beach, put on fins, and swim out to the point where the wall begins. The site is approximately 10 minutes from Hotel Uyah. Exit at the same beach.
-
-## Tips and Recommendations
-
-- The wall drops deep -- set a maximum depth before the dive and stick to it
-- Spend time on the shallower slope on your return, where clownfish and nudibranchs are plentiful
-- Look carefully in sandy areas near the wall base for ribbon eels
-- The shore entry makes this an easy site for multiple dives throughout the day
-
-## Safety Considerations
-
-The wall drops well beyond 40 meters, so uncontrolled descents are a real risk. Maintain neutral buoyancy and monitor your depth gauge frequently. Stay within recreational depth limits. Currents can be variable, so assess conditions before entering. The shore entry is straightforward but can have some surge depending on conditions.
-
-## Photography
-
-Jemeluk Wall offers both wide-angle and macro opportunities. The large pink gorgonia fans and barrel sponges along the wall make excellent wide-angle subjects, particularly when backlit or shot with divers for scale. Macro subjects include nudibranchs, ribbon eels, and the invertebrates living on the sponges and corals. The wall structure itself provides dramatic depth perspectives for wide-angle compositions.
+Michael McFadyen reports moray eels, nudibranchs, a ribbon eel, a large anemone with clownfish, pink gorgonians, barrel sponges and hard coral. Dive Concepts reports gorgonians, nudibranchs, turtles, blacktip and whitetip sharks, groupers, Napoleon wrasse and parrotfish. Bali AQua reports white-tip reef sharks, trevallies, octopus and pygmy seahorses.
 
 ---
-*Sources: [PADI - Jemeluk Wall](https://www.padi.com/dive-site/indonesia/jemeluk-wall/), [Bali AQua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [Michael McFadyen's Scuba Diving Web Site](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=1091). Last updated 2026-07-17.*
+*Sources: [Michael McFadyen's Scuba Diving Web Site - Jemeluk Wall](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=1091), [Bali AQua - Amed Diving](https://baliaqua.com/bali-dive-sites/amed-diving/), [Dive Concepts - Jemeluk Bay](https://diveconcepts.com/dive-site-spot-amed-jemeluk-bay), [Jukung Dive Bali - Amed Dive Sites](https://www.jukungdivebali.com/amed-scuba-diving-sites-jukung-dive-bali/), [Amed Dive Explorer - Dive Sites](https://ameddiveexplorer.com/en/dive-sites-amed-bali-tulamben/). Last updated 2026-12-18.*

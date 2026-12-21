@@ -13,32 +13,19 @@ addedBy: osm_import
 
 # Lagoa
 
-A south coast dive site near the municipality of Lagoa on São Miguel — volcanic reef in the island's primary diving area.
-
-## Overview
-
-Lagoa is located on the south coast of São Miguel near the municipality of Lagoa. The south coast is São Miguel's primary diving area, offering more sheltered conditions and generally better visibility than the north coast. The volcanic terrain features rocky reef, arches, and sandy patches. Nearby documented sites in this area include Arcos da Caloura (cave system, 18 m) to the east and various reef sites along the south coast.
+Lagoa is a dive site recorded on the south coast of São Miguel, near the municipality of Lagoa. No dive-operator, forum or database descriptions of this named site were found, so conditions, topography and access are unconfirmed.
 
 ## Site Information
 
-- **Location**: South coast, São Miguel, Azores (Lagoa municipality)
+- **Location**: South coast of São Miguel, near Lagoa, Azores
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 20 meters
-- **Typical Visibility**: 10–25 meters
-- **Current**: Light to moderate
-- **Best Time**: May to October
 
 ## Marine Life
 
-No site-specific marine life records found for this named site. Typical south-coast Azorean reef species are expected — groupers, wrasse, parrotfish, stingrays, chromis, combers, moray eels, octopus, and nudibranchs. Regional species data should not be attributed specifically to this site.
-
-## Tips and Recommendations
-
-- On São Miguel's more sheltered and diveable south coast
-- Close to Arcos da Caloura cave system — can be combined as a dive trip
-- Volcanic geology typical of the Azores
+No site-specific marine-life reports were found for this site. The Azores' regional fauna applies, but no species are attributed to this location here.
 
 ---
-*Description based on general south-coast São Miguel diving characteristics. No site-specific dive sources found for this named site. Last updated 2026-07-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-18.*
