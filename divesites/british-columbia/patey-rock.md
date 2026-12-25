@@ -13,15 +13,15 @@ addedBy: osm_import
 
 ## Patey Rock
 
-Patey Rock is a reef dive site in British Columbia, North America.
+A rock in the Saanich Inlet area for which no detailed dive description was found.
 
 ## Overview
 
-Patey Rock is a rocky reef near Salt Spring Island in the Gulf Islands, considered one of the signature boat dive spots in this archipelago renowned for exceptional cold-water biodiversity. The rock structure descends to around 18 metres and is blanketed with plumose anemones, sponges, and encrusting invertebrates, while giant Pacific octopus den in deeper crevices alongside wolf eels. A wide variety of rockfish species including china, copper, quillback, and tiger rockfish are regularly encountered here, and tidal currents maintain excellent visibility and abundant marine life throughout the year.
+Patey Rock is listed as a reef dive. No site-specific description of its terrain or conditions was found. It is named in Fisheries and Oceans Canada area 18 fishing closures; check current regulations.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Saanich Inlet, north of Victoria, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
@@ -29,23 +29,11 @@ Patey Rock is a rocky reef near Salt Spring Island in the Gulf Islands, consider
 
 ## Marine Life
 
-Patey Rock hosts a classic Gulf Islands cold-water assemblage. Giant Pacific octopus den in the deeper rock crevices; wolf eels occupy fissures in the mid-range structure. Multiple rockfish species — china, copper, quillback, and tiger rockfish — hold station on exposed ledges. Lingcod are resident year-round. Plumose anemones and encrusting sponges blanket the upper surfaces, with nudibranchs and decorator crabs found throughout. Harbour seals frequent the site.
-
-## Dive Profile
-
-The rocky reef descends to around 18 metres, with the densest invertebrate growth concentrated on the shallower sections where light and current-delivered nutrients sustain plumose anemone colonies and sponges. Tidal currents flowing through nearby Gulf Island passages maintain excellent visibility and food supply. Visibility is typically best in winter months (October–March).
-
-## Entry and Exit
-
-Boat access only from Salt Spring Island or nearby Gulf Islands operators. The site is in open, tidally active water and requires a competent boat handler familiar with local current patterns.
-
-## Tips and Recommendations
-
-Check the tidal schedule before diving — currents through Gulf Island passages can be substantial on spring tides. Dive around the slack for the most comfortable conditions and best visibility. Patey Rock is regarded as one of the signature Gulf Islands boat dives; it rewards those willing to wait for the right tidal window.
+No site-specific marine life reports were found for this site. The cold-water fauna of the region applies in general terms, but nothing has been confirmed at this particular location.
 
 ## Safety Considerations
 
-Cold water (7–10°C) requires a dry suit. Tidal currents are a primary hazard — always use a surface marker buoy and dive with a live boat above. Winds and chop in the Gulf Islands can increase quickly; have a weather contingency plan.
+This is a cold-water dive: use suitable exposure protection, plan around tidal current, and mark your ascent in areas with boat traffic.
 
 ---
-*Sources: [Diving — Salt Spring Island Tourism](https://saltspringisland.com/things-to-do-and-see/outdoor-adventure/diving/), [Gulf Islands Diving — Gulf Islands Guide](https://www.gulfislandsguide.com/activities-and-recreation/diving/), [British Columbia's Southern Gulf Islands — X-Ray Mag](https://xray-mag.com/content/british-columbias-southern-gulf-islands). Last updated 2026-05-17.*
+*Sources: [Divemates - Patey Rock listing](https://divemates.app/dive-sites/CA-PAT), [Fisheries and Oceans Canada - Area 18](https://www.pac.dfo-mpo.gc.ca/fm-gp/rec/tidal-maree/a-s18-eng.html). Last updated 2026-12-25.*

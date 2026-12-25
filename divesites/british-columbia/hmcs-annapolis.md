@@ -3,7 +3,7 @@ name: HMCS Annapolis
 lat: 49.4492839
 lng: -123.330204
 difficulty: Advanced
-maxDepth: 33
+maxDepth: 32
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,11 +13,11 @@ addedBy: osm_import
 
 # HMCS Annapolis
 
-A 111.6-metre destroyer deliberately sunk in Halkett Bay Marine Park, now one of British Columbia's premier artificial reef dives with engineered penetration routes and a mast rising to 10.5 metres.
+A Canadian destroyer escort sunk as an artificial reef in Halkett Bay, Howe Sound, in 2015.
 
 ## Overview
 
-HMCS Annapolis served the Royal Canadian Navy as an Annapolis-class destroyer-escort from 1964 to 1996, decommissioned in 1998. After years of preparation by the Artificial Reef Society of British Columbia, the vessel was scuttled on April 4, 2015 in Halkett Bay on the east side of Gambier Island in Howe Sound. The sinking created a major dive attraction: the 111.6-metre (366 ft) ship lies upright on a sand and shell bottom at 32 metres, her mast reaching to about 10.5 metres. Large rectangular cutaways were cut through the hull before sinking, giving divers safe viewing into the engine room and interior spaces without technical penetration training. The helicopter hangar aft of the superstructure is open and accessible at recreational depth.
+HMCS Annapolis was built by Halifax Shipyards, laid down in 1961, launched in 1963 and commissioned in December 1964. She was removed from active service in 1996 and paid off in 1998. The Artificial Reef Society of British Columbia bought her, and on 4 April 2015 she was scuttled in Halkett Bay, off Gambier Island. She sits upright on the bottom with her helicopter hangar intact. Her length is given as 366 ft (111.6 m) or 371 ft (113 m) depending on the source, and her original displacement as 2,400 tonnes.
 
 ## Site Information
 
@@ -25,44 +25,29 @@ HMCS Annapolis served the Royal Canadian Navy as an Annapolis-class destroyer-es
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 33 meters
-- **Typical Visibility**: 6–15 metres; best June through September
-- **Current**: Light to moderate in Halkett Bay
-- **Best Time**: June through September
+- **Maximum Depth**: 32 meters
 
 ## Wreck Layout
 
-The Annapolis rests upright on the seabed at 32 metres with a slight starboard list. The bow faces roughly south. Main deck is at approximately 20–24 metres, superstructure bridge at approximately 16 metres. The helicopter hangar at the stern is a popular feature accessible around 22–26 metres. Large hull cutaways on both sides of the engine room allow divers to look inside without penetration. The mast and forward gun mount provide dramatic wide-angle photo subjects rising toward the surface.
+The bow points south and lies in about 32 m (105 ft), with the stern in about 30 m (98 ft); one account gives about 110 ft (34 m) for the sand bottom. The top of the stacks is the shallowest part, at about 10.5 m (35 ft). The top of the bow is at about 18 m (60 ft), the flight deck at about 21 m (68 ft) and the stern at about 23 m (77 ft). Covered walkways run along both sides, and large openings in the hull let divers see inside.
 
 ## Marine Life
 
-Marine colonisation has been rapid since the 2015 sinking. Plumose anemones and encrusting bryozoans now coat much of the superstructure. Giant Pacific octopus have established dens inside the hull openings. Wolf eels patrol the cutaway sections. Quillback and copper rockfish congregate around the gun mount and mast wires. Lingcod occupy the deeper sections of the keel. Harbour seals regularly visit the wreck, particularly in the mornings.
+A biodiversity study of the wreck, led with the Vancouver Aquarium, had recorded more than 40 species after one year. Reported sightings include anemones, barnacles, hydroids, tubeworms, encrusting and spiral bryozoans, diatoms and red algae; spot prawns, coonstripe shrimp, stout shrimp and pygmy rock crabs; purple and mottled sea stars; and gobies, shiner perch, rockfish, pollock, greenlings and sculpins.
 
 ## Dive Profile
 
-Descend the shot line to the bow section. Work aft along the port or starboard rail, dropping to the main deck to explore the cutaway engine room openings. Continue to the helicopter hangar at the stern before ascending the superstructure to the bridge and mast. Final safety stop on the mast at 5–10 metres. Most divers plan two dives to see the full length of the ship; single-dive bottom time at 20–30 metres is typically 25–35 minutes on air, longer on nitrox.
+Much of the structure lies between about 10 and 24 m, with the hull reaching the bottom at about 30-32 m. Buoyed lines are provided for descent and ascent. Plan depth and gas for the section of the ship you intend to see; the full length is a lot to cover in one dive.
 
 ## Entry and Exit
 
-Boat access from Horseshoe Bay or Gibsons Landing. Most operators run scheduled wreck trips to the Annapolis from Howe Sound. Anchor or use the mooring buoys in Halkett Bay. Descend the shot line; ascend with an SMB if you drift off the line on the way up.
-
-## Tips and Recommendations
-
-- Carry a torch — the interior spaces and cutaway viewing are much richer with illumination
-- Plan a two-dive day; the full ship cannot be thoroughly explored in one dive
-- Nitrox is worth considering to extend bottom time at 20–32 metres
-- The mast section makes excellent wide-angle photography at the safety stop depth
-- Morning light creates visible beams through the water at the mast level
+Boat access; Halkett Bay is about a 20-minute boat ride from the mainland. Descend and ascend on the buoyed lines.
 
 ## Safety Considerations
 
-Maximum depth of 32 metres places this firmly in Advanced territory — Advanced Open Water minimum is required. Narcosis can affect divers at depth; stay shallower on the first dive if unfamiliar with the site. The cutaway sections are for viewing, not penetration — only trained wreck divers with lights and guideline equipment should enter enclosed sections. Cold water (8–11°C) demands a well-maintained drysuit. Carry an SMB for the ascent; Howe Sound ferry and pleasure traffic is active.
-
-## Photography
-
-The mast rising through the water column creates dramatic wide-angle compositions. Shoot toward the surface for silhouette shots with the hull backlit in blue-green water. The cutaway openings allow interior shots with a single strobe. Macro opportunities are excellent on the encrusted superstructure railings and gun mount detail.
-
-## Additional Resources
+- The bottom is at about 30-32 m; monitor depth, gas and no-decompression time.
+- Penetrating the interior requires wreck-penetration training and equipment.
+- The water is cold; use appropriate exposure protection.
 
 ---
-*Sources: [Wikipedia — HMCS Annapolis (DDH 265)](https://en.wikipedia.org/wiki/HMCS_Annapolis_(DDH_265)), [Artificial Reef Society of BC](https://artificialreefsocietybc.ca/annapolis.html), [CBC News — HMCS Annapolis sunk as artificial reef](https://www.cbc.ca/news/canada/british-columbia/hmcs-annapolis-sunk-to-make-artificial-reef-1.3021329), [DAN — Howe Sound](https://dan.org/alert-diver/article/howe-sound/). Last updated 2026-05-18.*
+*Sources: [Wikipedia — HMCS Annapolis (DDH 265)](https://en.wikipedia.org/wiki/HMCS_Annapolis_(DDH_265)), [Artificial Reef Society of BC](https://artificialreefsocietybc.ca/annapolis.html), [X-Ray Mag — Annapolis first year](https://xray-mag.com/content/british-columbias-newest-wreck-celebrates-first-year), [DAN Alert Diver — Howe Sound](https://dan.org/alert-diver/article/howe-sound/), [Royal Canadian Navy — HMCS Annapolis](https://www.canada.ca/en/navy/services/history/ships-histories/annapolis.html), [For Posterity's Sake — HMCS Annapolis](https://readyayeready.com/ships/shipview.php?id=1012). Last updated 2026-12-25.*

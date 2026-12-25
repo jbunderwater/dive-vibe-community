@@ -13,39 +13,37 @@ addedBy: osm_import
 
 ## Western Rock
 
-Western Rock is a reef dive site in British Columbia, North America.
+Western Rock is a named marine feature in the Malaspina Strait area off the Sunshine Coast, British Columbia.
 
 ## Overview
 
-Western Rock is a rocky reef dive site in the Strait of Georgia off the Sunshine Coast near Powell River, a region renowned for over 100 dive sites and considered one of the premier year-round diving destinations on the Pacific coast of North America. The reef supports lingcod, rockfish, giant Pacific octopus, wolf eels, and rich invertebrate communities including boot sponges and cloud sponges that grow on the rocky substrate in these cold, clear waters. Visibility is typically best in fall and winter, and the site is reached by boat from the Powell River area.
+Western Rock is listed here as a boat-access reef site in the Malaspina Strait area off the Sunshine Coast. No published dive reports or operator descriptions were found for it, so its underwater topography, depth and diving conditions are unverified. Confirm the location and suitability with a local dive charter and a current nautical chart before planning a dive.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: In the Malaspina Strait area off the Sunshine Coast, British Columbia (49.7398, -124.2936)
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
+- **Depth**: Not verified
 
 ## Marine Life
 
-The Powell River area's rock sites support cloud sponges and boot sponges (cloud sponges beginning at 15 m at nearby sites), wolf eels, giant Pacific octopus, lingcod, copper rockfish, quillback rockfish, juvenile yelloweye rockfish, cabezon, and kelp greenlings. Feather stars, orange plumose anemones, chimney sponges, and sea cucumbers colonise the rocky faces. Harbour seals are regularly encountered.
+British Columbia's regional cold-water fauna applies, but no site-specific reports were found for Western Rock.
 
 ## Dive Profile
 
-Boat dive at 18 m maximum on a rocky reef in the Strait of Georgia off the Sunshine Coast, accessible from the Powell River area. The cold, clear Strait of Georgia water supports excellent visibility, particularly in fall and winter. The rocky terrain offers crevice habitat for fish and invertebrates typical of northern Strait of Georgia diving.
+No published dive profile was found. Plan depth and bottom time from charted soundings and what you observe on the day.
 
 ## Entry and Exit
 
-Boat dive only. Powell River area operators (Salish Sea Dive) provide local charter access. The Sunshine Coast is accessible from Vancouver via BC Ferries (Horseshoe Bay to Langdale or Powell River ferry). Live-boat support is standard.
-
-## Tips and Recommendations
-
-Powell River diving is considered some of BC's best — the region hosts over 100 documented dive sites, and the cold, clear Strait of Georgia water offers excellent visibility (9–30 m) with the best conditions in fall and winter. Water temperature 8–12 °C at depth; drysuit required. Cloud sponge habitat is present in the region — avoid fin contact with any sponge growth.
+Boat access. No confirmed mooring or anchoring information was found.
 
 ## Safety Considerations
 
-Cold water (8–12 °C) requires a drysuit with appropriate undergarments. Currents in the Strait of Georgia are generally moderate at rocky reef sites away from narrows, but check conditions locally. Surface marker buoy deployment recommended on ascent.
+- The water is cold year-round; use appropriate exposure protection.
+- Check tide and current predictions and plan around slack water.
+- Carry a surface marker buoy and arrange boat cover.
 
 ---
-*Sources: [X-Ray Mag — Sunshine Coast](https://xray-mag.com/content/british-columbias-sunshine-coast), [DAN Alert Diver — Diving on Sunshine](https://dan.org/alert-diver/article/diving-on-sunshine/), [Sunshine Coast Tourism — Scuba Diving](https://www.sunshinecoastcanada.com/things-to-do/outdoor-activities/scuba-diving/). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-25.*

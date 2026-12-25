@@ -13,59 +13,53 @@ addedBy: osm_import
 
 ## Rainbow Canyons
 
-A colorful, beginner-friendly reef near Pelican Island with dense coral, sponges, gorgonians, garden eel colonies, and resident nurse sharks — one of the BVI's most photogenic shallow sites.
+A spur-and-groove coral reef off Pelican Island with canyons, gorgonians, garden eels and nurse sharks.
 
 ## Overview
 
-Rainbow Canyons lies north of Norman Island and southwest of Peter Island, close to the well-known snorkel site of The Indians. The site takes its name from the vivid spectrum of corals, sponges, and gorgonians that blanket the reef — visually one of the most colorful dive sites in the southern BVI. Depths range from 6 to 18 meters, making it accessible and unhurried. The terrain combines reef ridges and sandy patches, with the sandy areas hosting large colonies of garden eels.
+Rainbow Canyons is off Pelican Island, north of Norman Island and close to The Indians. A ScubaBoard trip report describes spur-and-groove coral formations and large areas of boulders opening into a canyon. Blue Water Divers gives a range of 6-18 m (20-60 ft).
 
-Robert Louis Stevenson reportedly based his novel Treasure Island partly on Norman Island, which lies just to the south — though the site's real treasure is its marine life density.
-
-When mooring, approach from the north side; the shallow waters between The Indians and Pelican Island can be reef-damaging if boats anchor carelessly.
+Boats are advised to approach and moor from the north side, because the water between The Indians and Pelican Island is shallow and the reef is easily damaged.
 
 ## Site Information
 
-- **Location**: North of Norman Island, near Pelican Island, southwest of Peter Island
+- **Location**: Off Pelican Island, north of Norman Island
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 20–30 meters
 - **Current**: Low
 - **Swell**: Low
-- **Best Time**: Year-round; excellent for afternoon dives
 
 ## Marine Life
 
-The reef supports exceptional diversity. Juvenile trunkfish are frequently spotted in the shallows. Spotted drums move slowly beneath overhangs. Creole wrasse school in mid-water above the reef. Garden eels inhabit sandy patches in large colonies — approach slowly to watch them retract. Queen angelfish patrol the coral heads. Nurse sharks rest on the sandy bottom or under ledges. Look for small juveniles of various species sheltering in the gorgonian sea fans.
+Reported at the site: juvenile trunkfish, giant trunkfish, spotted drums, creole wrasse, garden eels, queen and French angelfish, nurse sharks, parrotfish, blue tangs, damselfish, a queen triggerfish, turtles, stingrays and, in one ScubaBoard report, a seahorse under a ledge.
 
 ## Dive Profile
 
-Descend from the mooring to the reef top at around 6–9 meters, then work outward and downward as the reef slope extends toward 18 meters. The sandy patches with garden eel colonies appear in the middle depth range — approach flat and slowly. Gorgonians and sponges are concentrated throughout, making the entire depth range rewarding. A thin sandy patch near the deeper end provides a resting spot before ascending. Allow time on the shallow reef top for photography and observation of juveniles.
+A gentle dive among the coral ridges and canyon, often used as a second dive.
 
 ## Entry and Exit
 
-Boat access, mooring on the north side. Entry by giant stride or back roll. The protected location between Norman and Peter Islands typically means calm surface and underwater conditions. Exit via the mooring or with SMB as briefed.
+Boat dive; moor on the north side.
 
 ## Tips and Recommendations
 
-- Approach sandy patches with garden eels very slowly and horizontally — abrupt movement will cause them to retract completely
-- This site is excellent for macro photography; bring a close-up lens or diopter
-- The high coral density rewards slow, methodical exploration rather than covering distance
-- Good site for a second or afternoon dive after a morning wreck dive at nearby RMS Rhone
-- Look under larger coral heads for spotted drums, which favor shaded overhangs
+- Approach garden eels slowly
+- Check under ledges
+- Avoid anchoring or finning on the shallow reef
 
 ## Safety Considerations
 
-This is a calm, protected site with low hazards. Standard precautions apply: be aware of boat traffic, avoid contact with fire coral, and maintain buoyancy above the reef. Always carry an SMB for ascent. Watch for the shallow reef area between The Indians and Pelican Island when on the surface.
+A generally calm site. Dive with a buddy, stay within your training and carry a surface marker buoy (SMB).
 
 ## Photography
 
-One of the BVI's top macro and wide-angle reef sites. The color saturation of the sponges and gorgonians rewards wide-angle with a strobe to restore reds. Juvenile trunkfish and spotted drums make excellent close-focus subjects. Garden eel colonies in sandy patches are distinctive — shoot horizontal and low for the best framing.
+The sunlit shallow canyon and gorgonians make good wide-angle scenes.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-04-11
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/rainbow-canyons/), [Dive BVI](https://divebvi.com/dive-sites/), [BVI Diving](https://www.bvidiving.com/). Last updated 2026-05-20.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/rainbow-canyons/), [Blue Water Divers](https://bluewaterdiversbvi.com/dive-sites), [ScubaBoard](https://scubaboard.com/community/threads/trip-report-on-bvi-5-15-5-30.28664/), [BVI Aggressor trip log](https://www.aggressor.com/captains-logs-view.php?id=3108), [BVI Aggressor trip log](https://www.aggressor.com/captains-logs-view.php?id=4107). Last updated 2026-12-25.*

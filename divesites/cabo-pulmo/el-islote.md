@@ -3,7 +3,7 @@ name: El Islote
 lat: 23.432
 lng: -109.426
 difficulty: Beginner
-maxDepth: 18
+maxDepth: 20
 entryType: boat
 siteType: pinnacle
 ref: null
@@ -14,30 +14,33 @@ addedBy: osm_import
 # El Islote
 
 ## Overview
-El Islote ("The Islet") is a rocky island promontory at the southern end of Pulmo Bay, rising from a sandy seabed with coral growth, sea fans, and diverse reef fish colonising its flanks. The rock creates wall-like faces in places, descending to a sandy base at roughly 18 meters where boulder formations create sheltered pockets. Divers circle the formation starting from shallow water (around 1.5 meters) and work their way down to the sandy bottom. At the northern deeper face, rare golden grouper are sometimes found. Sardine schools periodically swarm the site in bait-ball formations. The site's relatively easy conditions and diverse scenery make it one of the best beginner-friendly sites in Cabo Pulmo, though intermediate divers will also find the marine variety rewarding.
+El Islote ("the islet") is a small rock island that breaks the surface at the southern end of Pulmo Bay, surrounded by sand. Its sides form walls covered in fan corals, gorgonians and hard corals, dropping to boulders on the bottom. It is easy to locate and can be dived as a multilevel circuit.
 
 ## Site Information
-- **Location**: Cabo Pulmo National Marine Park, Baja California Sur (southern end)
+- **Location**: Cabo Pulmo National Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Generally mild
-- **Best Time**: Year-round
+- **Maximum Depth**: 20 meters
 
 ## Marine Life
-Sea fans, hard corals, multiple eel species (green, zebra, fine-spotted, jewel eels confirmed by local operators), moray eels, African pompano, groupers, snappers, sea turtles, lobsters, nudibranchs, scorpionfish. Sardine schools periodically form bait balls around the rock. Golden grouper occasionally found at the deeper northern face. Regional marine life including bigeye trevally may transit the site; no site-specific jack tornado reports were found for El Islote.
+Reported at this site:
+
+- Schools of grunts, yellow snapper and African pompano, plus gaftopsail pompano and creole fish
+- Groupers, jacks, amberjack, cornetfish, scorpionfish and giant damselfish
+- Seasonal sardine bait balls
+- Zebra, green, fine-spotted and jewel eels, and garden eels
+- Hawksbill turtles
+- Bull sharks over the sand in cooler water, and possible whitetip reef sharks
+- Spiny lobsters, crabs, sea spiders, nudibranchs, sea stars and urchins
 
 ## Dive Profile
-Circle the seamount from shallow coral areas down to the sandy base at 18 meters. The boulder formations at the base are worth exploring for morays and sheltering fish. Conditions are generally calm, making this suitable for newer divers. The 45-minute park dive limit applies.
+The bottom is at about 18-20 meters (60-70 feet). Divers typically start deep among the boulders, work upward around the rock and finish with a safety stop along the coral-covered wall. Most operators rate it for all certification levels, although one guide suggests experienced divers.
 
 ## Tips and Recommendations
-- Good first-dive-of-the-trip site to get comfortable before deeper park sites
-- Check the boulder formations at the base for moray eels and lobsters
-- Sea fans on the upper slopes make excellent wide-angle subjects
-- Circle the entire formation to explore the varied character of each face
-- Look for golden grouper at the deeper northern face
+- Look in cracks for lobsters and other small life
+- The upper wall makes a scenic safety stop
+- Some operators use it for night dives
 
 ---
-*Sources: [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Baja Diving](https://bajadiving.com/cabo-pulmo/). Re-audited 2026-07-23: all factual claims re-checked against current source content, no corrections needed. Last updated 2026-07-23.*
+*Sources: [Cabo Pulmo Diving](https://cabopulmodiving.com/el-islote/), [East Cape Adventure](https://eastcapeadventurepul.wixsite.com/eastcapeadventures/el-islote), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico/), [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Baja Diving](https://bajadiving.com/cabo-pulmo/), [ScubaBoard 2020 trip report](https://scubaboard.com/community/threads/plenty-of-fish-in-the-sea-of-cortez-cabo-pulmo-trip-report-september-2020.600831/). Last updated 2026-12-25.*

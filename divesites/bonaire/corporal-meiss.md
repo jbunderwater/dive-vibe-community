@@ -13,50 +13,41 @@ addedBy: jbunderwater_ai
 
 # Corporal Meiss
 
-*Also known as North Belnem — a central Bonaire shore reef between Bachelor's Beach and Windsock, with easy conditions and straightforward access from the coastal road.*
+*A shore reef also known as Dick's Place or North Belnem, with a narrow beach for after the dive.*
 
 ## Overview
 
-Corporal Meiss (alt. name: North Belnem) is a central Bonaire shore site on the lower west coast, in the busy dive belt south of Kralendijk between Windsock and Bachelor's Beach. The site shares the fringing reef character of the central west coast: easy shore entry, a gradual reef slope, and calm conditions typical of Bonaire's protected leeward side. It is used frequently as a between-dives fill-in site or a morning warm-up given its accessible location.
+Corporal Meiss (BNMP #37) is named after Corporal Robert W. Meiss Jr., who died during the Vietnam War aged 21. The reef has a mix of hard and soft coral. Bonaire.com describes a double reef with a bowl-shaped coral 'amphitheater' at about 25 meters.
 
 ## Site Information
 
-- **Location**: Central Bonaire, BNMP corridor south of Kralendijk
+- **Location**: EEG Boulevard, Belnem (BNMP #37)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning to afternoon
+- **Typical Visibility**: 15-30 meters
+- **Current**: Limited to medium
 
 ## Marine Life
 
-Standard central Bonaire reef community: parrotfish, angelfish, grunts, snapper, and groupers on the reef slope. Turtles are seen along this stretch of coast. Macro subjects in the encrusting reef.
+Divers Guide reports schools of barracuda, eels and octopus among the corals, and the occasional turtle.
 
 ## Dive Profile
 
-Shore entry and gradual reef slope. Most productive life in the 8–20 metre range. Sandy bottom at depth.
+Listed maximum depths range from 30 to 40 meters.
 
 ## Entry and Exit
 
-Shore entry via standard western coast ironshore. Exit at the same point.
+Shore entry past a ledge at the yellow stone. The bottom is very uneven at the water's edge.
 
 ## Tips
 
-- Convenient for central coast touring with other nearby sites in the same corridor
+- The beach has benches and trees for shade
 
 ## Safety
 
-Easy site. Monitor depth on the outer slope.
-
-## Photography
-
-Standard fringing reef photography opportunity in good visibility.
-
-## Nearby Sites
-
-Windsock is to the north. Bachelor's Beach is to the south. Salt Pier and Angel City are further south.
+Take care with footing on entry and exit.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Corporal Meiss](https://www.divers-guide.com/en/dive-spots/corporal-meiss), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Divers Guide](https://www.divers-guide.com/en/corporal-meiss), [Bonaire.com](https://bonaire.com/en/dive-sites/corporal-meiss/), [Harps Guide Bonaire](https://www.harpsguidetobonaire.com/dive-sites), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

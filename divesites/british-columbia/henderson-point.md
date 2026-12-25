@@ -3,7 +3,7 @@ name: Henderson Point
 lat: 48.597889
 lng: -123.480744
 difficulty: Advanced
-maxDepth: 30
+maxDepth: 35
 entryType: shore
 siteType: wall
 ref: null
@@ -13,51 +13,35 @@ addedBy: osm_import
 
 ## Henderson Point
 
-Henderson Point is a Saanich Inlet wall dive near Victoria, notable both for its wall topography and a small cabin cruiser wreck reported at the site.
+A Saanich Inlet shore dive with shallow reefs for training and deeper walls and ledges further out.
 
 ## Overview
 
-Henderson Point is a shore-access wall dive in Saanich Inlet, grouped with nearby Willis Point and McKenzie Bight as one of the classic Saanich Inlet shore sites near Victoria. Diver reports describe a small cabin cruiser wreck at the site in addition to the wall itself — this is a mixed wall/wreck-feature site rather than a pure wall. The wall drops from the rocky shoreline entry to around 30 metres. This is an advanced shore dive due to the depth and the potential for tidal current in the inlet. Water temperatures range from 8-12°C throughout the year and a drysuit is essential.
+Henderson Point is a protected, west-facing site with generally light current. Reefs and ledges step down from the shore above a sand-and-shell plain, and a sunken boat is reported near 18 metres.
 
 ## Site Information
 
-- **Location**: Southern Vancouver Island, British Columbia, Canada
+- **Location**: End of Senanus Drive, Central/North Saanich, British Columbia
 - **Entry Type**: Shore entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 30 meters
-- **Typical Visibility**: 6-15 metres
-- **Water Temperature**: 8-12°C (drysuit essential)
-- **Current**: Strong on tidal exchanges — dive at slack
-- **Best Time**: Year-round; best visibility October to March
+- **Maximum Depth**: 35 meters
 
 ## Marine Life
 
-Sources consulted for this revision confirmed Henderson Point as a known Saanich Inlet dive location and mentioned the site's small cabin cruiser wreck, but did not provide a site-specific species list. Saanich Inlet generally is known for giant Pacific octopus, wolf eels, plumose anemones, rockfish, and (in winter, in the inlet's deeper zones) six-gill shark sightings — but these are regional characteristics, not confirmed observations at Henderson Point specifically. Divers should treat the marine life description above as regional context rather than a site-specific report.
+Divers report octopus, wolf eels, lingcod, skates, dogfish, crabs, sunflower stars, jellyfish, halibut, rock sole, giant nudibranchs, copper rockfish, painted greenlings, great sculpins and coonstripe shrimp. Opalescent squid, juvenile octopus and longfin gunnels are reported in the shallows, and canary rockfish, boot sponges, cloud sponges, squat lobsters, feather stars and, rarely, sixgill sharks on the deep wall.
 
 ## Dive Profile
 
-Enter from the rocky shoreline and navigate along the bottom to the wall edge, typically encountered at 8-10 metres. Follow the wall down to 20-25 metres, exploring the encrusting invertebrate community and monitoring for GPO in crevices. The deepest section (25-30 metres) can be included for advanced divers with appropriate gas planning. Ascend back up the wall face and complete a 3-5 minute safety stop in the shallows before exiting.
+The first reef has shelves at about 18 and 24 metres. A deeper wall to the south has shelves at about 30 and 40 metres, the lower one beyond recreational limits. Newer divers can stay on the shallow reefs. Use a compass, as landmarks look alike.
 
 ## Entry and Exit
 
-Shore entry over rocks — water shoes or rock boots are strongly advised. Assess the entry and exit points carefully before diving; swell and surge can make rocky entries challenging. The entry is best at high water to cover slippery rocks. Confirm your buddy and dive plan before entering. Exit at the same location, timing your approach to the rocks to avoid surge.
-
-## Tips and Recommendations
-
-- Always check current tables — this is a wall dive that is noticeably affected by tidal flow
-- A dive torch reveals rich invertebrate life on the deeper wall sections
-- Advanced buoyancy control is important to avoid disturbing the wall community
-- Note the entry/exit point carefully in case visibility drops during the dive
-- Late autumn and winter offer the best wall visibility and active fish populations
+A short trail and stairs lead to a small rocky beach, with a steep final step to the water. Parking for about five cars.
 
 ## Safety Considerations
 
-The combination of depth, potential strong current, and rocky shore entry makes Henderson Point suitable for advanced divers with wall diving experience. Never dive this site in strong current — if current is present on arrival, wait for slack water or choose a different site. Monitor depth carefully on the wall. Manage your gas conservatively to allow for a full safety stop and potential current during the ascent.
-
-## Photography
-
-Henderson Point's wall is visually compelling for wide-angle photography — the plumose anemone forests and sponge-encrusted rock create striking backgrounds. GPO on the wall face make iconic BC diving images. For macro work, the upper reef section and rocky shallows reward close inspection with tight lens setups. Natural light on the upper wall (5-10 metres) can be beautiful on calm bright days.
+Boat traffic, variable visibility, depth and uneven shore access. Carry a surface marker buoy. Cold water requires appropriate exposure protection.
 
 ---
-*Sources: [ScubaBoard — Henderson Point / Saanich Inlet visibility and dive reports](https://scubaboard.com/community/threads/what-good-visibility-looks-like-at-henderson-point-saanich-inlet.434746/), [Zentacle — Henderson Point Dive Site](https://www.zentacle.com/Beach/396/henderson-point-dive-site), [ScubaBC — Dive Sites](https://www.scubabc.ca/dive-sites/). Last updated 2026-07-19.*
+*Sources: [PNW Diving](https://pnwdiving.com/henderson-point), [Zentacle - Henderson Point](https://www.zentacle.com/Beach/5562/henderson-point), [Wannadive - Henderson Point](https://www.wannadive.net/spot/North_America/Canada/British_Columbia/Vancouver_Island/Henderson_Point/), [Victoria BC Diving - Henderson Point](http://www.victoriabcdiving.com/hendersonpt.html). Last updated 2026-12-25.*

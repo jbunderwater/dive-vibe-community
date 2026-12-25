@@ -2,8 +2,8 @@
 name: Dry Rocks East
 lat: 18.3833
 lng: -64.5833
-difficulty: Intermediate
-maxDepth: 24
+difficulty: Advanced
+maxDepth: 26
 entryType: boat
 siteType: reef
 ref: null
@@ -13,55 +13,51 @@ addedBy: osm_import
 
 # Dry Rocks East
 
-Dry Rocks East is a rocky reef dive off the east end of Peter Island in the BVI, one of the less crowded intermediate sites in the southern island group. The site features the kind of rugged rocky terrain interspersed with coral growth that characterises BVI diving at its most natural.
+A barely breaking ridge just east of Cooper Island, projecting into the channel toward Ginger Island and known for open-water fish.
 
 ## Overview
 
-The "dry rocks" are a series of exposed rocky outcrops at the surface that extend underwater into a complex underwater landscape of boulders, ridges, and coral formations descending to 24 meters. The rocky substrate supports a wide variety of encrusting organisms — sponges, black coral, and sea fans colonise the deeper ledges, while hard corals dominate the shallower sections. The site is positioned on the Sir Francis Drake Channel, giving it access to clear, blue BVI water and moderate current that supports good fish life. Visibility averages 20–30 meters. Water temperature holds around 27°C.
+Dry Rocks East is an open-water ridge just east of Cooper Island, between Cooper and Ginger Islands. A craggy rock face runs from breaking surf down to a floor of rock debris and large boulders, which slopes away to about 24–27 m. Black coral, sea fans, sponges and pillar corals are reported. The trade-off for good fish life is rougher conditions and occasionally strong current.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 5–24 m |
-| Difficulty | Intermediate |
+| Depth Range | 8–26 m |
+| Difficulty | Advanced |
 | Entry Type | Boat |
 | Site Type | Reef |
-| Visibility | 20–30 m |
-| Current | Light to moderate |
-| Water Temp | 26–28°C |
+| Water Temp | 25–28°C |
 
 ## Marine Life
 
-The rocky reef at Dry Rocks East supports an active fish community. Large groupers occupy the deeper ledges and rocky overhangs. Schools of creole wrasse and bar jacks sweep through the current. Caribbean reef sharks make occasional passes at depth. Hawksbill turtles frequent the shallower sections, and southern stingrays traverse the sandy corridors between rock formations.
+Reported here: highhats, barracuda, jacks, permit, cobia, African pompano, Atlantic spadefish, French angelfish, black durgons, whitespotted filefish, pufferfish, hinds and coneys, parrotfish, trunkfish, goatfish, grunts, sergeant majors, chromis, creole wrasse, nurse sharks, hawksbill turtles, moray eels and lobsters.
 
 ## Dive Profile
 
-Navigate the rock formations from the shallows to the deeper base. The irregular topography requires more active navigation than a simple slope dive — follow the rocky ridges and explore between formations. The most interesting terrain is at 15–24 meters where ledges and overhangs create sheltered zones for larger species.
+At the foot of the mooring line is a car-sized boulder sheltering highhats. Follow the ridge and check beneath the large boulders, watching depth as the floor slopes away into deeper water.
 
 ## Entry and Exit
 
-Boat dive from Peter Island or Road Town operators. Giant stride entry; SMB required on ascent. Pair with a Norman Island or Peter Island site for a productive two-tank southern BVI day.
+Boat dive to a mooring; choose a calm day.
 
 ## Tips and Recommendations
 
-- Less visited than the headline BVI sites — a good choice for divers seeking quieter conditions
-- Explore the deeper ledge zones for grouper and nurse shark encounters
-- The rocky topography rewards slow, methodical navigation — don't rush through
-- Combine with Norman Island's The Caves or The Indians for a varied morning
+- Keep an eye on the blue water for passing schools
+- Look under the large boulders
+- Watch depth when following spadefish or angelfish off the ridge
 
 ## Safety Considerations
 
-Current can be moderate on the channel-facing side — position yourself appropriately. The rocky terrain increases the risk of inadvertent contact; maintain good buoyancy throughout. SMB deployment before ascending is important in the open Sir Francis Drake Channel.
+Exposed site with rough surface conditions and occasional strong current. Carry a surface marker buoy and monitor no-decompression limits.
 
 ## Photography
 
-The layered rocky terrain creates three-dimensional photographic compositions. Wide-angle shots through rocky overhangs with fish in the background work well. Deeper ledge sections provide dramatic shadow-and-light contrasts with a strobe setup.
+The craggy ridge, boulders with sea fans and sponges, and schooling fish are the main subjects.
 
 ## Additional Resources
 
-- Peter Island Resort dive operation and Road Town operators: include Dry Rocks East on southern island itineraries
-- Good pairing with Norman Island's The Caves or The Indians for a southern BVI two-tank day
+- Often paired with Devil's Kitchen
 
 ---
-*Sources: [Dive BVI](https://divebvi.com/dive-sites/), [BVI Dive Map](https://bvi-dive-map.com/), [BVI Scuba](https://bviscuba.org/diving-info/). Last updated 2026-05-20.*
+*Sources: [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-dry-rocks-east.html), [BVI Dive Map](https://bvi-dive-map.com/site/dry-rocks-east/), [Dive BVI](https://divebvi.com/dive-sites/), [Dive The World](https://www.dive-the-world.com/diving-sites-bvi.php). Last updated 2026-12-25.*

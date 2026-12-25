@@ -3,7 +3,7 @@ name: Punt Vierkant
 lat: 12.108785
 lng: -68.291505
 difficulty: Intermediate
-maxDepth: 25
+maxDepth: 30
 entryType: shore
 siteType: reef
 ref: 
@@ -13,51 +13,41 @@ addedBy: jbunderwater_ai
 
 # Punt Vierkant
 
-*A southern Bonaire reef site near the Hilma Hooker — "Square Point" in Dutch, marking a slight geographic protrusion on the west coast near Angel City.*
+*A double-reef shore dive marking the start of the double reef system.*
 
 ## Overview
 
-Punt Vierkant ("Square Point" in Dutch) is a southern Bonaire shore site sitting between the Salt Pier area to the south and Angel City/Hilma Hooker to the north. The name refers to the slight geographic feature at this point on the coastline. The site offers a typical southern Bonaire reef profile with the gradual slope and healthy coral that characterises this stretch of coast. It is frequently used as an alternative or additional dive when visiting the Hilma Hooker area.
+Punt Vierkant (BNMP #41) marks the beginning of Bonaire's double reef. The shallows have mixed hard and soft coral, including brain and fire coral. A sand channel separates the inner reef from the outer reef.
 
 ## Site Information
 
-- **Location**: Southern Bonaire, between Aquarius and Angel City
+- **Location**: EEG Boulevard, south of Belnem (BNMP #41)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 25 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate
-- **Best Time**: Morning
+- **Maximum Depth**: 30 meters
+- **Typical Visibility**: 10-30 meters
+- **Current**: Medium, sometimes strong
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, grunts, snapper, turtles, and groupers. The southern coast reef has good diversity consistent with the overall protected reef system.
+Divers Guide lists common octopus, squid and grouper.
 
 ## Dive Profile
 
-Shore entry and gradual reef slope. The productive zone is 8–20 metres. Sandy bottom at 25 metres.
+The inner reef descends to about 25 meters. Listed maximum depths are 27 to 30 meters.
 
 ## Entry and Exit
 
-Shore entry over ironshore/rocky beach. Exit at the same point.
+Shore entry beside a large rock, with a fairly flat bottom.
 
 ## Tips
 
-- Convenient as an additional dive when visiting Hilma Hooker — the sites are close
-- Good visibility site on the southern coast
+- Compare the coral growth on the inner and outer reefs on the south side
 
 ## Safety
 
-Intermediate rating due to depth and mild current potential. Standard precautions.
-
-## Photography
-
-Good southern coast reef photography. The proximity to the Hilma Hooker area means the reef is regularly dived and fish are accustomed to divers.
-
-## Nearby Sites
-
-Angel City and Hilma Hooker are to the north. Aquarius and Larry's Lair are nearby. Salt Pier is to the south.
+Currents can be strong. Watch fire coral in the shallows.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Punt Vierkant](https://www.divers-guide.com/en/dive-spots/punt-vierkant), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Divers Guide](https://www.divers-guide.com/en/punt-vierkant), [Bonaire.com](https://bonaire.com/en/dive-sites/punt-vierkant/), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

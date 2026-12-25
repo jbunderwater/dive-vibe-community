@@ -13,52 +13,42 @@ addedBy: jbunderwater_ai
 
 # Yellow Hut (unmarked site)
 
-*An unmarked "dive like a local" site on Bonaire's southern EEG Boulevard coast — a rocky-entry reef with healthy, low-traffic coral, best worked in the 6–15 metre range.*
+*An unmarked southern shore dive with a loose-rock entry and healthy, little-dived coral.*
 
 ## Overview
 
-Yellow Hut is an unmarked dive site on Bonaire's southern west coast, on EEG Boulevard between Sweet Dreams and Chogogo. It does not appear in the official BNMP numbered-marker system or on standard tourist dive-site maps, but Divers-Guide.com carries a dedicated, site-specific listing: entry is over loose rocks (sometimes with firm surf), the site is rated easy/all-levels (beginners under supervision), and the reef is described as "beautiful, healthy and almost untouched coral." 4wheeldiving.com independently lists Yellow Hut among the named unmarked sites on its "Dive Like a Local" tour, alongside Hidden Beach and Soft Coral Garden, confirming it as a real, locally-known site rather than an OSM artifact.
+Yellow Hut is an unmarked shore dive on the south coast between the Sweet Dreams and Chogogo sites. Divers-Guide describes a quiet site with healthy, almost untouched coral, to about 25 metres.
 
 ## Site Information
 
-- **Location**: Southern Bonaire, EEG Boulevard, between Sweet Dreams and Chogogo
+- **Location**: South coast, between Sweet Dreams and Chogogo
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 25 meters
-- **Typical Visibility**: Around 20 metres (15–30 m range reported)
-- **Current**: Light to moderate
-- **Best Time**: Morning
+- **Typical Visibility**: 15–30 metres
+- **Current**: Medium
 
 ## Marine Life
 
-Divers-Guide.com reports turtles, rays, moray eels, and parrotfish as common species at this specific site. No further site-specific marine-life detail was found; treat other species as regional rather than confirmed here.
+Divers-Guide reports turtles, rays, moray eels and parrotfish at this site.
 
 ## Dive Profile
 
-Shore entry over loose rock. Divers-Guide.com recommends the route heading south, staying in the 6–15 metre band, which holds most of the reef's interest. Maximum depth reaches 25 metres.
+Head south from the entry and stay at about 6–15 metres for the best of the reef.
 
 ## Entry and Exit
 
-Entry is over loose rocks and can have firm surf at times; the access road can become muddy after rain. Exit at the same point.
+Shore entry over loose rocks. Counting from Sweet Dreams, the access is after the third paved pullout.
 
 ## Tips
 
-- Best route is south from the entry, in the 6–15 metre range
-- The access road can be muddy after rain — check conditions before driving in
-- A STINAPA Nature Fee permit is required
+- The site is unmarked and can be hard to find
+- The access road gets muddy in rain
 
 ## Safety
 
-Southwest exposure with occasional firm surf at the rocky entry. Carry an SMB and assess surf conditions from shore before entering.
-
-## Photography
-
-The "almost untouched" coral reported by Divers-Guide.com and the low dive traffic make this a promising, uncrowded reef subject.
-
-## Nearby Sites
-
-Sweet Dreams is nearby. Hidden Beach and Soft Coral Garden are adjacent unmarked sites. Atlantis and Vista Blue are the nearest official sites to the north.
+Surf is sometimes firm; assess conditions before entering.
 
 ---
-*Sources: [Divers-Guide – Yellow Hut](https://www.divers-guide.com/en/yellow-hut), [4 Wheel Diving – Dive Like a Local](https://4wheeldiving.com/tours/dive-like-a-local/). Only 2 independent sources found (not the 3 required for full validation) — site remains flagged as unvalidated in the underlying data. Last updated 2026-07-19.*
+*Sources: [Divers-Guide](https://www.divers-guide.com/yellow-hut), [4 Wheel Diving](http://4wheeldiving.com/tours/dive-like-a-local/), [TropicalSnorkeling](https://www.tropicalsnorkeling.com/snorkeling-chocogo/). Last updated 2026-12-25.*

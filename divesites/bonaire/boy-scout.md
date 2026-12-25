@@ -13,26 +13,23 @@ addedBy: jbunderwater_ai
 
 # Boy Scout
 
-*A central Bonaire shore reef near Bari Reef — no site-specific sources found; likely an informal local name for a section of the central west-coast fringing reef.*
+*A shore site listed on Bonaire's central west coast, with very little published information.*
 
 ## Overview
 
-Boy Scout is a shore dive site on Bonaire's central west coast, near Bari Reef, per its OpenStreetMap coordinates. The name does not appear in InfoBonaire, STINAPA, PADI, Divers-Guide, or Bonaire.com's dive-site indexes — a fresh check in July 2026 turned up only an OpenStreetMap-mirror listing, not an independent source. It may be an informal or local name for part of the adjacent house-reef belt (Bari Reef, Buddy's Reef) rather than an officially marked BNMP site. The depth, difficulty, and entry-type values here are inherited from OSM tagging and have not been independently confirmed.
+Boy Scout appears in map-based listings on Bonaire's central west coast. No detailed, site-specific dive description was found. The depth, difficulty and entry values shown here come from map data and have not been independently confirmed.
 
 ## Site Information
 
-- **Location**: Central Bonaire, near Bari Reef
+- **Location**: Bonaire central west coast
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 25 meters
-- **Typical Visibility**: Not independently confirmed
-- **Current**: Not independently confirmed
-- **Best Time**: Not independently confirmed
 
 ## Marine Life
 
-No site-specific marine-life reports were found. This stretch of Bonaire's central west coast generally supports the same reef-fish community as neighboring house reefs (Bari Reef, Buddy's Reef), but no source confirms specific species sightings at Boy Scout itself.
+Bonaire's regional reef fauna applies, but no site-specific marine-life reports were found.
 
 ## Dive Profile
 
@@ -40,24 +37,16 @@ No site-specific dive-profile information was found.
 
 ## Entry and Exit
 
-Presumed shore entry consistent with the central west-coast fringing-reef belt, based on OSM tagging. Not independently confirmed.
+No site-specific entry information was found. Confirm the location and access with a local operator.
 
 ## Tips
 
-- Treat depth, difficulty, and conditions as provisional until a site-specific source is found
-- Bari Reef and Buddy's Reef, both well-documented, are immediately nearby if this site can't be located
+- Treat the listed depth and difficulty as provisional
+- Bari Reef and Buddy's Reef are documented sites on the same stretch of coast
 
 ## Safety
 
-No site-specific safety information available. Follow standard central-coast shore-diving precautions.
-
-## Photography
-
-No site-specific information available.
-
-## Nearby Sites
-
-Bari Reef, Buddy's Reef, and Cliff are along the same central coast.
+Assess conditions on arrival and follow standard shore-diving precautions.
 
 ---
-*No site-specific sources found — "Boy Scout" appears only in OpenStreetMap (and an OSM-mirror listing), not in InfoBonaire, STINAPA, PADI, Divers-Guide, or Bonaire.com dive-site indexes, checked again in July 2026. Description limited to what OSM tagging and general regional context support. Last updated 2026-07-19.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-25.*

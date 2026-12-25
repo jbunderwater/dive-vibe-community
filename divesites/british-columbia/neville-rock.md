@@ -13,39 +13,37 @@ addedBy: osm_import
 
 ## Neville Rock
 
-Neville Rock is a reef dive site in British Columbia, North America.
+Neville Rock is a named marine feature in the Malaspina Strait area off the Sunshine Coast, British Columbia.
 
 ## Overview
 
-Neville Rock is a rocky reef site in the Strait of Georgia north of Powell River on BC's Sunshine Coast, in an area known locally for accessible cold-water diving with outstanding marine diversity. The nutrient-rich waters of this part of the strait support rockfish, lingcod, giant Pacific octopus, and sea cucumbers on the rocky bottom, while harbor seals are frequent companions on the dive. The upper Sunshine Coast sees relatively light dive traffic, and the clarity of the water here is typically excellent for photography.
+Neville Rock is listed here as a boat-access reef site in the Malaspina Strait area off the Sunshine Coast. No published dive reports or operator descriptions were found for it, so its underwater topography, depth and diving conditions are unverified. Confirm the location and suitability with a local dive charter and a current nautical chart before planning a dive.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: In the Malaspina Strait area off the Sunshine Coast, British Columbia (49.7354, -124.2733)
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
+- **Depth**: Not verified
 
 ## Marine Life
 
-The northern Sunshine Coast and upper Strait of Georgia support abundant cold-water marine life on rocky substrate. Lingcod and quillback rockfish are reliably found on the reef structure. Giant Pacific octopus inhabit crevices at depth. Sea cucumbers, rock scallops, and plumose anemones colonise the rocky surfaces. Wolf eels appear in den openings throughout the site. Harbor seals are common companions on boat dives in this area.
+British Columbia's regional cold-water fauna applies, but no site-specific reports were found for Neville Rock.
 
 ## Dive Profile
 
-Neville Rock is a rocky reef site in the Strait of Georgia north of Powell River, at coordinates placing it in the upper Sunshine Coast diving zone. Maximum depth reaches approximately 18 metres. Water clarity in this part of the strait is typically excellent, with visibility often exceeding 15 metres outside the spring plankton bloom period. The area receives substantially less dive traffic than southern Gulf Islands sites.
+No published dive profile was found. Plan depth and bottom time from charted soundings and what you observe on the day.
 
 ## Entry and Exit
 
-Boat access only from Powell River or Lund. Local operators including Salish Sea Dive in Powell River run charters to Strait of Georgia sites in the upper Sunshine Coast region.
-
-## Tips and Recommendations
-
-Powell River is renowned as a premier winter diving destination on the BC coast due to exceptional water clarity during the cooler months. Plan dives around slack water and check surface conditions before departure. A drysuit is recommended for year-round comfort given water temperatures of 7–12°C.
+Boat access. No confirmed mooring or anchoring information was found.
 
 ## Safety Considerations
 
-Water temperature is 7–12°C year-round — drysuit or 7 mm wetsuit with hood required. Boat traffic in the upper Strait of Georgia is lighter than the southern areas but still present; deploy an SMB on ascent. Weather in the strait can deteriorate rapidly.
+- The water is cold year-round; use appropriate exposure protection.
+- Check tide and current predictions and plan around slack water.
+- Carry a surface marker buoy and arrange boat cover.
 
 ---
-*Sources: [Sunshine Coast Tourism — Scuba Diving](https://www.sunshinecoastcanada.com/things-to-do/outdoor-activities/scuba-diving/), [Divers Alert Network — Diving on Sunshine](https://dan.org/alert-diver/article/diving-on-sunshine/). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-25.*

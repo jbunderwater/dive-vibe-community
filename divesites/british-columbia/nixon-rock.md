@@ -13,39 +13,37 @@ addedBy: osm_import
 
 ## Nixon Rock
 
-Nixon Rock is a reef dive site in British Columbia, North America.
+Nixon Rock is a named marine feature in the Discovery Islands north of Campbell River, British Columbia.
 
 ## Overview
 
-Nixon Rock is a rocky submerged pinnacle in Discovery Passage near Quadra Island, set within one of the most current-swept and biologically rich marine corridors in British Columbia. Like other Discovery Passage reef sites, the strong tidal flows that can reach several knots in the narrows are responsible for feeding a dense community of plumose anemones, strawberry anemones, rockfish, and giant Pacific octopus clinging to the rocky structure. All dives in Discovery Passage must be planned around slack water, and a local dive charter or guide is strongly recommended for visitors unfamiliar with the passage's tidal rhythms.
+Nixon Rock is listed here as a boat-access reef site in the Discovery Islands north of Campbell River. No published dive reports or operator descriptions were found for it, so its underwater topography, depth and diving conditions are unverified. Confirm the location and suitability with a local dive charter and a current nautical chart before planning a dive.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: In the Discovery Islands north of Campbell River, British Columbia (50.2637, -125.3659)
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
+- **Depth**: Not verified
 
 ## Marine Life
 
-Discovery Passage's extreme tidal energy creates some of the most productive reef habitat on the BC coast. Plumose anemones — some reaching half a metre in length — carpet exposed surfaces. Strawberry anemones and encrusting sponges colonise every available substrate. Lingcod and rockfish shelter in the structure; Irish lords and kelp greenling are common along the rocky faces. Giant Pacific octopus occupy crevices throughout the reef. Wolf eels appear in den openings. Spiny dogfish are present at depth, and harbour seals patrol the shallower zones.
+British Columbia's regional cold-water fauna applies, but no site-specific reports were found for Nixon Rock.
 
 ## Dive Profile
 
-Nixon Rock is a submerged rocky site in Discovery Passage near Quadra Island. Maximum depth reaches approximately 18 metres. Discovery Passage experiences tidal currents reaching 15+ knots in Seymour Narrows, and significant flow at all reef sites throughout the corridor. Diving must be timed precisely to the slack-water window — often 20–40 minutes. Visibility in the passage rarely drops below 9 metres and can exceed 30 metres in optimal conditions due to constant upwelling of clear Pacific water.
+No published dive profile was found. Plan depth and bottom time from charted soundings and what you observe on the day.
 
 ## Entry and Exit
 
-Boat access only. Charter operators include Abyssal Diving Charters and Oceanfix Dive Centre, both based in Campbell River. Most sites in Discovery Passage are reachable within 30 minutes of Fisherman's Wharf in Campbell River. Divers should be aboard the charter at the planned time and ready to enter the water precisely at slack.
-
-## Tips and Recommendations
-
-Use Canadian Hydrographic Service tide tables for Discovery Passage; slack at Nixon Rock may differ from nearby reference stations. Drift conditions build rapidly once the tide turns — plan entry and exit times conservatively. Local charter operators have site-specific knowledge of exact slack windows and are essential for first-time visitors to Discovery Passage.
+Boat access. No confirmed mooring or anchoring information was found.
 
 ## Safety Considerations
 
-Current hazard is the primary safety concern at all Discovery Passage sites. Only dive during confirmed slack water; abort if current begins to build before the planned exit. Water temperature is 7–12°C year-round — a drysuit is strongly recommended. Brief all divers on the abort signal and emergency procedures before entering the water.
+- The water is cold year-round; use appropriate exposure protection.
+- Check tide and current predictions and plan around slack water.
+- Carry a surface marker buoy and arrange boat cover.
 
 ---
-*Sources: [Abyssal Diving Charters — World Class Diving](https://www.abyssal.com/world-class-diving), [DIVER Magazine — Discovery Passage](https://divermag.com/diving-discovery-passage-bc/), [Scubaverse — Diving Discovery Passage](https://www.scubaverse.com/diving-discovery-passage/). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-25.*

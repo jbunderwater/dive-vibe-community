@@ -3,7 +3,7 @@ name: Seal Dogs East
 lat: 18.507481
 lng: -64.430764
 difficulty: Advanced
-maxDepth: 25
+maxDepth: 21
 entryType: boat
 siteType: reef
 ref: null
@@ -13,53 +13,53 @@ addedBy: osm_import
 
 ## Seal Dogs East
 
-An advanced open-water reef on the eastern edge of the Seal Dog Islands group, where steep walls, canyons, and monster boulder formations are exposed to Atlantic influence and attract open-water pelagics alongside colorful reef species.
+An exposed, advanced dive in the Seal Dogs, northwest of Virgin Gorda, with boulder formations, canyons, ledges and open-water fish.
 
 ## Overview
 
-Seal Dogs East occupies the eastern and northeastern side of the Seal Dog Islands group, a small collection of islets northwest of Virgin Gorda in The Dogs area. The site sits on the edge of open Atlantic waters, giving it the exposure and current that attract large pelagic fish not found at more sheltered BVI sites. The underwater terrain is dramatic: monster boulders form rocky formations with canyons, swim-throughs, ledges, and small caves. The bottom begins at around 8 meters and descends to approximately 20 meters, with the walls dropping further into the blue. The circum-navigation of Seal Dog Rock — a breaking rock northeast of the main islands — is a classic route at this site, involving steep wall sections and open blue vistas. Strong currents and open-water exposure make this suitable for advanced divers only.
+Seal Dogs East is a small islet northwest of Virgin Gorda, part of the island group known as The Dogs. BVI Dive Map describes underwater rock formations with numerous ledges and crevices, and warns that open water and strong currents make the dive hard, especially in the colder months when rough weather can make it undiveable.
+
+Operator descriptions of the Seal Dogs dive add more detail. BVI Diving reports a bottom of about 8 m (25 ft) under the mooring, sloping to about 21 m (70 ft), with large boulders, canyons, swim-throughs, ledges and small caves along the foot of the cliff. It also describes a circumnavigation of Seal Dog Rock, a breaking rock northeast of the two Seal Dog islands. Sources do not always distinguish clearly between the individual Seal Dog dive spots, so confirm the exact mooring with your operator.
 
 ## Site Information
 
-- **Location**: Eastern side of the Seal Dog Islands group, northwest of Virgin Gorda
+- **Location**: Seal Dog Islands, northwest of Virgin Gorda
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 25 meters (walls drop deeper)
-- **Typical Visibility**: Excellent — open Atlantic influence
-- **Current**: Strong; open-water exposure
-- **Best Time**: Calmer summer months; avoid during strong trade wind periods
+- **Maximum Depth**: 21 meters
+- **Current**: Strong currents reported (BVI Dive Map lists current as low and swell as high)
+- **Swell**: High
 
 ## Marine Life
 
-The open-water setting draws jacks, Spanish mackerel, kingfish, and cero mackerel from the Atlantic. Eagle rays are regularly sighted in the open water beyond the walls. Creole wrasse are abundant and nudibranchs and flamingo tongues are found on the rocky surfaces. Smaller reef sharks patrol the outer wall sections. The colorful exotic reef fish are described as a highlight for underwater photographers.
+Reported for the Seal Dogs dive: jacks, mackerel and kingfish passing through from the open Atlantic, and occasional eagle rays (BVI Diving). Dive BVI reports frequent sharks and rays at Seal Dog Rocks, and Sail Caribbean Divers mentions colorful soft sponges on the slope around the site.
 
 ## Dive Profile
 
-A typical dive involves circumnavigating the rock formations, starting on the sheltered side before moving to the more exposed eastern wall sections. The canyons and swim-throughs in the boulder formations reward careful exploration. Maintain orientation by keeping the wall on one side — currents can push divers along the wall at this exposed site. Look out into the blue regularly for passing pelagics. The route back to the mooring requires adequate air reserves given the distance covered.
+Depths run from about 8 m to 21 m around the mooring. Explore the boulders, canyons and swim-throughs, and keep an eye on the blue for passing pelagics.
 
 ## Entry and Exit
 
-Access is by dive boat from Tortola or Virgin Gorda operators. Entry via giant stride or back roll. Conditions at this exposed site must be checked before diving — current can be strong and swell significant. Deploy an SMB for boat pickup; current may move you away from the mooring during the dive.
+Boat dive. Conditions at this exposed site should be checked before entry.
 
 ## Tips and Recommendations
 
-- This is a site for experienced divers comfortable with current
-- Look out into open water regularly — pelagic sightings are one of the main draws
-- Check the rocky surfaces carefully for nudibranchs and flamingo tongues
-- Underwater photographers will find the combination of pelagics and colorful reef life excellent for wide-angle work
+- Plan for calm conditions; rough weather can rule the site out
+- Bring a torch to bring out the sponge colors
+- Look into the blue regularly
 
 ## Safety Considerations
 
-Strong current and open-water exposure make Seal Dogs East an Advanced site. Always carry and deploy an SMB — current may separate you from the boat. Monitor air consumption carefully when circumnavigating the rock. Dive within your certification limits. Always dive with a buddy.
+Open-water exposure and current make this an advanced dive. Dive with a buddy, stay within your training and carry a surface marker buoy (SMB).
 
 ## Photography
 
-The combination of open-water pelagics and colorful rocky reef formations makes Seal Dogs East one of the better wide-angle photography sites in The Dogs group. The creole wrasse and flamingo tongue nudibranchs on the rocky surfaces offer macro subjects. Excellent natural light from the open-water setting.
+Boulder formations and swim-throughs suit wide-angle work, with a chance of passing pelagics or rays.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/seal-dogs-east/), [BVI Diving – Seal Dogs](https://www.bvidiving.com/diving-seal-dogs-bvi.html), [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/seal-dogs-east/), [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-seal-dogs-bvi.html), [Dive BVI](https://divebvi.com/dive-sites/), [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/). Last updated 2026-12-25.*

@@ -13,50 +13,38 @@ addedBy: osm_import
 
 ## Scarrow Reef
 
-Scarrow Reef is a rocky submerged reef in the central Gulf Islands of British Columbia, Canada, offering a classic Gulf Islands cold-water diving experience.
+Scarrow Reef: a charted reef near Galiano Island in the southern Gulf Islands.
 
 ## Overview
 
-Scarrow Reef occupies a position in the central Gulf Islands between Galiano Island and the surrounding channels. Like most Gulf Islands reefs, it benefits from strong tidal flushing that delivers cold, nutrient-laden water, supporting dense invertebrate and fish communities. Water temperature is 7–12°C throughout the year. Visibility ranges 6–15 metres depending on tidal phase and season, with late summer and autumn being clearest. Currents are a factor and should be respected.
+Scarrow Reef is listed in this database from OpenStreetMap chart data, near Galiano Island in the southern Gulf Islands. No site-specific dive description has been found, so the underwater terrain, depth, currents and suitability for diving are not confirmed.
 
 ## Site Information
 
-- **Location**: Central Gulf Islands, British Columbia, Canada
+- **Location**: Near Galiano Island in the southern Gulf Islands, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 6–15 metres
-- **Current**: Moderate; tide-dependent
-- **Best Time**: July to October
 
 ## Marine Life
 
-No site-specific marine life reports were found for Scarrow Reef in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-Descend to the deeper sections of the reef at 15–18 metres and work systematically across the structure, exploring crevices and overhangs. Ascending gradually through the reef's mid-section, divers typically spend the latter portion of the dive in the shallower, kelp-rich zone before a controlled ascent and safety stop.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access is required. Moor away from the reef to protect the benthic life, and enter with a descent line or negative entry if current is running. The live-boat approach with drift pickup is used when tidal flows are strong.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-- Tidal planning is important — aim for slack water for the most comfortable dive
-- Look under ledge overhangs for resting lingcod during daylight
-- Plumose anemone growth is especially thick on the north-facing sections
-- A dive light greatly improves crevice and overhang exploration
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Current around exposed reefs in the Gulf Islands can build quickly. Do not dive against a strong tidal flow. Monitor gas turn-around pressure carefully if any current is present. Cold water thermal protection is mandatory. Deploy SMB well before surfacing in areas with boat traffic.
-
-## Photography
-
-Copper and quillback rockfish are cooperative subjects for portrait photography. Wide-angle images of plumose anemone fields are consistently productive. Macro photography on encrusted surfaces rewards patient divers — look for nudibranchs, tube worms, and encrusting bryozoans.
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Scarrow Reef in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Description based on regional diving characteristics. No site-specific sources found. Position from [OpenStreetMap](https://www.openstreetmap.org/node/5629585152). Last updated 2026-12-25.*

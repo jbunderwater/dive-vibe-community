@@ -13,52 +13,42 @@ addedBy: jbunderwater_ai
 
 # Windsock
 
-*A beginner-friendly shore reef adjacent to Flamingo Airport's runway — named for the airport windsock visible from the shore entry, with easy conditions and a gradual reef slope.*
+*A shore dive opposite the airport, with a sandy plateau, reef and frequent turtles and rays.*
 
 ## Overview
 
-Windsock is a central Bonaire shore dive located directly adjacent to the runway at Flamingo International Airport, close to the airport windsock that gives the site its name. The setting is unusual — planes take off and land within sight of the entry point — but the diving itself is a typical Bonaire fringing reef experience: an easy sandy entry, a gradual reef slope, and good conditions for beginners and those looking for a no-fuss dive. It is convenient for divers arriving or departing and needing a quick dive, and the proximity to the road makes gear logistics straightforward.
+Windsock, also called Riba Ruina (marked site BNMP #36), is across the road from Flamingo Airport and takes its name from the windsocks there. A shallow sand plateau leads to a reef of mixed hard and soft corals. InfoBonaire gives 6–25 metres; Duikersgids and Bonaire.com describe a wall continuing to 40 metres or deeper.
 
 ## Site Information
 
-- **Location**: Central Bonaire, adjacent to Flamingo Airport
+- **Location**: Beside Flamingo Airport, south of Kralendijk
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 25 meters
 - **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning to afternoon
+- **Current**: Limited to moderate
 
 ## Marine Life
 
-Standard central Bonaire reef species: parrotfish, grunt and snapper schools, angelfish, and damselfish throughout the reef slope. Turtles are seen along this stretch of coast. The sandy entry area may host stingrays and garden eels. Groupers and moray eels inhabit reef crevices.
+Rays and turtles are often seen in the sandy shallows. Other sources report parrotfish, moray eels, tarpon, barracuda and spotted eagle rays.
 
 ## Dive Profile
 
-Enter over sand and follow the reef slope to depth. The reef begins within a short swim of shore and the slope runs to around 25 metres. A relaxed out-and-back profile works well at this site.
+Cross the sand plateau to the drop-off and follow the reef at your planned depth.
 
 ## Entry and Exit
 
-Sandy entry from the roadside pull-off. Exit at the same point. Be aware of low-flying aircraft on approach to the adjacent runway.
+Shore or boat. Follow the path from the yellow stone; there is an easy sandy entry beside the small pier.
 
 ## Tips
 
-- A convenient first or last dive of a trip given proximity to the airport
-- Good beginner site for those unfamiliar with Bonaire's shore-diving system
-- Morning dives avoid any afternoon breeze that can build later in the day
+- Good for snorkellers and newer divers in the shallows
+- Parking is along the road
 
 ## Safety
 
-Standard entry precautions over sandy/rocky shore. Minimal current. Be aware of boat traffic when surfacing.
-
-## Photography
-
-Typical reef photography opportunity. The unusual airport backdrop makes above-water shots distinctive.
-
-## Nearby Sites
-
-Bachelor's Beach and Corporal Meiss are nearby to the south. Calabas Reef and 18th Palm are in the same corridor.
+Set a firm depth limit, as the reef continues well below recreational depths.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Windsock](https://www.divers-guide.com/en/dive-spots/windsock), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/windsock-riba-ruina/), [Bonaire.com](https://bonaire.com/en/dive-sites/windsock-steep/), [Duikersgids](https://www.duikersgids.nl/en/windsock), [Katie Goes There](https://katiegoesthere.com/scuba-diving-in-bonaire/). Last updated 2026-12-25.*

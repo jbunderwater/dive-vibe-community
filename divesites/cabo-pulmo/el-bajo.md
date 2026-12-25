@@ -14,29 +14,36 @@ addedBy: osm_import
 # El Bajo
 
 ## Overview
-El Bajo (also known as "El Bajo de los Meros") is a long reef bar running roughly 800 metres north-south with sand channels on both sides. One of the most biologically rich sites in the Sea of Cortez, it hosts multiple coral species making it the northern anchor of the park's reef system. Large grouper schools patrol the reef top, garden eels populate the sandy margins, and sea turtles cruise through regularly. Seasonal visitors include mobula rays, and jacks are a confirmed presence on the reef — Los Morros, immediately to the north, is the site most consistently confirmed by sources for the park's dense "jack tornado" bigeye trevally aggregations, and boats often work both sites on the same trip, so it should not be assumed El Bajo delivers that spectacle as reliably as Los Morros. Nudibranchs and frogfish reward patient macro divers along the coral heads.
+El Bajo, often called El Bajo de los Meros, is a long, narrow reef bar running north-south and surrounded by sand. Operators put its length at about 500 meters and width at about 30 meters, though one guide gives 800 meters. It is one of the park's flagship reefs, with hard and soft corals along its length, including a large Pavona coral near the middle.
+
+It is a reef bar inside the park and is not the El Bajo seamount near La Paz.
 
 ## Site Information
-- **Location**: Cabo Pulmo National Marine Park, Baja California Sur
+- **Location**: Cabo Pulmo National Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Mild to moderate
-- **Best Time**: Year-round; seasonal mobula ray sightings peak October-May
+- **Current**: A current is usually present; often dived as a drift
 
 ## Marine Life
-Large grouper schools (including leopard groupers), garden eels, sea turtles, seasonal mobula rays, nudibranchs, frogfish, porkfish, grunts, diverse hard corals, and jacks (Dive O'Clock confirms jacks specifically at El Bajo). Reef conditions and diverse structure also attract angelfish, pufferfish, and multiple eel species. The park's iconic dense bigeye trevally "jack tornado" formations are most consistently reported at neighboring Los Morros rather than confirmed as a regular El Bajo feature.
+Reported at this site:
+
+- Leopard grouper (including the golden form), yellow snapper, dog snapper, grunts, porkfish and Moorish idols
+- Pufferfish, porcupinefish, angelfish, hawkfish, scorpionfish and jacks
+- Green, spotted and zebra morays, and garden eels in the sand
+- Turtles, including green and hawksbill
+- Stingrays, guitarfish and, seasonally, cownose and mobula rays
+- Whale sharks occasionally (sources differ on whether late spring or autumn)
+- Humpback whale song in winter
 
 ## Dive Profile
-Depths range from 9 to 18 meters along the reef bar. Most divers follow the bar north-south, exploring coral formations on the top and checking the sand channels on either side. The 45-minute park dive limit applies. Currents are generally mild but can pick up near the canyon edge.
+Depths are about 9-18 meters (30-60 feet). Divers usually follow the bar north-south, letting the current carry them along the ridges and stopping at the natural amphitheaters in the reef where fish gather. When the current is right, it is possible to cross the sand to Los Morros on the same dive. One operator recommends the site for experienced divers, while others consider it suitable for all levels.
 
 ## Tips and Recommendations
-- Carry a macro lens for nudibranchs and frogfish on the coral heads
-- Check the sand channels on both sides of the bar for garden eels and resting turtles
-- Often combined with nearby Los Morros or Meros on the same boat trip
-- For the best odds at the jack tornado spectacle specifically, ask about diving Los Morros on the same trip
+- Go slowly and watch your position when current is running
+- Check the sand on either side of the bar for garden eels and rays
+- Access is capacity limited; ask your operator whether it is open that day
 
 ---
-*Sources: [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Dive O'Clock](https://www.diveoclock.com/destinations/Latin-America/Mexico/Cabo_Pulmo/). Re-audited 2026-07-23: softened an unconfirmed claim that El Bajo is a primary "jack tornado" site — sources confirm jacks present but the dense-aggregation spectacle is most consistently reported at Los Morros. cabopulmodiving.com (previously cited) is offline as of this update and was dropped. Last updated 2026-07-23.*
+*Sources: [Cabo Pulmo Diving](https://cabopulmodiving.com/el-bajo/), [East Cape Adventure](https://eastcapeadventurepul.wixsite.com/eastcapeadventures/el-bajo), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico/), [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Baja Diving](https://bajadiving.com/cabo-pulmo/), [Girls That Scuba](https://www.girlsthatscuba.com/scuba-diving-cabo-pulmo-mexico/), [Te Moana Expeditions](https://temoanaexpeditions.com/en/diving-in-cabo-pulmo-complete-guide-to-the-nature-reserve/). Last updated 2026-12-25.*

@@ -13,52 +13,42 @@ addedBy: jbunderwater_ai
 
 # Bachelor's Beach
 
-*A central Bonaire shore reef with a notable coral nursery at 5–9 metres — one of the BNMP's active reef restoration sites, with easy conditions and good fish density.*
+*An easy central Bonaire shore dive with stairway access, a sand plateau and a coral restoration nursery.*
 
 ## Overview
 
-Bachelor's Beach is a central Bonaire shore site on the west coast south of Kralendijk. The site is notable for hosting a BNMP coral nursery project in the 5–9 metre range, where coral fragments are grown on underwater tree structures and later transplanted to restore damaged sections of reef. The reef slope itself is typical of the central west coast: gradual, calm, and well-populated with reef fish. It is an easy shore dive suitable for beginners, and the shallow nursery section adds an educational dimension to the dive.
+Bachelor's Beach (marked site BNMP #38) is reached by a staircase down to a narrow strip of sand. A sand plateau extends to about 8 metres before the coral formations begin, and a yellow mooring buoy marks the start of the reef. A coral restoration nursery with staghorn and elkhorn fragments sits south of the buoy at about 5–8 metres. InfoBonaire gives a depth range of 5–30 metres; Duikersgids lists up to 40 metres.
 
 ## Site Information
 
-- **Location**: Central Bonaire, west coast south of Kralendijk
+- **Location**: Belnem, south of Kralendijk, along EEG Boulevard
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: All day
+- **Current**: None to limited
 
 ## Marine Life
 
-Reef fish typical of central Bonaire: parrotfish, grunts, snapper, angelfish, and damselfish populate the slope. Turtles are seen along this stretch. The nursery structures attract fish that shelter among the coral fragments. Moray eels in reef crevices.
+InfoBonaire advises watching for turtles and rays. Bonaire.com also reports tarpon, barracuda, moray eels and octopus, especially at night, and Duikersgids lists trumpetfish, filefish, trunkfish and anemones.
 
 ## Dive Profile
 
-Enter from the staircase and swim to the reef. The coral nursery is at 5–9 metres. The main reef slope continues deeper. A relaxed, shallow profile to observe the nursery, then a descent to the main reef, makes good use of the site.
+Cross the sand plateau to the reef near the buoy, then choose a depth on the slope. The nursery south of the buoy can be viewed on the way back.
 
 ## Entry and Exit
 
-Shore entry via a staircase to the beach. Exit at the same point.
+Shore entry by a steep staircase and a narrow sand strip. There are some stones at the waterline.
 
 ## Tips
 
-- Look for the coral nursery frames at 5–9 metres — you can see the coral fragments growing
-- Do not touch or disturb the nursery structures
-- Excellent site for beginner divers and those interested in reef conservation
+- Do not touch the nursery structures
+- A popular night dive
+- Stirred-up sand can reduce visibility in the shallows
 
 ## Safety
 
-Easy conditions. Shallow and calm. The staircase entry is manageable for all skill levels.
-
-## Photography
-
-The coral nursery frames are an unusual photographic subject. Standard reef photography on the slope.
-
-## Nearby Sites
-
-Windsock and Corporal Meiss are nearby to the north. Calabas Reef and 18th Palm are to the south.
+Take care on the stairs when carrying tanks.
 
 ---
-*Sources: [Beyond the Corals Bonaire – Bachelor's Beach](https://beyondthecorals.com/bonaire/dive-sites/), [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Bachelor's Beach](https://www.divers-guide.com/en/dive-spots/bachelors-beach). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/bachelors-beach-fondu-di-kalki/), [Bonaire.com](https://bonaire.com/en/dive-sites/bachelors-beach-dive/), [Duikersgids](https://www.duikersgids.nl/en/bachelors-beach), [PADI](https://www.padi.com/dive-site/caribbean-netherlands/bachelors-beach/). Last updated 2026-12-25.*

@@ -13,50 +13,38 @@ addedBy: osm_import
 
 ## Satellite Reef
 
-Satellite Reef is a submerged rocky reef in the Strait of Georgia off the eastern coast of Vancouver Island, British Columbia, Canada, offering productive rockfish and invertebrate diving.
+Satellite Reef: a charted reef near Nanaimo.
 
 ## Overview
 
-Satellite Reef rises from the floor of the Strait of Georgia, sitting in the tidal corridors east of Vancouver Island. The Strait of Georgia is one of BC's most productive marine environments, supporting dense populations of fish and invertebrates fuelled by tidal mixing and seasonal upwelling. Water temperatures at this site are 7–12°C, with visibility ranging from 6–15 metres. Currents in the Strait can run strongly — tidal timing is important for safe and comfortable diving.
+Satellite Reef is listed in this database from OpenStreetMap chart data, near Nanaimo. No site-specific dive description has been found, so the underwater terrain, depth, currents and suitability for diving are not confirmed.
 
 ## Site Information
 
-- **Location**: Strait of Georgia, British Columbia, Canada
+- **Location**: Near Nanaimo, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 6–15 metres
-- **Current**: Moderate to strong; time to slack water
-- **Best Time**: July to October
 
 ## Marine Life
 
-No site-specific marine life reports were found for Satellite Reef in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-Descend to the base of the reef at 15–18 metres and work your way around the structure, pausing to look into crevices and under ledges. Ascend gradually through the mid-reef zone where rockfish concentrations are highest. Finish the dive in the shallower kelp fringe before deploying your SMB for a controlled ascent.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access only from nearby marinas. Anchor or use a live-boat approach if current is running. Drift diving can be productive when tides are flowing, but requires coordinated boat pickup. Always deploy an SMB on ascent in the Strait's busy boat traffic.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-- Check tidal tables for the Strait of Georgia current predictions
-- GPO sightings are common — search deep boulder piles systematically
-- Carry a primary and backup light even for daytime dives
-- Pacific spiny dogfish encounters are common and harmless — observe calmly
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Boat traffic in the Strait of Georgia is heavy, particularly in summer. Always use a brightly coloured SMB and deploy before ascending. Current can be deceptive — what appears calm on the surface may be running hard at depth around the reef. Thermal protection adequate for 7–12°C water is essential.
-
-## Photography
-
-Rockfish portrait photography is outstanding here — copper rockfish in particular make bold, cooperative subjects. Wide-angle shots capturing the plumose anemone fields with a diver create striking images. Dogfish in motion are a more challenging but rewarding photographic subject.
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Satellite Reef in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Description based on regional diving characteristics. No site-specific sources found. Position from [OpenStreetMap](https://www.openstreetmap.org/node/5633987771). Last updated 2026-12-25.*

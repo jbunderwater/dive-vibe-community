@@ -2,10 +2,10 @@
 name: Virago Rock
 lat: 49.0125938
 lng: -123.5928274
-difficulty: Intermediate
-maxDepth: 18
+difficulty: Advanced
+maxDepth: 15
 entryType: boat
-siteType: reef
+siteType: wreck
 ref: null
 osmId: 6389732616
 addedBy: osm_import
@@ -13,43 +13,42 @@ addedBy: osm_import
 
 ## Virago Rock
 
-Virago Rock is a reef dive site in British Columbia, North America.
+Virago Rock in Porlier Pass is where the steam tug Point Grey lies, a slack-water wreck dive between Valdes and Galiano islands.
 
 ## Overview
 
-Virago Rock sits in the swift tidal currents of Porlier Pass in the Strait of Georgia and is best known as the resting place of the steam tug Point Grey, a 105-foot steel tugboat that ran aground in 1949 and now lies inverted on the seafloor blending into the surrounding kelp forest. The wreck and adjacent rock structure host large lingcod, Puget Sound king crabs, and a variety of invertebrate life including sea urchins and encrusting sponges, while Porlier Pass itself is recognized as one of the richest dive channels in the Gulf Islands. Diving must be timed to slack tide as currents through the pass can be extremely strong.
+Virago Rock sits in Porlier Pass, a narrow, current-swept channel between Valdes and Galiano islands. The attraction is the wreck of the Point Grey, a 105-foot (32 m) steel steam tug that ran aground on the rock in 1949 and now lies beside it.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Porlier Pass, between Valdes and Galiano islands, British Columbia
 - **Entry Type**: Boat dive
-- **Site Type**: Reef
-- **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-
-## Marine Life
-
-The wreck structure supports a dense invertebrate community: juvenile Puget Sound king crabs (bright red), frosted nudibranchs, decorator crabs, orange social tunicates, cup corals, feather stars, and swimming scallops colonise the hull and propeller. Lingcod, cabezon, and rockfish shelter in the lee of the wreck and along the adjacent Virago Rock kelp line. Painted greenlings are frequently sighted in the shallow sections.
-
-## Dive Profile
-
-Depth: 10–15 m (33–49 ft) at the main wreck site. The broken vessel rests inverted on a shallow ledge; the bow section was flipped upright by a 1993 storm. The propeller and stern sections offer photogenic subject matter in the 12–15 m range. Adjacent rock terrain extends shallower for decompression stops or end-of-dive exploration.
+- **Site Type**: Wreck dive
+- **Difficulty Level**: Advanced
+- **Maximum Depth**: 15 meters
 
 ## Wreck History
 
-The *Point Grey* was a 32-metre (105 ft) steel steam tug built in 1911 at Wallace Shipyards, North Vancouver. On 26 February 1949 the vessel struck the then-unmarked Virago Rock while towing railway cars through Porlier Pass in thick fog; a following barge then rammed the stricken tug, forcing it further onto the reef. The wreck remained perched on the rock until the early 1960s, when a storm rolled the hull over and it slipped underwater. Strong currents broke the vessel in two in February 1993, flipping the bow section right-side up. The site carries an Underwater Archaeological Society of BC heritage plaque.
+The Point Grey was built in 1911. In February 1949, while towing railway cars in thick fog, she struck Virago Rock, and the barge in tow then rammed her from behind, pushing her higher onto the rocks. The tug stayed perched there for more than a decade before rolling over and sinking; accounts place this in a storm in the early 1960s, with one giving the year as 1963. X-Ray Mag reports that storms in February 1993 broke the wreck in two and turned the bow section upright.
+
+## Marine Life
+
+A dive report from the wreck describes juvenile Puget Sound king crabs, orange social tunicates, cup corals, yellow zoanthids, frosted nudibranchs, painted greenlings and decorator crabs around the propeller, with white plumose anemones, feather stars and swimming scallops on the collapsed hull ribs. The same report notes lingcod and cabezon sheltering in the wreckage, sponges on the hull plates, and rockfish in the nearby kelp.
+
+## Dive Profile
+
+The wreck lies in roughly 10-15 m (33-49 ft) of water, with the hull upside down and the propeller still attached. The kelp on the rock can be used for a safety stop.
 
 ## Entry and Exit
 
-Boat dive only. Porlier Pass currents run 4–9 knots and can form overfalls and whirlpools, particularly at the northern entrance. Dive only at slack water — the window is short and the timing must be precise. A knowledgeable local skipper is essential. Day-charter operators run from Thetis Island and the Chemainus area.
-
-## Tips and Recommendations
-
-Time the dive to coincide with both the slack and calm surface conditions; the site is exposed and chop can develop quickly in Trincomali Channel. Wide-angle setups work well for the propeller and hull sections; a macro lens captures the nudibranchs and cup corals on the plating. Visibility on autumn days can reach 12 m (40 ft), enough to see most of the hull length. The area offers eight further dive sites including additional wrecks and wall dives in Porlier Pass.
+Boat dive only. Porlier Pass has tidal streams of around 8-9 knots, so the wreck is dived at slack water.
 
 ## Safety Considerations
 
-Strong and unpredictable current is the primary hazard. Even at slack, residual flow can be felt. Cold water (8–12 °C), drysuit required. Depths are within recreational limits but current conditions dictate all dive planning.
+- Strong tidal current is the main hazard; time the dive for slack water with a skipper who knows the pass.
+- Watch for boat traffic in the pass and carry a surface marker buoy.
+- The water is cold; use appropriate exposure protection.
+- Do not enter the wreck without wreck-penetration training and equipment.
 
 ---
-*Sources: [X-Ray Mag — Thetis Island](https://xray-mag.com/content/thetis-island), [UASBC — Porlier Pass Tug Point Grey](https://uasbc.com/exploration-dive-trips/porlier-pass-tug-point-grey), [Nautilus Liveaboards — Porlier Pass](https://nautilusliveaboards.com/2007/06/12/diving-porlier-pass-in-the-gulf-islands/). Last updated 2026-05-17.*
+*Sources: [X-Ray Mag — Thetis Island](https://xray-mag.com/content/thetis-island), [BC Marine Trails — Galiano Island](https://www.bcmarinetrails.org/galiano-islands-dionisio-provincial-park/), [Cheryl Young — Divers in B.C.](https://cherylyoung.wordpress.com/2010/06/30/divers-in-b-c-get-to-explore-locations-boat-wrecks-and-ocean-life-rarely-visited-by-humans/). Last updated 2026-12-25.*

@@ -13,50 +13,27 @@ addedBy: osm_import
 
 ## Shirt Tail Reef
 
-Shirt Tail Reef is a rocky reef dive site in the southern Gulf Islands area of British Columbia, Canada, sitting in the tidal channels of the Active Pass approaches.
+Shirt Tail Reef is a charted feature with no detailed dive description on record.
 
 ## Overview
 
-Shirt Tail Reef lies in the complex of reefs and shoals east of the Gulf Islands in channels leading toward Active Pass, one of BC's most tidal-influenced marine corridors. These channels are among the most productive in the southern BC coast, with tidal mixing delivering nutrients that support outstanding underwater life. Water temperature is 7–12°C, and visibility typically 6–12 metres. The reef is subject to moderate tidal flows, making timing important. The unusual name likely refers to the elongated shape of the reef when viewed on a navigation chart.
+No site-specific dive report describing Shirt Tail Reef was found. The depth, difficulty and site type shown below are unverified estimates; check charts and get local advice before planning a dive.
 
 ## Site Information
 
-- **Location**: Southern Gulf Islands channels, British Columbia, Canada
+- **Location**: Boundary Pass / Haro Strait region, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 6–12 metres
-- **Current**: Moderate; approach at or near slack
-- **Best Time**: July to October
 
 ## Marine Life
 
-No site-specific marine life reports were found for Shirt Tail Reef in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
-
-## Dive Profile
-
-Descend to the reef base and work along the structure at 12–18 metres, checking crevices and boulder piles for GPO and wolf eels. Spend significant time in the 8–12 metre zone where rockfish and lingcod concentrations are highest. Finish in the shallower kelp canopy for nudibranchs and safety stop. Total dive time 40–50 minutes at this depth.
-
-## Entry and Exit
-
-Boat access from Sidney or Mayne Island nearby. Caution around Active Pass approaches — commercial ferry traffic is heavy in these channels and vessel wash is significant. Stay well clear of the BC Ferries route and deploy SMBs conspicuously on ascent.
-
-## Tips and Recommendations
-
-- Active Pass ferry traffic creates wake — anchor well clear of the navigational lanes
-- Nudibranch diversity is outstanding — bring a macro lens or dual-system camera
-- Lingcod tend to be large and bold at this site; move slowly for close approaches
-- Late summer into autumn is optimal for visibility after summer plankton peaks
+No site-specific marine life reports were found for this site. The cold-water fauna of the region applies in general terms, but nothing has been confirmed at this particular location.
 
 ## Safety Considerations
 
-The Active Pass approaches see very heavy commercial and recreational vessel traffic. Surface safety is the critical consideration — always use a brightly coloured SMB and look around carefully before fully surfacing. Dive with an experienced boatperson who is familiar with the local traffic patterns.
-
-## Photography
-
-Nudibranchs are the standout macro subjects in this area — bring your best macro setup. Lingcod portraits are excellent — the large resident animals sit boldly. Wide-angle anemone wall images on the current-swept sides of the reef are highly rewarding.
+This is a cold-water dive: use suitable exposure protection, plan around tidal current, and mark your ascent in areas with boat traffic.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Shirt Tail Reef in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Description based on geographic data only. No site-specific sources found. Last updated 2026-12-25.*

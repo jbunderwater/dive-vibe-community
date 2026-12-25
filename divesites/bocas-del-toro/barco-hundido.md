@@ -13,54 +13,41 @@ addedBy: osm_import
 
 # Barco Hundido
 
-An old car ferry deliberately sunk on the southwest side of Isla Colón to create an artificial reef, now colonised by coral and serving as an accessible shallow wreck dive in calm, sheltered Caribbean water.
+A ferry deliberately sunk off Isla Colón, now a coral- and sponge-covered artificial reef known locally as The Wreck or The Old Wreck.
 
 ## Overview
 
-Barco Hundido — "sunken ship" in Spanish — is an intentionally sunk car ferry lying upright on the sandy bottom at approximately 6–12 meters (20–40ft, per thevisitorpanama.info) on the southwest side of Isla Colón, the main island of the Bocas del Toro archipelago. The vessel was used to transport cars between the mainland and Isla Colón before being deliberately sunk to create an artificial reef and habitat for fish. On the 2026-07-19 re-audit, four independent, directly-quoted sources — bocasdiversparadise.com ("Sunken ferryboat since 1997"), travelingwithscubajay.com, bocasdivecenter.com, and tourismpanama.com ("Sunken ferry since 1997") — state the vessel was sunk in 1997. A minority of sources previously cited for an alternate ~2000 date could not be reconfirmed this pass (divescover.com was unreachable, HTTP 503; theblondeabroad.com's current text only says "11 years ago" relative to an undated article, giving no absolute year). Given the current weight of evidence, 1997 is treated as the better-supported date, though it remains operator-marketing-sourced rather than a primary historical record. Over the intervening decades, the wreck has been colonised by hard and soft corals, sponges, and encrusting organisms that have transformed it into a living reef structure.
+Barco Hundido ("sunken ship") is a ferry that was intentionally sunk as an artificial reef off Isla Colón. Sources disagree on the year: Traveling with Scuba Jay and Tourism Panama give 1997, Over the Water Rentals gives 1999, and Something in Her Ramblings gives 2000. No source consulted gives the vessel's original name, build date, length or tonnage.
 
-The site is sheltered and accessible year-round. The wreck rests upright, making exterior navigation straightforward. The protected inner bay position means calm conditions are the norm and visibility is typically adequate. Note: no vessel name, dimensions, or tonnage have been found in any source; the wreck's history is limited to its identification as an old car ferry sunk to create an artificial reef. Interior penetration is not recommended due to confined spaces and silt accumulation.
+Reported depths also vary: The Visitor Panama gives about 6-12 m, Girls that Scuba 8-10 m, The Blonde Abroad 12 m, Tourism Panama a 14 m maximum, and Traveling with Scuba Jay about 15 m.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 6–12 m (sources vary; some report up to ~15 m) |
+| Depth Range | about 6-12 m (some sources report up to 15 m) |
 | Difficulty | Beginner |
 | Entry Type | Boat |
 | Site Type | Wreck |
-| Visibility | 12–18 m |
-| Current | Light |
-| Water Temp | 28–30°C |
 
 ## Marine Life
 
-Confirmed species sighted at this wreck by multiple independent sources: a nurse shark regularly seen underneath the rear of the ship, especially on night dives; schools of snapper, sergeant major, blue tang, jackfish, and grunts schooling around the hull; large snappers and groupers in the Captain's Quarters section; seahorses recorded within the wreck structure; squids and octopuses documented by Bocas Dive Center. Hogfish are mentioned by Bocas Dive Center. The encrusted exterior surfaces support sponges and encrusting corals.
+Reported at the wreck:
 
-## Dive Profile
-
-Descent from the boat to the wreck at 8–12 meters. The upright wreck position allows circumnavigation of the exterior at a comfortable depth. The maximum depth of 12 meters allows generous bottom time. Total dive: 50–60 minutes.
-
-## Entry and Exit
-
-Boat dive from operators based on Isla Colón. The southwest side of Isla Colón is accessible from Bocas Town. The sheltered bay environment means conditions are almost always calm. Night diving at Barco Hundido is reported to be productive.
+- Large snappers and groupers near the old captain's quarters (The Visitor Panama)
+- Seahorses (Traveling with Scuba Jay, Tourism Panama, Girls that Scuba)
+- Crabs, shrimp and pufferfish (Tourism Panama)
+- Squid and octopus (Bocas Dive Center)
+- Hogfish and nurse shark (Tropical Arts)
+- Corals and sponges covering the hull
 
 ## Tips and Recommendations
 
-Carry a torch for the wreck's shaded structural sections where fish and invertebrates shelter. Do not penetrate the interior without wreck diving training. The site is an excellent choice for a second dive after one of the outer reef sites — the shallow, calm conditions provide a contrast. Night dives are recommended for nocturnal species activity on the wreck surface.
+The site is also dived at night, when bioluminescence is reported.
 
 ## Safety Considerations
 
-Interior structural sections should not be penetrated without wreck diving training and adequate equipment. The enclosed bay environment can produce reduced visibility after heavy rain. Maintain careful buoyancy near the hull to avoid silt disturbance. DSMB recommended.
-
-## Photography
-
-The wreck in warm, clear water makes for accessible wide-angle wreck photography. Schools of snapper and grunt around the superstructure create strong compositional elements. Christmas tree worm colonies on the hull are excellent macro subjects.
-
-## Additional Resources
-
-- Multiple dive operators on Isla Colón offer wreck dives to Barco Hundido
-- The wreck is in sheltered inner waters, accessible year-round
+Do not penetrate the wreck without wreck diving training and appropriate equipment. Keep good buoyancy to avoid stirring up silt.
 
 ---
-*Sources: [Traveling with Scuba Jay - Panama Dive Guide](https://travelingwithscubajay.com/the-ultimate-guide-to-scuba-diving-in-panama/), [The Visitor Panama - The Old Wreck](http://www.thevisitorpanama.info/eng/2024/10/19/the-old-wreck-an-amazing-site-to-dive-in-the-bocas-del-toro-archipelago/), [Bocas Divers Paradise - Dive Sites](https://bocasdiversparadise.com/2024/07/02/what-are-the-dive-sites-like-in-bocas-del-toro/), [Bocas Dive Center - Best Dive Sites](https://bocasdivecenter.com/best-dive-sites/), [Tourism Panama - Bocas del Toro Dive Sites](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/). Last updated 2026-07-19.*
+*Sources: [The Visitor Panama](http://www.thevisitorpanama.info/eng/2024/10/19/the-old-wreck-an-amazing-site-to-dive-in-the-bocas-del-toro-archipelago/), [Traveling with Scuba Jay](https://travelingwithscubajay.com/the-ultimate-guide-to-scuba-diving-in-panama/), [Tourism Panama](https://www.tourismpanama.com/blog/post/bocas-del-toro-top-scuba-diving-and-snorkeling-sites/), [Bocas Dive Center](https://bocasdivecenter.com/best-dive-sites/), [Tropical Arts](https://tropicalartsbocas.com/dive-spots/), [Girls that Scuba](https://www.girlsthatscuba.com/panama-scuba-diving/), [The Blonde Abroad](https://www.theblondeabroad.com/diving-in-bocas-del-toro/), [Over the Water Rentals](https://overthewaterrentals.com/diving-in-bocas-del-toro.html), [Something in Her Ramblings](https://somethinginherramblings.com/scuba-diving-in-bocas-del-toro-panama/). Last updated 2026-12-25.*

@@ -13,51 +13,39 @@ addedBy: jbunderwater_ai
 
 # Soft Coral Garden (unmarked site)
 
-*An unmarked "dive like a local" site on the far southern Bonaire coast — named for a soft coral community on the southern fringing reef, not on the official BNMP marker system.*
+*An unmarked shore site near the southern end of Bonaire.*
 
 ## Overview
 
-Soft Coral Garden is an unmarked dive site on Bonaire's southern west coast, between Sweet Dreams and the Red Slave area. The name references a soft coral community on this section of the fringing reef. Like the other unmarked southern sites in this cluster (Yellow Hut, Hidden Beach), it does not appear in the official BNMP numbered-marker system or on standard tourist dive-site maps. It is a "dive like a local" site known primarily to experienced local divers and repeat visitors to the southern coast. The intermediate difficulty reflects the exposed southwest location.
+Soft Coral Garden is one of a group of unmarked southern sites without yellow marker stones. It is named as a local dive spot, but the sources consulted give no description of its underwater features or depth.
 
 ## Site Information
 
-- **Location**: Far southern Bonaire, southwest coast
+- **Location**: Southwest coast south of Sweet Dreams, north of Hidden Beach
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 25 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate
-- **Best Time**: Morning
 
 ## Marine Life
 
-Soft corals and gorgonians on the southern fringing reef. Specific species unconfirmed from independent sources.
+Bonaire's regional reef fauna applies, but no site-specific marine-life reports were found.
 
 ## Dive Profile
 
-Shore entry to a reef slope. The soft coral community is presumably in the shallower part of the reef (5–15 metres range), consistent with good light penetration for soft coral growth.
+No sourced dive profile was found for this site.
 
 ## Entry and Exit
 
-Shore entry from the southern coastal road. Not marked with a BNMP yellow stone. Exit at the same point.
+Shore entry. Counting from Sweet Dreams, take the first road to the sea past the first paved pullout.
 
 ## Tips
 
-- Local knowledge helpful for locating the entry
-- Best combined with nearby official sites
+- Go with a guide or someone who knows the entry
 
 ## Safety
 
-Southwest exposure. Intermediate conditions. Carry an SMB.
-
-## Photography
-
-The soft coral community would be a primary photographic subject if conditions are right.
-
-## Nearby Sites
-
-Sweet Dreams and Red Slave are nearby to the south. Yellow Hut and Hidden Beach are adjacent unmarked sites.
+Waves can make entry and exit difficult; assess conditions before getting in.
 
 ---
-*Unmarked "dive like a local" site on the southern west coast between Sweet Dreams and Red Slave; not on the official BNMP yellow-stone marker system. [4 Wheel Diving – Dive Like a Local](https://4wheeldiving.com/tours/dive-like-a-local/) confirms Soft Coral Garden as a real, named unmarked site (alongside Hidden Beach and Yellow Hut) but gives no depth or marine-life specifics. The previously-cited kasdivi.com beach guide now redirects to an unrelated domain and has been removed as a source. Last updated 2026-07-19.*
+*Sources: [4 Wheel Diving](http://4wheeldiving.com/tours/dive-like-a-local/), [TropicalSnorkeling](https://www.tropicalsnorkeling.com/snorkeling-chocogo/). Last updated 2026-12-25.*

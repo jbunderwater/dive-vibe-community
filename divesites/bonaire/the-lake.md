@@ -3,7 +3,7 @@ name: The Lake
 lat: 12.1071283
 lng: -68.29
 difficulty: Beginner
-maxDepth: 27
+maxDepth: 30
 entryType: shore
 siteType: reef
 ref: 
@@ -13,50 +13,41 @@ addedBy: jbunderwater_ai
 
 # The Lake
 
-*A calm central Bonaire shore reef near the Punt Vierkant–Angel City area — beginner-friendly conditions and a gradual slope to 27 metres.*
+*A double-reef shore dive with a broad sand strip, gorgonians in the shallows and schooling fish.*
 
 ## Overview
 
-The Lake is a central-south Bonaire shore site on the west coast near Angel City and the Hilma Hooker area. The site offers the easy conditions and gradual reef profile typical of this stretch, with calm water and straightforward access from shore.
+The Lake (marked site BNMP #42) is a double-reef site: two reefs separated by a wide band of sand, the 'lake' that gives it its name. InfoBonaire highlights the gorgonians in the shallows and circling schools of reef fish. Published maximum depths range from about 30 metres (InfoBonaire) to 35–40 metres (Bonaire.com, Duikersgids).
 
 ## Site Information
 
-- **Location**: Central-south Bonaire, west coast near Angel City
+- **Location**: Southern Bonaire west coast
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 27 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning
+- **Maximum Depth**: 30 meters
+- **Current**: Limited
 
 ## Marine Life
 
-Parrotfish, angelfish, grunts, snapper, groupers, and moray eels. Turtles are seen along this stretch of coast.
+Schools of reef fish and gorgonians are the features InfoBonaire describes. Bonaire.com also reports parrotfish, green turtles, tarpon, spotted moray eels, seahorses and trumpetfish.
 
 ## Dive Profile
 
-Shore entry and gradual slope to 27 metres. Most life in the 8–20 metre range.
+Swim out to the first reef, then cross the sand to the second. The second reef is relatively deep, so visit it early in the dive.
 
 ## Entry and Exit
 
-Shore entry from roadside. Exit at the same point.
+Shore or boat. Entry from the beach is rocky and the swim to the reef is long.
 
 ## Tips
 
-- Convenient for combining with Angel City and Hilma Hooker as part of a southern day
+- Wear dive boots
+- Watch for pleasure craft and carry a surface marker buoy
 
 ## Safety
 
-Easy conditions. Standard precautions.
-
-## Photography
-
-Standard central Bonaire reef photography.
-
-## Nearby Sites
-
-Angel City is to the north. Punt Vierkant is nearby. Hilma Hooker is to the south.
+Plan gas for the long swim back across the sand.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – The Lake](https://www.divers-guide.com/en/the-lake), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/the-lake/), [Bonaire.com](https://bonaire.com/en/dive-sites/the-lake/), [Duikersgids](https://www.duikersgids.nl/en/the-lake). Last updated 2026-12-25.*

@@ -3,7 +3,7 @@ name: Salt City
 lat: 12.079695
 lng: -68.2806859
 difficulty: Intermediate
-maxDepth: 25
+maxDepth: 40
 entryType: shore
 siteType: reef
 ref: 
@@ -13,50 +13,41 @@ addedBy: jbunderwater_ai
 
 # Salt City
 
-*A southern Bonaire fringing reef near the salt flats — between Invisibles and Jeannie's Glory, with intermediate depth and the healthy reef typical of the southern dive belt.*
+*A shore-accessible double reef with sand channels, just beyond Salt Pier.*
 
 ## Overview
 
-Salt City is a southern Bonaire shore site on the west coast near the salt production facilities that give much of this coastline its character. The site offers intermediate-depth fringing reef diving between the Invisibles to the north and Jeannie's Glory to the south, with the healthy coral cover and steady fish diversity that characterises this stretch of the Bonaire National Marine Park.
+Salt City (BNMP #50), also called Salina Abou, alternates between sandbars and coral reef and is named for its proximity to the salt works.
 
 ## Site Information
 
-- **Location**: Southern Bonaire, west coast near the salt flats
+- **Location**: EEG Boulevard, the first site after Salt Pier (BNMP #50)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 25 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate
-- **Best Time**: Morning
+- **Maximum Depth**: 40 meters
+- **Typical Visibility**: 15-30 meters
+- **Current**: Limited to medium
 
 ## Marine Life
 
-Parrotfish, angelfish, grunts, snapper, and groupers. Turtles seen along the coast. Moray eels in reef crevices.
+Sources report stingrays on the sandbar between the two reefs, green moray eels, gray triggerfish, shrimp, blennies, gobies and green turtles grazing on seagrass in the shallows.
 
 ## Dive Profile
 
-Shore entry and gradual reef slope to 25 metres. Most activity in the 8–20 metre range.
+Sandy shallows lead to the first reef, then a sandbar and the second reef. The listed maximum depth is 40 meters.
 
 ## Entry and Exit
 
-Shore entry from roadside. Exit at the same point.
+Shore entry. Exiting can be awkward; leave the water at the first large rock before Salt Pier.
 
 ## Tips
 
-- Good addition to a southern day touring Invisibles, Jeannie's Glory, and Alice in Wonderland
+- Look for stingrays on the sandbar
 
 ## Safety
 
-Intermediate depth. Light to moderate current possible. Standard precautions.
-
-## Photography
-
-Standard southern Bonaire reef photography.
-
-## Nearby Sites
-
-Invisibles is to the north. Jeannie's Glory is to the south. The Rock is also nearby.
+Beginners should not go to the second reef, which is deep and takes navigation.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [PADI – Bonaire Sites](https://www.padi.com/dive-site/bonaire/), [Divers-Guide](https://www.divers-guide.com/en/bonaire). Last updated 2026-05-24.*
+*Sources: [Divers Guide](https://www.divers-guide.com/en/salt-city), [Bonaire.com](https://bonaire.com/en/dive-sites/salt-city/), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

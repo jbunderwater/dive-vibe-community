@@ -13,51 +13,42 @@ addedBy: jbunderwater_ai
 
 # 18th Palm
 
-*A central Bonaire fringing reef named for a row of palm trees marking the shore entry — an easy beginner dive in the busy central dive belt.*
+*The Plaza Resort house reef, where the southern double reef begins.*
 
 ## Overview
 
-18th Palm (BNMP #34) is a central west coast shore dive named for the palm trees visible from the road that mark the entry point. It lies in the busy stretch of diving between Calabas Reef and Windsock, offering typical central Bonaire fringing reef conditions: easy entry, calm water, and a gradual reef slope. The site is well-suited to beginner divers and those wanting a relaxed, uncomplicated dive.
+18th Palm, or Eighteen Palms (InfoBonaire: marked site BNMP #35), lies in front of the Lieutenant Governor's house, whose garden has the palms that give the site its name. Travelling south, this is where the reef first splits into a double reef, with a sand channel near shore and an outer reef. InfoBonaire gives 6–25 metres; Bonaire.com describes depths beyond 30 metres.
 
 ## Site Information
 
-- **Location**: Central Bonaire, BNMP Site #34
+- **Location**: Plaza Resort area, south of Kralendijk
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 25 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning to afternoon
+- **Typical Visibility**: About 10–30 metres
+- **Current**: Weak
 
 ## Marine Life
 
-Central Bonaire reef species: parrotfish, grunts, angelfish, snapper, and groupers. Turtles seen along the coast. Moray eels in reef crevices.
+Southern stingrays and spotted eagle rays are often seen on the sand, and tarpon have been seen resting here by day. Bonaire.com also reports barracuda, frogfish, octopus, moray eels and seahorses.
 
 ## Dive Profile
 
-Entry over sand/shore and gradual swim to the reef. Reef begins within a short swim and slopes to 25 metres. A relaxed out-and-back profile.
+Explore the inner reef, or cross the sand channel to the outer reef.
 
 ## Entry and Exit
 
-Shore entry from the pull-off near the palm trees. Exit at the same point.
+Shore entry over sand from the resort's northwest entrance.
 
 ## Tips
 
-- The palm trees make this entry easy to identify from the coastal road
-- Good between-sites dive when touring the central corridor
+- InfoBonaire calls it an excellent site for beginning divers
+- Non-guests may need a resort day pass
 
 ## Safety
 
-Easy conditions. Standard shore-dive precautions.
-
-## Photography
-
-Standard reef photography in good visibility.
-
-## Nearby Sites
-
-Calabas Reef (Divi Flamingo house reef) is to the south. Windsock is nearby to the north. Bachelor's Beach is also close.
+Track depth on the outer reef.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/eighteen-palms/), [Bonaire.com](https://bonaire.com/en/dive-sites/eighteenth-palm/), [Plaza Resort Bonaire](https://plazaresortbonaire.com/en/water/house-reef-eighteen-palms). Last updated 2026-12-25.*
