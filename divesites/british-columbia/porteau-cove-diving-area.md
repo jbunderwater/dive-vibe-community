@@ -5,7 +5,7 @@ lng: -123.2351748
 difficulty: Intermediate
 maxDepth: 18
 entryType: shore
-siteType: muck
+siteType: wreck
 ref: null
 osmId: 12589864608
 addedBy: osm_import
@@ -13,101 +13,47 @@ addedBy: osm_import
 
 ## Porteau Cove Diving Area
 
-Porteau Cove Provincial Park is a premier shore diving destination in Howe Sound featuring multiple shipwrecks, artificial reef structures, and excellent training conditions for divers of all levels.
+Porteau Cove Provincial Park is a Howe Sound shore dive with buoyed artificial reefs and sunken vessels.
 
 ## Overview
 
-Porteau Cove is located on the east side of Howe Sound, 24 km north of Horseshoe Bay and 40 km north of Vancouver alongside Highway 99. The 14-hectare provincial marine park provides excellent shore access with professional facilities and a diversity of wrecks and artificial structures. The site is managed by BC Parks and serves as both a recreational destination and professional diving training facility. Visibility is best in winter (up to 14m) but varies seasonally. The site gently slopes to approximately 18m at the deepest point.
+Reefs of tires, concrete pipe and blocks and steel beams sit alongside several scuttled vessels. The park gives diving depths of about 6 to 18 m, with yellow marker buoys and a dive float over the shallower features.
 
 ## Site Information
 
-- **Location**: Howe Sound, Porteau Peninsula, British Columbia
+- **Location**: Porteau Cove Provincial Park, Howe Sound, British Columbia
 - **Entry Type**: Shore entry
-- **Site Type**: Muck dive
+- **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Water Temperature**: 8-12°C (cold water diving required)
 
-## Featured Wrecks
+## Features
 
-**The Granthall** (primary attraction)
-- 28-meter steel tug
-- Scuttled March 11, 1992
-- Depth: 10-15 meters
-- Ideal for novice divers due to shallow depth and intact structure
-- Heavily encrusted with anemones and decorator crabs
-- Easily explored without penetration training
-
-**The Nakaya**
-- Located in 20-30 meter depths
-- Advanced state of decomposition
-- Lies partially outside park boundary
-- Accessible for experienced divers only
-
-**Centennial Wreck**
-- Part of artificial reef network
-- Densely populated with anemones
-- Shallow to moderate depth
-
-## Artificial Reef Structures
-
-Multiple artificial reef structures were positioned in the 1980s-90s to create a diverse, park-like diving environment:
-- Concrete block reefs
-- Jungle gym structures
-- Rocky outcrops
-- Creating excellent habitat for kelp and marine life
+- **Granthall**: 28 m steel tug built at Montreal in 1928, scuttled 11 March 1992 in 10-15 m.
+- **Centennial III**: 11 m steel dredge tender, scuttled 28 November 1991 in 15 m.
+- **McCall Reef**: 15 m ferrocement sailboat hull, placed with the Centennial III.
+- **Nakaya**: 41 m wooden former minesweeper (HMCS Cordova), scuttled 3 August 1985 (also recorded as 1986). Much deteriorated; the stern is at about 18 m and the bow at 30 m, deeper than the main park range.
+- **Cape Spruce**: 34 m wooden vessel scuttled in 1980 in 10 m; only metal parts remain.
+- **Reefs**: tire reef (1971), concrete pipe reef with the "Leaning Tower of Porteau", concrete block reef (1980) and the H-beam "Jungle Gym" (1990).
 
 ## Marine Life
 
-The site supports diverse marine communities:
-- Anemones (abundant on wrecks)
-- Decorator crabs
-- Wolf eels
-- Lingcod
-- Rockfish (multiple species)
-- Giant Pacific octopus
-- Sea urchins
-- Kelp and marine vegetation
-- Seasonal nudibranchs
+Reported on the Porteau reefs and wrecks: plumose anemones, lingcod, rockfish, gobies, striped and pile perch, tube-snouts, shiner perch, decorator crabs, nudibranchs, tunicates, bryozoans, crinoids, brittle stars and giant Pacific octopus. Wolf eels are mentioned in some accounts but not reliably.
 
 ## Dive Profile
 
-Intermediate (cold-water OW certified): Start on the Granthall in 10–15 m, explore external features and access cutaways, 20–30 minutes. Cold water (8–12°C) and low visibility make this site Intermediate as a minimum — this is not a beginner site despite shallow depth.
-
-Advanced: Explore the deeper tire reef and Centennial III dredge tender (15–18 m), navigate between structures, plan 40–50 minute dives. Penetration of the Granthall requires wreck training.
+The Granthall is shallow and suitable for exploring from outside. The concrete block reef lies just to its south. Plan any visit to the Nakaya as a deeper dive.
 
 ## Entry and Exit
 
-A concrete stairway provides direct water access. Entry best during high tide (easier stairway access). At low tide, significant walking distance over rocks. Diver facilities include:
-- Change room with showers
-- Picnic tables for gear setup/breakdown
-- Diver shower (top of stairway)
-- Large parking lot
-- Nearby campground
-- Ferry dock alternative access
-
-## Tips and Recommendations
-
-- Time entry for high tide if possible
-- Check winter for best visibility (up to 14m)
-- Newly certified divers should start on the Granthall (10-15m, easy external navigation) but cold water demands proper drysuit training
-- Winter visibility can reach 14 meters—excellent for photography
-- Summer plankton/algae can reduce visibility significantly
-- The park-like arrangement allows structured progression through depths
-- Excellent site for training due to varied terrain and controlled conditions
+Shore entry at Porteau Cove, with steps from the main parking lot to the water. Boat diving is not allowed within the park boundary. Facilities include a divers' change room and an outdoor shower (seasonal).
 
 ## Safety Considerations
 
-This is an Intermediate site suitable for trained recreational divers:
-- Cold water (8-12°C) requires proper thermal protection
-- Entry can be challenging at low tide
-- Surge and surge zone hazards near shore
-- The Granthall has ARSBC-designed access cutaways; exterior exploration is accessible to Advanced OW divers, but wreck penetration requires proper wreck diving training regardless
-- The Nakaya lies partially outside park boundary; respect boundaries
-- Always dive with a buddy
-- Use surface marker buoy for boat communication
-- Plan air management carefully for multi-structure dives
-- Carry proper signaling devices
+- BC Parks instructs divers not to enter the sunken vessels.
+- Tides and strong currents can change quickly; strong west or north winds are a reason to postpone.
+- Cold water: a drysuit or thick wetsuit is needed.
+- Do not take or disturb marine life.
 
 ---
-*Sources: [DAN — Howe Sound](https://dan.org/alert-diver/article/howe-sound/), [Just Gotta Dive — Porteau Cove](https://www.justgottadive.com/dive_resources/travel_articles/diving-porteau-cove-provincial-park-reefs-wrecks-and-more), [Cold Ocean Diver — Porteau Cove](https://coldoceandiver.ca/porteau-cove), [ARSBC — Porteau Wrecks and Reefs](https://artificialreefsocietybc.ca/uploads/6/9/3/9/69390363/porteau_wrecks_and_reefs_2013.pdf). Last updated 2026-05-18.*
+*Sources: [BC Parks: Porteau Cove](https://bcparks.ca/porteau-cove-park), [Artificial Reef Society of BC: Wrecks and Reefs of Porteau Cove](https://artificialreefsocietybc.ca/uploads/6/9/3/9/69390363/porteau_wrecks_and_reefs_2013.pdf), [Fisheries and Oceans Canada: artificial reef review](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/324843.pdf), [Porteau Cove Provincial Park guide and dive map](https://www.exploresquamish.com/site/assets/files/21794/porteau.pdf), [DAN Alert Diver: Howe Sound](https://dan.org/alert-diver/article/howe-sound/), [ScubaBoard: Porteau Cove dive report](https://scubaboard.com/community/threads/porteau-cove-bc-dive-report.286796). Last updated 2026-12-25.*

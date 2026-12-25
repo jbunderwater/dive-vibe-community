@@ -10,12 +10,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "wikipedia.org,divebvi.com,bvi-dive-map.com,bviscuba.org,sailcaribbeandivers.com",
+    "validation_source": "wikipedia.org,scubadiving.com,sailcaribbeandivers.com,bviscuba.org,divebvi.com,bluewaterdiversbvi.com,bvi-dive-map.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "310 ft (94 m) long, 40 ft beam, 2,738 GRT. Built Millwall Iron Works, launched February 1865. Sank 29 October 1867 in San Narciso Hurricane. Of ~145 aboard, 25 survived. Bow at 24m, stern at 6-15m. BVI National Marine Park since 1980.",
-      "last_qa_date": "2026-07-23"
+      "notes": "310 ft (94 m), 40 ft beam, 2,738 GRT; Millwall Iron Works, 1865. Sank 29 Oct 1867 (San Narciso Hurricane). Casualty figures conflict: Wikipedia 123 killed / ~25 survivors of ~145; Scuba Diving 23 survivors. Master Captain Woolley. National park 1980. Bow ~24 m, stern ~9-11 m, max 26 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -24,17 +24,17 @@
     "lon": -64.5167,
     "osm_id": null,
     "osm_type": null,
-    "depth": 35,
+    "depth": 18,
     "site_type": "pinnacle",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,bluewaterdiversbvi.com,divebvi.com",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,sailcaribbeandivers.com,bluewaterdiversbvi.com,divein.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Four rocky pinnacles rising above sea surface. Site type updated from reef to pinnacle - confirmed by multiple operators. Depth corrected: best diving 5-20m, base to 35m. Strong currents possible.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Four pinnacles near Norman Island. Max depth 15-18 m in most operator sources (~20 m per ScubaBoard/Wikivoyage); previous 35 m figure unsupported. East-side cave with glassy sweepers; shallow pool.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -43,17 +43,17 @@
     "lon": -64.6167,
     "osm_id": null,
     "osm_type": null,
-    "depth": 9,
+    "depth": 15,
     "site_type": "cave",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,divebvi.com,bviscuba.org,sailcaribbeandivers.com",
+    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,yachtwarriors.com,otlcharters.com,charterguru.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Three water-level caves at Norman Island. Cavern environment (not true cave). Popular for snorkeling and shallow diving. Protected national park.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Sea-level caves, Norman Island; described as a snorkel site by BVI Dive Map and Sail Caribbean Divers. Cave count 2-4 (most say 3). Depth 49 ft per BVI Dive Map only.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -67,12 +67,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,scubaboard.com,divebvi.com",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,sailcaribbeandivers.com,bluewaterdiversbvi.com,scubaboard.com,wikivoyage.org",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Offshore pinnacle 1.5km SE of Norman Island. Depths 6-31m. Craggy top with fire coral. Pelagic fish. ScubaBoard confirms as deep pinnacle accessible at various levels.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Open-water pinnacle 1.5 mi SE of Norman Island (not Salt/Cooper channel). Max depth conflicts 21-33 m. Fire coral top, sink hole, gorgonian wall.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -86,12 +86,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,scubaboard.com,divebvi.com",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,sailcaribbeandivers.com,bluewaterdiversbvi.com,scubadiving.com,divein.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Shallow pinnacle between Salt Island and Dead Chest Island. Rises from 20m to 4m below surface. Strong currents. Complex tunnels, overhangs, undercuts. Lobsters abundant. Weather-dependent.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Twin fire-coral peaks between Dead Chest and Salt Island, plateau ~11-12 m, top ~5 m, base ~18-20 m (some sources to 27 m). Weather dependent.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -103,14 +103,14 @@
     "depth": 21,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Beginner",
+    "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com,scubadiving.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "SW side of Ginger Island. Spur and groove reef 11-21m. Huge mushroom-shaped coral heads. Eagle rays, stingrays, turtles, reef sharks common. Visibility often 30m+. Easy navigation.",
-      "last_qa_date": "2026-05-20"
+      "notes": "South side of Ginger Island. Spur-and-groove reef with mushroom-shaped coral heads; depth 9-23 m across sources.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -124,14 +124,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bviscuba.org,bviwreckweek.com,bvi-dive-map.com,islandrootscharters.com,reefsmartguides.com",
+    "validation_source": "reefsmartguides.com,bviscuba.org,islandrootscharters.com,divein.com,divebvi.com,sailcaribbeandivers.com,bvi-dive-map.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": [
-        "Five scuttled wrecks off Cooper Island: Marie L (90-ft cargo, 1991), Pat Rex (inter-island trader, 1995 - struck the Marie L while descending and the two now lie port-to-port per islandrootscharters.com), Beata (tugboat, 2000), Island Seal (cargo/container ship, grounded near Salt Island Aug 2006, capsized, later relocated to Wreck Alley as an artificial reef - reefsmartguides.com gives 2009 for this relocation). Depth conflict (re-audit 2026-07-23): bviscuba.org and bviwreckweek.com describe the site's overall depth range as 10-65ft (3-20m), while reefsmartguides.com and islandrootscharters.com report the wreck cluster itself sits on sand at 85-90ft (26-27m); our depth/difficulty fields follow the latter, more site-specific figures. Difficulty confirmed Advanced (islandrootscharters.com, bvidiving.com); note markdown Site Information table previously had a stale 'Intermediate' entry that contradicted frontmatter - corrected to Advanced."
-      ],
-      "last_qa_date": "2026-07-23"
+      "notes": "Four wrecks per most sources: Marie L (90 ft cargo, sunk 1991), Pat (trader, 1995), Beata (tug, 2000), Island Seal (grounded Aug 2006, relocated; 2009 per two sources). Depth conflicts 15-27.5 m. Vessel tonnage and build dates not found.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -140,17 +138,17 @@
     "lon": -64.3833,
     "osm_id": null,
     "osm_type": null,
-    "depth": 10,
+    "depth": 12,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,divescover.com,zubludiving.com,tripadvisor.com",
+    "validation_source": "dive-the-world.com,zubludiving.com,underwateratlas.com,sunsail.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Part of Horseshoe Reef - 18-mile barrier reef (4th largest globally). Nurse sharks, rays, turtles. Guided access only - We Be Divin' has exclusive access. Visibility excellent.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Horseshoe Reef, Anegada. Depth conflict: 5-12 m vs outer face 20-25 m. Anchoring prohibited; operator access rules reported inconsistently.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -159,17 +157,17 @@
     "lon": -64.4833,
     "osm_id": null,
     "osm_type": null,
-    "depth": 12,
+    "depth": 14,
     "site_type": "cave",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com,bvidiving.com",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com,divein.com,sunsail.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Vertical chimney swim-through 12m to 3-4m exit on reef top. Protected site. Cavern environment (not true cave). Sail Caribbean Divers confirms beginner-accessible.",
-      "last_qa_date": "2026-05-20"
+      "notes": "West side of Great Dog. Fish Bowl, archway, corridor and narrow slot between boulders. 5-14 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -178,17 +176,17 @@
     "lon": -64.5833,
     "osm_id": null,
     "osm_type": null,
-    "depth": 24,
+    "depth": 26,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Intermediate",
+    "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,divebvi.com,dive-the-world.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "East of Cooper Island. Ridge rises from 24m. Open water site with pillar corals, black corals, sea fans. Pelagic fish. Can have strong currents.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Ridge just east of Cooper Island (not Peter Island). 8-27 m; exposed, occasional strong current.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -202,12 +200,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,scubaboard.com,divebvi.com",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com,wikivoyage.org,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Three dramatic step walls on Ginger Island southwest: 12m, 20m, 29m. Tube sponges, sea fans, corals. ScubaBoard forum confirms this as terraced wall dive.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Stepped wall, SW Ginger Island; ledges to ~27-30 m. Sources describe it as relatively protected.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -221,12 +219,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,divescover.com,tripadvisor.com",
+    "validation_source": "",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Shallow reef site around Anegada. Part of Horseshoe Reef system. Requires local guide. Good for beginners in calm conditions.",
-      "last_qa_date": "2026-05-20"
+      "notes": "QA 2026-12-25: no site-specific source found for this site at Anegada; possible confusion with The Playground off Green Cay. Depth unverified. Needs human review.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -240,12 +238,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,divebvi.com,bvidiving.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,bluewaterdiversbvi.com,dive-the-world.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Southwest of Norman Island. Captivating canyons and ridges with gorgonians.",
-      "last_qa_date": "2026-07-23"
+      "notes": "SW Norman Island canyons. Depth conflicts 6-14 m, 9-24 m, 27 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -259,12 +257,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,sailcaribbeandivers.com,divebvi.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Northwestern tip of George Dog. Features ridges, archways, canyons with soft and pillar coral. Sail Caribbean Divers lists as beginner site (difficulty corrected from Intermediate).",
-      "last_qa_date": "2026-07-23"
+      "notes": "NW tip of George Dog. 3-15 m; surge; ratings novice to advanced across sources.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -278,12 +276,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,sailcaribbeandivers.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Between Norman Island and Peter Island. Two pinnacles in open water. One of the most exciting night dive sites in the BVI.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Open-water shoal off SW Peter Island; 18-21 m; described as ridge or two pinnacles. Rated intermediate to advanced.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -297,12 +295,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,bvidiving.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,yachtwarriors.com,guidetocaribbeanvacations.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "West side of Dead Chest Island. Multi-level formations with overhangs, caves, ridges, passages, and archways.",
-      "last_qa_date": "2026-07-23"
+      "notes": "West side of Dead Chest: archway, two caves, bowls and shallow maze. 5-17 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -314,14 +312,14 @@
     "depth": 21,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Intermediate",
+    "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com,justgottadive.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Northern side of Ginger Island in Sir Francis Drake Channel. Good for macro photography.",
-      "last_qa_date": "2026-07-23"
+      "notes": "North side of Ginger Island (= Alice's Backside / Ginger Patches). ~5-18 m (21 m per one source); usually calm.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -330,17 +328,17 @@
     "lon": -64.50017,
     "osm_id": null,
     "osm_type": null,
-    "depth": 15,
+    "depth": 18,
     "site_type": "wall",
     "entry_type": "boat",
-    "difficulty": "Advanced",
+    "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Hidden gem with fiery red wall and rocky formations covered with corals and sponges. Experiences big swells.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Eastern shore of Cooper Island; red wall; 6-18 m; swell-exposed. Rating conflicts novice/intermediate vs advanced.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -352,14 +350,14 @@
     "depth": 20,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Advanced",
+    "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com,moorings.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "West of West Dog Island. Underwater boulders resembling Bedrock. Rocky formations with ledges and crevices.",
-      "last_qa_date": "2026-07-23"
+      "notes": "West side of West Dog; boulders/ledges. Depth conflicts 3-15 m, 9-21 m, 20 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -368,7 +366,7 @@
     "lon": -64.47133,
     "osm_id": null,
     "osm_type": null,
-    "depth": 20,
+    "depth": 24,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -377,8 +375,8 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "South of Cooper Island. Relatively uncrowded. Good for underwater photography.",
-      "last_qa_date": "2026-07-23"
+      "notes": "SE tip of Cooper Island: gully, cliff, fissure, saddle. 18-24 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -387,17 +385,17 @@
     "lon": -64.560314,
     "osm_id": null,
     "osm_type": null,
-    "depth": 18,
+    "depth": 15,
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,sailcaribbeandivers.com,bluewaterdiversbvi.com,sunsail.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Near Dead Chest Island. Four gullies with canyons, walls, and a narrow cave. Bold yellow, red, orange, purple corals. Hawksbill turtles, nurse sharks.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Canyons off Dead Chest; arch into shallow pool. 3-15 m in most sources (18 m BVI Dive Map).",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -411,12 +409,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,boatbookings.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Near Mountain Point and Cow's Mouth. Stunning underwater caves and hills covered in corals and gorgonians.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Caves and coral hills. Location conflict (near Mountain Point vs off Ginger Island); maximum depth unverified.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -425,17 +423,17 @@
     "lon": -64.45835,
     "osm_id": null,
     "osm_type": null,
-    "depth": null,
+    "depth": 24,
     "site_type": "pinnacle",
     "entry_type": "boat",
-    "difficulty": "Beginner",
+    "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com,aggressor.com,aerialbvi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Southwestern BVI, 12 minutes from Spanish Town. Massive pinnacle with caves, canyons, ledges. Best in summer.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Pinnacle off Cockroach Island; to ~24 m; variable strong currents. Rated intermediate to advanced by most sources.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -449,12 +447,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Uninhabited islet. National park since 1974. Caves, ledges, rocky formations covered with colorful sponges and corals.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Western Seal Dog; caves and ledges; max 28 m (single source). Swell exposed.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -468,12 +466,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,yachtwarriors.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Northeast of Dead Chest Island. Brain, sheet, and star corals, large sea fans.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Only two site-specific sources found. Depth conflicts 11 m vs 15 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -487,12 +485,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Eastern side of Brewers Bay, northern Tortola. Isolated rocky formations on sandy bottom.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Only two site-specific sources found. Rating conflicts intermediate vs advanced.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -506,12 +504,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,dreamwrecks.com,divebvi.com,bviwreckweek.com,wikipedia.org",
+    "validation_source": "wikipedia.org,bvi-dive-map.com,dive-the-world.com,seamester.com,divein.com,virginislandsnewsonline.com,reefsmartguides.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Two sunken ships at Peter Island. The Fearless: USS Fearless (AMc-80), an Accentor-class coastal minesweeper, launched 18 Nov 1941, 98'5\" length, 275 tons displacement; sunk as a target in 1973, resting upright ~800 yards north of Great Harbour, Peter Island, at 24m (80ft). CORRECTION (2026-07-23 re-audit): dive-tourism sources widely repeat that the Fearless is a \"sister ship\" of Jacques Cousteau's RV Calypso, but this is not supported by primary naval records - Wikipedia's own RV Calypso entry documents it as a BYMS Mark 1 class motor minesweeper (139ft/42m, 294 GRT, built by Ballard Marine Railway Co., Seattle, laid down Aug 1941) with only one confirmed sister ship (USS YMS-328, later the yacht Wild Goose); the Fearless's own Wikipedia entry (Accentor-class, 98ft) does not mention Calypso at all. Treat the sister-ship claim as unverified local dive lore, not confirmed history. The Willy T: former floating bar, damaged by Hurricane Irma (Sept 2017), scuttled 7 August 2019 by Beyond the Reef nonprofit at Key Bay, Peter Island, landing upright between two coral heads; crow's nest ~10m (35ft), deck ~20m (65ft). Both wooden wrecks severely degraded - no penetration of Fearless.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Fearless: Wikipedia AMc-80, laid down 4 Aug 1941, launched 18 Nov 1941, 98 ft 5 in, 275 t, sunk as target 1973; conflicting accounts (1986; 2003 Errol Flynn schooner). Calypso sister claim not supported by vessel classes. Willy T: Irma 6 Sep 2017, sunk 7 Aug 2019 Key Bay.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -525,12 +523,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvidiving.com,bvi-dive-map.com,bviwreckweek.com,bviscuba.org",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,bviwreckweek.com,wikivoyage.org",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "136-foot inter-island cargo freighter built in Holland in 1950 for Scottish company. Sold to Captain Cosmos Sealey 1988. Grounded in storm (some sources say Hurricane Bertha July 1996), deliberately sunk August 1996 by BVI Dive Operators Association. Rests upright on sand at 29m (95ft), mastheads at 14m (45ft). Engine and most doors removed before sinking.",
-      "last_qa_date": "2026-07-23"
+      "notes": "136 ft freighter; built Holland 1950 (single source); aground after storm 1996; scuttled Aug 1996 by BVI Dive Operators Assoc. Seabed ~29 m, masts ~14 m. Tonnage not found.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -539,17 +537,17 @@
     "lon": -64.44454,
     "osm_id": null,
     "osm_type": null,
-    "depth": 9,
+    "depth": 11,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvidiving.com,bvi-dive-map.com,divebvi.com,aerialbvi.com,scubadiving.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Between The Baths and Spanish Town, Virgin Gorda. Rocky formations, small caves, granite boulders.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Fischer's Rocks, Virgin Gorda; boulders and grottos; 5-11 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -558,17 +556,17 @@
     "lon": -64.474143,
     "osm_id": null,
     "osm_type": null,
-    "depth": null,
+    "depth": 23,
     "site_type": "wall",
     "entry_type": "boat",
-    "difficulty": "Beginner",
+    "difficulty": "Intermediate",
     "validated": true,
     "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Next to Joe's Cave on West Dog, southwest tip closest to Scrub Island. Novice-level wall dive with low swell and low current.",
-      "last_qa_date": "2026-07-23"
+      "notes": "SW West Dog; canyon ~14 m, max 20-23 m. Ratings range novice to advanced.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -577,17 +575,17 @@
     "lon": -64.430764,
     "osm_id": null,
     "osm_type": null,
-    "depth": null,
+    "depth": 21,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com,sailcaribbeandivers.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Small islet northwest of Virgin Gorda in The Dogs group. Rocky formations with ledges and crevices. Open waters with strong currents.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Islet in The Dogs northwest of Virgin Gorda. Boulders, ledges, crevices, canyons and swim-throughs; exposed, current and swell. Seal Dogs dive descriptions give about 8-21 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -601,12 +599,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,zentacle.com,justgottadive.com,dive-the-world.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "1,500-foot-long wall on north side of Norman Island. Named after Spyglass Hill from Treasure Island.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Mini-wall on north side of Norman Island, about 6-18 m, sea fans and purple tube sponges. About 460 m long per BVI Dive Map.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -620,12 +618,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com,sailcaribbeandivers.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Between Cooper and Ginger Islands. Magnificent rocky formation with boulders densely populated by fish.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Exposed rock between Cooper and Ginger Islands. Ledges, huge boulders and canyons; sharks and pelagics. Calm-day dive, to 27 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -639,12 +637,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,caradonna.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Northwest side of Virgin Gorda near Mountain Point. Named after rock shaped like a cow's mouth. Great visibility.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Rock formation near Mountain Point, NW Virgin Gorda. Narrow cut and swim-throughs for experienced divers; high swell, surge in shallows.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -658,12 +656,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,jostvandykescuba.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Six miles west of Jost Van Dyke. National Park. Over 15 diving sites around the islands. Strict no-anchor policy.",
-      "last_qa_date": "2026-07-23"
+      "notes": "National Park island west of Jost Van Dyke; multiple dive moorings, no anchoring. Wall to about 30 m, black coral; listed max 50 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -677,12 +675,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com,justgottadive.com,zentacle.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "North of Virgin Gorda. Submerged pinnacle rising to 4 feet from surface with no marker buoy. Strong currents. Only suitable for experienced divers in calm weather.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Unbuoyed pinnacles north of Virgin Gorda, about 18-20 m rising to 1.2 m below surface. Current and swell; calm days only.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -696,12 +694,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com,sailcaribbeandivers.com,bluewaterdiversbvi.com,dive-the-world.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Near Wreck Alley. Massive underwater pinnacle resembling a thumb. Superior marine biodiversity. Sail Caribbean lists as Beginner/Intermediate site; difficulty corrected from Advanced.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Thumb-shaped pinnacle off Cooper Island near Wreck Alley, to about 18-24 m. Creole wrasse, tarpon, lobsters.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -715,12 +713,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com,luxuryyachtcharters.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "South of Guana Island with white sand beach. Aquarium-like waters with nice walls and smaller rocky formations.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Shallow site (about 9 m) on south side of Guana Island; small walls and caves; boat traffic in high season.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -734,12 +732,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Near Scrub Island. System of ledges at ~18m. Monitor open water for rays and sharks. Higher currents typical. Sail Caribbean confirms Advanced.",
-      "last_qa_date": "2026-07-23"
+      "notes": "NE corner of Scrub Island (distinct from Shark Point, Peter Island). Ledges about 18 m, small caves and canyons; current often runs away from boat.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -753,12 +751,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,aggressor.com,luxuryyachtcharters.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Near the RMS Rhone wreck. Magnificent colored reef with soft and hard corals. Can have currents.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Coral reef with rocky canyons next to the RMS Rhone, about 21 m; visibility better to the north.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -772,12 +770,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,justgottadive.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Less crowded site ideal for looping around schools of fish. Giant barrel sponges, golden zoanthids, crinoids, gorgonians.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Small seamount off Norman Island, sand at about 17 m. Gorgonians, sea fans, barrel sponges, two sand canyons at summit.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -791,12 +789,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com,sunchaserscuba.wordpress.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Northern side of George Dog. Eastern canyons, western ledges. Weather-dependent; best in summer.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Also called Ledges; north side of George Dog. Arch, ledges, canyons; stingray cleaning station on sand to about 21 m; calm-day dive.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -805,17 +803,17 @@
     "lon": -64.566493,
     "osm_id": null,
     "osm_type": null,
-    "depth": null,
+    "depth": 15,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,bvidiving.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,bluewaterdiversbvi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Uninhabited National Park between Salt and Peter Island. Three diving zones: Coral Gardens, Dead Chest Wall, and Painted Walls.",
-      "last_qa_date": "2026-05-20"
+      "notes": "National Park island between Salt and Peter Islands; zones include Coral Gardens, Painted Walls, Dead Chest West. Painted Walls about 9-15 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -829,12 +827,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com,sailcaribbeandivers.com,zentacle.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Eastern side of Salt Island near Cooper Island. Pillar coral formations. Near RMS Rhone. Sail Caribbean confirms beginner level.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Pinnacle breaking the surface off east Salt Island; pillar coral formations; about 13-15 m; current can be strong.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -848,12 +846,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,zentacle.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "South of Norman Island. Maze of ledges, canyons, and caverns with an open cave.",
-      "last_qa_date": "2026-07-23"
+      "notes": "South coast of Norman Island; ledges, canyons, grottoes and open cave; very exposed to swell.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -867,12 +865,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bluewaterdiversbvi.com,scubaboard.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "North of Norman Island near Pelican Island. Abundant corals, sponges, gorgonians.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Spur-and-groove reef with canyon off Pelican Island, 6-18 m; garden eels, nurse sharks.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -886,12 +884,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,zentacle.com,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "East of Little Harbour, Peter Island area. Deep water reef with moorings.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Reef at Great Harbour, Peter Island; stingray, night dives; afternoon fishing nets. Depth reports vary 4-24 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -905,12 +903,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,wikipedia.org,bvidiving.com,bviscuba.org",
+    "validation_source": "bvi-dive-map.com,en.wikipedia.org,scubadiving.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Features the anchor from the RMS Rhone, dragged around a coral head during the hurricane of 29 October 1867. Captain cut the chain to attempt escape. Anchor still wrapped around same coral head, covered in colorful coral growth.",
-      "last_qa_date": "2026-07-23"
+      "notes": "RMS Rhone anchor cut loose 29 Oct 1867, Great Harbour, Peter Island; chain around coral head. Depth unverified in sources.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -924,14 +922,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvidiving.com,bviscuba.org,dreamwrecks.com,bvi-dive-map.com,bviwreckweek.com",
+    "validation_source": "bvidiving.com,divebvi.com,dreamwrecks.com,bvi-dive-map.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": [
-        "246-foot refrigerator vessel (some sources report 240 feet - dreamwrecks.com; most sources including bviscuba.org, bvidiving.com, and bvi-dive-map.com report 246 feet; treat length as 240-246 ft / 73-75m) based in St. Maarten, serviced Japanese fishing fleets. Deliberately set ablaze and cast adrift by owners in early 1981 when hurricane threatened St. Maarten harbor. Drifted toward Marina Cay; tugboat tow line snapped injuring crew member; sank 7.5 miles NW of Tortola. Lies on port side, starboard rail at ~15m (50ft), bottom at 23m (75ft). Three accessible cargo holds. Resident Goliath grouper documented. One confirmed whale shark encounter at site (Cuan Law dive). Note: some sources say built in Japan 1960 as Seujo Maru No. 1, but this is from a single source and unverified by a second independent source - re-confirmed 2026-07-23, still unverified, do not state as fact."
-      ],
-      "last_qa_date": "2026-07-23"
+      "notes": "Refrigerator vessel (240 ft or 246 ft by source), set ablaze at St. Maarten, sank off the BVI in 1981. Port side, about 23 m. Irma 2017 removed bow and opened stern (divebvi); do not enter.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -943,14 +939,14 @@
     "depth": 12,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Intermediate",
+    "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,bvidiving.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com,sailcaribbeandivers.com,zentacle.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Western side of Cooper Island. Craters, ledges, rocky outcroppings with sea fans.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Shallow point on west Cooper Island with cistern-like craters, ledges, small caves; 12-15 m.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -959,17 +955,17 @@
     "lon": -64.452748,
     "osm_id": null,
     "osm_type": null,
-    "depth": null,
+    "depth": 11,
     "site_type": "cave",
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,charterguru.com,tidaltreasureschartersbvi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Uninhabited island south of Virgin Gorda. National Park since 1974, bird sanctuary since 1959. Underwater caves, tunnels, and rocky formations.",
-      "last_qa_date": "2026-07-23"
+      "notes": "National Park island south of Virgin Gorda; granite boulders, swim-throughs and tunnels about 11 m; mostly described as snorkeling.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -983,12 +979,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,dive-the-world.com,scubago.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Named after the blue chromis fish. Sea fans, gorgonians. Depth range 9-27m. Good for training dives.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Sand-bottom reef with coral heads and gorgonians; depth reports 6-14 m (Dive The World) to 9-27 m (BVI Dive Map).",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -1002,14 +998,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,bviwreckweek.com,uncommoncaribbean.com,wikipedia.org,aviation-safety.net",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com,uncommoncaribbean.com,aviation-safety.net,aggressor.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": [
-        "Great Dog Island. CORRECTED (2026-07-23 re-audit): the sunken aircraft is a Short 330-200 twin-turboprop, registration VP-LVR, operated by Atlantic Air BVI (AABVI) - not a \"Shorts 360\" as previously recorded. Confirmed by two independent sources: Wikipedia/Wikidata (Atlantic Air BVI) and the ASN/aviation-safety.net accident database (record 19930506-2). The aircraft, carrying 27 passengers and 3 crew, aborted takeoff at Beef Island Airport (Terrance B. Lettsome Int'l) on 6 May 1993 and overran into Trellis Bay; no serious injuries. It was recovered, used as a BBC film prop, then sunk here as an artificial reef. Also present: 3 art-installation 'Sharkplane' aircraft (bull, hammerhead, nurse shark shapes) sunk December 2019. Plus dense coral formations of boulder star coral, brain corals. Mooring buoys available."
-      ],
-      "last_qa_date": "2026-07-23"
+      "notes": "South side of Great Dog. Coral reef plus sunk Atlantic Air BVI aircraft (aborted takeoff 6 May 1993; called Shorts 360 by dive sources, Short 330-200 by ASN) and three shark-shaped art planes.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -1023,12 +1017,12 @@
     "entry_type": "shore",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Hidden gem with uncrowded white sand beaches. Shore entry via dirt road.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Shallow (about 6 m) offshore reef from a beach reached by dirt road. Single source only.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -1040,14 +1034,14 @@
     "depth": 12,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Intermediate",
+    "difficulty": "Beginner",
     "validated": true,
     "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Off Great Camanoe, 2 minutes from Scrub Island. Soft and hard corals with colorful sponges.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Small wall about 180 m long off Great Camanoe, max about 12 m; garden eels; all levels, night dive.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -1065,8 +1059,8 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Western side of Brewers Bay, northern Tortola. Isolated rocky pinnacles rising to different heights.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Steep pinnacles off west tip of Brewers Bay, to about 30 m; maze of passages; summer, no north swell.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -1080,12 +1074,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,jostvandykescuba.com,scubaboard.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "East of Green Cay West near Little Jost Van Dyke. Corals and gorgonians with exciting pinnacles on north side.",
-      "last_qa_date": "2026-05-20"
+      "notes": "Boulders and pinnacles off Green Cay near Little Jost Van Dyke; mostly 8-11 m, up to 21-27 m; large animals reported.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -1099,12 +1093,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,bvidiving.com,divebvi.com,justgottadive.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "Northwest of Virgin Gorda. Sandy bottom with corals and sea sponges. Caves, passages, rock formations with sleeping nurse sharks.",
-      "last_qa_date": "2026-07-23"
+      "notes": "NW Virgin Gorda: caves, grottoes, coral heads, sand with garden eels; three moorings; 21-23 m; surge in shallows.",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -1116,14 +1110,14 @@
     "depth": 14,
     "site_type": "cave",
     "entry_type": "boat",
-    "difficulty": "Advanced",
+    "difficulty": "Intermediate",
     "validated": true,
-    "validation_source": "bvi-dive-map.com,sailcaribbeandivers.com,divebvi.com",
+    "validation_source": "bvi-dive-map.com,divebvi.com,sunchaserscuba.wordpress.com,caradonna.com",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "notes": "West of West Dog Island. Huge boulders up to 25 feet high on sandy bottom. Underwater cave narrow at top, widens at base. Giant groupers, lobsters, eagle rays, glassy sweepers.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Boulders up to 8 m beside West Dog with a shallow cavern (glassy sweepers); max about 14 m.",
+      "last_qa_date": "2026-12-25"
     }
   }
 ]

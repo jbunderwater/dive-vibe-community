@@ -13,54 +13,50 @@ addedBy: osm_import
 
 ## West Seal Dog
 
-An advanced cave and cavern dive on a secluded volcanic islet in the Dog Islands group, where colorful sponges and corals pack rocky formations and lobster, mackerel, and nurse sharks reward patient exploration.
+Caves, ledges and boulder formations around the western Seal Dog islet, between Tortola and Virgin Gorda.
 
 ## Overview
 
-West Seal Dog is the western islet of the Dog Islands group, lying between Tortola and Virgin Gorda — approximately 15 minutes by boat from Spanish Town, Virgin Gorda. The entire Dog Islands area has been a national park since 1974, and West Seal Dog is one of its more secluded dive sites, rarely crowded even during peak season. The underwater topography is volcanic in origin: caves, ledges, and steeply dropping rocky formations blanketed in colorful sponges and encrusting corals create a sheltered habitat for a wide variety of fish and invertebrates. Divers enter the shallows and follow the wall outward as it drops to significant depth, with abundant life throughout. Swell can be high at this exposed site, so conditions must be checked before diving.
+West Seal Dog is an uninhabited volcanic islet in the Dog Islands, about 15 minutes by boat from Spanish Town. Caves, ledges and rock formations are covered in sponges and corals. BVI Dive Map reports that it has been part of a national park since 1974 and lists a depth of 91 ft (28 m). It is quieter than many sites, and swell can be high.
 
 ## Site Information
 
-- **Location**: Dog Islands group, between Tortola and Virgin Gorda; ~15 minutes by boat from Spanish Town
+- **Location**: Western Seal Dog, Dog Islands
 - **Entry Type**: Boat dive
 - **Site Type**: Cave/cavern
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 28 meters
-- **Typical Visibility**: Near-excellent in settled conditions
 - **Current**: Low
-- **Swell**: High (exposed site — check conditions)
-- **Best Time**: Calmer summer months; avoid during strong northern swells
+- **Swell**: High
 
 ## Marine Life
 
-The cave and ledge formations shelter lobster throughout the site. Spanish mackerel and four-eyed butterflyfish are regularly sighted, and nurse sharks rest in the deeper sections. The colorful sponges and encrusting corals attract a variety of reef fish. The secluded nature of the site means marine life is relatively undisturbed.
+BVI Aggressor logs from this site report octopuses, large green moray eels, schools of highhats, cleaner shrimp and an eagle ray.
 
 ## Dive Profile
 
-Enter in the shallows and follow the wall downward as it drops through caves and ledges. The upper section features the most abundant sponge and coral encrustation — worth exploring slowly before committing to depth. The deeper formations hold lobster in crevices and nurse sharks resting on the sandy patches. Ascend back along the wall with good air reserves, completing your safety stop in the shallows before the boat pickup.
+BVI Diving's page on the Seal Dogs describes canyons, swim-throughs, ledges and small caves among large boulders. Plan the route with your guide and set a depth limit.
 
 ## Entry and Exit
 
-Access is by dive boat from Virgin Gorda or Tortola operators. Entry is via giant stride or back roll. Swell levels at this exposed site can affect entry and exit — follow the dive crew's guidance. Deploy an SMB during your safety stop for boat pickup.
+Boat dive.
 
 ## Tips and Recommendations
 
-- Dive on calm days only — West Seal Dog is exposed and swell can make the site challenging or inaccessible
-- This is a secluded site; expect fewer divers than at more popular Dog Islands spots
-- Explore the caves and ledges thoroughly — lobster and shy reef fish tuck into every crevice
-- The colorful sponge encrustation rewards close-focus photography
+- Choose a calm day
+- Look into crevices and the shallows for eels and octopuses
 
 ## Safety Considerations
 
-This site is rated Advanced due to the exposed location, depth, and cave/cavern features. Strong swell is possible and can complicate entry and exit. Dive within your certification limits. Cave sections require proper overhead environment training if you intend to penetrate beyond daylight zones. Always carry an SMB. Dive with a buddy.
+Exposed, with depth to 28 m. Enter overhead sections only with appropriate training, and carry a surface marker buoy.
 
 ## Photography
 
-The sponge and coral-encrusted rocky formations make excellent wide-angle subjects, and the cave entrances offer dramatic framing opportunities. Low ambient light inside the caves means a dive torch is valuable. The secluded setting means you can work subjects without distraction from other diver groups.
+Sponge-covered rock formations and cave openings.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/west-seal-dog/), [BVI Diving](https://www.bvidiving.com/diving-seal-dogs-bvi.html), [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/west-seal-dog/), [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-seal-dogs-bvi.html), [BVI Aggressor captain's log 4107](https://www.aggressor.com/captains-logs-view.php?id=4107), [BVI Aggressor captain's log 3786](https://www.aggressor.com/captains-logs-view.php?id=3786), [BVI Aggressor captain's log 4044](https://www.aggressor.com/captains-logs-view.php?id=4044), [BVI Aggressor captain's log 3729](https://www.aggressor.com/captains-logs-view.php?id=3729). Last updated 2026-12-25.*

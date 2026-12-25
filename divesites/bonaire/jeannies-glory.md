@@ -13,50 +13,40 @@ addedBy: jbunderwater_ai
 
 # Jeannie's Glory
 
-*A southern Bonaire shore reef in the Salt City–Alice in Wonderland corridor, with a typical fringing reef slope and good fish diversity.*
+*A southern Bonaire shore site with a sandy plateau, reef on both sides and soft coral in the shallows.*
 
 ## Overview
 
-Jeannie's Glory is a southern Bonaire shore site on the west coast between Salt City to the north and Alice in Wonderland to the south. The site offers straightforward fringing reef diving typical of the southern coast, with a gradual slope and the reef health that characterises the Bonaire National Marine Park. It is a convenient dive in the busy southern corridor.
+Jeannie's Glory (marked site BNMP #48) is a southern west-coast site near the salt flats. Sources describe a sandy area where rays hide, soft coral in the shallows, and a double reef reached by swimming out across the sand. Published depth ranges are about 9–30 metres (InfoBonaire) and 3–30 metres (Bonaire.com).
 
 ## Site Information
 
-- **Location**: Southern Bonaire west coast
+- **Location**: Southern Bonaire west coast, near the salt flats
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, snapper, grunts, and groupers. Turtles are seen along this stretch of coast. Moray eels in reef crevices.
+Turtles are often seen along this group of southern sites, and the sand provides cover for rays. Bonaire.com reports eagle rays, southern stingrays and barracuda schools on the central sand plateau, with moray eels and lobsters on the reef. Duikersgids describes surgeonfish, sand eels, snappers and soldierfish.
 
 ## Dive Profile
 
-Shore entry and gradual slope to 30 metres. Most productive in the 8–25 metre range.
+Swim out over the sand to the reef. Bonaire.com puts the sand plateau at roughly 8–20 metres, with reef on both sides.
 
 ## Entry and Exit
 
-Shore entry from roadside. Exit at the same point.
+Shore or boat. The shoreline is very rocky and there is a sharp underwater step just off the entry point.
 
 ## Tips
 
-- Convenient for combining with nearby southern sites on the same day
+- Wear sturdy boots
+- Choose another site if the surf is high, as getting in becomes very difficult
 
 ## Safety
 
-Intermediate depth. Standard precautions.
-
-## Photography
-
-Standard southern Bonaire reef photography.
-
-## Nearby Sites
-
-Salt City is to the north. Larry's Lair is also nearby. Alice in Wonderland is to the south.
+Assess the surf before entering and watch for the underwater step at the entry.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [PADI – Bonaire Sites](https://www.padi.com/dive-site/bonaire/), [Divers-Guide – Jeannie's Glory](https://www.divers-guide.com/en/dive-spots/jeannies-glory). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/jeannies-glory/), [Bonaire.com](https://bonaire.com/en/dive-sites/jeannies-glory/), [Duikersgids](https://www.duikersgids.nl/en/jeannies-glory). Last updated 2026-12-25.*

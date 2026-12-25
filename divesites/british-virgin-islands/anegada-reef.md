@@ -3,7 +3,7 @@ name: Anegada Reef
 lat: 18.7167
 lng: -64.3833
 difficulty: Beginner
-maxDepth: 10
+maxDepth: 12
 entryType: boat
 siteType: reef
 ref: null
@@ -13,55 +13,51 @@ addedBy: osm_import
 
 # Anegada Reef
 
-Anegada Reef is a shallow coral reef system off Anegada, the BVI's most northerly and unique island. Unlike the volcanic islands of the BVI chain, Anegada is a flat coral limestone atoll barely 10 meters above sea level, surrounded by one of the Caribbean's most extensive and dangerous barrier reef systems — responsible for over 300 documented shipwrecks over the centuries.
+Diving on Horseshoe Reef, the long barrier reef around the flat coral island of Anegada.
 
 ## Overview
 
-The reef sits in the shallow, crystal-clear waters off Anegada's coastline and reaches no more than 10 meters depth. The site features extensive hard coral formations characteristic of a Caribbean platform reef, with brain, star, and staghorn corals in various states of growth. Anegada's isolation (accessible only by small aircraft or boat from other BVI islands) keeps dive traffic lower than at the more easily reached sites near Road Town, and the reef quality reflects this. Visibility regularly exceeds 25 meters. Water temperature averages 27°C.
+Anegada is the BVI's only coral limestone island and is ringed by Horseshoe Reef, about 18 miles (29 km) long, which has claimed many ships over the centuries. Sources describe mazes, channels, tunnels and hard and soft coral, including elkhorn. Depth figures differ: Dive The World gives easy depths of about 5–12 m, while Underwater Atlas describes the outer reef face descending to 20–25 m. Anchoring on Horseshoe Reef is prohibited, and access for divers is with an operator and depends on weather.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 3–10 m |
+| Depth Range | 5–12 m (outer edge reported to 25 m) |
 | Difficulty | Beginner |
 | Entry Type | Boat |
 | Site Type | Reef |
-| Visibility | 20–30 m |
-| Current | Variable |
-| Water Temp | 26–28°C |
+| Water Temp | 25–28°C |
 
 ## Marine Life
 
-Anegada is known for its large conch population and the historically productive lobster fishery. In the waters around the reef, sea turtles are abundant and particularly large. The healthier-than-average reef condition supports good fish diversity — parrotfish, groupers, and snapper are well represented. Eagle rays are sighted regularly, gliding over the sandy shallows adjacent to the reef.
+Reported on Horseshoe Reef: nurse sharks, rays including spotted eagle rays and stingrays, turtles, groupers, parrotfish, needlefish and bonefish, with elkhorn and staghorn corals.
 
 ## Dive Profile
 
-The shallow, uniform profile makes navigation simple — explore the reef in either direction at 5–10 meters. The site benefits from extended bottom times due to the depth, making it ideal for photographers or divers who like to move slowly and observe thoroughly. Safety stops are technically unnecessary but a good habit.
+The route depends on where the operator drops in. Shallow reef sections offer long bottom times; the outer face is deeper and more exposed.
 
 ## Entry and Exit
 
-Boat dive from the small Anegada dive operation or with operators who include Anegada in day-trip or liveaboard itineraries. Giant stride entry; SMB on ascent.
+Boat dive with an operator. There is no anchoring on the reef. Ask in advance which operators currently run Anegada trips.
 
 ## Tips and Recommendations
 
-- Anegada requires a deliberate visit — plan to spend a full day on the island combining diving with its famous lobster restaurants
-- The historic wreck population around Anegada's reef system is extensive; ask about any accessible wreck sites
-- Green turtles are notably larger and more numerous here than at the more visited BVI sites
-- Book ahead — Anegada's limited tourism infrastructure means dive slots are finite
+- Book ahead and confirm the day before, as rough conditions cancel trips
+- Ask the operator about current access rules for the reef
+- Allow a full day for the crossing
 
 ## Safety Considerations
 
-The Anegada reef system is genuinely hazardous for navigation — only anchor and dive in designated areas with an experienced guide familiar with the local waters. The shallow platform can create confused swell in certain conditions. Check conditions before diving.
+Reef navigation is demanding, currents on the outer reef can change quickly, and help is farther away than at central BVI sites. Carry a surface marker buoy and stay with your guide.
 
 ## Photography
 
-Anegada's clear, shallow water and less-disturbed marine life create excellent natural-light photography conditions. Large turtle encounters and conch shell compositions in clear water are distinctive subjects. The landscape above the reef — flat atoll horizon with turquoise water — creates striking above-and-below split-level photography opportunities.
+Clear shallow water over coral channels suits natural-light wide-angle work.
 
 ## Additional Resources
 
-- Anegada Reef Hotel dive operation: the primary dive operator on Anegada
-- Most BVI liveaboards include Anegada on multi-day itineraries
+- Check current access rules with a licensed operator or the National Parks Trust
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/), [DivesCover – Anegada](https://divescover.com/diving/british-virgin-islands/anegada), [ZuBlu – British Virgin Islands](https://www.zubludiving.com/destination/lesser-antilles/leeward-islands/british-virgin-islands), [TripAdvisor – Horseshoe Reef](https://www.tripadvisor.com/Attraction_Review-g147362-d148086-Reviews-Horseshoe_Reef-Anegada_British_Virgin_Islands.html). Last updated 2026-05-20.*
+*Sources: [Dive The World](https://www.dive-the-world.com/diving-sites-bvi.php), [ZuBlu](https://www.zubludiving.com/destination/lesser-antilles/leeward-islands/british-virgin-islands), [Underwater Atlas](https://underwateratlas.com/sites/anegada-horseshoe-reef-virgin-gorda/), [Sunsail](https://www.sunsail.com/au/blog/8-fun-things-to-do-in-anegada). Last updated 2026-12-25.*

@@ -3,9 +3,9 @@ name: Something Special
 lat: 12.1613822
 lng: -68.2838525
 difficulty: Beginner
-maxDepth: 18
+maxDepth: 25
 entryType: shore
-siteType: muck
+siteType: reef
 ref: 
 osmId: 635942336
 addedBy: jbunderwater_ai
@@ -13,54 +13,42 @@ addedBy: jbunderwater_ai
 
 # Something Special
 
-*Bonaire's standout muck dive — a silty slope next to Harbour Village marina entrance, hands-down the island's best site for seahorses, frogfish, and yellowhead jawfish.*
+*A sheltered shore dive near the Kralendijk harbor entrance, popular for critter spotting and night dives.*
 
 ## Overview
 
-Also known by its Papiamentu name "Pali Grandi," Something Special sits at the entrance to Harbour Village marina, just north of Kralendijk. The bottom here is silt and rubble rather than the hard reef of most western Bonaire sites — and that is precisely the point. The site is sheltered, calm, easily accessible from shore, and consistently produces the kind of macro and critter sightings that elsewhere on Bonaire are rare. Sources unanimously cite it as the island's best site for seahorses, frogfish, and yellowhead jawfish.
+Something Special (BNMP #32) is a mix of hard and soft coral, sand and overgrown rubble, with a reef wall further out. Coral is sparse near the marina entrance, but fish life is rich. InfoBonaire notes that it is one of the Reef Renewal Foundation Bonaire coral nursery locations.
 
 ## Site Information
 
-- **Location**: Just north of Kralendijk, next to the Harbour Village marina entrance
+- **Location**: Playa Lechi boulevard, Kralendijk (BNMP #32)
 - **Entry Type**: Shore entry
-- **Site Type**: Muck dive
+- **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 15–25 meters
-- **Current**: Light, sheltered
-- **Best Time**: Morning or night — night dives are particularly productive here
+- **Maximum Depth**: 25 meters
+- **Typical Visibility**: 20-40 meters
+- **Current**: Limited, sometimes strong
 
 ## Marine Life
 
-The site is a critter checklist: seahorses (both longsnout and lined), several species of frogfish, yellowhead jawfish (incubating eggs in the mouth at the right time of year), seahorses, octopus, juvenile spotted drums, peacock flounders, and a long list of macro invertebrates. The marina-channel sand attracts garden eels and stingrays. Goldentail and spotted moray eels are common. Bonaire's macro photographers come back here repeatedly.
+Sources for this site report yellowhead jawfish, frogfish, turtles and parrotfish, with garden eels at about 17 meters and rays on the sand.
 
 ## Dive Profile
 
-A gentle slope leads from the shallow entry down through a silty bottom dotted with isolated coral heads, sponges, and rubble. Most macro work is in the 6–18 meter range; the slope continues deeper but the interesting subjects are typically in the shallows. The flat profile and absence of current make this an ideal site for slow, patient diving.
+InfoBonaire gives 6 to 25 meters. Other listings give maximums of 30 to 37 meters.
 
 ## Entry and Exit
 
-Park at the marina/Eden Beach area and walk a short distance to the entry. The entry is over sand and shallow reef. Note that this is near a marina channel — be aware of boat traffic on the surface and use a dive flag when appropriate.
+Easy shore entry down a small slope. Descend early, stay near the bottom and head for the yellow buoy.
 
 ## Tips
 
-- Slow down: this is a critter dive, not a swimming dive
-- Bring a dive light even by day to peer into recesses and crevices
-- Night dives here are excellent and consistently productive
-- Check coral heads carefully for frogfish that match the sponge color
-- Macro lens or compact camera with macro mode is the right tool
+- A favorite for night dives
+- Search the rubble slowly for small animals
 
 ## Safety
 
-The proximity to the marina channel means boats transit the area — keep to the reef side of the channel and use an SMB or dive flag near the entry/exit. Otherwise the site is benign: shallow, calm, and beginner-friendly.
-
-## Photography
-
-A muck/critter photographer's site. Macro lens, focus light, and patience produce the goods. The seahorses are well-known and often stay put for portraits. Frogfish reward slow circling and varied compositions. Avoid stirring silt — buoyancy control is the difference between great shots and a fog of suspended sediment.
-
-## Nearby Sites
-
-Bari Reef, La Machaca, and Cliff lie nearby along the central west coast, all within a short drive. Buddy's Reef and Calabas Reef are also close.
+Watch for boats near the harbor entrance. Snorkelers should stay inside the line of moorings. Do not block houses or businesses when parking.
 
 ---
-*Sources: [InfoBonaire – Something Special / Pali Grandi](https://infobonaire.com/something-special-pali-grandi/), [Sunwise Bonaire – Something Special](https://sunwisebonaire.com/blog/bonaire-dive-sites-something-special/), [DiveGlobe – Something Special](https://www.thediveglobe.com/app/en/dive/somethings-special-bonaire). Last updated 2026-05-16.*
+*Sources: [InfoBonaire](https://infobonaire.com/something-special-pali-grandi/), [Divers Guide](https://www.divers-guide.com/en/something-special), [Bonaire.com](https://bonaire.com/en/dive-sites/something-special/), [Buddy Dive Resort brochure](https://buddydive.com/wp-content/uploads/2024/08/All-Brochure-2024-25-English-web.pdf), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

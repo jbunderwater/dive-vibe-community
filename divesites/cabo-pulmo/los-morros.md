@@ -14,30 +14,35 @@ addedBy: osm_import
 # Los Morros
 
 ## Overview
-Los Morros is a series of massive rock formations covered in sea fans and corals, located north of El Bajo and further offshore than the central reef sites. This is one of Cabo Pulmo's most iconic sites for the park's signature spectacle: the jack tornado. Massive schools of bigeye trevally form swirling columns so dense they can block out the sunlight overhead. The rocky formations feature tunnels, crevices, and sandy patches full of garden eels. The site can experience cooler water and stronger current than inshore sites — conditions that experienced divers rate this as a more demanding dive than its 18-meter maximum depth suggests. The high fish concentration is a direct result of the park's 30+ years of marine protection.
+Los Morros lies just north of El Bajo. It is a series of rocky patches and coral separated by sand, covered in places with gorgonians. It is one of the sites where the park's schools of bigeye trevally most often form their rotating "tornado". Water can be a little cooler and visibility lower than on neighboring reefs.
 
 ## Site Information
-- **Location**: Cabo Pulmo National Marine Park, Baja California Sur
+- **Location**: Cabo Pulmo National Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Mild to moderate
-- **Best Time**: Year-round; jack tornado most reliable October-May
+- **Current**: Often stronger than inshore sites; can be strong
 
 ## Marine Life
-Bigeye trevally (jack tornado formations), large groupers including Gulf groupers and Goliath groupers, schooling snapper, stingrays, moray eels, garden eels in sandy patches between formations. The sheer biomass at this site is what makes it exceptional — quantity as much as variety. Sea lions are occasionally observed transiting the area.
+Reported at this site:
+
+- Schools of bigeye trevally, green jacks and other jacks
+- Large groupers, including goliath grouper
+- Schools of dog snapper and other snappers, grunts, porkfish and goatfish
+- King angelfish, surgeonfish, bumphead parrotfish, pufferfish and porcupinefish
+- Green, zebra, fine-spotted and jewel eels, and garden eels
+- Turtles
+- Stingrays and, seasonally, mobula rays, mantas and guitarfish
+- Possible whale sharks and bull sharks
 
 ## Dive Profile
-Maximum depth of 18 meters along the broken reef. Most of the action happens in mid-water as the jack schools form and reform around divers. Stay neutrally buoyant in the water column to enjoy the spectacle without disturbing the reef below. The 45-minute park dive limit applies.
+Depths are about 12-18 meters (40-60 feet). Divers move between the rock and coral patches, and much of a dive can be spent in mid-water among the jacks. With a suitable current, some dives cross over to El Bajo. Several operators recommend it for experienced divers because of current and, in winter, low visibility.
 
 ## Tips and Recommendations
-- Wide-angle lens essential — this is the site for the classic jack tornado shot
-- Stay still and let the school come to you rather than chasing
-- Often combined with El Bajo on the same boat trip
-- Be prepared for cooler water and potential current at this offshore site
-- Check the tunnel and crevice formations for resting groupers
+- Wide-angle lens for the jack schools
+- Jack schools move around, so they are not guaranteed
+- Be ready for current and follow the guide's drift plan
 
 ---
-*Sources: [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Dive O'Clock](https://www.diveoclock.com/destinations/Latin-America/Mexico/Cabo_Pulmo/). Re-audited 2026-07-23: all factual claims re-checked against current source content, no corrections needed. Last updated 2026-07-23.*
+*Sources: [Cabo Pulmo Diving](https://cabopulmodiving.com/los-morros/), [East Cape Adventure](https://eastcapeadventurepul.wixsite.com/eastcapeadventures/los-morros), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico/), [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [William Drumm](https://williamdrumm.com/blog/underwater-photography/cabo-pulmo-diving/). Last updated 2026-12-25.*

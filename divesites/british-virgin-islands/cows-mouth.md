@@ -13,54 +13,53 @@ addedBy: osm_import
 
 ## Cow's Mouth
 
-A distinctive rocky reef on Virgin Gorda's northwest shore named for a boulder shaped like an open cow's mouth, offering exceptional visibility and the chance to explore the interior of the rock formation itself.
+A rock formation near Mountain Point on northwest Virgin Gorda, known for its narrow 'cow's mouth' passage, swim-throughs and grottoes.
 
 ## Overview
 
-Cow's Mouth sits on the northwest side of Virgin Gorda, in close proximity to Mountain Point. The site takes its name from a large rock formation whose opening resembles the mouth of a cow — an unusual underwater landmark that divers use as a focal point for the dive. Visibility at this site is notably good, frequently reaching 30 meters (100 feet), making it particularly suited to wide-angle photography and fish watching. The reef features cracks and crevices where smaller colorful species shelter, and eagle rays and barracuda are commonly encountered in the water column. Experienced divers can swim through or into the rock formation itself, where exotic fish are often found in the sheltered interior.
+Cow's Mouth is on the northwest side of Virgin Gorda, next to Mountain Point, and is named for a rock formation shaped like a cow's mouth. BVI Diving describes it within the Mountain Point dive: experienced divers can pass through the narrow cut between the rock formations and continue down a steep slope on the far side, where there is generally more activity. Caradonna describes a labyrinth of swim-throughs and hidden grottoes.
+
+BVI Dive Map reports visibility of up to about 30 m (100 ft) in this area and gives the depth as 15 m (50 ft).
 
 ## Site Information
 
-- **Location**: Northwest Virgin Gorda, near Mountain Point, BVI
+- **Location**: Northwest Virgin Gorda, near Mountain Point
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 15 meters
-- **Typical Visibility**: Up to 30 meters (100 feet)
 - **Current**: Low
-- **Swell**: Can be high
-- **Best Time**: Year-round; calmer in winter dry season
+- **Swell**: High
 
 ## Marine Life
 
-Eagle rays are a highlight at Cow's Mouth, spotted cruising along the reef. Barracuda and jacks move through the water column above the structure. Inside the rock formation, the sheltered environment attracts a variety of smaller, colorful fish including species not commonly seen on the open reef. The surrounding reef hosts a wide assortment of smaller Caribbean species in the nooks and crevices of the structure.
+Reported at the site: barracuda, eagle rays and jacks, plus smaller colorful fish in the nooks and crannies. A liveaboard log from a dawn dive here mentions a large crab.
 
 ## Dive Profile
 
-Dive begins from a mooring near the rock formation. Descend and orient to the distinctive cow's-mouth-shaped opening in the rock, which serves as the primary navigational landmark. Explore the exterior reef at depths down to about 15 meters, watching the open water above for eagle rays and jacks. Intermediate and advanced divers can enter the rock formation and investigate the sheltered interior. The maximum depth is manageable for most certified divers, and the excellent visibility allows for easy orientation throughout the dive. Return to the mooring for a safety stop before surfacing.
+Explore the outside of the formation and the surrounding reef first. The cut through the rock is for experienced divers in suitable conditions.
 
 ## Entry and Exit
 
-Access by boat only. Entry via giant stride or back roll. The site can experience swell from the northwest, so entry conditions should be assessed prior to descent. Deploy SMB during safety stop for boat pickup.
+Boat dive. Surge can affect the shallows.
 
 ## Tips and Recommendations
 
-- The interior of the rock formation is best explored by divers with good buoyancy control
-- Visibility here is among the best in the Virgin Gorda area — good conditions for photography
-- Watch the water column above the reef for eagle ray passes
-- The site is close to Mountain Point, making it convenient to combine with nearby dives
+- Check swell before diving
+- Only take the narrow cut if your buoyancy is solid and conditions are calm
+- The site pairs naturally with Mountain Point
 
 ## Safety Considerations
 
-Swell can be pronounced at this exposed northwest-facing site; conditions should be checked before diving. The interior of the rock should only be entered by divers comfortable with overhead environments and proper buoyancy control. Always dive with a buddy. Carry a surface marker buoy (SMB).
+Swell can be high. Passing through rock formations needs good buoyancy and awareness of surge. Dive with a buddy, stay within your training and carry a surface marker buoy (SMB).
 
 ## Photography
 
-The exceptional visibility makes Cow's Mouth ideal for wide-angle work — the dramatic rock formation, eagle ray encounters, and schooling jacks all lend themselves to broad compositions. The rock's interior offers dramatic framing opportunities with natural light filtering through the opening. Macro subjects can be found among the reef crevices.
+The rock formation and its passages make natural frames in clear water.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/cows-mouth/), [Dive BVI](https://divebvi.com/dive-sites/), [BVI Diving](https://www.bvidiving.com/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/cows-mouth/), [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-mountain-point-bvi.html), [Caradonna Adventures](https://www.caradonna.com/destinations/caribbean/british-virgin-islands), [BVI Aggressor trip log](https://www.aggressor.com/captains-logs-view.php?id=3108). Last updated 2026-12-25.*

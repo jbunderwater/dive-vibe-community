@@ -13,53 +13,42 @@ addedBy: jbunderwater_ai
 
 # Playa Frans
 
-*Remote far-north shore dive at the edge of Washington-Slagbaai Park — concrete quay entry, moderate-to-strong currents, and a nutrient-rich slope that supports diverse life.*
+*A remote northwest shore dive beside a small fishing beach, with coral formations from about 8 metres.*
 
 ## Overview
 
-Playa Frans sits at the far north of Bonaire's western coast, technically just outside the Washington-Slagbaai National Park boundary along a rugged 7-kilometer dirt road. The combination of remote location, limited mobile reception, and a small concrete quay rather than a sandy beach makes this a site for self-sufficient experienced divers. The reef itself is healthy and the currents — though they require respect — bring plankton and pelagic species along the slope.
+Playa Frans is a shore dive beside a fishing beach with small houses and boats, reached by a bumpy dirt road. The reef starts at about 8 metres and has an undulating landscape of coral formations. Published maximum depths are 35 metres (Divers-Guide) and about 40 metres (Bonaire.com).
 
 ## Site Information
 
-- **Location**: Far north Bonaire west coast, at the Washington-Slagbaai Park boundary
+- **Location**: Northwest Bonaire, about 7 km by dirt road from the BOPEC area
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 35 meters
-- **Typical Visibility**: 20–30 meters
-- **Current**: Moderate to strong; nutrient-rich
-- **Best Time**: Calm-weather days only
+- **Typical Visibility**: 20–30 metres
+- **Current**: Medium to strong
 
 ## Marine Life
 
-Large schools of blue tangs, black surgeonfish, parrotfish, rock beauty, green moray, barracuda, triggerfish, and sea turtles. The nutrient-rich current supports a denser fish community than the calmer southern sites.
+Sources report parrotfish, doctorfish, grunts, triggerfish, green moray eels, barracuda and turtles. Fire coral is present.
 
 ## Dive Profile
 
-The reef begins around 8 meters and slopes gradually with old reef structure nearly reaching the surface. Sandy channels cut through the reef. Most of the life is in the 8–25 meter range. Plan against the current rather than with it on the outbound leg.
+Cross the dead coral zone and sand near shore to the main reef.
 
 ## Entry and Exit
 
-Drive ~7 km on a rugged dirt road from the main coastal route — 4WD strongly recommended; phones may be out of range. Use the small concrete quay for entry. Exit at the same point.
+Shore entry from the concrete quay or the neighbouring beach.
 
 ## Tips
 
-- Confirm road condition before driving in — the access road deteriorates after rain
-- Self-sufficiency required — limited emergency services within reach
-- Bring an SMB
-- Avoid in any meaningful swell
+- No mobile coverage and no facilities
+- A high-clearance vehicle is needed
 
 ## Safety
 
-Remote location, limited mobile reception, moderate-to-strong currents, and difficult emergency access. Plan conservatively and never dive solo here.
-
-## Photography
-
-The nutrient-rich slope rewards wide-angle for the fish schools and rays. Calm-day visibility is excellent.
-
-## Nearby Sites
-
-Boka Bartol, Boka Katuna, and Wayaka 2 lie inside the adjacent Washington-Slagbaai Park. Carel's Vision is the nearest non-park site to the south.
+Current is medium to strong, and the quay can be slippery and dangerous in rough water.
 
 ---
-*Sources: [Divers-Guide – Playa Frans](https://www.divers-guide.com/en/playa-frans), [BonairePros – Four Great Dives For The Experienced](https://bonairepros.com/). Last updated 2026-05-16.*
+*Sources: [Divers-Guide](https://www.divers-guide.com/en/dive-spots/playa-frans), [Dive Navigator](https://www.divenavigator.com/dive-sites/netherlands/playa-frans), [Bonaire.com](https://bonaire.com/en/beaches/playa-frans/). Last updated 2026-12-25.*

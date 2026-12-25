@@ -3,7 +3,7 @@ name: Chachacha Beach
 lat: 12.1460122
 lng: -68.276318
 difficulty: Beginner
-maxDepth: 15
+maxDepth: 30
 entryType: shore
 siteType: reef
 ref: 
@@ -13,51 +13,42 @@ addedBy: jbunderwater_ai
 
 # Chachacha Beach
 
-*A shallow north-central Bonaire shore reef near Oil Slick Leap — beginner-friendly with a sandy beach entry and a shallow fringing reef to 15 metres.*
+*An easy shore dive in central Kralendijk beside the cruise pier, popular for training and night dives.*
 
 ## Overview
 
-Chachacha Beach is a shallow shore dive site on Bonaire's north-central west coast, in the vicinity of Oil Slick Leap. The site has a sandy beach entry leading to a shallow fringing reef — one of the shallower sites on the west coast, with a maximum depth of 15 metres making it well suited to beginners, snorkellers, and photographers wanting to work a shallow reef in good light. The name refers to the beach at this point on the coastal road.
+Chachacha is in central Kralendijk, next to the pier where cruise ships dock. A sandy zone gives way to coral in deeper water. It is widely used for introductory and training dives. Duikersgids gives a depth of 30 metres; Bonaire.com describes the slope continuing to 40 metres or more.
 
 ## Site Information
 
-- **Location**: North-central Bonaire west coast, near Oil Slick Leap
+- **Location**: Kaya C.E.B. Hellmund, central Kralendijk
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 15 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light
-- **Best Time**: Morning
+- **Maximum Depth**: 30 meters
+- **Typical Visibility**: 20–30 metres
+- **Current**: Limited
 
 ## Marine Life
 
-Typical west-coast reef species in a shallow setting: parrotfish, damselfish, wrasses, and grunts. The shallow reef is also accessible to snorkellers.
+Duikersgids reports many anemones and the occasional eagle ray at night. Bonaire.com also lists spotted drum, trumpetfish, angelfish, turtles, lobsters and octopus.
 
 ## Dive Profile
 
-Sandy beach entry and short swim to the fringing reef. Maximum depth 15 metres — suitable for a relaxed shallow dive or snorkel.
+Begin over the sand, then follow the reef slope.
 
 ## Entry and Exit
 
-Sandy beach entry. Exit at the same point.
+Shore entry from the sandy beach.
 
 ## Tips
 
-- Good option for a shallow afternoon dive when northerly trade winds push swells into exposed sites
-- Accessible to snorkellers and beginner divers
+- A good night dive
+- Check the cruise ship schedule before going
 
 ## Safety
 
-Straightforward conditions. Light current. Standard precautions.
-
-## Photography
-
-The shallow depth and good light make this well suited to reef photography and snorkel photography.
-
-## Nearby Sites
-
-Oil Slick Leap is nearby to the south. Karpata is further north.
+You cannot dive here while a cruise ship is arriving, docked or departing.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Bonaire](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Duikersgids](https://www.duikersgids.nl/en/chachacha), [Bonaire.com](https://bonaire.com/en/dive-sites/chachacha-dive/), [ScubaBoard](https://scubaboard.com/community/threads/first-time-to-bonaire-shore-dive-questions.514037/page-2). Last updated 2026-12-25.*

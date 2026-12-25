@@ -13,52 +13,27 @@ addedBy: osm_import
 
 ## Arbutus Island
 
-Arbutus Island is a reef dive in the Gulf Islands of British Columbia, Canada.
+Arbutus Island is a charted feature with no detailed dive description on record.
 
 ## Overview
 
-Arbutus Island sits in the northern Gulf Islands between Saltspring Island and the Saanich Peninsula, taking its name from the Pacific madrone trees — known locally as arbutus — that grow along the rocky shorelines of this region. The underwater terrain mirrors the rugged surface topography, with barnacle-covered rock shelves descending into boulder-strewn slopes and kelp-draped ridges. Maximum depth reaches 18 metres on the outer edges. Water temperature ranges from 8 to 11°C, making a dry suit the practical choice for comfortable bottom time. Visibility is typically 8 to 15 metres, with the best clarity in the summer months when plankton blooms subside.
+No site-specific dive report describing Arbutus Island was found. The depth, difficulty and site type shown below are unverified estimates; check charts and get local advice before planning a dive.
 
 ## Site Information
 
-- **Location**: Gulf Islands, British Columbia, Canada
+- **Location**: Sidney area, southern Gulf Islands, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: 8-15 meters (25-50 feet)
-- **Water Temperature**: 8-11°C (46-52°F) — dry suit recommended
-- **Current**: Light to moderate on tidal exchanges
-- **Best Time**: May to October
 
 ## Marine Life
 
-No site-specific marine life reports were found for Arbutus Island in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
-
-## Dive Profile
-
-Descend from the anchored boat to the reef crest and then work down the sloped edges to the maximum depth. The most productive zone for fish and invertebrates lies between 8 and 15 metres, where the rock faces are most varied. Work back shallower across the reef top, pausing in the kelp zone before beginning your ascent. A safety stop at 5 metres completes the dive.
-
-## Entry and Exit
-
-Boat access only. Anchor well away from delicate reef areas or use established mooring if available. Keep watch for other vessel traffic in the Gulf Islands, which can be considerable in summer. Deploy your SMB 5 to 6 metres before reaching the surface.
-
-## Tips and Recommendations
-
-- Dive at or near slack water for comfortable conditions
-- Scan along kelp holdfasts for nudibranchs and small crustaceans
-- Lingcod are most accessible in winter — dress for colder conditions in the 7-9°C range
-- A dive light helps reveal colour in crevices and under ledges
-- Check current predictions for the region before diving
+No site-specific marine life reports were found for this site. The cold-water fauna of the region applies in general terms, but nothing has been confirmed at this particular location.
 
 ## Safety Considerations
 
-Boat traffic in the Gulf Islands is frequent, particularly on summer weekends. Ascend with a fully deployed SMB to ensure visibility from the surface. Tidal currents can build quickly — always plan dives for slack and be prepared to surface if conditions worsen. Cold water demands dry suit proficiency; ensure buoyancy control is solid before the dive.
-
-## Photography
-
-The reef and kelp combination at Arbutus Island supports both wide-angle and macro work. Rocky slopes colonised by sponges and anemones make compelling wide-angle subjects, while the sea floor and rock crevices yield nudibranchs and small invertebrates for macro lenses. Natural light quality is best from late spring through early autumn.
+This is a cold-water dive: use suitable exposure protection, plan around tidal current, and mark your ascent in areas with boat traffic.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Arbutus Island in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Description based on geographic data only. No site-specific sources found. Last updated 2026-12-25.*

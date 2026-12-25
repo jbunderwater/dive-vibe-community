@@ -13,51 +13,35 @@ addedBy: osm_import
 
 ## Hermes
 
-A 165-foot ex-US Coast Guard buoy tender scuttled on May 15, 1984 as an artificial reef, sitting upright on a flat sandy bottom approximately 1.8 km south of Warwick Long Bay Beach.
+A 165-foot former US buoy tender scuttled off the South Shore as an artificial reef, sitting upright on a sand bottom.
 
 ## Overview
 
-The Hermes was built in 1943 in Pennsylvania as a 165-foot (50 m), 254-ton buoy tender for the US Coast Guard. After being decommissioned, she was sold and converted into a freighter registered in Panama under the name Brava Fogo. In 1983, the aging freighter limped into St. George's Harbour after breaking down while en route from Rhode Island to the Cape Verde Islands, carrying second-hand goods for poor families. Unable to afford repairs, the crew abandoned her. The Bermuda government took possession and sold the vessel to the Bermuda Dive Association for one US dollar. She was cleaned and made diver-safe — hatches removed for diver access — then deliberately scuttled on May 15, 1984, approximately one mile offshore near Horseshoe Bay. Today she sits upright on a flat sandy bottom in approximately 23–24 meters (75–80 feet) of water, her mast pointing toward the surface. She is considered one of Bermuda's most photogenic wrecks due to her intact, upright orientation. (Note: the wreck shifted approximately 200 yards during Hurricane Emily in 1985.)
+The Hermes was built in Pennsylvania in 1943 as a buoy tender, with a mast and cargo boom forward of the wheelhouse. She is 165 feet (50 m) long; Blue Water Divers lists a length of 285 feet, which other sources do not support. Tonnage is given as 254 tons by Bermuda 100 and Bermuda Attractions, while Scuba Diving Magazine cites a displacement of 825 tons. Sources also differ on whether she served the US Coast Guard or the US Navy.
+
+After decommissioning she became a freighter, registered in Panama as the Brava Fogo. In 1983, bound for the Cape Verde Islands, she suffered engine trouble and was abandoned in Bermuda. The government passed her to the Bermuda Dive Association, which had her cleaned and prepared for divers before scuttling her about a mile off Horseshoe Bay. Most sources date the sinking to 1984 (Bermuda 100 gives May 15, 1984), while Bermuda Attractions gives 1985.
+
+She sits upright in about 21 to 24 meters (70 to 80 feet). Bermuda 100 reports that she shifted about 200 yards during Hurricane Emily and now lists slightly to port.
 
 ## Site Information
 
-- **Location**: South Shore, approximately 1.8 km south of Warwick Long Bay Beach
+- **Location**: South Shore, about a mile off Horseshoe Bay
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 24 meters
-- **Typical Visibility**: 20–40 meters (65–130 feet)
-- **Current**: Light to moderate
-- **Water Temperature**: 18–28°C (64–82°F)
-- **Best Time**: May–October
 
 ## Marine Life
 
-Schools of barracuda and snapper swirl around the hull. Beyond these confirmed sightings, no source-specific reports of grouper, lobster, moray eel, or turtle at this particular wreck were found during this review, though the removed hatches make the cargo hold and engine room accessible for divers who want to look for themselves.
+Reports from this wreck mention barracuda (a resident school of up to about a hundred), yellowtail and gray snappers, large black grouper, sergeant majors and damselfish.
 
 ## Dive Profile
 
-Descend to the deck level (approximately 18 meters) and work systematically from bow to stern before dropping to the sandy bottom at approximately 23–24 meters. The forward cargo hold, crew compartments, and engine room are all accessible given the pre-scuttling hatch removal. The mast ascending from the deck is a photogenic landmark. Allow time to circle the hull exterior and observe the surrounding reef.
-
-## Entry and Exit
-
-Boat dive from South Shore operators. The Hermes is buoyed and visited by virtually every Bermuda operator. Giant stride entry. Ascend the mast for a natural visual reference during ascent and safety stop.
-
-## Tips and Recommendations
-
-- The Hermes rewards multiple dives — fresh perspectives emerge each time
-- Visit the engine room for the largest grouper encounters
-- The mast is one of Bermuda's most iconic safety stop venues, surrounded by fish
-- Morning dives in summer benefit from the best light angles for natural light photography
-- Combine with the nearby Southwest Breaker reef for a comprehensive dive day
+Circle the hull, then look over the mast, deck winch and propeller. The cargo hold, crew compartments and engine room are open to suitably trained divers, as the hatches were removed before sinking.
 
 ## Safety Considerations
 
-The 23–24 meter depth requires standard recreational diving depth management and no-decompression limit awareness. Penetration of the forward hold and engine room is accessible given the removed hatches, but good buoyancy skills are needed to avoid silt disturbance in interior spaces. Monitor your air supply carefully and begin ascent with adequate reserve.
-
-## Photography
-
-The Hermes is widely regarded as Bermuda's best photography wreck. The intact, upright orientation combined with outstanding visibility creates ideal conditions for wide-angle hull compositions. The mast surrounded by schooling fish is a signature shot. Interior rooms offer dramatic ambient light from removed hatches. Macro subjects abound on the hull surfaces.
+Maximum depth is about 24 meters, so watch no-decompression limits and gas supply. Any penetration of a wreck requires proper training and equipment. This is a protected site.
 
 ---
-*Sources: [Bermuda 100 Project - Hermes](https://bermuda100.ucsd.edu/hermes/index.php), [Blue Water Divers Bermuda - Shipwrecks](https://www.divebermuda.com/shipwrecks/), [Scuba Diving - History of Hermes](https://www.scubadiving.com/hermes), [Bermuda Attractions - The Hermes](https://www.bermuda-attractions.com/bermuda_000048.htm), [Dive Magazine - Bermuda Shipwrecks](https://divemagazine.com/scuba-diving-travel/diving-the-shipwrecks-of-bermuda). Re-audited 2026-07-19 (previously validated 2026-05-18) — history fully reconfirmed; trimmed unconfirmed marine life claims to only source-backed species.*
+*Sources: [Bermuda 100 Project](https://bermuda100.ucsd.edu/hermes/), [Bermuda Attractions](https://www.bermuda-attractions.com/bermuda_000048.htm), [Scuba Diving Magazine (Hermes)](https://www.scubadiving.com/hermes), [Dive Bermuda at Somerset](https://www.bermudascubasomerset.com/bermuda-dive-sites), [Go To Bermuda (diving guide)](https://www.gotobermuda.com/inspiration/article/where-go-diving-bermuda-best-locations-all-skill-levels), [Scuba Diver Life](https://scubadiverlife.com/best-diving-bermuda/). Last updated 2026-12-25.*

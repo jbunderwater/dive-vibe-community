@@ -13,42 +13,31 @@ addedBy: osm_import
 
 # Dyer Rocks
 
-A shore-accessible rocky reef on Ardmore Drive in Saanich Inlet, near Victoria.
+A small group of rocks in Saanich Inlet, reachable by a surface swim of about 200 metres from shore.
 
 ## Overview
 
-Dyer Rocks is a shore dive site on Ardmore Drive in the Saanich Inlet area near Victoria, listed by name in ScubaBC's regional dive-site directory. A previous version of this page described Dyer Rocks as boat-only; site listings identify it as a shore-accessible location, and this page has been corrected accordingly. Beyond confirming the site's existence and shore access, no source consulted gave detailed, site-specific depth, visibility, or dive-profile information for Dyer Rocks — the description below is limited to what could be confirmed.
+Rocky reef, boulders and rubble surround the islets, reaching about 18 metres (60 feet) on the far side.
 
 ## Site Information
 
-- **Location**: Ardmore Drive, Saanich Inlet area, near Victoria, British Columbia
+- **Location**: Off Ardmore, North Saanich, Saanich Inlet, British Columbia
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Current**: Saanich Inlet is generally sheltered, with moderate tidal currents typical of the inlet
-- **Best Time**: Not documented in sources consulted
 
 ## Marine Life
 
-No site-specific marine life reports for Dyer Rocks were found in this research pass. Saanich Inlet broadly is known for giant Pacific octopus, wolf eels, lingcod, rockfish, and (in winter, in the inlet's deeper zones) six-gill shark sightings, but these are regional characteristics rather than confirmed observations at Dyer Rocks specifically.
-
-## Dive Profile
-
-Not independently confirmed for this site. Saanich Inlet shore sites in this area (e.g. neighbouring Henderson Point and Willis Point) typically involve a rocky entry with terrain sloping to deeper water offshore; divers should get a current site briefing from a local shop before diving Dyer Rocks for the first time.
+Divers report many seals, and nudibranchs in the eelgrass on the north side of the islets. One diver saw very few fish.
 
 ## Entry and Exit
 
-Shore entry from Ardmore Drive in the Saanich Inlet area. Exact parking and entry-point details were not confirmed in this research pass — check with a Victoria-area dive shop for current access information.
-
-## Tips and Recommendations
-
-- Saanich Inlet generally is well regarded for octopus encounters, though this is not confirmed specifically for Dyer Rocks
-- Victoria dive shops and clubs are familiar with Saanich Inlet shore sites and are the best source for current local knowledge of this site
+A diver describes walking the shore and swimming about 200 metres to the rocks, returning on the surface. Listings disagree on whether the site is treated as a shore or a boat dive.
 
 ## Safety Considerations
 
-Saanich Inlet is relatively sheltered compared to outer coastal sites, but tidal currents still occur. Cold water (8–11°C) requires drysuit protection. Surface with a deployed SMB. Maintain buddy contact.
+A long surface swim; consider wind and boat traffic. Cold water requires appropriate exposure protection.
 
 ---
-*Sources: [ScubaBC — Dive Sites](https://www.scubabc.ca/dive-sites/), [Zentacle — Dyer Rocks](https://www.zentacle.com/Beach/9413/dyer-rocks). Last updated 2026-07-19.*
+*Sources: [Victoria BC Diving - Dyer Rocks](http://www.victoriabcdiving.com/dyerrocks.html), [ScubaBoard - Dyer Rocks](https://scubaboard.com/community/threads/dyer-rocks.143893/). Last updated 2026-12-25.*

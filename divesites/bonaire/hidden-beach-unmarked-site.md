@@ -13,51 +13,39 @@ addedBy: jbunderwater_ai
 
 # Hidden Beach (unmarked site)
 
-*An unmarked "dive like a local" site on the far southern Bonaire coast — not on the official BNMP yellow-stone marker system, limited site-specific information available.*
+*An unmarked shore site near the southern end of Bonaire.*
 
 ## Overview
 
-Hidden Beach is an unmarked dive site on Bonaire's southern west coast, near the southern tip between Vista Blue and the Willemstoren area. The site does not appear in the official BNMP numbered-marker system, InfoBonaire, STINAPA, or standard PADI dive-site directories. It is known as a "dive like a local" entry point — one of several unmarked shore access spots on the southern coast used by local divers who know the road. The intermediate difficulty reflects the relatively exposed southwest location rather than technical depth.
+Hidden Beach is one of a group of unmarked southern sites without yellow marker stones. It is named as a local dive spot, but the sources consulted give no description of its underwater features or depth.
 
 ## Site Information
 
-- **Location**: Southern Bonaire, southwest coast near the southern tip
+- **Location**: Southwest coast south of Sweet Dreams, between Soft Coral Garden and Yellow Hut
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 25 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate
-- **Best Time**: Morning
 
 ## Marine Life
 
-Typical southern Bonaire reef species. No site-specific confirmed species lists available.
+Bonaire's regional reef fauna applies, but no site-specific marine-life reports were found.
 
 ## Dive Profile
 
-Shore entry to a fringing reef slope. Depths to 25 metres. Similar character to the other unmarked southern sites in this area.
+No sourced dive profile was found for this site.
 
 ## Entry and Exit
 
-Shore entry from the southern coastal road. Exit at the same point. The entry point is not marked with a BNMP yellow stone.
+Shore entry. Counting from Sweet Dreams, take the road to the sea after the second paved pullout.
 
 ## Tips
 
-- Local knowledge is helpful for identifying the entry point
-- Combine with nearby official sites (Vista Blue, Atlantis) for a southern dive day
+- Go with a guide or someone who knows the entry
 
 ## Safety
 
-Intermediate conditions due to southwest exposure. Carry an SMB. Assess conditions from shore.
-
-## Photography
-
-Southern Bonaire reef with low dive traffic and clear water.
-
-## Nearby Sites
-
-Vista Blue and Atlantis are to the north. Yellow Hut and Soft Coral Garden are nearby unmarked sites.
+Waves can make entry and exit difficult; assess conditions before getting in.
 
 ---
-*Unmarked "dive like a local" site on the southern west coast — not on the official BNMP yellow-stone marker system, InfoBonaire, STINAPA, or PADI dive-site indexes. [4 Wheel Diving – Dive Like a Local](https://4wheeldiving.com/tours/dive-like-a-local/) confirms Hidden Beach as a real, named unmarked south-coast site (alongside Yellow Hut and Soft Coral Garden) but gives no depth or marine-life specifics. The previously-cited kasdivi.com beach guide now redirects to an unrelated domain and has been removed as a source. Last updated 2026-07-19.*
+*Sources: [4 Wheel Diving](http://4wheeldiving.com/tours/dive-like-a-local/), [TropicalSnorkeling](https://www.tropicalsnorkeling.com/snorkeling-chocogo/). Last updated 2026-12-25.*

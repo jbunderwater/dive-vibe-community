@@ -13,57 +13,54 @@ addedBy: osm_import
 
 ## Rhone's Anchor
 
-The 3,000-pound bower anchor of the RMS Rhone, lost on October 29, 1867 when the anchor line wrapped around a coral head during a hurricane and could not be raised — still encrusted in coral 150 years later.
+The anchor lost by the RMS Rhone before the hurricane of 29 October 1867, still lying in Great Harbour, Peter Island, with its chain around coral.
 
 ## Overview
 
-Between Fearless and Randy's Reef in the Sir Francis Drake Channel, Rhone's Anchor marks a pivotal moment in one of the Caribbean's most famous maritime tragedies. On October 29, 1867, the RMS Rhone and the RMS Conway were sheltering at Great Harbour on Peter Island, taking on coal. When hurricane signals were spotted, the Rhone's captain ordered the anchor raised to run for open sea. The anchor chain had become wrapped around a coral head during the storm, and the heavy bower anchor could not be freed. The captain cut the chain and fled — but the Rhone was caught by the hurricane and sank off Salt Island, killing most aboard.
+On 29 October 1867 the Royal Mail Steam Packet Company ship RMS Rhone was at Great Harbour, Peter Island, when a hurricane struck. As the ship tried to get to open water, her anchor was caught fast and had to be cut loose. It remains in Great Harbour with its chain wrapped around the same coral head. The Rhone was then wrecked off Salt Island; the main wreck is a separate site.
 
-The anchor itself — approximately 3,000 pounds of iron — dropped to the sandy bottom where it remains today, wrapped around the same coral head and now extensively encrusted in colorful coral growth. Unlike the main Rhone wreck, which is managed as a Marine Park, this anchor lies in the broader Sir Francis Drake Channel without the same level of visitor traffic.
+One account (Scuba Diving magazine) puts the anchor's weight at about 3,000 pounds. BVI Dive Map places the site between the wreck of the Fearless and Randy's Reef and describes the anchor lying on the sand, covered in colorful coral. The sources consulted do not give a reliable depth for the anchor.
+
+**The ship:** RMS Rhone was built by Millwall Iron Works and launched on 11 February 1865.
 
 ## Site Information
 
-- **Location**: Between Fearless and Randy's Reef, Sir Francis Drake Channel
+- **Location**: Great Harbour, Peter Island, between the Fearless wreck and Randy's Reef
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 25 meters
-- **Typical Visibility**: 20–25 meters
 - **Current**: Low
-- **Swell**: High (exposed location — weather-dependent)
-- **Best Time**: Calm conditions; morning dives preferred
+- **Swell**: High
 
 ## Marine Life
 
-The anchor and its surrounding sandy floor support a coral-encrusted habitat. Blennies, ballan wrasses, and damselfish are commonly observed around the coral-covered anchor structure. The northern section of the site has better visibility and concentrates most fish activity. The sandy floor around the anchor hosts small invertebrates, and the coral-encrusted chain itself shelters a variety of small reef organisms. Occasional turtles and barracuda pass through in the open water.
+Reported at the site: blennies, damselfish and wrasses (listed by BVI Dive Map as ballan wrasses) around the coral. Visibility and fish activity are reported to be best toward the north.
 
 ## Dive Profile
 
-Descend to the sandy floor and approach the anchor from the north for the best visibility and greatest fish activity. The anchor lies on its side, chain still partially wrapped around the coral structure as it was in 1867. Depths at the anchor are moderate — explore the immediate area before working the reef sections north toward the greatest marine life concentration. Plan your profile to allow adequate time at the anchor before beginning ascent with air for a 5-meter safety stop.
+Visit the anchor and chain, then explore the coral toward the north. Confirm the depth with your operator before planning the dive.
 
 ## Entry and Exit
 
-Boat access. The site has high swell exposure — assess conditions carefully before diving. Entry by giant stride or back roll. The exposed location means surface conditions can change; brief your buddy on SMB deployment and surface pickup procedure before entering.
+Boat dive.
 
 ## Tips and Recommendations
 
-- Bring a dive torch to illuminate the coral-encrusted anchor surface and reveal encrusting life detail
-- Combine this with a dive at Randy's Reef or Fearless for a full day in the area
-- The northern section has the best fish concentrations — spend time there if bottom time allows
-- The historical context makes this a meaningful dive; knowing the anchor's story before you descend enriches the experience
-- The main RMS Rhone wreck is the deeper, more comprehensive Rhone dive — this site offers an accessible complement
+- Confirm depth and conditions with your operator
+- Do not touch or move the anchor or chain
+- Read the story of the Rhone before diving
 
 ## Safety Considerations
 
-The exposed position in the Drake Channel means swell can run. Dive only in appropriate conditions. The site is rated Advanced due to the open-ocean exposure and depth — not due to site complexity. Always carry an SMB and deploy it on ascent. Dive with a buddy and communicate your air turn-around pressure before descending.
+BVI Dive Map lists high swell and rates the site advanced. Dive with a buddy, stay within your training and carry a surface marker buoy (SMB).
 
 ## Photography
 
-The anchor itself is the primary subject — wide-angle with a torch or strobe to illuminate the coral encrustation. Detail shots of the chain's coral growth and resident blennies reward macro work. The scale of the anchor relative to a diver makes for a compelling wide-angle composition. Morning light from the east can provide nice ambient conditions.
+The coral-covered anchor and chain are the main subjects.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/rhones-anchor/), [Wikipedia – RMS Rhone](https://en.wikipedia.org/wiki/RMS_Rhone), [BVI Diving](https://www.bvidiving.com/diving-rms-rhone-bvi.html), [BVI Scuba](https://bviscuba.org/diving-info/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/rhones-anchor/), [Wikipedia: RMS Rhone](https://en.wikipedia.org/wiki/RMS_Rhone), [Scuba Diving](https://www.scubadiving.com/history-bvis-rhone-shipwreck). Last updated 2026-12-25.*

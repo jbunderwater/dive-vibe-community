@@ -13,54 +13,53 @@ addedBy: osm_import
 
 ## Spyglass Wall
 
-A 1,500-foot-long mini wall on the north side of Norman Island, named after Spyglass Hill from Robert Louis Stevenson's Treasure Island, decorated with sea fans and purple tube sponges and visited by eagle rays, tarpons, and sea turtles.
+A shallow mini-wall on the north side of Norman Island, named after Spyglass Hill, with sea fans and purple tube sponges.
 
 ## Overview
 
-Spyglass Wall runs along the north side of Norman Island — the island widely believed to have inspired Robert Louis Stevenson's Treasure Island — and takes its name from Spyglass Hill, which rises above the dive site on the island's ridge. The wall stretches approximately 460 meters (1,500 feet) and is described as one of the most captivating mini walls in the BVI. The site is only about 5 minutes by boat from The Bight, the main anchorage on Norman Island, making it easy to reach from the popular Norman Island sites. The wall is draped in sea fans and purple tube sponges with coral outcrops throughout. The upper portion offers good snorkeling, while the main dive zone descends to around 18 meters. Swell is moderate at this site and current is low.
+Spyglass Wall parallels the north shore of Norman Island and drops from about 6 m (20 ft) to a sand bottom at about 18 m (60 ft). It takes its name from Spyglass Hill on the island, a lookout associated with pirates and with Robert Louis Stevenson's *Treasure Island*. BVI Dive Map gives the wall's length as 1,500 ft (about 460 m). The wall carries large sea fans, purple tube sponges and coral outcrops.
+
+The boat ride from The Bight is about 5 minutes.
 
 ## Site Information
 
-- **Location**: North side of Norman Island, ~5 minutes by boat from The Bight
+- **Location**: North side of Norman Island, about 5 minutes by boat from The Bight
 - **Entry Type**: Boat dive
 - **Site Type**: Wall dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: Good
 - **Current**: Low
 - **Swell**: Moderate
-- **Best Time**: Year-round; calmer conditions in summer
 
 ## Marine Life
 
-The wall hosts fairy basslets, damselfish, blue tangs, tobaccofish, and anthias throughout. Tarpons and Atlantic spadefish are regularly seen in the water column. Eagle rays and southern stingrays pass along the base of the wall. Sea turtles are frequently sighted. Occasional squid are reported at this site.
+Reported at the site: fairy basslets, damselfish, blue tangs, tobaccofish, anthias, tarpon, Atlantic spadefish, eagle rays, stingrays, turtles and squid. Divers on a liveaboard night dive logged a spotted drum, a spotted moray eel and a loggerhead turtle. Dive The World notes that seahorses have been reported on the larger sea fans, though they are rarely seen.
 
 ## Dive Profile
 
-Begin at the shallow upper section of the wall, which is also accessible for snorkeling. Descend along the wall to explore the sea fans and tube sponge formations — these are most densely concentrated in the mid-depth section between 8 and 15 meters. Look out into the blue water periodically for eagle rays and tarpons. The base of the wall at around 18 meters offers a natural turnaround depth before ascending back along the wall face. Complete a 5-meter safety stop before pickup.
+A common profile is to swim out along the base of the wall and return along the top, where there are large coral heads and sea fans and good snorkeling.
 
 ## Entry and Exit
 
-Access is by dive boat from Norman Island operators or day-trippers from Tortola and the BVI's southern islands. Entry via giant stride or back roll. Low current makes entry and exit straightforward. Deploy an SMB for boat pickup.
+Boat dive on National Parks mooring balls.
 
 ## Tips and Recommendations
 
-- This site pairs naturally with The Caves at Norman Island and The Indians for a full Norman Island dive day
-- The sea fans and tube sponges along the wall are the main structural highlights — swim slowly along the wall face
-- Look out into open water regularly for eagle rays and tarpons
-- The upper shallow section is worth time for snorkelers; divers can work deeper on the wall
+- Check the small holes at the base of the wall for fish
+- Look into the blue for rays, turtles and tarpon
+- Inspect the larger sea fans closely
 
 ## Safety Considerations
 
-Moderate swell is possible at this north-facing site. Monitor depth on the wall — it's easy to drift deeper than intended when following the wall. Carry an SMB. Dive within your certification limits. Dive with a buddy.
+Conditions are usually gentle, with moderate swell possible. Watch your depth along the wall. Dive with a buddy, stay within your training and carry a surface marker buoy (SMB).
 
 ## Photography
 
-Spyglass Wall is scenic rather than wildlife-dense, rewarding photographers who focus on the wall's structural beauty. The sea fans and purple tube sponges make excellent wide-angle compositions with blue water backgrounds. Eagle rays passing the wall offer dramatic action shots when they appear. Natural light is good throughout the dive.
+Sea fans and tube sponges against blue water make good wide-angle subjects.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/spyglass-wall/), [Dive BVI](https://divebvi.com/dive-sites/), [BVI Diving](https://www.bvidiving.com/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/spyglass-wall/), [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-spyglass-wall.html), [Zentacle](https://www.zentacle.com/Beach/3970/spyglass), [Just Gotta Dive](https://www.justgottadive.com/dive_resources/travel_articles/touring-bvis-norman-island-five-great-dive-sites-your-bucket-list), [Dive The World](https://dive-the-world.com/diving-sites-bvi.php), [BVI Aggressor trip log](https://www.aggressor.com/captains-logs-view.php?id=4107). Last updated 2026-12-25.*

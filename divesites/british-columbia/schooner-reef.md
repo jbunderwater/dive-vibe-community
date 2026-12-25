@@ -13,50 +13,38 @@ addedBy: osm_import
 
 ## Schooner Reef
 
-Schooner Reef is a rocky reef system off the eastern coast of central Vancouver Island, British Columbia, Canada, in the productive northern Strait of Georgia.
+Schooner Reef: a charted reef in the Strait of Georgia off the Nanoose Bay area.
 
 ## Overview
 
-Schooner Reef lies in the northern Strait of Georgia, a highly productive marine area known for feeding humpback and fin whales on the surface while divers explore the rich benthic communities below. The reef provides structure for resident fish and invertebrates in an otherwise open-water environment. Water temperatures are cold (7–12°C), and visibility is typically 8–15 metres, clearing significantly in late summer when phytoplankton levels drop. Tidal currents can be moderate in this part of the Strait.
+Schooner Reef is listed in this database from OpenStreetMap chart data, in the Strait of Georgia off the Nanoose Bay area. No site-specific dive description has been found, so the underwater terrain, depth, currents and suitability for diving are not confirmed.
 
 ## Site Information
 
-- **Location**: Northern Strait of Georgia, British Columbia, Canada
+- **Location**: In the Strait of Georgia off the Nanoose Bay area, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 8–15 metres
-- **Current**: Moderate; check tidal tables
-- **Best Time**: July to October
 
 ## Marine Life
 
-No site-specific marine life reports were found for Schooner Reef in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-Descend to the reef base at depth and work the structure systematically. The reef likely has multiple peaks — explore the shallowest pinnacle first then work to deeper sections. Linger in the 10–15 metre zone where rockfish concentrations are typically highest. Ascend slowly through kelp where present for a 3–5 minute safety stop.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access from nearby Vancouver Island marinas. Given the open-Strait location, sea conditions can be choppy in any wind above 10 knots. Plan dives for morning calm periods. Use a live-boat approach or mooring line for entries and exits.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-- Check for whale activity on the surface before and after the dive
-- Bring lights even for daytime dives — rockfish under ledges benefit from illumination
-- Cloud sponge formations may be present in deeper sections; do not touch them
-- Carry an audible surface signal device given open-water location
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Open-Strait location means exposure to wind and waves that can develop quickly. Emergency services are not immediately at hand. Dive with an experienced skipper who knows the area. Always deploy an SMB before ascending given the boat traffic in the Strait of Georgia.
-
-## Photography
-
-The diverse rockfish community and possible cloud sponge formations create excellent wide-angle and portrait opportunities. Surface whale activity during transits can yield topside photography. Macro subjects are plentiful on encrusted reef surfaces.
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Schooner Reef in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Description based on regional diving characteristics. No site-specific sources found. Position from [OpenStreetMap](https://www.openstreetmap.org/node/5777590274). Last updated 2026-12-25.*
