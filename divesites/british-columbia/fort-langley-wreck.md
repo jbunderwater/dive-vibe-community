@@ -2,9 +2,9 @@
 name: Fort Langley Wreck
 lat: 49.5608301
 lng: -123.2356617
-difficulty: Advanced
-maxDepth: 28
-entryType: boat
+difficulty: Intermediate
+maxDepth: 15
+entryType: shore
 siteType: wreck
 ref: null
 osmId: 12410699145
@@ -13,41 +13,37 @@ addedBy: osm_import
 
 ## Fort Langley Wreck
 
-Fort Langley Wreck is a historic wreck dive in British Columbia, North America.
+The Fort Langley site holds the scant remains of a small wooden vessel scuttled at Porteau Cove in 1980.
 
 ## Overview
 
-The Fort Langley Wreck sits in the waters of Howe Sound near Sechelt on BC's Sunshine Coast, a fjord known for some of the most productive cold-water diving on the Pacific coast. The wreck rests at depths to 28 metres and has become an artificial reef structure covered in the orange and white plumose anemones typical of Howe Sound dive sites. Wolf eels, giant Pacific octopus, and clouds of rockfish are commonly encountered around the hull, which breaks up the otherwise silty bottom of this protected inlet.
+Little remains of the wreck. It is unbuoyed, difficult to locate and not often dived.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
-- **Entry Type**: Boat dive
+- **Location**: Porteau Cove Provincial Park, Howe Sound, British Columbia
+- **Entry Type**: Shore entry
 - **Site Type**: Wreck dive
-- **Difficulty Level**: Advanced
-- **Maximum Depth**: 28 meters
+- **Difficulty Level**: Intermediate
+- **Maximum Depth**: 15 meters
+
+## Wreck History
+
+Fort Langley was a 16 m wooden-hulled vessel built in 1913 (in Vancouver, according to a Fisheries and Oceans Canada review) that served as a passenger ferry on the Fraser River and was later used as a live-aboard. She was scuttled on 12 September 1980, north of the Cape Spruce, in about 15 m of water. Shipworms had nearly consumed the hull within a year, leaving the 10-tonne concrete block used to sink her and a faint outline of the hull.
 
 ## Marine Life
 
-The cold, nutrient-rich fjord environment of Howe Sound creates productive conditions around any submerged hard structure. Wreck sites in this system — including artificial and natural wrecks — accumulate orange and white plumose anemones (Metridium farcimen) across hull surfaces, along with boot sponges and encrusting invertebrates. Wolf eels take up residence in open compartments and recesses. Giant Pacific octopus den under hull sections resting on the silty bottom. Lingcod and copper rockfish hold position on elevated surfaces, and cloud sponges have been documented at depth on structure in Howe Sound.
-
-## Dive Profile
-
-The wreck rests at a maximum depth of 28 meters in the protected waters of Howe Sound, which is a glacially carved fjord system with generally manageable currents compared to tidal passes further south. The silty fjord bottom requires careful buoyancy control to avoid kicking up sediment and reducing visibility, which is typically best in fall and winter (up to 15–25 m) and reduced by plankton blooms in spring.
+No site-specific marine life reports were found for the Fort Langley remains. See the Porteau Cove Diving Area page for life reported on the surrounding reefs.
 
 ## Entry and Exit
 
-Boat access only. Howe Sound dive charters depart from Horseshoe Bay (West Vancouver) and from Gibsons and Langdale on the Sunshine Coast. The site's coordinates place it in the central Howe Sound area.
-
-## Tips and Recommendations
-
-Maintain good buoyancy discipline around the silty bottom — visibility can degrade rapidly if sediment is disturbed. Drysuit is required. Dive in the fall or winter for best visibility. As with all Howe Sound dives, freshwater surface layers from snowmelt and rain can create thermoclines and reduce visibility in the top 5–10 meters.
+Shore entry at Porteau Cove, with steps from the main parking lot to the water. Boat diving is not allowed within the park boundary.
 
 ## Safety Considerations
 
-Water temperature 6–10°C at depth in Howe Sound; drysuit required. The fjord bottom is silty — poor buoyancy risks complete visibility loss. Maximum depth of 28 m requires careful dive planning. Surface conditions in Howe Sound can be rough in strong northwest winds.
-
-*Note: Published documentation about this specific wreck's identity and history was not found during research. The site appears in OpenStreetMap data but is not described in available dive guides or operator pages. The wreck history section is omitted pending verified sourcing.*
+- Tides and strong currents can change quickly; strong west or north winds are a reason to postpone.
+- Cold water: a drysuit or thick wetsuit is needed.
+- Do not take or disturb marine life.
 
 ---
-*Description based on Howe Sound regional diving characteristics. No site-specific published sources found for the Fort Langley Wreck specifically. Regional sources: [DAN Alert Diver — Howe Sound](https://dan.org/alert-diver/article/howe-sound/), [X-Ray Mag — Diving Coastal BC](https://xray-mag.com/content/diving-coastal-british-columbia). Last updated 2026-05-17.*
+*Sources: [Artificial Reef Society of BC: Wrecks and Reefs of Porteau Cove](https://artificialreefsocietybc.ca/uploads/6/9/3/9/69390363/porteau_wrecks_and_reefs_2013.pdf), [Fisheries and Oceans Canada: artificial reef review](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/324843.pdf), [BC Parks: Porteau Cove](https://bcparks.ca/porteau-cove-park). Last updated 2026-12-25.*

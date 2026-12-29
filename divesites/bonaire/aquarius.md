@@ -3,7 +3,7 @@ name: Aquarius
 lat: 12.0983883
 lng: -68.284795
 difficulty: Beginner
-maxDepth: 30
+maxDepth: 40
 entryType: shore
 siteType: reef
 ref: 
@@ -13,50 +13,41 @@ addedBy: jbunderwater_ai
 
 # Aquarius
 
-*A southern Bonaire fringing reef in the productive zone between Hilma Hooker and Salt Pier — easy conditions and a straightforward reef slope typical of the southern dive belt.*
+*A double-reef shore dive with a long swim to the drop-off.*
 
 ## Overview
 
-Aquarius is a southern Bonaire shore site in the busy dive corridor between the Hilma Hooker wreck and Salt Pier. The site offers the fringing reef profile characteristic of this stretch: a gradual slope from shore into healthy coral formations. It is a convenient site for a morning warm-up dive or a fill-in dive when the better-known southern sites are busy.
+Aquarius (BNMP #46) has shallows with hard and soft corals and anemones, then two reefs covered mainly in hard coral.
 
 ## Site Information
 
-- **Location**: Southern Bonaire, in the Angel City–Salt Pier corridor
+- **Location**: EEG Boulevard, south of Kralendijk (BNMP #46)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning
+- **Maximum Depth**: 40 meters
+- **Typical Visibility**: 10-30 meters
+- **Current**: Limited to medium
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, snapper, grunts, and groupers. Turtles are seen along this stretch of coast. Moray eels in reef crevices.
+Sources report groupers, barracuda, turtles and eagle rays on the outer side of the second reef.
 
 ## Dive Profile
 
-Entry over shore and gradual reef slope. Most life in the 8–20 metre range. Sandy bottom at depth.
+The first drop-off is at about 8 meters. The top of the second reef is at about 29 meters according to Divers Guide. Listed maximum depths are 34 to 43 meters.
 
 ## Entry and Exit
 
-Shore entry from the roadside. Exit at the same point.
+Shore or boat. Park along the road and walk to the entry; heavy rain can flood the area between road and shore.
 
 ## Tips
 
-- Good choice if Hilma Hooker or Salt Pier are busy — similar reef quality in a quieter spot
+- Navigate carefully when looking for the second reef
 
 ## Safety
 
-Easy conditions. Standard precautions.
-
-## Photography
-
-Standard southern reef photography.
-
-## Nearby Sites
-
-Larry's Lair and Jeannie's Glory are nearby. Hilma Hooker is to the south. Salt Pier is to the north.
+The second reef is deep: watch gas supply and no-decompression time.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Aquarius](https://www.divers-guide.com/en/dive-spots/aquarius), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Divers Guide](https://www.divers-guide.com/en/aquarius), [Bonaire.com](https://bonaire.com/en/dive-sites/aquarius-dive/), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

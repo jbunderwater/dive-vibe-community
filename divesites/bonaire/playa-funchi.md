@@ -13,52 +13,41 @@ addedBy: jbunderwater_ai
 
 # Playa Funchi
 
-*A Washington-Slagbaai National Park shore reef accessible only by 4WD — a freshwater spring in the bay is a distinctive feature. Note: currently listed as closed for diving on infobonaire.com (verify current status before visiting).*
+*A Washington Slagbaai National Park shore reef; diving is currently closed.*
 
 ## Overview
 
-Playa Funchi is inside Washington-Slagbaai National Park on Bonaire's northwest coast, accessible by 4WD via the park road. A notable feature of the bay here is a freshwater spring that creates a halocline effect in the water column. The diving is pristine fringing reef in a protected national park setting. As of early 2026, infobonaire.com lists several Washington-Slagbaai park sites as currently closed for diving — **verify the current status of this site with STINAPA or the park entrance before visiting**.
+**Status:** STINAPA Bonaire states that diving is currently not possible in Washington Slagbaai National Park, and lists no reopening date. The information below describes the site itself and is not an invitation to dive it. Check with STINAPA for the current status.
+
+Playa Funchi (marked site BNMP #3) is on the park's northwest coast. InfoBonaire gives 5–30 metres. Bonaire.com describes a gently sloping reef that steepens below about 15 metres, with the remains of a 19th-century plantation pier at about 8–12 metres.
 
 ## Site Information
 
-- **Location**: Washington-Slagbaai National Park, northwest Bonaire (4WD + park entry required)
+- **Location**: Washington Slagbaai National Park, northwest Bonaire
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: Variable — freshwater spring creates halocline
-- **Current**: Can be present; northwest-facing
-- **Best Time**: Calm-weather days only; verify site is open
 
 ## Marine Life
 
-Protected park reef with typical northern Bonaire species. The freshwater mixing zone from the spring creates an unusual microhabitat at the halocline depth.
+InfoBonaire reports horse-eye jacks in blue water and many small fish in the shallows that approach divers. Bonaire.com also reports barracuda, eagle rays and large parrotfish.
 
 ## Dive Profile
 
-Shore entry from the bay beach. The freshwater spring creates a halocline effect that can temporarily reduce visibility in the water column. Swim below the halocline for clear saltwater diving on the reef.
+Swim out from the beach to the reef, which starts at about 5 metres.
 
 ## Entry and Exit
 
-4WD access through the park. Sandy beach entry in the bay. Exit at the same point. Park closes at 17:00.
+Historically a shore dive from a sandy beach over slippery rock, followed by a swim of about 120 metres to the reef.
 
 ## Tips
 
-- **Check current site closure status before visiting**
-- The halocline from the freshwater spring is an interesting natural phenomenon — worth noting on descent
-- Park entry fee required
+- The park remains open for activities other than diving
 
 ## Safety
 
-Remote location. Plan conservatively. 4WD required for access.
-
-## Photography
-
-The halocline effect can create unusual refraction photographs. The reef below is in good condition for wildlife photography.
-
-## Nearby Sites
-
-Playa Benge, Bisé Morto, and Boka Slagbaai are other park sites nearby.
+Bonaire.com describes moderate to strong current and rough conditions in west winds.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Playa Funchi](https://www.divers-guide.com/en/dive-spots/playa-funchi), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/playa-funchi/), [Bonaire.com](https://bonaire.com/en/dive-sites/playa-funchi-dive/), [STINAPA Bonaire – Washington Slagbaai](https://stinapabonaire.org/washington-slagbaai-national-park/), [STINAPA Bonaire – Marine Park](https://stinapabonaire.org/bonaire-national-marine-park/). Last updated 2026-12-25.*

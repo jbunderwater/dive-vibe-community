@@ -2,64 +2,48 @@
 name: Cottam Point Reef 0/180
 lat: 49.3171882
 lng: -124.2151396
-difficulty: Advanced
-maxDepth: 30
+difficulty: Intermediate
+maxDepth: 24
 entryType: shore
-siteType: wall
+siteType: reef
 ref: null
 osmId: 11732411251
 addedBy: osm_import
 ---
 
-# Cottam Point Reef 0/180
+## Cottam Point Reef 0/180
 
-A dramatic wall dive accessible from shore near Qualicum Beach, descending to 30 metres along a current-swept face.
+Cottam Point Reef is a rocky shore-dive reef on the north shore of Northwest Bay.
 
 ## Overview
 
-Cottam Point Reef 0/180 is a shore-access wall dive near Qualicum Beach on eastern Vancouver Island, named for its north-south orientation (0° / 180° compass headings). The site features a submerged wall that drops sharply from the shallow reef crest to 30 metres, with its faces exposed to tidal current that feeds exceptional invertebrate growth. This is an advanced site due to the depth, current potential, and requirement for solid buoyancy skills to navigate the wall without damaging marine life. Water temperatures are 7–11°C, and visibility ranges 8–15 metres.
+A wide, flat-topped rock reef continues out from the shore, dropping in small walls on each side and covered in large boulders, overhangs and ledges. Reported depths are about 18 m at the tip of the reef and up to about 24 m at the site.
 
 ## Site Information
 
-- **Location**: Qualicum Beach area, eastern Vancouver Island, British Columbia
+- **Location**: Cottam Point, Nanoose Bay, Vancouver Island, British Columbia
 - **Entry Type**: Shore entry
-- **Site Type**: Wall dive
-- **Difficulty Level**: Advanced
-- **Maximum Depth**: 30 meters
-- **Typical Visibility**: 8–15 metres
-- **Current**: Tidal currents present — dive at slack
-- **Best Time**: Late summer and autumn for best visibility
+- **Site Type**: Reef
+- **Difficulty Level**: Intermediate
+- **Maximum Depth**: 24 meters
 
 ## Marine Life
 
-No site-specific marine life reports were found for Cottam Point Reef 0/180 in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+Reports mention zoanthid-covered boulders, crimson anemones, nudibranchs, swimming scallops, rockfish, lingcod, kelp greenlings, octopus, chitons and occasional chimney sponges. Steller sea lions are common in winter. The wreck of a small power boat has also been noted.
 
 ## Dive Profile
 
-Begin your descent along the wall's north face, following the reef down to 30 metres maximum. Work along the wall face at depth, then gradually ascend the wall as the dive continues. The mid-wall section at 15–20 metres typically shows the densest invertebrate growth. Ascend to the reef crest at 5–8 metres for the safety stop. The "0/180" name guides orientation — use a compass heading to navigate along the wall efficiently.
+Swim out along the reef from the point toward Mistaken Island, and return along the flat top of the reef. One guide recommends a small flood tide, since the ebb can bring stirred-up water from Northwest Bay.
 
 ## Entry and Exit
 
-Shore entry from Qualicum Beach area access points. The entry requires a wade or swim to the wall's edge. Carry all equipment to the water's edge before gearing up. The exit requires careful management of surf conditions if any swell is present. Confirm exact entry point with local Qualicum Beach dive shops. Park and access may be limited — verify current access information.
-
-## Tips and Recommendations
-
-- Advanced buoyancy control is essential on this wall — practice hovering horizontally before attempting depth
-- Qualicum Beach dive shops are the best source for access information and current timing
-- The wall orientation allows systematic coverage — follow your compass heading along the wall face
-- Autumn provides both good visibility and comfortable conditions for this advanced site
+Access is from the end of Sea Dog Road or the trail at Beachcomber Regional Park. Parking is limited. The beach is gravel at high tide, with slippery rocks at low tide. A strong south wind can create surf at the point.
 
 ## Safety Considerations
 
-Depth of 30 metres requires conservative NDL management, especially on first dives. Current on the wall can be significant — time strictly to slack. Shore entry and exit with heavy gear requires planning and physical fitness. A drysuit with appropriate undergarment is mandatory. Never dive alone at this site. Monitor gas carefully and ascend with adequate reserve.
-
-## Photography
-
-Vertical wall photography with wide-angle or fisheye lenses is the signature approach for this site. The plumose anemone-covered wall faces create beautiful soft-coral-like images in cold Pacific light. Look up the wall to photograph fish silhouettes against the blue water above. Macro work on the wall's sponge surfaces finds exceptional nudibranch diversity.
-
-- Qualicum Beach dive shops for access and conditions
-- Fisheries and Oceans Canada tide tables: tides.gc.ca
+- Currents can be significant, with up- and downwellings reported; plan around the tides.
+- Cold water: a drysuit or thick wetsuit is needed.
+- Do not approach or interact with sea lions.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Cottam Point Reef 0/180 in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Sources: [ScubaBoard: Cottam Point, 2016](https://scubaboard.com/community/threads/jan-13-2016-cottam-point-near-nanoose-vancouver-island-video.520808), [Element Escapes: Cottam Point](https://elementescapes.ca/dive-sites/cottam-point/), [Vancouver Island Dive Sites: Nanoose Bay](https://vancouver-island-dive-sites.com/dive-sites/nanoose-bay), [The Scuba News: Cottam Point](https://www.thescubanews.com/2021/05/04/scuba-diving-at-cottam-point-vancouver-island/), [Vanislander: Cottam Point](https://vanislander.com/activity/diving/cottam-point-diving). Last updated 2026-12-25.*

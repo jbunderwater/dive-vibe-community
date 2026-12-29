@@ -13,39 +13,37 @@ addedBy: osm_import
 
 ## Oswald Bank
 
-Oswald Bank is a reef dive site in British Columbia, North America.
+Oswald Bank is a named marine feature in the northern Strait of Georgia near Texada Island, British Columbia.
 
 ## Overview
 
-Oswald Bank is a submerged bank in Malaspina Strait north of Powell River on BC's Sunshine Coast, in the upper reaches of the Salish Sea where the strait narrows between the mainland and Texada Island. The cold, clear waters of this area sustain rockfish, lingcod, giant Pacific octopus, and colorful invertebrate assemblages including sea cucumbers and rock scallops on the bank's rocky terrain. This part of the Sunshine Coast is dived mainly by local operators based in Powell River, and the site benefits from excellent water clarity and relatively light recreational diving pressure.
+Oswald Bank is listed here as a boat-access reef site in the northern Strait of Georgia near Texada Island. No published dive reports or operator descriptions were found for it, so its underwater topography, depth and diving conditions are unverified. Confirm the location and suitability with a local dive charter and a current nautical chart before planning a dive.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: In the northern Strait of Georgia near Texada Island, British Columbia (49.8084, -124.6146)
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
+- **Depth**: Not verified
 
 ## Marine Life
 
-Oswald Bank's rocky terrain in the cold, clear waters of Malaspina Strait supports the assemblage typical of Sunshine Coast upper-strait diving. Rockfish (China, copper, and quillback) are common in reef structure, with lingcod holding the prominent outcrops. Giant Pacific octopus den in rock crevices and boulder piles. Sea cucumbers, rock scallops, plumose anemones, and encrusting invertebrates populate the bank's rocky surfaces. Powell River's local waters are also known for wolf eels and nudibranchs on similar terrain.
+British Columbia's regional cold-water fauna applies, but no site-specific reports were found for Oswald Bank.
 
 ## Dive Profile
 
-The bank is a submerged rocky structure with a maximum recorded depth of 18 metres. Malaspina Strait between the mainland and Texada Island benefits from excellent water clarity year-round — winter months in particular deliver outstanding visibility. Currents in the upper strait are moderate compared to the southern Salish Sea, making conditions more predictable than at strongly tidal Gulf Islands sites. Water temperatures run 7–10°C.
+No published dive profile was found. Plan depth and bottom time from charted soundings and what you observe on the day.
 
 ## Entry and Exit
 
-Boat access only from Powell River. Local dive operators based in Powell River, including Salish Sea Dive, are the primary gateway to this site.
-
-## Tips and Recommendations
-
-Powell River is one of BC's best-established winter diving destinations; water clarity in Malaspina Strait in the cooler months is exceptional. Connect with Powell River-based operators for current site conditions and accurate GPS locations. Rock scallop populations here are worth watching for — they are a species of interest for conservation monitoring in BC waters.
+Boat access. No confirmed mooring or anchoring information was found.
 
 ## Safety Considerations
 
-Cold water (7–10°C) requires a dry suit. While Malaspina Strait has more moderate currents than southern passages, tidal cycles still affect conditions — check before diving. Carry a surface marker buoy for ascent in boat traffic areas.
+- The water is cold year-round; use appropriate exposure protection.
+- Check tide and current predictions and plan around slack water.
+- Carry a surface marker buoy and arrange boat cover.
 
 ---
-*Sources: [Diving Powell River — Salish Sea Dive](http://salishseadive.com/), [Diving on the Sunshine Coast — British Columbia Tourism](https://britishcolumbia.com/things-to-do-and-see/recreation/vancouver-coast-mountains/sunshine-coast/diving/), [British Columbia's Sunshine Coast — X-Ray Mag](https://xray-mag.com/content/british-columbias-sunshine-coast). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-25.*

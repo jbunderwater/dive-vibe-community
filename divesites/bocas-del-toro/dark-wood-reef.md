@@ -13,33 +13,24 @@ addedBy: osm_import
 
 # Dark Wood Reef
 
-A reef site in the Bocas del Toro archipelago — no independent source was found for this site name during QA. Site type, depth, and marine life descriptions are unverified.
+A reef site with very limited published information.
 
 ## Overview
 
-Dark Wood Reef is listed in the Bocas del Toro site database but could not be verified against any independent source. The site name does not appear in any dive operator listing, ScubaBoard forum thread, or dive database consulted during the May 2026 quality audit. The coordinates place it in the central archipelago area of Bocas del Toro, which is consistent with a real dive site location, but the specific name is unconfirmed.
-
-If you have information about this site, please contact the site database maintainers. Local dive operators in Bocas del Toro may be able to confirm whether a site by this name exists under the same or an alternative local name.
+The only reference found for Dark Wood is a third-party listing of Bocas Dive Center's sites, which gives it as an intermediate reef boat dive with a maximum depth of about 20 m (66 ft). These details have not been confirmed by a second source. Check with a local operator.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | Unconfirmed |
-| Difficulty | Intermediate (unconfirmed) |
+| Depth Range | to about 20 m (single source) |
+| Difficulty | Intermediate (single source) |
 | Entry Type | Boat |
-| Site Type | Reef (unconfirmed) |
-| Visibility | Unknown |
-| Current | Unknown |
-| Water Temp | 28–30°C (regional estimate) |
+| Site Type | Reef (single source) |
 
 ## Marine Life
 
-No site-specific marine life information found. Regional Caribbean reef species typical of Bocas del Toro inner sites would be expected given the coordinates, but no source confirms specific observations at this site.
-
-## Additional Resources
-
-- Bocas del Toro dive operators: contact local operators for confirmation of this site
+No site-specific reports were found. The destination's regional Caribbean reef fauna applies.
 
 ---
-*Description based on regional diving characteristics. No site-specific sources found. 2026-07-19 deep-QA re-audit confirmed again: zero results across labugapanama.com's 14-site table, PADI's dive-site page, bocasdivecenter.com, tourismpanama.com's listicle, and a direct re-fetch of the 20+-site ScubaBoard aggregation thread. Last updated 2026-07-19.*
+*Sources: [Bucceo - Bocas Dive Center listing](https://bucceo.com/location/59c05b22-08bd-4275-a883-f05cfc36e237). Last updated 2026-12-25.*

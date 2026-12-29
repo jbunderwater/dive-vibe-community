@@ -13,52 +13,42 @@ addedBy: jbunderwater_ai
 
 # Boka di Tolo
 
-*Also known as "Ol' Blue" — a northern Bonaire fringing reef between Karpata and the central coast, in the section where the road begins to curve inland, offering easy conditions and healthy coral.*
+*Tolo, or Ol' Blue: a northern shore dive off a coral-rubble beach just north of 1000 Steps.*
 
 ## Overview
 
-Boka di Tolo (short name: Tolo; also called "Ol' Blue" on some dive maps) is a northern Bonaire shore site between the more famous Karpata to the north and the central coast dive belt to the south. Described by local divers as a pleasant, low-key dive with healthy coral and good visibility, the site delivers the fringing reef diving typical of northern Bonaire: excellent water quality and fish diversity without the crowds of the southern belt. Despite some rough surface conditions reported occasionally, underwater the site is calm. The Papiamentu name "Boka di Tolo" translates roughly to "bay" or "mouth" location.
+Boka di Tolo, usually called Tolo or Ol' Blue (marked site BNMP #13), lies off a long stretch of coral beach just north of 1000 Steps. InfoBonaire and Scuba Diving Smiles give about 25 metres maximum, while Duikersgids and Bonaire.com report reef continuing to 40–45 metres.
 
 ## Site Information
 
-- **Location**: North-central Bonaire, between Karpata and the central dive belt
+- **Location**: Northwest coast, just north of 1000 Steps
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 25 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light; surface can be rough
-- **Best Time**: Morning
+- **Typical Visibility**: 15–30 metres
+- **Current**: Limited to moderate
 
 ## Marine Life
 
-Northern Bonaire reef species with good diversity: tarpon reported in the shallows, porcupine fish, red-banded shrimp, trumpetfish, flounder, and typical reef fish throughout the slope.
+French angelfish and schooling fish are reported. Other sources mention tarpon, parrotfish, snappers, turtles, porcupinefish, trumpetfish, flounder and small crabs and shrimp in the finger sponges.
 
 ## Dive Profile
 
-Shore entry via a stone pathway from elevated parking. Once in the water, conditions calm quickly beneath the surface. Standard out-and-back reef slope dive to 25 metres.
+A shallow plateau leads to a sloping reef wall with large coral formations and sponges.
 
 ## Entry and Exit
 
-The parking area is elevated and a stone path leads down to the water. Entry and exit via the stone pathway.
+Shore or boat. From parking, a stone path leads down; Duikersgids recommends entering to the right of the small beach.
 
 ## Tips
 
-- Do not be deterred by rough-looking surface conditions — the site is typically calm underwater
-- Combine with Karpata (a short drive north) for a productive northern coast dive day
-- Tarpon in the shallows can be spotted during entry and exit
+- Surface conditions can look rough while it is calm underwater
+- Pleasure boats visit: carry a surface marker buoy
 
 ## Safety
 
-Light current. The stone pathway entry requires care when wet. Surface conditions can be choppy.
-
-## Photography
-
-Good reef photography in clear northern Bonaire water. Tarpon in the shallows are a good shallow-water subject.
-
-## Nearby Sites
-
-Karpata is to the north. La Denia's Leap is also nearby. Jeff Davis Memorial and Weber's Joy are to the south.
+Wear sturdy boots over the sharp rock and rubble.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Scuba Diving Smiles – Bonaire Northern Sites (Ol' Blue)](https://www.scuba-diving-smiles.com/bonaire-diving.html), [Divers-Guide – Tolo](https://www.divers-guide.com/en/dive-spots/tolo). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/ol-blue-tolo/), [Bonaire.com](https://bonaire.com/en/dive-sites/tolo-dive/), [Duikersgids](https://www.duikersgids.nl/en/tolo), [Scuba Diving Smiles](https://www.scuba-diving-smiles.com/bonaire-diving.html). Last updated 2026-12-25.*

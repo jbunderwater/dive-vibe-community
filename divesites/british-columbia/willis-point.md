@@ -3,7 +3,7 @@ name: Willis Point
 lat: 48.5783336
 lng: -123.484987
 difficulty: Advanced
-maxDepth: 30
+maxDepth: 40
 entryType: shore
 siteType: wall
 ref: null
@@ -13,43 +13,35 @@ addedBy: osm_import
 
 ## Willis Point
 
-Willis Point is a reef dive site in British Columbia, North America.
+A Saanich Inlet shore wall dive that drops from about 10 to 40 metres.
 
 ## Overview
 
-Willis Point is a well-known shore dive on the west side of Saanich Inlet near Victoria, featuring a shallow rocky slope that drops into a sheer wall plunging to over 30 meters. The wall is densely covered in life — large rockfish, lingcod, giant Pacific octopus, decorated warbonnets, nudibranchs, and fragile cloud sponges (glass sponges) that must not be touched as they are slow-growing and easily destroyed. Bluntnose sixgill sharks are occasionally spotted at depth, and current in the inlet is typically mild, making this one of Victoria's most accessible and rewarding wall dives.
+Willis Point is a steep wall close to shore with little current. A boulder slope continues below the foot of the wall into much deeper water. Divers look for an old bathtub near the wall and, around the corner, the hull of a small personal submarine.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Off Mark Lane, Willis Point, Saanich Inlet, British Columbia
 - **Entry Type**: Shore entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 30 meters
+- **Maximum Depth**: 40 meters
 
 ## Marine Life
 
-The wall and surrounding boulders host copper rockfish, quillback rockfish, yellowtail rockfish, tiger rockfish, and lingcod. Boot sponges are common on the rock face, and decorated warbonnets can be found sheltering in sponge colonies. Occasional giant Pacific octopus dens appear along the base of the wall, and moray-like wolf eels have been observed by the second mooring buoy. Bluntnose sixgill sharks are infrequently sighted at depth — this is one of Victoria's better-known sixgill spots, though encounters are rare and unpredictable.
+Divers report rockfish, lingcod, octopus, feather stars, squat lobsters, boot sponges with decorated warbonnets living in some of them, and a resident wolf eel. Sixgill shark sightings are rare.
 
 ## Dive Profile
 
-Entry is from shore via a short gravel path off 7442 Mark Lane (Steamer Drive, Central Saanich). Descend across a boulder-covered slope to the wall edge at 9–12 m (30–40 ft), then follow the wall downward to your planned depth. The wall descends to 40 m (130 ft) and beyond — at high tide the base can exceed 40 m. Current in Saanich Inlet is typically minimal at this site, making depth management the primary planning consideration rather than current timing.
+The wall starts at about 9-12 metres and levels off around 40 metres. Because there is little current to signal depth changes, set your limit before descending.
 
 ## Entry and Exit
 
-Enter from the rocks at the end of the path; a tree on the right side assists with descent to the water. High tide is recommended for easier access and to reduce the depth of exposed rock scrambling. Swim approximately 30 m from shore before descending. Two mooring buoys are in place to mark the wall. No facilities on-site; pack out all gear.
-
-## Tips and Recommendations
-
-Visibility is best outside late spring and early summer when plankton blooms reduce clarity to 6–9 m (20–30 ft); fall and winter typically offer 15–30 m (50–100 ft). Algae on entry rocks can be slippery — move carefully. Monitor depth closely; the absence of current makes it easy to drift deep without noticing. Do not touch or fin near the cloud sponges (glass sponges) — they are extremely fragile, slow-growing organisms that do not recover from physical disturbance.
+A gravel path from the fire lane leads to a steep, rocky entry that can be slippery with algae. There are no facilities.
 
 ## Safety Considerations
 
-Cold water (8–12 °C year-round) requires a drysuit with appropriate undergarments. The wall reaches depths that approach or exceed recreational limits; plan your bottom time conservatively. Boat traffic in Saanich Inlet is a factor — deploy a surface marker buoy on ascent. Parking is limited near the fire lane; do not block emergency vehicle access.
-
-## Photography
-
-The geological formations along the wall and the boot sponge colonies hosting decorated warbonnets are strong macro subjects. Wide-angle compositions work well along the boulder slope in high-visibility conditions. The cloud sponges, if present, are visually striking but must be framed without contact.
+Depth is the main hazard, along with boat traffic. Visibility is often poor during late spring and early summer plankton blooms. Do not touch the fragile glass sponges. Cold water requires appropriate exposure protection.
 
 ---
-*Sources: [Element Escapes — Willis Point](https://elementescapes.ca/dive-sites/willis-point/), [DIVE BC — Saanich Inlet](http://www.dive.bc.ca/guide/sect_iii.html), [ScubaBoard — Willis Point 2019](https://scubaboard.com/community/threads/oct-20-2019-willis-point-saanich-inlet-video.586787/), [Zentacle — Willis Point](https://www.zentacle.com/Beach/1521/willis-point). Last updated 2026-05-17.*
+*Sources: [PNW Diving](https://pnwdiving.com/willis-point), [Victoria BC Diving - Willis Point](http://www.victoriabcdiving.com/willispt.html), [ScubaBoard - Saanich Inlet visibility reports](https://scubaboard.com/community/threads/yet-another-saanich-inlet-vis-report.98935/page-6). Last updated 2026-12-25.*

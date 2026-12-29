@@ -13,15 +13,15 @@ addedBy: osm_import
 
 ## Mouatt Reef
 
-Mouatt Reef is a reef dive site in British Columbia, North America.
+Mouatt Reef is a charted reef in the northern San Juan Islands, Washington.
 
 ## Overview
 
-Mouatt Reef sits in the southern Strait of Georgia east of Saltspring Island, in the channel separating the Gulf Islands from the BC mainland shore near the Saanich Peninsula. This area of the strait is known for its glass sponge reef communities and rich invertebrate life sustained by cold, clear Pacific waters flowing through the Gulf Islands passages. Divers can expect to find rockfish and lingcod holding on the rocky structure, along with nudibranchs, sea urchins, and anemones colonizing the reef surface.
+The mapped position is on the United States side of the border, despite its listing within this British Columbia collection. No published dive description was found for this feature, so depth, bottom type and conditions are unconfirmed.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: San Juan Islands, Washington State, USA
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
@@ -29,23 +29,13 @@ Mouatt Reef sits in the southern Strait of Georgia east of Saltspring Island, in
 
 ## Marine Life
 
-The southern Strait of Georgia east of Saltspring Island supports the typical Pacific Northwest cold-water reef community: rockfish and lingcod on the rocky structure, giant Pacific octopus in crevices, wolf eels in den openings, and plumose anemones on exposed surfaces. Nudibranchs, sea urchins, and sea cucumbers are common across the reef substrate. The broader Georgia Strait region is notable for glass sponge communities at greater depths, though these are typically found in deeper sections than this reef's maximum depth. Harbor seals are frequent companions on boat dives in this area.
-
-## Dive Profile
-
-Mouatt Reef sits in the southern Strait of Georgia east of Saltspring Island. Maximum depth reaches approximately 18 metres. Tidal currents in this part of the strait are generally moderate compared to the tidal passages between islands, but conditions should be assessed before descending. Visibility typically ranges 9–18 metres and is best in winter.
-
-## Entry and Exit
-
-Boat access only. Local operators based in Sidney or the Saltspring Island area service this part of the strait. Mooring or anchoring at the reef is standard; plan dives around slack water.
-
-## Tips and Recommendations
-
-Dive around the slack tide period to minimise drift. A drysuit is strongly recommended given year-round water temperatures of 7–12°C. Deploy a surface marker buoy (SMB) on ascent; Strait of Georgia boat traffic can be heavy in summer months.
+No site-specific marine life reports were found. The regional cold-water fauna applies.
 
 ## Safety Considerations
 
-Water temperature demands full thermal protection. Currents can be unpredictable between Gulf Islands passages — check conditions on descent. Boat traffic in the Strait of Georgia is significant in summer; always ascend with an SMB deployed.
+- Cold water: a drysuit or thick wetsuit is needed.
+- Check tide and current predictions and dive near slack water.
+- Deploy a surface marker buoy; watch for boat traffic.
 
 ---
-*Sources: [Gulf Islands Diving Guide](https://www.gulfislandsguide.com/activities-and-recreation/diving/), [X-Ray Mag — Diving Coastal British Columbia](https://xray-mag.com/content/diving-coastal-british-columbia). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-25.*

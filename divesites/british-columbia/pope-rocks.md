@@ -13,39 +13,38 @@ addedBy: osm_import
 
 ## Pope Rocks
 
-Pope Rocks is a reef dive site in British Columbia, North America.
+Pope Rocks: charted rocks in the Barkley Sound area.
 
 ## Overview
 
-Pope Rocks is a reef site in Barkley Sound on the west coast of Vancouver Island, part of a Pacific Rim National Park Reserve region that National Geographic has recognised as one of the best cold-water dive destinations in the world. The open Pacific influence brings a distinct biological character — species including white-spotted rose anemones, giant mussels, sea otters, and large lingcod are commonly found alongside the wolf eels and giant Pacific octopus typical of inner BC waters. Rockfish diversity is exceptional here, with china, copper, yellowtail, and quillback rockfish all regularly encountered on the reef structure to 18 metres.
+Pope Rocks are listed in this database from OpenStreetMap chart data, in the Barkley Sound area. No site-specific dive description has been found, so the underwater terrain, depth, currents and suitability for diving are not confirmed.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: In the Barkley Sound area, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
 
 ## Marine Life
 
-Barkley Sound's open-Pacific exposure delivers a biological character distinct from inner BC waters. Giant Pacific octopus, wolf eels, lingcod, and multiple rockfish species (china, copper, yellowtail, quillback) are the main fish highlights. White-spotted rose anemones and giant plumose anemones coat the reef structure alongside giant mussels and diverse nudibranchs including the orange-peel nudibranch and clown dorid. Sea otters have been reintroduced to the sound and are occasionally sighted. Puget Sound king crabs inhabit deeper sections, and sixgill sharks have been reported in the broader Barkley Sound area at depth.
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-The reef structure at Pope Rocks descends to around 18 metres, with the main invertebrate-encrusted rock faces distributed across the mid-range depths. Upwelling cold Pacific water delivers strong visibility — winter visibility in Barkley Sound regularly exceeds 30 metres, while summer algae blooms near the surface can reduce it to 10 metres. Water temperatures range from 8–10°C in winter to around 12–15°C at depth in summer.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access only from Bamfield or Ucluelet-based charters. No shore access is available. Pope Rocks sits within the Pacific Rim National Park Reserve area; all diving must be conducted with respect for reserve regulations.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-Dive with a local Bamfield or Ucluelet charter operator who knows the tidal patterns in Barkley Sound, as currents can be strong around exposed rocky features. Winter months offer the best visibility; June–September brings the calmest sea states. The open-Pacific biological character makes Barkley Sound notably different from inner Strait of Georgia sites — expect more anemone diversity and a greater chance of pelagic encounters.
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Cold water (8–12°C) requires a dry suit or at minimum a 7 mm wetsuit with hood and gloves. Currents around exposed points in Barkley Sound can be substantial — time dives to slack water and use a surface marker buoy for ascent. Sea state can deteriorate rapidly on the outer coast; monitor conditions and have a weather contingency plan.
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Sources: [Scuba Diving Barkley Sound — Scuba Diver Life](https://scubadiverlife.com/scuba-diving-barkley-sound/), [Barkley Sound Diving — Rendezvous Dive Adventures](https://rendezvousdiving.com/barkley-sound-diving/), [Emerald in the Rough: Barkley Sound — Scuba Diving Magazine](https://www.scubadiving.com/emerald-in-rough-scuba-diving-barkley-sound-canada), [Barkley Sound — Port Alberni Visitor Centre](https://portalbernivisitorcentre.ca/find-your-to-do/diving-alberni-inlet-barkley-sound). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Position from [OpenStreetMap](https://www.openstreetmap.org/node/1800153894). Last updated 2026-12-25.*

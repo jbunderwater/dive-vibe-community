@@ -3,7 +3,7 @@ name: Graham`s Wall
 lat: 48.67
 lng: -123.321667
 difficulty: Advanced
-maxDepth: 30
+maxDepth: 27
 entryType: boat
 siteType: wall
 ref: null
@@ -13,39 +13,31 @@ addedBy: osm_import
 
 ## Graham`s Wall
 
-Graham`s Wall is a wall dive site in British Columbia, North America.
+A Sidney-area boat dive along a tunicate- and anemone-covered wall off Domville Island.
 
 ## Overview
 
-Graham's Wall is a boat-access wall dive in the southern Gulf Islands near Portland Island, in the same cluster of sites that includes the G.B. Church wreck nearby. The wall drops into the tidal passages that sweep cold, food-rich water through the Gulf Islands, feeding dense communities of plumose anemones, tube worms, and sea stars along the vertical rock face. Strong tidal currents can run through this area, so timing dives around slack water is important, and the cold, clear conditions suit divers looking for sea stars, nudibranchs, lingcod perched on ledges, and the occasional wolf eel in a crevice.
+The wall lies off the west side of Domville Island, marked by a small reef about 200 metres offshore that is exposed at most tides. The southern part is a quieter wall meeting sand at about 23 metres; the highlight section drops to about 27 metres.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: West side of Domville Island, near Sidney, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 30 meters
+- **Maximum Depth**: 27 meters
 
 ## Marine Life
 
-The tidally driven passages of the southern Gulf Islands deliver cold, food-rich water that supports dense invertebrate communities on vertical rock faces. Plumose anemones (white and orange) are the dominant visual feature on walls in this area, forming curtains across overhangs. Nudibranchs in many forms occupy the sponge-covered rock at all depths. Lingcod perch on ledges and overhangs at depth. Wolf eels use crevices and recesses in the wall face. Rockfish — including quillback, copper, and black species — shelter in the wall's nooks. Sea stars populate the wall, though populations have been affected by sea star wasting disease in recent years. Sea pens are found at depth on the adjacent sediment areas.
-
-## Dive Profile
-
-Graham's Wall drops to approximately 30 meters along a rocky wall face in the tidal channels near Portland Island, in the same dive area cluster as the G.B. Church wreck. The wall provides vertical relief with ledges, overhangs, and crevices. Currents running through the Gulf Islands passages can be strong — the wall benefits from a current that delivers nutrients but the flow itself requires dive-timing consideration. Visibility is typically 9–20 meters and is best fall through winter.
+Reported: urchins, sea stars, California sea cucumbers and sea pens to the south; multicoloured tunicates, cemented tube worms, cup corals and plumose anemones on the northern wall; copper, quillback and yellowtail rockfish and kelp greenlings.
 
 ## Entry and Exit
 
-Boat access only. Sidney is the primary departure port for this area, approximately 5–10 km from Portland Island. Charter operators running trips to the G.B. Church wreck often combine with Graham's Wall as a second dive on the same day trip.
-
-## Tips and Recommendations
-
-Combine with the G.B. Church for a full day of diving — the sites are close enough for a two-dive day on a single charter. Plan both dives around the same slack-water window if current is running. Descend the wall face into deeper water first to maximize time at depth, then work your way back up through the invertebrate-rich shallows. A torch reveals nudibranchs and small invertebrates in crevices.
+By boat; anchor carefully or use a live boat.
 
 ## Safety Considerations
 
-Water temperature 8–12°C; drysuit required. Tidal currents are the primary hazard — strong currents through the Gulf Islands tidal passages can run several knots. Plan around slack water and have clear abort criteria. Carry a surface marker buoy (SMB) and deploy at depth before ascending if current is present.
+Current can be strong even when the current atlas looks mild. Plan the dive so the current carries you back toward the start. Cold water requires appropriate exposure protection.
 
 ---
-*Sources: [X-Ray Mag — British Columbia's Southern Gulf Islands](https://xray-mag.com/content/british-columbias-southern-gulf-islands), [X-Ray Mag — BC's Wreck Trek](https://xray-mag.com/content/british-columbias-wreck-trek). Last updated 2026-05-17.*
+*Sources: [PNW Diving](https://pnwdiving.com/grahams-wall). Last updated 2026-12-25.*

@@ -3,7 +3,7 @@ name: Buddy's Reef
 lat: 12.1710254
 lng: -68.288822
 difficulty: Beginner
-maxDepth: 30
+maxDepth: 40
 entryType: shore
 siteType: reef
 ref: 
@@ -13,52 +13,42 @@ addedBy: jbunderwater_ai
 
 # Buddy's Reef
 
-*The house reef of Buddy Dive Resort on Bonaire's central west coast — a convenient shore dive with a classic fringing reef profile and easy access from the resort dock.*
+*The house reef of Buddy Dive Resort, with a shallow plateau and a drop-off starting around 8 meters.*
 
 ## Overview
 
-Buddy's Reef is the house reef of Buddy Dive Resort, Bonaire's largest dive operation, situated on the central west coast north of Kralendijk. The site offers what Bonaire's central coast reefs do consistently well: a gradual slope from shallow water into a healthy coral reef system with steady fish diversity, calm conditions, and easy shore access. It is used heavily as a first-dive orientation site for newly-arrived guests and as a convenient warm-up or night dive.
+Buddy's Reef (BNMP #29) lies in front of Buddy Dive Resort. A line runs from the entry point across a shallow, fairly bare plateau with small hard coral formations. Coral and fish life increase below the drop-off. The resort notes that Reef Renewal Bonaire coral nurseries and transplanted coral can be seen here.
 
 ## Site Information
 
-- **Location**: Central Bonaire, Buddy Dive Resort house reef
+- **Location**: In front of Buddy Dive Resort, north of Kralendijk (BNMP #29)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: All day; dawn and night dives productive
+- **Maximum Depth**: 40 meters
+- **Typical Visibility**: 10-25 meters
+- **Current**: Limited
 
 ## Marine Life
 
-Typical central Bonaire reef species: parrotfish, angelfish, surgeonfish, grunts, snapper, and sergeant majors populate the reef face. Moray eels and groupers hold territory in reef crevices. Turtles are seen along this stretch of coast. The shallow sections are active during dawn and dusk periods.
+Divers Guide lists tarpon, barracuda, grouper, creole wrasse, filefish and reef sharks for this site.
 
 ## Dive Profile
 
-Enter from the resort beach and follow the reef slope outward. The shallow shelf transitions to the main reef and slope at around 6–9 metres. Most productive marine life is in the 8–20 metre range. The reef continues to 30 metres on the slope.
+Follow the line across the plateau to the drop-off at about 8 meters. The listed maximum depth is 40 meters. The wreck of La Machaca lies to the north (access to it requires permission from Captain Don's Habitat).
 
 ## Entry and Exit
 
-Sandy and rocky beach entry from Buddy Dive Resort. The resort's dock makes gear staging convenient. Exit at the same point.
+Shore entry from the resort jetty. Boat dives can also be booked.
 
 ## Tips
 
-- Convenient for multiple dives in a day given the direct resort access
-- Night dives are easily arranged given proximity to the resort
-- Good for training dives and gear check-out dives
+- Well suited to night diving
+- The line from the entry helps with navigation on the way back
 
 ## Safety
 
-A beginner-appropriate site with no significant hazards. Monitor boat traffic near the resort dock area when surfacing.
-
-## Photography
-
-The reef slope provides standard Caribbean reef photography. Macro subjects are present throughout the encrusted reef face.
-
-## Nearby Sites
-
-La Machaca is immediately south. Cliff and Andrea II are nearby to the north. Bari Reef (Sand Dollar Resort) is also in the same area.
+Watch depth below the drop-off. Look out for boats when surfacing.
 
 ---
-*Sources: [Buddy Dive Resort](https://buddydive.com/about-bonaire/diving/), [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Bonaire.com](https://bonaire.com/en/dive-sites/buddys-reef/), [Divers Guide](https://www.divers-guide.com/en/buddys-reef), [Buddy Dive Resort brochure](https://buddydive.com/wp-content/uploads/2024/08/All-Brochure-2024-25-English-web.pdf), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_North/index.html). Last updated 2026-12-25.*

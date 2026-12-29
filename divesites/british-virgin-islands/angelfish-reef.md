@@ -13,54 +13,51 @@ addedBy: osm_import
 
 ## Angelfish Reef
 
-A shallow canyon reef southwest of Norman Island with a fascinating maze of ridges and gorgonians, ideal for beginner divers and macro enthusiasts alike.
+A maze of rock canyons and ridges with gorgonians and sandy channels off the southwest end of Norman Island.
 
 ## Overview
 
-Angelfish Reef lies southwest of Norman Island in open water exposed to the Caribbean Sea. The site is built around a series of shallow canyons that rise toward the surface, alternating with sandy-bottomed channels thick with colorful gorgonians. The interplay of reef structure and white sand makes this one of the more varied dive profiles in the BVI — not just a wall or a mound, but a genuine labyrinth of ridges, crevices, and openings. The site is exposed to swell but generally sees light current, and visibility is typically excellent in the open water setting.
+Angelfish Reef lies off the southwest tip of Norman Island. Canyons and ridges finger out into a white sand bottom, with gorgonians growing from the sand. Sources disagree on depth and exposure: BVI Diving gives 6–14 m on the lee side, while Blue Water Divers gives 9–24 m exposed to the open Caribbean and BVI Dive Map lists 27 m with high swell.
 
 ## Site Information
 
-- **Location**: Southwest of Norman Island, British Virgin Islands
+- **Location**: Southwest of Norman Island
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 27 meters
-- **Typical Visibility**: 20-30 meters
 - **Current**: Low
-- **Swell**: Can be moderate to high (open water exposure)
-- **Best Time**: December to April (dry season, calmest seas)
+- **Swell**: Can be high
 
 ## Marine Life
 
-The site earns its name from the multiple angelfish species resident here. Other reliably sighted species include yellowhead jawfish (look for them hovering above their burrows on sandy patches), spotted drums, triplefin blennies, seahorses, and jack-knifes. Snake eels and moray eels patrol the sandy channels. Eagle rays and southern stingrays are common visitors, as are sea turtles and lobsters. Nurse sharks rest under ledges in the deeper canyons.
+Reported here: angelfish, yellowhead jawfish, spotted drums, triplefin blennies, seahorses, jackknife fish, shrimps, anemones, crabs, lobsters, snake eels, moray eels, turtles, eagle rays, southern stingrays and nurse sharks. Larger sharks have also been spotted.
 
 ## Dive Profile
 
-Descend onto the reef top and work into the canyon system, which runs roughly parallel formations at depths between 5–27 meters. The shallowest ridges come up close to the surface, making the upper portion excellent for beginners. Sandy corridors between the ridges are productive ground for jawfish and snake eels. The deepest parts of the site sit around 27 meters where the canyons open onto sandy flats. Finish the dive by rising into the shallower ridge tops for a safety stop among the gorgonians.
+Loop through the canyons and ridges, looking over the sandy and grassy patches for small animals. Agree a depth limit; the shallower canyons suit newer divers.
 
 ## Entry and Exit
 
-Access by dive boat only — there is no shore entry. Entry is via giant stride or back roll. The site is moored; tie to available mooring buoys rather than anchoring. Deploy an SMB during your safety stop for boat pickup. Given the open-water location and swell potential, confirm conditions with the operator before committing.
+Boat dive to a mooring.
 
 ## Tips and Recommendations
 
-- Bring a torch: the canyon walls and crevices shelter critters that are easy to miss without light
-- Move slowly through the sandy channels — jawfish and seahorses are easily spooked
-- Morning dives typically offer the best visibility before afternoon swell builds
-- The site's exposure means it can be cancelled on rougher days; have an alternative in mind
+- Bring a torch for crevices and ledges
+- Both wide-angle and macro subjects are plentiful
+- Look closely at anemones for shrimps
 
 ## Safety Considerations
 
-The open-water location makes this site more susceptible to surge and swell than protected sites in the Sir Francis Drake Channel. Monitor conditions throughout the dive. Bring an SMB for ascent — boat traffic in the Norman Island area is active. Fire coral is present on some ridge tops; maintain good buoyancy.
+Check swell on the day. Mind buoyancy in the narrow passages and carry a surface marker buoy.
 
 ## Photography
 
-The sandy-bottomed canyons are ideal for macro subjects: jawfish, blennies, seahorses, and drums are all photogenic and reliably present. Wide-angle shots along the gorgonian ridges work well in morning light when the water is clearest. Eagle rays and stingrays on the sandy bottom offer good opportunities for mid-water shots.
+Canyon structure and gorgonians for wide-angle; jawfish, blennies, drums and shrimps for macro.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/angelfish-reef/), [Last Stop Sports BVI](https://www.laststopsports.com/Dive_sites.htm), [Dive BVI](https://divebvi.com/dive-sites/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/angelfish-reef/), [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-angelfish-reef.html), [Blue Water Divers](https://bluewaterdiversbvi.com/dive-sites), [Dive The World](https://www.dive-the-world.com/diving-sites-bvi.php), [ScubaBoard](https://scubaboard.com/community/threads/rhone-mans-british-virgin-islands-diving-guide.255722/). Last updated 2026-12-25.*

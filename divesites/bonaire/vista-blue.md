@@ -13,50 +13,41 @@ addedBy: jbunderwater_ai
 
 # Vista Blue
 
-*A southern Bonaire shore reef in the exposed southwest corridor between Sweet Dreams and Red Beryl — intermediate conditions with a good coral slope and sea fan formations.*
+*A southern shore dive with a shallow plateau, soft corals and a densely grown drop-off.*
 
 ## Overview
 
-Vista Blue is on Bonaire's southwest coast, in the less-visited stretch south of the main tourist belt near Sweet Dreams and Red Beryl. The site offers a gradual reef slope with good sea fan cover and the clearer water typical of the southern coast. The intermediate difficulty reflects the somewhat more exposed southwest location compared to the sheltered central sites.
+Vista Blue (BNMP #58) has a shallow plateau extending to about 9 meters. Harps Guide and Divers Guide describe a steep, densely overgrown reef wall with sponges and large fields of soft coral; some other listings describe the slope as gentle.
 
 ## Site Information
 
-- **Location**: Southwest Bonaire, southern coast
+- **Location**: South coast near the salt flats (BNMP #58)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate
-- **Best Time**: Morning
+- **Typical Visibility**: 20-40 meters
+- **Current**: Limited to strong, variable
 
 ## Marine Life
 
-Parrotfish, angelfish, grunts, sea fans, soft corals, turtles, and moray eels. The southwest coast reef supports good diversity in relatively undisturbed conditions.
+Sources report turtles, triggerfish, shrimp, butterflyfish, angelfish, groupers, barracuda, mackerel and stingrays.
 
 ## Dive Profile
 
-Shore entry and gradual slope to 30 metres. Most activity in the 8–22 metre range.
+Cross the plateau to the drop-off at about 9 meters. Listed maximum depths range from 30 to 45 meters.
 
 ## Entry and Exit
 
-Shore entry from the southern coast road. Exit at the same point.
+Shore entry. High waves can make entry nearly impossible.
 
 ## Tips
 
-- Combine with Sweet Dreams and Red Beryl for a southern half-day
+- Look through the corals on the plateau before descending
 
 ## Safety
 
-Intermediate conditions. Light-to-moderate current possible. Carry an SMB given the exposed location.
-
-## Photography
-
-Good sea fan and soft coral subjects. Clear southern water.
-
-## Nearby Sites
-
-Sweet Dreams is to the south. Red Beryl and Atlantis are to the north.
+Do not enter in high surf.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [PADI – Bonaire](https://www.padi.com/dive-site/bonaire/), [Divers-Guide](https://www.divers-guide.com/en/bonaire). Last updated 2026-05-24.*
+*Sources: [Divers Guide](https://www.divers-guide.com/en/vista-blue), [Bonaire.com](https://bonaire.com/en/dive-sites/vista-blue/), [Harps Guide Bonaire](https://www.harpsguidetobonaire.com/dive-sites), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html), [123 Car Rental Bonaire](https://123carrentalbonaire.com/bonaire-dive-sites/). Last updated 2026-12-25.*

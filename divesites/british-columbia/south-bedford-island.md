@@ -3,7 +3,7 @@ name: South Bedford Island
 lat: 48.311667
 lng: -123.603333
 difficulty: Advanced
-maxDepth: 28
+maxDepth: 30
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,41 +13,43 @@ addedBy: osm_import
 
 ## South Bedford Island
 
-South Bedford Island is a historic wreck dive in British Columbia, North America.
+A boat dive outside Becher Bay where the debris of the sailing ship Swordfish (1877) lies on a ledge above a plumose-anemone wall.
 
 ## Overview
 
-South Bedford Island lies in the Race Rocks area off the southern tip of Vancouver Island, in a stretch of water where tidal currents through Juan de Fuca Strait create productive cold-water diving conditions. The site is in the vicinity of several historically significant wrecks in this well-dived region, and the rocky reef structure drops to 28 metres, supporting dense populations of rockfish, lingcod, giant Pacific octopus, and colorful invertebrates typical of the strong-current environments of southern Vancouver Island. Boat access is required and current timing is important, as the tidal flows through Race Rocks can be substantial.
+South Bedford Island is a small, bare rock in Juan de Fuca Strait, exposed to swell, surge and strong current. The island drops almost straight down to about 6 metres onto a wide ledge, which slopes to about 15 metres and then falls as a wall to sand at about 30 metres. Wreckage of the Swordfish is spread across the ledge.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: South Bedford Island, outside Becher Bay, southern Vancouver Island, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 28 meters
+- **Maximum Depth**: 30 meters
+
+## Wreck History
+
+The *Swordfish* was a British sailing ship that grounded and was wrecked in 1877 while bound from San Francisco to Burrard Inlet. Everyone aboard reached shore and was taken to Victoria by HMS *Opal*. Dive sources give her length as 177 feet (53.9 metres).
+
+Sources differ on two points. Dive descriptions call the hull iron, while a 1975 subtidal survey calls it steel. Dive sources and that survey place the wreck at South Bedford Island, while some reference works associate the loss with nearby Swordfish Island or Race Rocks.
+
+The remains include iron beams, flattened hull plates encrusted with pink coralline algae and a large hawse pipe, along with a smaller modern anchor and chain. A 1975 survey also reported a deeper part of the wreck below 30 metres (100 feet).
 
 ## Marine Life
 
-The rocky reef structure at South Bedford Island supports the diverse cold-water communities of southern Vancouver Island's tidally active waters. Rockfish (china, copper, quillback) and lingcod hold station on prominent outcrops, while giant Pacific octopus den in deeper crevices. Plumose anemones, encrusting sponges, nudibranchs, and decorator crabs populate the reef surfaces. Harbour seals and Steller's sea lions patrol the vicinity. The strong-current environment keeps nutrients and dissolved oxygen high, driving dense sessile invertebrate growth.
+Divers report fish-eating and plumose anemones, sponges, zoanthids, tunicates, hydroids and Puget Sound king crabs on the wreck, schools of black rockfish and kelp greenlings above the stalked kelp, and tunicate colonies and cup corals deeper down. Lingcod have been photographed on the wall, and giant mussels, gooseneck barnacles and giant green anemones grow in the shallows.
 
 ## Dive Profile
 
-The reef descends to around 28 metres, placing portions of this site in advanced-depth territory. The siteType field indicates this as a wreck site; however, no specific wreck at South Bedford Island could be independently confirmed from available sources — the site is in the vicinity of several historically significant wrecks in the greater Race Rocks and Juan de Fuca area, and the classification may reflect a legacy data entry. The rocky reef diving character is well-documented for this stretch of southern Vancouver Island coast.
+Follow the wreckage across the ledge between about 6 and 15 metres, then drop onto the wall toward 30 metres if your training and gas allow. On a flood current the wreck side of the island (southeast) sits in the current shadow.
 
 ## Entry and Exit
 
-Boat access only. Strong tidal currents in Juan de Fuca Strait require careful timing — dive within the slack water window. Local operators from Victoria are the best source for current conditions and timing advice.
-
-## Tips and Recommendations
-
-The Race Rocks area and surrounding southern Vancouver Island waters are well-served by Victoria-based dive charters. Confirm the specific slack window with your charter operator before committing. Depths approaching 28 m combined with cold water and potential current make this an advanced dive; gas planning should account for the possibility of an extended safety stop in moving water.
+Boat access only; Cheanuh Marina in Becher Bay is one departure point.
 
 ## Safety Considerations
 
-Cold water (7–10°C) and depths to 28 m require a dry suit and appropriate gas planning. Tidal currents through Juan de Fuca Strait can be very strong — current timing is critical. A live boat above is strongly recommended. Surface marker buoy is essential for ascent.
-
-**Note:** The wreck classification in the source data (OSM) could not be confirmed against a specific known wreck at South Bedford Island from available sources. The site is treated here as a rocky reef dive with possible wreck material — divers should consult local operators for current site knowledge.
+Strong current, swell and surge. Currents can begin turning more than an hour before the published Race Passage slack. Choose a mild tidal exchange and light wind, and go with someone who knows the site on a first visit. The island marks a boundary of the Becher Bay East rockfish conservation area.
 
 ---
-*Sources: [DIVE BC Saanich Inlet Guide](http://www.dive.bc.ca/guide/sect_iii.html), [Rockfish Divers — Victoria Charter Dives](https://www.rockfishdivers.com/charters-805995-404646-553944.html), [Diving — Vancouver Island Tourism](https://vancouverisland.com/things-to-do-and-see/recreation/vancouver-island-bc-islands/diving/). Last updated 2026-05-17.*
+*Sources: [PNW Diving](https://pnwdiving.com/south-bedford-island), [Race Rocks - Juan de Fuca subtidal survey](https://racerocks.ca/the-intertidal-and-subtidal-macroflora-and-macrofauna-in-the-proposed-juan-de-fuca-national-marine-park-near-victoria-b-c/), [Race Rocks Ecological Reserve - Shipwrecks](https://racerocks.ca/shipwrecks-around-race-rocks/), [KnowBC - Swordfish Island](https://www.knowbc.com/limited/Books/The-Encyclopedia-of-Raincoast-Place-Names/S/Swordfish-Island), [Victoria BC Diving - South Bedford Island](http://www.victoriabcdiving.com/southbedfordisland.html), [UASBC - Swordfish and Barnard Castle](https://www.uasbc.com/exploration-dive-trips/swordfish-barnard-castle). Last updated 2026-12-25.*

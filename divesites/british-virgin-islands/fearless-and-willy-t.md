@@ -13,54 +13,53 @@ addedBy: osm_import
 
 ## Fearless and Willy T
 
-Two sunken vessels resting near Peter Island — the Fearless, a WWII-era coastal minesweeper widely (but unreliably) described by dive operators as a sister ship of Cousteau's Calypso, and the Willy T, the BVI's legendary floating bar and restaurant, deliberately scuttled in 2019 as a pirate-themed underwater attraction.
+Two wooden wrecks off Peter Island: the Fearless, and the former Willy T floating bar, sunk as an artificial reef in 2019.
 
 ## Overview
 
-Fearless and Willy T is a twin-wreck dive site located approximately half a mile (800 yards) north of Great Harbour near Peter Island. The Fearless is USS Fearless (AMc-80), an Accentor-class coastal minesweeper launched 18 November 1941 (98 ft 5 in long, 275 tons displacement); she was sunk as a target in 1973 and rests upright on the sand at approximately 24 metres (80 feet). Many BVI dive shops describe the Fearless as a "sister ship" of Jacques Cousteau's research vessel Calypso, but this claim does not hold up against primary naval records: Calypso was a BYMS Mark 1 class motor minesweeper built by the Ballard Marine Railway Company in Seattle (139 ft, 294 GRT), a different class from the Accentor-class Fearless, and Calypso's own documented history lists only one sister ship (USS YMS-328, later the yacht Wild Goose) — not the Fearless. The "sister ship" story should be treated as unverified dive-tourism lore rather than confirmed history. The wooden/steel structure is heavily deteriorated and penetration is dangerous. The Willy T was a steel-hulled 100-foot floating bar and restaurant that became a beloved institution in the BVI's Norman Island area. Damaged beyond repair by Hurricane Irma in September 2017, it was recovered and transformed by Beyond the Reef, a local nonprofit, into an underwater pirate-themed playground, then deliberately scuttled on August 7, 2019 at Key Bay off Peter Island. The Willy T now rests upright on the sand with the crow's nest at approximately 10 metres (35 feet) and the deck at approximately 20 metres (65 feet). The sinking was notable: it "landed perfectly upright on the sand between two coral heads." The nonprofit accepts $5 donations to support BVI children's swim programs. Both wrecks are fragile — no penetration of the Fearless.
+**Fearless.** Wikipedia and BVI Dive Map place this wreck about 800 yards (half a mile) north of Great Harbour, Peter Island, in about 24 m. Wikipedia identifies it as USS Fearless (AMc-80), an Accentor-class coastal minesweeper laid down on 4 August 1941 and launched on 18 November 1941, 98 ft 5 in (30 m) long with a displacement of 275 tons, sunk as a target in 1973. Other accounts conflict: a Seamester log says she was intentionally sunk in 1986, and DiveIn describes a 100-foot schooner once owned by Errol Flynn, purpose-sunk in 2003. Several dive sources call her a sister ship of Jacques Cousteau's *Calypso*, but Wikipedia records *Calypso* as a BYMS-class minesweeper built in Seattle, a different class from the Accentor design.
+
+**Willy T.** The floating bar and restaurant was wrecked by Hurricane Irma on 6 September 2017. The local non-profit Beyond the Reef decorated it with replica pirates and sank it at Key Bay, Peter Island, on 7 August 2019. It sits upright on sand at about 18–20 m, with masts reaching up to about 11 m.
 
 ## Site Information
 
-- **Location**: Near Peter Island, approximately half a mile north of Great Harbour
+- **Location**: Off Peter Island
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 24 meters
-- **Typical Visibility**: Good in calm conditions
 - **Current**: Low
-- **Best Time**: Year-round; check conditions locally
+- **Swell**: High
 
 ## Marine Life
 
-Fairy basslets are present around both wrecks. Eagle rays and sea turtles are regularly sighted in the vicinity. Southern stingrays are reported near the sandy bottom around the wrecks. The Willy T's crow's nest has already become a fish aggregation point with reef fish inhabiting the structure.
+Reported on these wrecks: black coral trees, fairy basslets, gobies, blennies, French grunts, creole wrasse, soldierfish, yellowtail snappers, bar jacks, southern stingrays, eagle rays and turtles.
 
 ## Dive Profile
 
-Descend to the Willy T, where the crow's nest sits at around 10 meters — a good starting reference point. Work your way down to the deck and along the exterior, observing the pirate decorations placed before sinking. The Fearless lies nearby; approach it carefully as the wooden structure is severely degraded. Penetration of either wreck requires proper overhead environment training and is not recommended without it. Ascend with adequate air for a 5-meter safety stop.
+The two wrecks have different depths. On the Willy T, circle the hull and view the pirate figures from masts to deck. The Fearless is badly deteriorated, and a ScubaBoard contributor reports poor visibility around it.
 
 ## Entry and Exit
 
-Access is by dive boat from local operators based near Peter Island or Norman Island. Entry via giant stride or back roll. Deploy an SMB during your safety stop for boat pickup.
+Boat dive.
 
 ## Tips and Recommendations
 
-- The Willy T is the more intact and visually interesting of the two wrecks
-- $5 donations to Beyond the Reef are encouraged to support BVI children's swim programs
-- Do not attempt penetration of the Fearless — the wooden structure is severely degraded and dangerous
-- Bring a dive torch to illuminate interior details and bring out colors on encrusted surfaces
-- Maintain careful buoyancy to avoid disturbing silt and fragile wreck structure
+- The Willy T is the more intact of the two and suits newer divers on its own
+- Beyond the Reef asks visitors to donate toward local children's swim programmes
+- Look at the Fearless's remains from outside
 
 ## Safety Considerations
 
-Both wrecks are wooden and in advanced states of decay. Penetration is dangerous and requires proper training. The Fearless in particular should be treated as a no-penetration site. Dive within your certification limits. Carry an SMB. Dive with a buddy.
+Both structures are deteriorating; the Fearless in particular is fragile and unsafe to enter. Penetrating any wreck requires training and equipment and always carries risk.
 
 ## Photography
 
-The Willy T offers unique photo opportunities: pirate props, an intact superstructure with natural light filtering through, and resident fish. Wide-angle lenses capture the exterior profile against the sandy bottom. A torch enhances interior color shots. The unusual pirate theme makes this a distinctive subject compared to typical Caribbean wreck dives.
+The Willy T's pirate figures and mast, and black coral growth on the wreckage.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/fearless-willy-t/), [Dive BVI – Willy T Wreck](https://divebvi.com/dive-the-willy-t-wreck/), [DreamWrecks – The Fearless](https://dreamwrecks.com/fearless-shipwreck-british-virgin-islands), [BVI Wreck Week](https://bviwreckweek.com/), [Wikipedia – USS Fearless (AMc-80)](https://en.wikipedia.org/wiki/USS_Fearless_(AMc-80)), [Wikipedia – RV Calypso](https://en.wikipedia.org/wiki/RV_Calypso). Last updated 2026-07-23.*
+*Sources: [Wikipedia – USS Fearless (AMc-80)](https://en.wikipedia.org/wiki/USS_Fearless_(AMc-80)), [Wikipedia – RV Calypso](https://en.wikipedia.org/wiki/RV_Calypso), [BVI Dive Map](https://bvi-dive-map.com/site/fearless-willy-t/), [Dive The World](https://www.dive-the-world.com/diving-sites-bvi.php), [Seamester](https://www.seamester.com/?p=37666), [DiveIn](https://www.divein.com/diving/wreck-diving-british-virgin-islands/), [Virgin Islands News Online](https://www.virginislandsnewsonline.com/en/news/original-willy-t-sunk-key-bay-peter-island), [Reef Smart Guides](https://reefsmartguides.com/willy-t/), [ScubaBoard](https://scubaboard.com/community/threads/rhone-mans-british-virgin-islands-diving-guide.255722/). Last updated 2026-12-25.*

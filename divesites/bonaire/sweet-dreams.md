@@ -3,7 +3,7 @@ name: Sweet Dreams
 lat: 12.0349171
 lng: -68.2627409
 difficulty: Advanced
-maxDepth: 30
+maxDepth: 40
 entryType: shore
 siteType: reef
 ref: 
@@ -13,52 +13,42 @@ addedBy: jbunderwater_ai
 
 # Sweet Dreams
 
-*A southern Bonaire reef site on the remote southwest coast between Willemstoren Lighthouse and Vista Blue — Advanced due to exposure and isolation rather than depth.*
+*A far-south shore dive off a protected turtle nesting beach.*
 
 ## Overview
 
-Sweet Dreams is on Bonaire's remote southwest coast, in the exposed stretch south of the main tourist belt where the road becomes rougher. The site sits between Vista Blue to the north and Willemstoren Lighthouse to the south, sharing the somewhat exposed character of the southern-tip diving. The reef is a gradual slope with healthy corals and the clearer water typical of the less-dived southern stretches. Advanced difficulty reflects the isolated location, the potential for current, and the absence of nearby support.
+Sweet Dreams (BNMP #59) lies off a beach where sea turtles nest. Divers Guide notes that the beach is not accessible by car. Bonaire.com describes shallow coral gardens leading to a steeper reef with soft corals and sea fans.
 
 ## Site Information
 
-- **Location**: Southwest Bonaire, southern coast between Vista Blue and Willemstoren
+- **Location**: EEG Boulevard, far south coast (BNMP #59)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate; can be stronger on windier days
-- **Best Time**: Early morning in calm conditions
+- **Maximum Depth**: 40 meters
+- **Typical Visibility**: 15-30 meters
+- **Current**: Limited, sometimes strong
 
 ## Marine Life
 
-Parrotfish, angelfish, groupers, barracuda, and turtles. The sponge-covered slope supports typical Caribbean reef species with the cleaner water of the less-dived south coast.
+Sources report turtles (often seen at 5-10 meters), surgeonfish, barracuda, stingrays, filefish and flamingo tongue snails. Dolphins have occasionally been seen from here.
 
 ## Dive Profile
 
-Shore entry and gradual reef slope to 30 metres. More productive in the 10–22 metre range.
+Coral terrace from a few meters, then a slope and wall. Listed maximum depths are 38 to 40 meters. Experience ratings vary considerably between sources, from all levels to rescue-diver level.
 
 ## Entry and Exit
 
-Shore entry from the southern coastal road. Rocky/sandy shore. Exit at the same point.
+Shore entry on foot. Do not drive or park on the nesting beach, and obey posted signs.
 
 ## Tips
 
-- Early morning for calmest conditions
-- Carry a dive flag and SMB given the exposed location
-- The isolation means no nearby help — be self-sufficient
+- Check the information sign on turtle protection
+- Pick another site if surf or current is strong
 
 ## Safety
 
-Advanced due to isolation and current potential. Assess conditions from shore before entry. Carry an SMB.
-
-## Photography
-
-The clear southern water and quieter reef offer good photography in calm conditions.
-
-## Nearby Sites
-
-Vista Blue is to the north. Willemstoren Lighthouse is to the south.
+Remote setting with possible current. Check conditions before entering.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Divers Guide](https://www.divers-guide.com/en/sweet-dreams), [Bonaire.com](https://bonaire.com/en/dive-sites/sweet-dreams/), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

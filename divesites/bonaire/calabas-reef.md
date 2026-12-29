@@ -13,52 +13,42 @@ addedBy: jbunderwater_ai
 
 # Calabas Reef
 
-*The house reef of Divi Flamingo Beach Resort on Bonaire's central west coast — an accessible fringing reef with easy beach entry and a slope running to 35 metres.*
+*The Divi Flamingo house reef in Kralendijk, popular for check-out and night dives.*
 
 ## Overview
 
-Calabas Reef is the house reef of Divi Flamingo Beach Resort, one of Bonaire's established dive resort hotels on the central west coast. The site is used heavily as a training dive, warm-up dive, and night dive by resort guests. The fringing reef here is typical of central Bonaire: a gradual slope starting in shallow water and running to around 35 metres, with healthy coral formations and steady fish life. The beach entry is easy and comfortable, making this one of the more accessible sites in the central corridor.
+Calabas Reef is the house reef of the Divi Flamingo resort (InfoBonaire lists it as marked site BNMP #34). Shallow sand with coral blocks leads to a reef slope. InfoBonaire gives 6–30 metres and Bonaire.com about 2–35 metres. A large anchor lies in the shallows, and Bonaire.com reports a small sailboat wreck at around 23 metres.
 
 ## Site Information
 
-- **Location**: Central Bonaire, Divi Flamingo Beach Resort house reef
+- **Location**: Kralendijk waterfront, in front of the Divi Flamingo resort
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 35 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: All day
+- **Typical Visibility**: About 20 metres
+- **Current**: Limited
 
 ## Marine Life
 
-Central Bonaire reef community: parrotfish, angelfish, grunts, snapper, and groupers on the reef slope. Turtles are seen along this stretch of coast. The resort proximity means the reef is dived regularly and the fish are relatively accustomed to divers.
+InfoBonaire reports many fish that approach divers, with an occasional turtle or ray. Bonaire.com also reports angelfish, seahorses, tarpon on night dives, moray eels and lobsters.
 
 ## Dive Profile
 
-Beach entry from the resort and swim to the reef. Gradual slope from shallow to 35 metres. Most of the interesting life is in the 8–25 metre range.
+Most of the interest lies between about 5 and 25 metres.
 
 ## Entry and Exit
 
-Easy beach entry from Divi Flamingo resort. Exit at the same point.
+Shore entry from the dive pier and its steps, or from the beach.
 
 ## Tips
 
-- Night dives are excellent given the easy beach entry and proximity to the resort
-- Good training site for recent graduates working on buoyancy
-- The shallow inner reef is ideal for snorkelling
+- A good check-out and first night dive
+- Bonaire.com says divers should check in with the on-site dive operation first
 
 ## Safety
 
-Easy beginner conditions. The 35m slope is deeper than it looks — monitor depth on the outer section.
-
-## Photography
-
-Standard Bonaire reef photography. The inner reef in good morning light is particularly photogenic.
-
-## Nearby Sites
-
-18th Palm is just north. Windsock and Bachelor's Beach are in the same central corridor. Chachacha Beach is nearby.
+Watch depth where the reef steepens.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide – Calabas Reef](https://www.divers-guide.com/en/dive-spots/calabas-reef), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/calabas-reef/), [Bonaire.com](https://bonaire.com/en/dive-sites/calabas-reef/), [Duikersgids](https://www.duikersgids.nl/en/calabas-reef). Last updated 2026-12-25.*

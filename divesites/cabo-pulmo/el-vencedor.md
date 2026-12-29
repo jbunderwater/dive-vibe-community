@@ -14,29 +14,45 @@ addedBy: osm_import
 # El Vencedor
 
 ## Overview
-El Vencedor is the most famous dive site in Cabo Pulmo National Marine Park and the park's only wreck. A wooden-hulled fishing vessel struck the reef and sank to a sandy bottom around 14 meters. Sources conflict on several basic facts about the vessel and should be read as unresolved rather than settled: most operators describe it as a tuna trawler roughly 27–30 meters (90–100 feet) long that sank in 1978 after running into the reef, but at least one operator instead describes a "small cargo ship" that sank roughly 35 years before a 2021 account (implying the mid-1980s), and another describes a much smaller "40-foot fishing vessel" resting at around 12 meters. No source provides a tonnage figure, a confirmed vessel name origin, or an authoritative build date, and none should be assumed. What can be said with reasonable confidence from multiple independent accounts: the hull was built primarily of wood and has largely collapsed, so what remains today is a debris field of metal components — engine, propeller shaft, gearing, and other machinery — rather than an intact ship, and it now functions as an artificial reef. It is the park's primary site for bull shark encounters, with resident schools of yellow snapper and graybar grunt around the wreckage. Giant moray eels (including green and jeweled morays, per diver trip reports) shelter among the machinery, and thousands of garden eels populate the surrounding sand flats.
+El Vencedor is the wreck of a fishing vessel that hit the reef and sank onto a sandy bottom. It is the park's best-known dive, mainly because bull sharks gather there. The structure has largely collapsed: the hull was mostly wood, so what remains is metal machinery, gearing, the propeller, a small refrigeration compartment and netting scattered on and partly buried in the sand.
+
+Accounts of the vessel's history differ:
+
+- **Type**: Most sources call it a tuna boat or tuna trawler. Some describe a small cargo boat.
+- **Length**: Sources report between 27 and 30 meters (90-100 feet).
+- **Sinking date**: Sources report 1978, 1981, 1985 or simply the early 1980s.
+- **Cause**: Sources that give one agree that it struck the reef.
+- **Build date and tonnage**: No source consulted reports either.
 
 ## Site Information
-- **Location**: Cabo Pulmo National Marine Park, Baja California Sur
+- **Location**: Cabo Pulmo National Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 14 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Mild to moderate
-- **Best Time**: October to May for bull shark season; year-round for marine life
+- **Current**: Current is possible
+- **Best Time**: Bull shark reports concentrate in the cooler months, though sources disagree on the exact window
 
 ## Marine Life
-Bull sharks (present much of the year, most reliably November through May), large schools of yellow snapper and graybar grunt, dogtooth snapper, giant moray eels (green and jeweled morays reported by divers), golden groupers, pufferfish, amberjacks, skipjacks, and garden eels on the surrounding sand. During the October–November sardine migration, fish activity increases markedly. The debris field acts as an artificial reef concentrating marine life within the broader park ecosystem.
+Reported at this wreck:
+
+- Bull sharks
+- Large resident schools of yellow snapper and graybar grunt, plus dogtooth snapper
+- Golden groupers and other groupers
+- Green and jeweled morays, and large numbers of garden eels on the surrounding sand
+- Schools of pufferfish and sardines (sardines mainly in autumn)
+- Amberjack and skipjack
+- Turtles, stingrays and guitarfish
+- Nudibranchs, including sea slugs on the wreck parts
 
 ## Dive Profile
-Descent to the wreck on sand at roughly 14 meters (sources place the debris field between about 12 and 15 meters). The site is a scattered debris field rather than an intact hull, so exploration means moving between machinery components on the sand rather than following a single ship outline. Spend time hovering above the sand flats on approach to observe garden eels before they retreat. The 45-minute park dive limit applies. Do not attempt penetration of any remaining structure without proper training and equipment — collapsed wooden wreckage carries entanglement and entrapment risk.
+Operators give the depth of the debris field as about 14-15 meters (45-50 feet). Other accounts place it at 16 meters or deeper. The dive moves between scattered pieces of machinery rather than following an intact hull. Divers often hover to wait for bull sharks. Do not enter or reach into collapsed structure without proper training and equipment, since wreckage and netting carry entanglement and entrapment risk. Park dives are limited to 45 minutes.
 
 ## Tips and Recommendations
-- Bring a torch for peering into machinery and gaps where morays shelter
-- Approach garden eels slowly — they retract into the sand quickly
-- During bull shark season, stay calm and maintain a low profile near the wreck
-- Maximum group size of 6 divers per guide (park rule)
+- Access is capacity limited, so the site may be closed on a given day; plan several dive days if this is a priority
+- Stay with your guide and follow the park's shark-sighting instructions
+- Keep clear of the old netting
+- Maximum of 6 divers per guide (park rule)
 
 ---
-*Sources: [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Costa Coral Mexico](https://www.costacoralmexico.com/en/diving-center-capo-pulmo/scuba-diving/), [Baja Diving](https://bajadiving.com/cabo-pulmo/), [Girls That Scuba](https://www.girlsthatscuba.com/scuba-diving-cabo-pulmo-mexico/), [ScubaBoard](https://scubaboard.com/community/threads/plenty-of-fish-in-the-sea-of-cortez-cabo-pulmo-trip-report-september-2020.600831/). cabopulmodiving.com (previously cited) is offline as of this update and was dropped. Last updated 2026-07-23.*
+*Sources: [Cabo Pulmo Diving](https://cabopulmodiving.com/el-vencedor/), [East Cape Adventure](https://eastcapeadventurepul.wixsite.com/eastcapeadventures/el-vencedor), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico/), [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Baja Diving](https://bajadiving.com/cabo-pulmo/), [Te Moana Expeditions](https://temoanaexpeditions.com/en/diving-in-cabo-pulmo-complete-guide-to-the-nature-reserve/), [Girls That Scuba](https://www.girlsthatscuba.com/scuba-diving-cabo-pulmo-mexico/), [Dive Champ](https://divechamp.com/divesite/el-vencedor-wreck), [ScubaBoard 2018 thread](https://scubaboard.com/community/threads/cabo-pulmo-la-paz.570555/), [ScubaBoard 2020 trip report](https://scubaboard.com/community/threads/plenty-of-fish-in-the-sea-of-cortez-cabo-pulmo-trip-report-september-2020.600831/). Last updated 2026-12-25.*

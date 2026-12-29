@@ -13,33 +13,24 @@ addedBy: osm_import
 
 # Punta Juan
 
-A point reef on the western side of Isla Bastimentos — the site name could not be independently verified during QA. The geographic point exists but its use as a named dive site has not been confirmed by any source.
+A reef site with very limited published information.
 
 ## Overview
 
-Punta Juan is listed in the Bocas del Toro site database at coordinates corresponding to the western side of Isla Bastimentos. The geographic point "Punta Juan Brown" (9.3333/-82.2000) is confirmed on mapping sources. However, the specific name "Punta Juan" as a dive site does not appear in any dive operator listing, ScubaBoard thread, or dive database consulted during the May 2026 quality audit.
-
-A reef dive at this location is plausible — point topography typically creates productive dive conditions — but the site name, depth, and specific details are unverified.
+The only reference found for Punta Juan as a dive site is a third-party listing of Bocas Dive Center's sites, which gives it as a beginner reef boat dive with a maximum depth of about 16 m (52 ft). These details have not been confirmed by a second source. Check with a local operator.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | Unconfirmed (listed as 4–16 m) |
-| Difficulty | Beginner (unconfirmed) |
+| Depth Range | to about 16 m (single source) |
+| Difficulty | Beginner (single source) |
 | Entry Type | Boat |
-| Site Type | Reef (unconfirmed) |
-| Visibility | Unknown |
-| Current | Unknown |
-| Water Temp | 28–30°C (regional) |
+| Site Type | Reef (single source) |
 
 ## Marine Life
 
-The previously listed marine life has been removed as it was AI-generated without source verification. No site-specific marine life information was found.
-
-## Additional Resources
-
-- Bocas del Toro dive operators: contact operators to confirm whether a dive site at this location is offered and under what name
+No site-specific reports were found. The destination's regional Caribbean reef fauna applies.
 
 ---
-*Description based on geographic coordinates only. No site-specific sources found. 2026-07-19 deep-QA re-audit confirmed again: zero results across labugapanama.com, bocasdivecenter.com, tourismpanama.com, and a direct re-fetch of the ScubaBoard aggregation thread. Last updated 2026-07-19.*
+*Sources: [Bucceo - Bocas Dive Center listing](https://bucceo.com/location/59c05b22-08bd-4275-a883-f05cfc36e237). Last updated 2026-12-25.*

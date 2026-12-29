@@ -4,8 +4,8 @@ lat: 48.7257769
 lng: -122.8933075
 difficulty: Intermediate
 maxDepth: 12
-entryType: shore
-siteType: kelp
+entryType: boat
+siteType: reef
 ref: null
 osmId: 1198856783
 addedBy: osm_import
@@ -13,39 +13,29 @@ addedBy: osm_import
 
 ## Parker Reef
 
-Parker Reef is a reef dive site in British Columbia, North America.
+Parker Reef is a charted reef north of Orcas Island, Washington.
 
 ## Overview
 
-Parker Reef is a kelp-draped reef near Saturna Island in the Southern Gulf Islands, where tidal currents sweeping through the Strait of Georgia concentrate nutrients and support dense marine communities. The shallow site to 12 metres features thick bull kelp canopy sheltering juvenile rockfish, lingcod, and sea perch, with nudibranchs and sea urchins scattered across the rocky substrate. The current-fed reef attracts plumose anemones and decorator crabs typical of the biodiverse Southern Gulf Islands ecosystem.
+The reef is offshore, on the United States side of the border. A dive guide for nearby Point Doughty uses a Parker Reef current station for planning. No published dive description was found for this feature, so depth, bottom type and conditions are unconfirmed.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
-- **Entry Type**: Shore entry
-- **Site Type**: Kelp
+- **Location**: San Juan Islands, Washington State, USA
+- **Entry Type**: Boat dive
+- **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 12 meters
 
 ## Marine Life
 
-The bull kelp canopy at Parker Reef provides habitat structure that shelters juvenile rockfish, sea perch, and lingcod. Under the canopy, nudibranchs and sea urchins are scattered across the rocky substrate. Decorator crabs and plumose anemones are common in current-exposed areas. Giant Pacific octopus shelter in deeper reef crevices. Kelp greenlings are typical inhabitants of the kelp forest floor. Tidal current through the Southern Gulf Islands delivers nutrients that sustain dense sessile invertebrate communities on current-swept sections.
-
-## Dive Profile
-
-The site is shallow, maxing out at 12 metres beneath a thick bull kelp canopy. The Southern Gulf Islands experience significant tidal currents through passages including Active Pass, Gabriola Pass, and Porlier Pass — while Parker Reef near Saturna Island may be in more moderate flow than the main passes, divers should assess conditions at the site before entry. Shore access means independent timing is possible.
-
-## Entry and Exit
-
-Shore entry near Saturna Island. Accessibility from the island's limited road network should be confirmed locally. The Southern Gulf Islands are typically reached by BC Ferries or private boat; no scheduled ferry serves Saturna from Vancouver Island directly.
-
-## Tips and Recommendations
-
-Kelp forest dives at Parker Reef are best in summer when the bull kelp canopy is at its fullest. Navigate slowly through the kelp for the best wildlife encounters — lingcod and rockfish tend to hold position under the canopy where they can be approached closely. Current awareness is important even on shore dives in the Gulf Islands; enter and exit at slack tide for the most comfortable experience.
+No site-specific marine life reports were found. The regional cold-water fauna applies.
 
 ## Safety Considerations
 
-Bull kelp can entangle gear or become wrapped around regulators and limbs — move slowly and keep SPG and octopus tucked away. Cold water (8–11°C) requires a dry suit or 7 mm wetsuit with hood. Tidal currents in the Southern Gulf Islands can be significant — assess flow before entry. Carry a surface marker buoy.
+- Cold water: a drysuit or thick wetsuit is needed.
+- Check tide and current predictions and dive near slack water.
+- Deploy a surface marker buoy; watch for boat traffic.
 
 ---
-*Sources: [Diving — Gulf Islands Guide](https://www.gulfislandsguide.com/activities-and-recreation/diving/), [Diving — Gulf Islands National Park, BC](https://www.gulfislandsnationalpark.com/recreation/diving/), [British Columbia's Top 10 Dives — Scuba Diving Magazine](https://www.scubadiving.com/travel/canada/british-columbias-top-10-dives). Last updated 2026-05-17.*
+*Sources: [Emerald Diving: Point Doughty](https://www.emeralddiving.com/point_doughty.html). No site-specific dive description found. Last updated 2026-12-25.*

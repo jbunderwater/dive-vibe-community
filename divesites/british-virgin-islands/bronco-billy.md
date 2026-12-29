@@ -13,54 +13,51 @@ addedBy: osm_import
 
 ## Bronco Billy
 
-Jacques Cousteau's reputed favorite dive in the BVI — a dramatic surge channel at the northwestern tip of George Dog, with coral archways leading into a box canyon of pillar coral and vibrant encrusting sponges.
+Coral ridges, canyons and archways at the northwestern tip of George Dog, reputed to be a favourite of Jacques Cousteau.
 
 ## Overview
 
-Bronco Billy sits at the northwestern tip of George Dog island, approximately 12 minutes by boat from Spanish Town on Virgin Gorda. The site is built around a meandering series of coral ridges and canyons that wrap around the tip of the island, culminating in a large steep-walled box canyon with a boulder field. Two coral archways mark the entrance to the canyon system and serve as navigational anchors. The site is exposed to Atlantic swell and can generate significant surge — which is said to be the origin of the name: the surge carries divers through the box canyon in a motion compared to riding a bucking bronco. Jacques Cousteau reportedly declared it his favorite dive site in the BVI, ahead of more famous sites like the RMS Rhone.
+Bronco Billy sits at the northwestern tip of George Dog. A meandering course of coral ridges and canyons, entered through coral archways, leads around the tip of the island into a steep-walled box canyon and boulder field. Pillar corals, red and lavender sponges, orange cup corals and hydroids colour the rock. Operators say surge can make the dive feel like riding a bronco, and local legend holds that it was Cousteau's favourite BVI dive. Conditions can make it hard or impossible to dive in winter.
 
 ## Site Information
 
-- **Location**: Northwestern tip of George Dog island, The Dogs group, British Virgin Islands
+- **Location**: Northwestern tip of George Dog, The Dogs
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 15 meters
-- **Typical Visibility**: Moderate — limited by canyon shadows; torches recommended
 - **Current**: Low
-- **Swell**: High (exposed northwestern tip)
-- **Best Time**: Calmer summer months; check conditions before diving
+- **Swell**: High
 
 ## Marine Life
 
-The canyon walls support strong coral growth: pillar corals are a dominant feature, alongside encrusting sponges in red, lavender, and orange, cup corals, and lacy hydroids. Fish life includes snappers, grunts, groupers, spotted drums, sea breams, and lobsters tucked into crevices. Eels are common in the rock formations. The site's small size rewards slow, thorough exploration rather than a single pass.
+Reported here: snappers, grunts, spotted drums, sea bream, parrotfish, lionfish, lobsters and moray eels.
 
 ## Dive Profile
 
-Enter the water and locate the first coral archway, which marks the start of the canyon system. Follow the canyon passages around the tip of George Dog, working generally northwest to southeast, with the island to your right. The passages open into the main box canyon and boulder field at roughly 12–15 meters. After exploring the canyon, swing wider on the return to find the alternate canyon branch that leads back to the second archway. The maximum depth is modest, allowing extended bottom time.
+Enter through one of the archways and follow the canyon around the tip to the box canyon and boulder field, then swing wider on the way back to find the other canyon leading to the second archway.
 
 ## Entry and Exit
 
-Boat access only, from Virgin Gorda or other BVI charter operations. The site is moored. Entry is typically via back roll or giant stride. Given the swell exposure at the northwestern tip, conditions can deteriorate quickly — confirm with the boat crew that conditions are acceptable before descending.
+Boat dive to a mooring.
 
 ## Tips and Recommendations
 
-- Bring a dive torch: the canyon walls and overhangs look dramatically different with light — the reds, oranges, and lavenders of the encrusting sponges are muted without supplemental lighting
-- Navigate carefully on the return — the second archway and exit canyon are distinct from the entry route
-- Surge can be energetic in the box canyon; intermediate buoyancy control is needed to avoid contact with coral
-- Best dived as a morning dive when swell is typically lower
+- Take a torch: colours are muted in the shadowed canyons without one
+- Note the route back to the second archway
+- Calmer months are best
 
 ## Safety Considerations
 
-Swell at the exposed northwestern tip is the primary hazard — conditions can be rougher than they appear from the boat. The canyon topography means some passages are narrow; avoid diving here if surge is strong. Limited visibility in the canyons underscores the need for a torch. Always surface with adequate reserve air given the potential for current on ascent.
+Surge can be strong in the canyons. Difficulty ratings vary between novice and advanced, so judge conditions on the day and avoid contact with the coral.
 
 ## Photography
 
-The canyon walls are ideal for close-focus wide-angle shots, particularly when illuminated with a strobe or video light to bring out the sponge colors. Pillar corals make striking subjects. Spotted drums and other reef fish are reliably present for fish portraits. The archways frame well for wide shots looking into the canyon.
+Archways, pillar coral and sponge-covered canyon walls, lit with strobes or a video light.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/bronco-billy/), [BVI Diving](https://www.bvidiving.com/diving-bronco-billys.html), [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/bronco-billy/), [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-bronco-billys.html), [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/), [Dive BVI](https://divebvi.com/dive-sites/), [BVI Aggressor captain's log 3729](https://www.aggressor.com/captains-logs-view.php?id=3729). Last updated 2026-12-25.*

@@ -4,7 +4,7 @@ lat: 12.1139501
 lng: -68.2952067
 difficulty: Advanced
 maxDepth: 35
-entryType: shore
+entryType: both
 siteType: wall
 ref: 
 osmId: 663869420
@@ -13,53 +13,41 @@ addedBy: jbunderwater_ai
 
 # Lighthouse Point
 
-*A steep south-coast wall north of Willemstoren Lighthouse — variable currents make this a natural drift dive for experienced divers; shore entry is discouraged and the dive is preferred from a boat in calm conditions only.*
+*A reef garden with a drop-off, where current can increase suddenly.*
 
 ## Overview
 
-Lighthouse Point is on Bonaire's south coast, several hundred meters north of the historic Willemstoren Lighthouse (built 1837). The reef wall starts close to the surface — as little as 2 meters in places — and drops in a series of steps and slopes through the 12–14 meter range before sloping more gradually to 30+ meters. The site is exposed near the island's southern tip, where unpredictable currents make this a de-facto drift dive. It is rarely dived precisely because of those conditions, with the upside that the soft coral cover remains in excellent shape.
+Lighthouse Point (BNMP #40) starts over a shallow sandy bottom that passes into dense hard and soft coral. Harps Guide places the drop-off at about 15 meters, with the reef meeting sand again between 30 and 35 meters.
 
 ## Site Information
 
-- **Location**: South coast Bonaire, north of Willemstoren Lighthouse
-- **Entry Type**: Shore entry
+- **Location**: South of Kralendijk, by the Lighthouse Beach Resort (BNMP #40)
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 35 meters
-- **Typical Visibility**: 20–30 meters
-- **Current**: Variable and often strong — drift-dive conditions are typical
-- **Best Time**: Calm-conditions days only
+- **Typical Visibility**: 20-30 meters
+- **Current**: Variable, can be strong
 
 ## Marine Life
 
-The combination of steep wall, current, and proximity to open water draws larger species. Expect pelagic visitors — barracuda, tarpon, and jacks pass along the wall. Healthy soft corals, sponges, and gorgonians cover the reef face. Resident species include groupers, snappers, parrotfish, and the usual Caribbean reef fish. Turtles are seen periodically.
+Sources report hawksbill turtles, eagle rays, green moray eels, barracuda, trumpetfish, slender filefish, goatfish, grunts, cowfish, wrasse and parrotfish, plus eels and rays in the sand.
 
 ## Dive Profile
 
-The shallow shelf starts at 2 meters and drops to roughly 12–14 meters before the slope continues to 30 meters and beyond. Plan a drift along the wall in the direction of the prevailing current — fighting current here is futile and burns gas quickly. Stay close to the wall and use it as a current break where possible.
+Maximum depth is about 35 meters.
 
 ## Entry and Exit
 
-Shore entry is officially possible but heavily discouraged because of current, surge, and exit logistics. Boat dives from a local operator are the standard approach. From a boat, descent on the line in current is straightforward; pickup at the end of a drift is the operator's responsibility.
+Boat or shore. Shore entry involves climbing over a small wall or using the jetty next to the resort; the beach is for resort guests. Several sources recommend boat access.
 
 ## Tips
 
-- Treat as a drift dive: plan exit point with the boat, not the entry point
-- Check current and surface conditions before committing
-- This site rewards advanced buoyancy and gas management — the shallow shelf rewards a slow ascent and safety stop with extra colour and life
-- Carry an SMB and reel
+- Check the current near shore before committing to an entry
 
 ## Safety
 
-Currents at the south end are unpredictable in both direction and strength. This is not a site to learn drift technique on. Boat operators sometimes call the day at the surface, before descent — trust that judgement. Avoid in any meaningful swell.
-
-## Photography
-
-The shallow shelf at 2–5 meters has excellent ambient light and dense soft coral, ideal for wide-angle compositions. The wall face is photogenic but requires steady positioning in the current.
-
-## Nearby Sites
-
-Willemstoren Lighthouse lies just south. Sweet Dreams and the unmarked southern sites are further north along the same coastline.
+Not suitable as a shore dive for beginners, as current can increase suddenly close to shore.
 
 ---
-*Sources: [Bonaire.com – Lighthouse Point](https://bonaire.com/en/dive-sites/lighthouse-point/), [Divers-Guide – Lighthouse Point](https://www.divers-guide.com/en/lighthouse-point), [Reef Smart Guides – Lighthouse Point](https://reefsmartguides.com/lighthouse-point/). Last updated 2026-05-16.*
+*Sources: [Divers Guide](https://www.divers-guide.com/en/lighthouse-point), [Bonaire.com](https://bonaire.com/en/dive-sites/lighthouse-point/), [Reef Smart Guides](https://reefsmartguides.com/lighthouse-point/), [Harps Guide Bonaire](https://www.harpsguidetobonaire.com/dive-sites). Last updated 2026-12-25.*

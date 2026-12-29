@@ -13,52 +13,51 @@ addedBy: osm_import
 
 # Ginger Steps
 
-A dramatic terraced wall on the south face of Ginger Island — a step-form topography of coral terraces descending to 29 metres in the open waters of the Sir Francis Drake Channel, with current-driven pelagics and exceptional large sponge growth.
+A stepped wall on the southwest side of Ginger Island, with broad ledges dropping to bright white sand.
 
 ## Overview
 
-Ginger Steps takes its name from the distinctive terrace topography on the south face of Ginger Island — a series of coral-covered step ledges descending from the shallows to 29 metres, each step creating a horizontal platform before the next vertical drop. The site faces the open Drake Channel and is exposed to consistent current that delivers nutrients to the wall, supporting impressive barrel sponge and tube sponge growth on the step faces. Black coral bushes develop on the deeper sections. The isolated position of Ginger Island and the open-ocean exposure means this site receives less dive traffic than the more sheltered BVI sites, and the fish life is accordingly less habituated and more interesting. Visibility reaches 25–35 metres in favourable conditions. Water temperature is 26–28°C.
+Ginger Steps is a series of large ledges that step down from the shallows to about 27–30 m on the southwest side of Ginger Island, near South Bay. Tube sponges and sea fans line the ledge edges, and white sand lies between the drop-offs. Operators describe it as relatively protected from strong current and swell.
 
 ## Site Information
 
 | Detail | Value |
 |--------|-------|
-| Depth Range | 8–29 m |
+| Depth Range | 11–29 m |
 | Difficulty | Intermediate |
 | Entry Type | Boat |
 | Site Type | Wall |
-| Visibility | 25–35 m |
-| Current | Light to moderate |
-| Water Temp | 26–28°C |
+| Water Temp | 25–28°C |
 
 ## Marine Life
 
-The current-exposed position of Ginger Steps concentrates pelagic species. Spotted eagle rays cruise the open water beyond the terrace edge, and schools of bar jacks and horse-eye jacks sweep through the current lanes. Caribbean reef sharks are regularly seen along the deeper terrace sections. Hawksbill turtles patrol the upper steps where coral and sponge growth is densest. The step ledges shelter large spiny lobsters and Caribbean reef octopus. Green morays and spotted morays occupy crevices in the terrace faces.
+Reported here: squirrelfish, grunts, damselfish, snappers, angelfish, barracuda, pompano, octopus, lobsters, moray eels, turtles, eagle rays, sharks including reef sharks, rays on the sand, cleaner shrimp and, occasionally, dolphins.
 
 ## Dive Profile
 
-Descend to the first terrace at 10–12 metres and work down the steps progressively, spending time on each ledge before dropping to the next level. The most impressive terrain is in the 15–25 metre zone where barrel sponges reach their greatest size and current-borne pelagics are most active. Ascend back through the steps, spending time in the 8–12 metre zone for the safety stop in well-lit, fish-dense shallows.
+Work along the steps, looking under the ledges for smaller life and keeping an eye on the open water. Sources place the steps at roughly 12, 20 and 29 m, so set a depth limit and finish higher up.
 
 ## Entry and Exit
 
-Boat dive from operators running to the southern islands — typically a 30–45 minute run from Road Town. Live-boat pickup may be standard depending on current conditions. Giant stride entry; DSMB required. Ginger Steps is often paired with Alice in Wonderland on the other side of Ginger Island for a varied two-tank day.
+Boat dive to a mooring.
 
 ## Tips and Recommendations
 
-The terrace structure means there is always a shallower option if current or conditions require — retreat to the higher step rather than fighting deeper. The exposed southern face dives best with a predictable directional current rather than at full slack. Combine with Alice in Wonderland on the north face of Ginger Island for a complete view of the island's diving character.
+- Look under the ledges and in the sand for resting rays
+- Keep one eye on the blue for passing sharks
+- Pair with Alice in Wonderland
 
 ## Safety Considerations
 
-The open-ocean facing position means conditions can change significantly with wind direction and tidal phase. Only dive with an operator who specifically monitors conditions for this site. DSMB required — the open Drake Channel position means proper ascent signalling is essential. Do not descend to 29 metres without checking available NDL time given prior dives.
+The lower ledges approach 30 m: watch depth and no-decompression time, especially on a second dive. Carry a surface marker buoy.
 
 ## Photography
 
-The step terrace topography creates compelling layered compositions — shooting across a terrace face with diver on a lower step and the blue open water beyond is the characteristic Ginger Steps image. The large barrel sponges and black coral bushes on the deeper terraces are excellent strobe-lit close-focus subjects. Eagle ray passes in the open water provide blue-water wide-angle opportunities.
+Layered ledges against white sand, and tube sponges and sea fans on the step edges, make strong wide-angle subjects.
 
 ## Additional Resources
 
-- Road Town dive operators including Blue Water Divers: include Ginger Steps on southern island itineraries
-- Best combined with Alice in Wonderland for a full Ginger Island two-tank day
+- Nearby: Alice in Wonderland
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/), [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/), [ScubaBoard – BVI Diving Guide](https://scubaboard.com/community/threads/rhone-mans-british-virgin-islands-diving-guide.255722/), [Dive BVI](https://divebvi.com/dive-sites/). Last updated 2026-05-20.*
+*Sources: [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-ginger-steps.html), [BVI Dive Map](https://bvi-dive-map.com/site/ginger-steps/), [Sail Caribbean Divers](https://www.sailcaribbeandivers.com/more-info/dive-sites/), [Dive BVI](https://divebvi.com/dive-sites/), [Wikivoyage](https://en.wikivoyage.org/wiki/Scuba_diving_in_the_BVI), [BVI Aggressor captain's log 4044](https://www.aggressor.com/captains-logs-view.php?id=4044). Last updated 2026-12-25.*

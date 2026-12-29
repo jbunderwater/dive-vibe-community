@@ -3,7 +3,7 @@ name: Bisé Morto
 lat: 12.2935303
 lng: -68.4132212
 difficulty: Intermediate
-maxDepth: 18
+maxDepth: 30
 entryType: shore
 siteType: reef
 ref: 
@@ -13,51 +13,41 @@ addedBy: jbunderwater_ai
 
 # Bisé Morto
 
-*A remote far-north Bonaire shore reef near Washington-Slagbaai National Park — intermediate conditions with an exposed rocky coast and a fringing reef in the 8–18 metre range.*
+*A Washington Slagbaai National Park reef; diving is currently closed.*
 
 ## Overview
 
-Bisé Morto is a far-north Bonaire shore dive site at the edge of Washington-Slagbaai National Park on the northwest coast. The site name translates roughly as "dead bay" in Papiamentu. Like the other far-north sites, it requires a drive along rougher roads and is more exposed than the central west-coast belt. The shallow maximum depth (18 metres) reflects the shelf character of this section of coast rather than a deep wall.
+**Status:** STINAPA Bonaire states that diving is currently not possible in Washington Slagbaai National Park, and lists no reopening date. The information below describes the site itself and is not an invitation to dive it. Check with STINAPA for the current status.
+
+Bisé Morto (marked site BNMP #4) is in the park on the northwest coast; InfoBonaire translates the name as 'dead deer'. InfoBonaire gives 6–30 metres, and Bonaire.com describes a shallow plateau dropping gradually along the reef edge.
 
 ## Site Information
 
-- **Location**: Far-north Bonaire, northwest coast near Washington-Slagbaai National Park
+- **Location**: Washington Slagbaai National Park, northwest Bonaire
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 15–25 metres
-- **Current**: Light to moderate; can be stronger on windier days
-- **Best Time**: Calm conditions; morning
+- **Maximum Depth**: 30 meters
 
 ## Marine Life
 
-Northern Bonaire reef species: parrotfish, grunts, snapper, groupers, and typical Caribbean reef fish. The northern coast sees less dive traffic than the central zone.
+InfoBonaire reports that whale sharks, manta rays and humpback whales have been spotted here, as rare visitors. Bonaire.com also lists staghorn coral fields, angelfish, groupers, jawfish and seahorses.
 
 ## Dive Profile
 
-Shore entry with access to a fringing reef. Maximum depth 18 metres on this section of the northwest coast. Most productive at 5–15 metres.
+A plateau at about 6–15 metres leads down to 25–30 metres.
 
 ## Entry and Exit
 
-Shore entry from the far-north coastal road. Rocky shoreline typical of the northwest coast. Exit at the same point.
+Bonaire.com describes it as a boat dive.
 
 ## Tips
 
-- Access requires driving north along the coastal road — check conditions before committing
-- Best combined with other north coast sites (Playa Frans, Karpata) on the same day
+- The park remains open for activities other than diving
 
 ## Safety
 
-Intermediate conditions due to exposed location. Check swell and wind before entry. Carry an SMB.
-
-## Photography
-
-Quieter reef with less dive traffic. Good conditions for unhurried reef photography.
-
-## Nearby Sites
-
-Boka Bartol, Boka Katuna, and Playa Frans are in the same far-north zone. Carel's Vision is further south.
+Bonaire.com describes strong current, suited to advanced divers.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/bise-morto/), [Bonaire.com](https://bonaire.com/en/dive-sites/bise-morto/), [STINAPA Bonaire – Washington Slagbaai](https://stinapabonaire.org/washington-slagbaai-national-park/), [STINAPA Bonaire – Marine Park](https://stinapabonaire.org/bonaire-national-marine-park/). Last updated 2026-12-25.*

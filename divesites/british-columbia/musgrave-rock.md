@@ -13,39 +13,38 @@ addedBy: osm_import
 
 ## Musgrave Rock
 
-Musgrave Rock is a reef dive site in British Columbia, North America.
+Musgrave Rock: a charted rock in the Sansum Narrows area off Salt Spring Island.
 
 ## Overview
 
-Musgrave Rock is a rocky outcrop in Satellite Channel off the southwest coast of Saltspring Island, a passage linking Saanich Inlet to the wider Gulf Islands. The site sits near Musgrave Point at the southern end of Saltspring, where tidal currents through the channel support a diverse assemblage of plumose anemones, rockfish, and giant Pacific octopus on the rocky substrate. Harbor seals are common in the area, and the cold, clear water of the channel provides good visibility for exploring the reef structure.
+Musgrave Rock is listed in this database from OpenStreetMap chart data, in the Sansum Narrows area off Salt Spring Island. No site-specific dive description has been found, so the underwater terrain, depth, currents and suitability for diving are not confirmed.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: In the Sansum Narrows area off Salt Spring Island, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
 
 ## Marine Life
 
-Satellite Channel's tidal flows sustain an abundant invertebrate community. Plumose anemones cover exposed rock surfaces. Giant Pacific octopus occupy crevices throughout the rocky substrate, and wolf eels appear in den sites along the reef. Rockfish and lingcod hold on the structure. Sea urchins, rock scallops, and sea cucumbers are present across the reef surface. Harbor seals are common in the area and may approach divers in the water.
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-Musgrave Rock sits at the southern tip of Saltspring Island in Satellite Channel, a passage with notable tidal current connecting Saanich Inlet to the broader Gulf Islands waterways. Maximum depth reaches approximately 18 metres. Satellite Channel experiences meaningful tidal current — visibility ranges 6–18 metres depending on conditions and season, with 20–30 feet (6–9 metres) being typical. Diving should be planned around slack water.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access only from Maple Bay, Cowichan Bay, or the Saltspring Island side. Local operators including Ocean Quest Dive Centre and Frank White's Dive Store run charters to Gulf Islands sites in this area.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-Current timing is critical — Satellite Channel should be dived only at slack water. Check Canadian Hydrographic Service tide tables for the Satellite Channel reference station. Visibility can deteriorate with increased current and during spring plankton bloom periods. A drysuit is recommended for year-round comfort.
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Water temperature in Satellite Channel is 7–12°C year-round — appropriate thermal protection is essential. Currents can build rapidly; plan your exit before the slack ends. The Musgrave Landing area has some boat traffic; deploy an SMB on ascent.
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Sources: [DIVE BC — Sansum Narrows area](https://dive.bc.ca/guide/sect_v.html), [Scubaboard — Saltspring dive sites](https://scubaboard.com/community/threads/saltspring-dive-sites.319539/). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Position from [OpenStreetMap](https://www.openstreetmap.org/node/5643069013). Last updated 2026-12-25.*

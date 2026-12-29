@@ -13,39 +13,38 @@ addedBy: osm_import
 
 ## Palliser Rock
 
-Palliser Rock is a reef dive site in British Columbia, North America.
+Palliser Rock: a charted rock off Comox, near Tree Island and Denman Island.
 
 ## Overview
 
-Palliser Rock is a rocky reef in the Sunshine Coast region near Jervis Inlet, where the nutrient-rich confluence of glacier-carved waterways delivers food to dense communities of sessile invertebrates. The reef descends to around 18 metres and is colonised by plumose anemones, cloud sponge clusters, sea urchins, and colourful nudibranchs, while lingcod and rockfish patrol the crevices. Giant Pacific octopus are frequently found denning in the rock formations, and wolf eels are known to inhabit the deeper sections of this boat-access site.
+Palliser Rock is a rock off Comox. A Comox Valley Nature post describes it as a large boulder near Tree Island, part of the rocky shoal on the east side of Denman Island, and a hazard for boaters. No detailed dive description has been found.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Off Comox, near Tree Island and Denman Island, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
 
 ## Marine Life
 
-Palliser Rock is fed by the nutrient-rich convergence of Jervis Inlet and its tributary waterways, sustaining dense sessile invertebrate communities. Plumose anemones and cloud sponge clusters colonise the deeper rock formations. Sea urchins, nudibranchs, and colourful encrusting invertebrates are abundant across shallower surfaces. Giant Pacific octopus den reliably in the rock formations. Wolf eels are known residents in the deeper sections. Lingcod and rockfish (China, copper, quillback) patrol crevices and ledges throughout.
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-The reef descends to around 18 metres on rocky terrain typical of Jervis Inlet and Agamemnon Channel dive sites. Current-fed conditions maintain good visibility and a steady food supply for filter feeders. The Sunshine Coast's upper reaches — including sites accessible from Egmont at the entrance to Jervis Inlet — feature deep walls and excellent cold-water biodiversity; Palliser Rock shares this biological richness at a shallower, more accessible depth profile.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access only from Egmont or Sechelt Inlet-area launch points. The Jervis Inlet area is most commonly dived from Egmont, where local dive operators have intimate knowledge of tidal timing and site conditions.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-Dive around slack water — Jervis Inlet and Agamemnon Channel experience genuine tidal flow and conditions become uncomfortable when currents are running. The Sunshine Coast's exceptional cold-water visibility peaks in winter; summer brings more comfortable temperatures but reduced clarity. Connect with Egmont-based dive operators for current access information and tidal guidance.
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Cold water (7–10°C) requires a dry suit. Tidal currents in Jervis Inlet and adjacent channels can be strong, particularly around Skookumchuck Narrows at the inlet entrance — timing is critical. Carry a surface marker buoy. Boat traffic in the inlet warrants attention on ascent.
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Sources: [Diving on Sunshine — DAN Alert Diver](https://dan.org/alert-diver/article/diving-on-sunshine/), [British Columbia's Sunshine Coast — X-Ray Mag](https://xray-mag.com/content/british-columbias-sunshine-coast), [Scuba Diving Sunshine Coast — Sunshine Coast Tourism](https://www.sunshinecoastcanada.com/things-to-do/outdoor-activities/scuba-diving/). Last updated 2026-05-17.*
+*Sources: [Comox Valley Nature](https://comoxvalleynaturalist.bc.ca/has-anyone-seen-palliser-rock/). Last updated 2026-12-25.*

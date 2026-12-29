@@ -13,52 +13,38 @@ addedBy: osm_import
 
 ## Hornby Rock
 
-Hornby Rock is a submerged rocky reef in Barkley Sound, British Columbia, Canada, off the west coast of Vancouver Island, accessed by boat from Ucluelet or Bamfield.
+Hornby Rock: a charted rock in the Barkley Sound area.
 
 ## Overview
 
-Hornby Rock lies within the productive outer waters of Barkley Sound, where cold Pacific Ocean upwelling drives one of BC's richest marine ecosystems. The reef rises from deeper water and is swept by tidal currents that carry nutrients across the rock, sustaining dense invertebrate and fish populations. Water temperatures are 8-11°C and a drysuit is required. Visibility typically runs 10-18 metres in good conditions, making Barkley Sound one of BC's clearer dive areas. Pacific swell and tidal currents require careful planning and weather window selection.
+Hornby Rock is listed in this database from OpenStreetMap chart data, in the Barkley Sound area. No site-specific dive description has been found, so the underwater terrain, depth, currents and suitability for diving are not confirmed.
 
 ## Site Information
 
-- **Location**: Barkley Sound, British Columbia, Canada
+- **Location**: In the Barkley Sound area, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 10-18 metres
-- **Water Temperature**: 8-11°C (drysuit required)
-- **Current**: Moderate to strong — check tides and swell
-- **Best Time**: May to October (more settled Pacific conditions)
 
 ## Marine Life
 
-No site-specific marine life reports were found for Hornby Rock in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-Descend to the reef crest and explore the sponge and anemone-encrusted rock faces from the shallows down to 18 metres. Keep watch for lingcod resting openly on the reef — approach slowly and low to avoid flushing them off the structure. Scan crevices with a torch for GPO. Work along the reef structure before ascending slowly, completing a 3-5 minute safety stop at 5 metres.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access via charter operator from Ucluelet or Bamfield. Pacific swell can make small boat operations uncomfortable — choose a weather window with minimal offshore swell. Mooring at the site requires attention to current direction and vessel swing. Pick up divers promptly on surfacing as residual current can cause drift.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-- Summer through early autumn provides the most stable weather for outer Barkley Sound diving
-- Look at eye level along the reef face for lingcod — they are often right in front of you
-- Bring a dive torch even in good visibility to inspect deeper crevices for GPO
-- Barkley Sound charter operators can advise on current and swell conditions
-- A surface inflatable signal tube is essential given boat traffic in the Sound
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Remote location, Pacific swell, and tidal currents combine to make dive planning critical at Hornby Rock. Always operate with an experienced local charter. Monitor weather forecasts for the outer west coast — conditions can deteriorate rapidly. Carry an SMB, whistle, and personal locator device. Cold water emergencies in Barkley Sound require fast boat response; always dive with a safety-conscious operator.
-
-## Photography
-
-Barkley Sound's clear water and dramatic marine life make Hornby Rock a prime photo destination. Lingcod resting on sponge-carpeted rock create powerful wide-angle compositions. GPO in the open are a rare and rewarding subject — natural light plus a single strobe brings out the texture and colour of the skin. Sea lion encounters, if they occur, suit high-speed burst shooting with a wide-angle lens.
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Hornby Rock in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Description based on regional diving characteristics. No site-specific sources found. Position from [OpenStreetMap](https://www.openstreetmap.org/node/5680657265). Last updated 2026-12-25.*

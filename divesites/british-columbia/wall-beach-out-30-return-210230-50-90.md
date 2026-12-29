@@ -13,15 +13,15 @@ addedBy: osm_import
 
 ## Wall beach out 30 return 210/230 50-90'
 
-Wall beach out 30 return 210/230 50-90' is a wall dive site in British Columbia, North America.
+Wall Beach is a shore-entry wall dive in Nanoose Bay known for sea lion sightings.
 
 ## Overview
 
-Wall Beach is a shore entry dive at Nanoose Bay near Parksville on central Vancouver Island, where the dive plan embedded in the name — swim out on a heading of 30 degrees and return on 210 or 230 — reflects local divers' compass navigation practice to find the wall in the 15–27 metre depth range. The site is well known for sea lion encounters, particularly in the fall and winter when Steller and California sea lions gather in Nanoose Bay and frequently swim up to investigate divers. The cold, clear Strait of Georgia water delivers decent visibility, and the rocky wall structure hosts the same Pacific Northwest assemblage of wolf eels, giant Pacific octopus, and lingcod found throughout this productive stretch of Vancouver Island.
+The site name records a compass plan for finding and returning from the wall. The bottom continues beyond 54 m (180 feet), well past recreational limits.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Nanoose Bay, Vancouver Island, British Columbia
 - **Entry Type**: Shore entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
@@ -29,23 +29,21 @@ Wall Beach is a shore entry dive at Nanoose Bay near Parksville on central Vanco
 
 ## Marine Life
 
-The main draw is the regular presence of Steller and California sea lions, particularly October through March when a large colony occupies the Northwest Bay log sort nearby. Encounters of four to six sea lions at a time have been reported. Away from sea lion activity, the rocky bottom and wall structure support occasional giant Pacific octopus and small bottom-dwelling creatures in the shallows, including nudibranchs and hermit crabs. The site is not noted for high fish density.
+Steller and California sea lions are the main draw, most likely from October to March, with a colony based at the nearby Northwest Bay log sort. Divers also report wolf eels (one counted ten on a dive), lingcod, rockfish and occasional octopus, with small creatures in the shallows.
 
 ## Dive Profile
 
-From the rocky beach entry, swim on a heading of approximately 350°–030° until you reach the wall; the drop begins in the 15–27 m (50–90 ft) range. Follow the wall east along your dive until air management dictates a turn; return heading is approximately 210°. The name embedded in this site's title records the local compass practice. Technical divers can continue beyond 55 m (180 ft), but the sport diving profile is comfortable in the 15–27 m zone.
+From the beach, head 350 to 000 degrees; heading further west leads to a shallow, muddy bottom. After a short swim to the wall, follow it east until your gas plan calls for the return, on a heading of about 210 degrees.
 
 ## Entry and Exit
 
-Shore entry from a rocky beach at the end of Seahaven Road (off Wall Beach Road, off Northwest Bay Road). Parking at the road end. Best at high slack tide for easiest rock scramble into the water and to maximise wall depth. Entry is straightforward for a shore dive.
-
-## Tips and Recommendations
-
-Sea lion season (October–March) is the primary attraction; summer dives are quieter. The site suits all experience levels in the shallow zone, but the depth potential makes it Advanced territory for those following the wall into the 27–30 m range. Navigate carefully — heading too far west of 030° puts you on a shallow, muddy bottom rather than the wall. Check tidal tables: Northwest Bay Road from Highway 19 north, right at the Petro-Canada gas bar.
+From Northwest Bay Road, turn onto Wall Beach Road and then Seahaven Road, and park at the end. A short path leads to a rocky beach. High slack water gives the easiest dive.
 
 ## Safety Considerations
 
-Cold Strait of Georgia water (8–12 °C) requires a drysuit. Sea lion encounters are generally benign but these are large, fast-moving animals; maintain a calm posture and give them space. Best dived at high slack tide to reduce current on the exposed bay bottom.
+- Cold water: a drysuit or thick wetsuit is needed.
+- The wall drops far past recreational depths; set a hard depth limit.
+- Do not approach or interact with sea lions.
 
 ---
-*Sources: [Parksville Qualicum Beach Tourism — Wall Beach](https://www.visitparksvillequalicumbeach.com/blog/wall-beach-dive-site-in-nanoose-bay/), [Vancouver Island Dive Sites — Wall Beach](http://www.vancouver-island-dive-sites.com/wall-beach.html), [Vanislander — Wall Beach Diving](https://vanislander.com/activity/diving/wall-beach-diving). Last updated 2026-05-17.*
+*Sources: [Parksville Qualicum Beach Tourism: Wall Beach](http://www.visitparksvillequalicumbeach.com/blog/wall-beach-dive-site-in-nanoose-bay/), [Vancouver Island Dive Sites: Wall Beach](http://www.vancouver-island-dive-sites.com/wall-beach.html), [Element Escapes: Wall Beach](https://elementescapes.ca/dive-sites/wall-beach/), [ScubaBoard: Diving in the Parksville area](https://scubaboard.com/community/threads/who-can-comment-on-diving-in-the-parksville-bc-area.426416/). Last updated 2026-12-25.*

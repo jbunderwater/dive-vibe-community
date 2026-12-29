@@ -13,39 +13,38 @@ addedBy: osm_import
 
 ## Peck Reef
 
-Peck Reef is a reef dive site in British Columbia, North America.
+Peck Reef: a charted reef off the north end of the Saanich Peninsula.
 
 ## Overview
 
-Peck Reef is a rocky reef in the southern Gulf Islands between Salt Spring Island and the Saanich Peninsula, positioned in tidally active waters where strong flows through nearby passages concentrate marine life on current-fed structures. The reef to 18 metres hosts dense colonies of plumose anemones, decorator crabs, nudibranchs, and shrimp, with lingcod and multiple rockfish species holding station on prominent rocky outcrops. Giant Pacific octopus den in the reef's deeper crevices, and most of the abundant invertebrate life is concentrated in the shallower sections where natural light and nutrients sustain a thriving cold-water community.
+Peck Reef is listed in this database from OpenStreetMap chart data, off the north end of the Saanich Peninsula. No site-specific dive description has been found, so the underwater terrain, depth, currents and suitability for diving are not confirmed.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Off the north end of the Saanich Peninsula, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
 
 ## Marine Life
 
-Peck Reef's current-fed structure supports the dense invertebrate communities characteristic of tidally active southern Gulf Islands sites. Plumose anemones dominate the upper surfaces, supplemented by encrusting sponges, decorator crabs, nudibranchs, and shrimp. Lingcod and multiple rockfish species hold on prominent outcrops. Giant Pacific octopus den in the deeper crevices. The shallower sections near the reef's crown receive the most nutrients and light, supporting the densest marine growth.
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-The reef peaks in the shallows and descends to 18 metres, with the main biological interest concentrated in the mid-range depths where current and ambient light overlap. Tidal flow through the nearby passages — Sansum Narrows and Active Pass are the primary current drivers in this part of the southern Gulf Islands — delivers nutrients and maintains visibility. Winter months offer the clearest water.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access only. Launch from Salt Spring Island or the Saanich Peninsula. Coordinate with local operators who know the specific tidal timing for this reef's location.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-Plan the dive around slack tide. The shallower sections reward methodical searching for nudibranchs and decorator crabs. A safety sausage/SMB is essential for ascent. This is typical Gulf Islands reef diving — rewarding when timed right, challenging when the current is running.
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Cold water (7–10°C) demands a dry suit. Tidal currents are the primary hazard; confirm the slack window using local tidal predictions. A live boat above is strongly recommended. Carry a surface marker buoy.
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Sources: [Diving — Salt Spring Island Tourism](https://saltspringisland.com/things-to-do-and-see/outdoor-adventure/diving/), [Gulf Islands Diving — Gulf Islands Guide](https://www.gulfislandsguide.com/activities-and-recreation/diving/), [Diving Coastal BC — X-Ray Mag](https://xray-mag.com/content/diving-coastal-british-columbia). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Position from [OpenStreetMap](https://www.openstreetmap.org/node/6389060311). Last updated 2026-12-25.*

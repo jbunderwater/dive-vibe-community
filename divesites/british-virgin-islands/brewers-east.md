@@ -13,54 +13,50 @@ addedBy: osm_import
 
 ## Brewer's East
 
-A quieter alternative on the eastern side of Brewers Bay, northern Tortola, where isolated rocky formations on sandy bottom attract southern stingrays, nurse sharks, glassy sweepers, and tarpons away from the crowds.
+Boulders and rock formations off the eastern point of Brewers Bay, on Tortola's north side.
 
 ## Overview
 
-Brewer's East lies on the eastern side of Brewers Bay on the northern coast of Tortola. While Brewers Bay is known for its beautiful beach, the eastern dive site is tucked away from the more heavily trafficked spots, offering a more secluded experience. The underwater terrain consists of isolated rocky formations sitting on sandy bottom, adorned with colorful corals and sponges. Depths range from roughly 12 to 21 meters. Swell can run high at this north-facing site, making it an advanced-level dive that rewards those who pick the right conditions.
+Brewer's East is at the eastern point of Brewers Bay on the north side of Tortola. Dive BVI describes huge boulders that continue underwater, forming swim-throughs filled with baitfish and glassy sweepers, at about 12–21 m. BVI Dive Map describes rocky formations on a sandy bottom with colourful corals and sponges. Sources rate it differently: intermediate (Dive BVI) and advanced with high swell (BVI Dive Map).
 
 ## Site Information
 
-- **Location**: Eastern side of Brewers Bay, northern Tortola
+- **Location**: Eastern point of Brewers Bay, Tortola
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 21 meters
-- **Typical Visibility**: Good; consistently clear in calm conditions
 - **Current**: Low
-- **Swell**: High (north-facing exposure)
-- **Best Time**: Calmer summer months; check conditions in winter
+- **Swell**: High
 
 ## Marine Life
 
-Rays and nurse sharks are a consistent draw here — southern stingrays cruise the sandy bottom and nurse sharks rest in crevices beneath the rock formations. Glassy sweepers school densely in the overhangs, and tarpons hunt along the sandy margins. Schools of baitfish attract mackerel. Smaller invertebrates inhabit the nooks and crannies of the rock formations.
+Reported here: glassy sweepers, baitfish, tarpon (especially in summer), southern stingrays, nurse sharks and small invertebrates.
 
 ## Dive Profile
 
-Begin at the rocky formations in the shallower section and navigate through the nooks and crannies of the underwater rocks. The sandy bottom around the formations is productive for ray and nurse shark sightings. The depth profile is gradual — spend time at intermediate depths where the most interesting geological and biological features are concentrated. Budget adequate bottom time to explore the site thoroughly before ascending for a 5-meter safety stop.
+Explore the boulders and swim-throughs, then check the sand around them.
 
 ## Entry and Exit
 
-Access is by dive boat from Tortola operators. Entry via giant stride or back roll. This is a north-facing site and swell exposure is significant — confirm conditions with your operator before committing. Deploy an SMB for boat pickup.
+Boat dive.
 
 ## Tips and Recommendations
 
-- Check conditions carefully before diving — swell can be high at this exposed site
-- Patience is rewarded: nurse sharks and stingrays tend to be stationary or slow-moving
-- Scan the sandy bottom between rocky formations for rays resting or feeding
-- The glassy sweeper clouds in overhangs are dense — worth a torch to illuminate
+- Summer brings baitfish and tarpon
+- Take a torch for the swim-throughs
 
 ## Safety Considerations
 
-The north-facing exposure means swell can be significant, particularly in winter. This site is rated Advanced due to exposure and depth. Dive within your certification limits. Fire coral is present on the formations. Carry an SMB. Dive with a buddy.
+North-facing and exposed to swell, particularly in winter. Carry a surface marker buoy.
 
 ## Photography
 
-The isolated rock formations on open sand create clean backgrounds for wide-angle work. Southern stingrays and nurse sharks in the sandy sections are natural subjects. The sweeper clouds in overhangs benefit from a combination of ambient light and a torch for illuminating colors.
+Boulder swim-throughs and schools of sweepers.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/brewers-east/), [Dive BVI](https://divebvi.com/dive-sites/), [BVI Diving](https://www.bvidiving.com/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/brewers-east/), [Dive BVI](https://divebvi.com/dive-sites/). Last updated 2026-12-25.*

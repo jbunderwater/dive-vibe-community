@@ -3,63 +3,48 @@ name: Concrete Block Reef
 lat: 49.5614008
 lng: -123.2353142
 difficulty: Intermediate
-maxDepth: 18
-entryType: boat
+maxDepth: 15
+entryType: shore
 siteType: reef
 ref: null
 osmId: 12410699146
 addedBy: osm_import
 ---
 
-# Concrete Block Reef
+## Concrete Block Reef
 
-An artificial reef in Howe Sound built from concrete blocks, now colonised by rich cold-water marine life.
+The Concrete Block Reef is a heap of large concrete slabs at Porteau Cove, placed in 1980.
 
 ## Overview
 
-Concrete Block Reef is an artificial reef in Howe Sound north of Squamish, created from purposely placed concrete blocks that have become encrusted with cold-water invertebrate life over the years. Howe Sound is one of Canada's southernmost fjords, with depths exceeding 200 metres and cold, nutrient-rich water. The concrete structure has provided a hard substrate for filter feeders in an area where natural hard-bottom habitat is less common. Water temperatures are cold at 7–11°C, and visibility ranges from 5–12 metres. This is a popular site for divers based in Squamish, Whistler, and Vancouver.
+About a dozen massive slabs of 10 to 45 tonnes were dumped near the offshore end of the tire reef on 12 September 1980, landing in a scattered heap in 15 m of water. Some U-shaped pieces form cave-like spaces.
 
 ## Site Information
 
-- **Location**: Howe Sound, near Squamish, British Columbia
-- **Entry Type**: Boat dive
+- **Location**: Porteau Cove Provincial Park, Howe Sound, British Columbia
+- **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 5–12 metres
-- **Current**: Moderate — Howe Sound has complex tidal flows
-- **Best Time**: Year-round; best visibility in winter
+- **Maximum Depth**: 15 meters
 
 ## Marine Life
 
-No site-specific marine life reports were found for Concrete Block Reef in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+This is described as the most diverse part of the Porteau artificial reef. A 1990 survey recorded 64 species of invertebrates, 18 of seaweeds and 20 of fishes on it, with large plumose anemones the most conspicuous animals.
 
 ## Dive Profile
 
-The concrete blocks spread across a relatively flat area, with the maximum depth reaching 18 metres. Work systematically across the block field, looking into every gap and crevice for octopus and fish. The mid-depth sections tend to have the densest filter-feeder encrustation. Allow adequate gas for a safety stop and ascent.
+The blocks sit at about 15 m, near the offshore end of the tire reef. The Granthall wreck lies just to the north and the H-beam reef is close by.
 
 ## Entry and Exit
 
-Boat access from Squamish or Porteau Cove boat launch. Howe Sound is a fjord with complex bathymetry — navigation requires care and familiarity with the area. The site is marked by GPS coordinates available from local Squamish dive operators. Weather in Howe Sound can change quickly — strong squamish winds from the north can develop suddenly.
-
-## Tips and Recommendations
-
-- Squamish and Whistler divers regularly visit this site — local knowledge is valuable
-- Winter months often provide the clearest visibility in Howe Sound's cold, clear fjord water
-- The concrete blocks can be explored methodically — note your entry point and navigate consistently
-- Howe Sound's fjord geography makes it excellent for diving year-round despite surface weather
+Shore entry at Porteau Cove, with steps from the main parking lot to the water. Boat diving is not allowed within the park boundary.
 
 ## Safety Considerations
 
-Howe Sound is prone to sudden strong northerly winds, known locally as squamish winds. Monitor weather forecasts carefully. Boat handling in the fjord requires experience. Cold water (7–11°C) demands drysuit diving. The artificial reef blocks can create entanglement risk for divers — maintain awareness of your equipment and the structure.
-
-## Photography
-
-Concrete block artificial reefs offer unique visual opportunities — the geometric forms covered in organic growth create interesting compositional contrasts. Wide-angle photography of plumose anemone-covered blocks with octopus in the frame is highly effective. The regular grid pattern of blocks with sponge and anemone overgrowth is photogenic from multiple angles.
-
-- Squamish and Porteau Cove dive access points
-- Fisheries and Oceans Canada tide tables: tides.gc.ca
+- Tides and strong currents can change quickly; strong west or north winds are a reason to postpone.
+- Cold water: a drysuit or thick wetsuit is needed.
+- Do not take or disturb marine life.
+- Do not enter enclosed spaces between the slabs.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Concrete Block Reef in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Sources: [Artificial Reef Society of BC: Wrecks and Reefs of Porteau Cove](https://artificialreefsocietybc.ca/uploads/6/9/3/9/69390363/porteau_wrecks_and_reefs_2013.pdf), [Fisheries and Oceans Canada: artificial reef review](https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/324843.pdf), [Porteau Cove Provincial Park guide and dive map](https://www.exploresquamish.com/site/assets/files/21794/porteau.pdf). Last updated 2026-12-25.*

@@ -13,53 +13,41 @@ addedBy: jbunderwater_ai
 
 # Wayaka 2
 
-*A remote dive inside Washington-Slagbaai National Park — shallow dead-coral plateau, then a steep slope to 45 meters. 4WD access only and Advanced conditions.*
+*A remote Washington Slagbaai National Park site with a shallow plateau and steep drop; diving is currently closed.*
 
 ## Overview
 
-Wayaka 2 is one of the dive sites inside Washington-Slagbaai National Park on Bonaire's northwestern tip. Access requires a 4WD vehicle, a Nature Tag, and travel through the park within its operating hours; the road closes after heavy rain and the small beach is only visible at low tide. The dive profile is a shallow plateau of dead/relict coral that gives way to a steeply sloping reef with the bottom continuing past 45 meters. The combination of remote location, exposure, and slope depth makes this a site for experienced divers only.
+**Status:** STINAPA Bonaire states that diving is currently not possible in Washington Slagbaai National Park, and lists no reopening date. The information below describes the site itself and is not an invitation to dive it. Check with STINAPA for the current status.
+
+Wayaka 2 is in the park on the northwest coast. Divers-Guide describes a small sandy beach, a shallow plateau of dead coral and a steep drop to 45 metres. InfoBonaire's entry for Wayaka (marked site BNMP #5) gives 10–30 metres and describes a little-dived site where larger animals may pass.
 
 ## Site Information
 
-- **Location**: Washington-Slagbaai National Park, northwest Bonaire (4WD required)
+- **Location**: Washington Slagbaai National Park, northwest Bonaire
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 45 meters
-- **Typical Visibility**: 20–30 meters
-- **Current**: Variable — open exposure on Bonaire's northwest tip
-- **Best Time**: Calm days within park operating hours (park closes 5pm)
 
 ## Marine Life
 
-The slope supports blue parrotfish, blue tangs, moray eels, blennies, doctorfish, sea turtles, and large parrotfish. Larger pelagics pass through given the proximity to open water. Reef coverage is healthier here than at heavily-trafficked western sites because of access constraints.
+Divers-Guide reports blue parrotfish, blue tang, moray eels and blennies, with parrotfish and doctorfish on the plateau.
 
 ## Dive Profile
 
-The shallow plateau begins at the shore as a flat of dead coral and rubble. The steep reef edge then drops away quickly through the recreational range and continues to 45+ meters. Most life and structure is in the 10–30 meter band along the slope. Plan a deliberate ascent profile back to the plateau for safety stop.
+Cross the shallow plateau to the steep reef slope.
 
 ## Entry and Exit
 
-Drive in via the 4WD park road (closes after heavy rain). Park at the marked Wayaka 2 area, walk roughly 50 meters down a path to the stairs leading to the small beach. At low tide the beach is exposed and the entry is sandy; at higher tides the entry becomes more difficult. Exit at the same location.
+Historically a shore dive by stairs to a small beach that is exposed only at low tide; a four-wheel drive is needed.
 
 ## Tips
 
-- Confirm park access, road condition, and gate hours before driving in
-- Plan dive depth conservatively — the slope drops away quickly
-- Be self-sufficient — there is no nearby emergency support inside the park
-- Carry a Nature Tag (mandatory for park entry)
+- The park road can close after heavy rain
 
 ## Safety
 
-Remote location, limited rescue access, exposed coast, and deep slope all stack risk. Avoid in poor weather or marginal sea state. Plan time for the drive back out before the park closes. Always dive with a buddy and within conservative depth limits.
-
-## Photography
-
-The dense fish life on the slope and healthy coral cover reward wide-angle. Visibility is typically excellent when seas are calm.
-
-## Nearby Sites
-
-Other Washington-Slagbaai park sites include Boka Slagbaai, Boka Bartol, Boka Katuna, Playa Funchi, and Playa Benge — all similarly remote, all with similar 4WD access requirements.
+Divers-Guide rates the site for advanced divers and notes that current can be strong.
 
 ---
-*Sources: [Divers-Guide – Wayaka 2](https://www.divers-guide.com/en/wayaka-2-1819), [InfoBonaire – Insider's Guide to Washington Park](https://infobonaire.com/the-insiders-guide-to-washington-park/). Last updated 2026-05-16.*
+*Sources: [Divers-Guide](https://www.divers-guide.com/en/wayaka-2-1819), [InfoBonaire](https://infobonaire.com/wayaca-2/), [STINAPA Bonaire – Washington Slagbaai](https://stinapabonaire.org/washington-slagbaai-national-park/), [STINAPA Bonaire – Marine Park](https://stinapabonaire.org/bonaire-national-marine-park/). Last updated 2026-12-25.*

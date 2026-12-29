@@ -4,7 +4,7 @@ lat: 12.2202758
 lng: -68.3753404
 difficulty: Technical
 maxDepth: 55
-entryType: boat
+entryType: both
 siteType: wreck
 ref: 
 osmId: 2625769975
@@ -13,61 +13,46 @@ addedBy: jbunderwater_ai
 
 # Windjammer
 
-*The wreck of the Mairi Bhan, an iron-hulled sailing ship built in Glasgow in 1874 and lost on a Bonaire reef in a 1912 storm — a deep technical wreck off the BOPEC terminal. Independent sources disagree sharply on the details of her final loss; see below.*
+*The wreck of the Mairi Bhan, an iron sailing ship built in Glasgow in 1874 and lost off Bonaire in 1912: a deep technical dive.*
 
 ## Overview
 
-The "Windjammer" is the wreck of the Mairi Bhan (also spelled Mairi Bahn), an iron-hulled sailing ship built in 1874 in Glasgow by Barclay, Curle & Co. She wrecked on a reef off Bonaire's northwest coast, in front of what is now the BOPEC oil terminal, in a storm in 1912. Beyond these basics, independent sources diverge substantially on what happened and on the wreck's physical details — enough that this page flags the conflicts rather than picking one version.
+The Windjammer is the wreck of the Mairi Bhan (also written Mairi Bahn), an iron-hulled sailing ship built in Glasgow in 1874, by Barclay, Curle & Co according to the Dutch maritime archive and DreamWrecks. She lies on the slope off the BOPEC oil terminal. She was carrying asphalt or tar loaded in Trinidad, and was finally lost in a storm in 1912.
 
-**Sources disagree on the cause of loss and casualties.** The Netherlands Cultural Heritage Agency's maritime archive (mass.cultureelerfgoed.nl) states the ship was carrying loose tar cargo that shifted in a storm, causing a dangerous list; the anchor failed to hold and she grounded on the reef on 7 December 1912 — no casualties are mentioned. NUMA (National Underwater and Marine Agency) instead describes the ship grounding in a storm while trying to reach shelter, after which her asphalt cargo caught fire from a kerosene lamp, causing explosions that killed 4 crew (28 survived). DreamWrecks gives yet a third account: an initial grounding on 7 December *1905*, followed by a separate hurricane in December 1912 that dislodged and capsized the already-wrecked hull; it cites researcher Maurice Coutts's theory that the aging captain may have deliberately run the deteriorating vessel aground rather than risk sinking at sea, and reports 2 deaths during a later salvage attempt (when a mast fell) rather than deaths in the original wreck event.
+**Accounts of the loss differ.** The Cultural Heritage Agency of the Netherlands records that the loose tar cargo shifted in a storm on 7 December 1912, the anchor failed and the ship was wrecked on the reef, with all sixteen crew surviving. NUMA reports that after grounding, fumes from broken asphalt barrels were ignited by a kerosene lamp, and that four crew died and twenty-eight reached shore. DreamWrecks reports that the ship grounded on 7 December 1905 and that a hurricane in 1912 freed and capsized her; it also reports two deaths during salvage.
 
-**Sources disagree on size.** Tonnage is given as 1,278 tons (Netherlands Cultural Heritage Agency), 1,315 tons (NUMA), and 378 tons (DreamWrecks, and several tourism sites) — a discrepancy far too large to be measurement rounding. Length is given as 230 feet (Netherlands Cultural Heritage Agency) versus 239 feet (NUMA, DreamWrecks).
-
-**Sources disagree on current wreck condition and depth.** The Netherlands Cultural Heritage Agency places the wreck at 60 meters with the shallowest point (the stern keel) around 45 meters and a mast visible at just 12 meters. NUMA gives 140–180 feet (roughly 43–55 meters) with the ship resting on her starboard side. DreamWrecks gives roughly 200 feet (61 meters) on the starboard side, with a metallic mast marker at 30 feet (9 meters) and two further masts lying on the sand, entangled in rigging. None of the sources found for this update describe both masts as still standing upright — that claim, present in an earlier version of this page, is not supported by current sourcing and has been removed.
-
-Given this, treat any single number below as one source's account, not a settled fact. This is a deep, current-exposed wreck restricted by its location off an active oil terminal, appropriate only for technical divers regardless of which depth figures are correct.
+**Dimensions differ too.** Length is given as 230 feet (70 m) by the Dutch archive and 239 feet (73 m) by NUMA, DreamWrecks and InDepth. Tonnage is given as 1,278 tons (Dutch archive), 1,315 tons (NUMA) and 378 tons (DreamWrecks).
 
 ## Site Information
 
-- **Location**: Northwest Bonaire, in front of the BOPEC oil terminal
-- **Entry Type**: Boat dive
+- **Location**: Northwest Bonaire, off the BOPEC oil terminal
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Technical
 - **Maximum Depth**: 55 meters
-- **Typical Visibility**: 20–30 meters
-- **Current**: Often strong, variable
-- **Best Time**: Determined entirely by sea state and permit availability — not a casual dive
+- **Typical Visibility**: 15–25 metres
+- **Current**: Sources range from limited to strong
 
 ## Marine Life
 
-NUMA reports corals, crinoids, nudibranchs, margates, and groupers on the wreck; other sources mention schools of jacks and large barracudas in the surrounding water column. No source provides a comprehensive, cross-confirmed species list specific to this site — treat these as individual reports rather than a confirmed assemblage.
+NUMA reports hard and soft corals, crinoids and nudibranchs on the hull, with margates and groupers. DreamWrecks reports sponges, black coral, jacks, a large grouper and barracuda.
 
 ## Dive Profile
 
-Sources disagree on exactly where the wreck's shallowest and deepest points lie (see Overview for the range across sources: roughly 43–61 meters). What is consistent is that this is a deep wreck dive requiring a multi-gas technical profile with a substantial decompression obligation — not a recreational no-decompression dive on any account.
+Reported depths run from about 43 to 61 metres. The Dutch archive describes the hull as largely upside down, with the shallowest point at about 45 metres, and Duikersgids likewise reports it inverted; NUMA and InDepth say she lies on her starboard side. NUMA and DreamWrecks describe two masts lying down the slope, and the Dutch archive and DreamWrecks mention a mast section in shallow water (about 9–12 metres).
 
 ## Entry and Exit
 
-Access requires a BOPEC permit and an accredited technical operator with boat support — the wreck sits directly off an operational oil-handling terminal. Shore access is not feasible. Plan around terminal operations and sea state.
+A swim out from shore or a boat drop off the terminal. Sources say special permission is required and that the dive must be made with an accredited guide.
 
 ## Tips
 
-- This is a technical dive: full trimix certification, redundant gas, decompression planning, surface support, and a guide familiar with the site are all expected
-- Do not attempt on standard recreational training
-- Confirm BOPEC permit status before traveling — access has been periodically restricted
-- The wreck is heavily exposed to current; surface conditions can deteriorate quickly
+- Arrange the permit and a technical guide well in advance
+- Plan the descent point carefully to stay clear of the terminal
 
 ## Safety
 
-Depth, current, decompression obligation, and proximity to an active industrial terminal each contribute risk — and the conflicting source material on the wreck's exact depth and layout (see Overview) means divers should plan conservatively rather than relying on any single figure. Penetration of the hull is not advised without specific wreck-penetration training and dedicated equipment — the iron structure has been submerged for over a century, and reports describe masts and rigging lying loose across parts of the site, an entanglement hazard. Always carry redundant gas and SMBs.
-
-## Photography
-
-Wreckage and any standing structure photograph dramatically against open water for divers who can safely reach them. Strobes are essential at depth; ambient light is minimal at 40+ meters even in clear water.
-
-## Nearby Sites
-
-The Windjammer site sits offshore from the BOPEC area on Bonaire's northwest coast. Karpata, La Denia's Leap, and Carel's Vision are the nearest recreational-depth sites along the same coastline, but none are functional alternatives — they are wholly different dives.
+This is a decompression dive for trained technical divers only. Penetration is hazardous, particularly given the wreck's deterioration, and requires specific wreck-penetration training and equipment.
 
 ---
-*Sources: [Netherlands Cultural Heritage Agency – Mairi Bhan (MaSS maritime archive)](https://mass.cultureelerfgoed.nl/mairi-bhan), [NUMA – Bonaire Windjammer is Ghostly Encounter](https://numa.net/2017/02/bonaire-windjammer-is-ghostly-encounter/), [DreamWrecks – Windjammer / Mairi Bhan](https://dreamwrecks.com/windjammer-bonaire-wreck), [Divers-Guide – Windjammer](https://www.divers-guide.com/en/windjammer). These four independent sources conflict substantially on cause of sinking, casualties, tonnage, and wreck depth/mast condition — see Overview for the specific discrepancies. Facts stated without qualification above are the ones common to all sources consulted. Last updated 2026-07-19.*
+*Sources: [Cultural Heritage Agency of the Netherlands (MaSS)](https://mass.cultureelerfgoed.nl/mairi-bhan), [NUMA](https://numa.net/2017/02/bonaire-windjammer-is-ghostly-encounter/), [DreamWrecks](https://dreamwrecks.com/windjammer-bonaire-wreck), [InDepth](https://indepthmag.com/dive-into-bonaire-tek/), [Duikersgids](https://www.duikersgids.nl/en/windjammer). Last updated 2026-12-25.*

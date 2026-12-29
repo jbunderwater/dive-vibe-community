@@ -2,8 +2,8 @@
 name: HMCS Gatineau
 lat: 49.6539799
 lng: -124.9481017
-difficulty: Advanced
-maxDepth: 28
+difficulty: Intermediate
+maxDepth: 8
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,43 +13,42 @@ addedBy: osm_import
 
 ## HMCS Gatineau
 
-HMCS Gatineau is a historic wreck dive in British Columbia, North America.
+HMCS Gatineau, formerly HMS Express, is a destroyer hulk in the Royston breakwater near Comox.
 
 ## Overview
 
-HMCS Gatineau was originally built for the Royal Navy as HMS Express in 1934 and served with distinction in World War Two, including evacuating troops from Dunkirk (sources give differing counts — see Wreck History) and participating in the D-Day landings — it was later transferred to the Royal Canadian Navy and contributed to the sinking of the German submarine U-744 in 1944. After the war, the destroyer was scuttled in 1948 as part of the Royston Wrecks breakwater near Comox on Vancouver Island, where it now lies among 14 other historic vessels on the ocean floor. The Royston Wrecks collection is a registered BC provincial archaeological site, and the deteriorating steel hull attracts rockfish, lingcod, and encrusting invertebrates across its structure.
+A Second World War destroyer with service at Dunkirk and in the Battle of the Atlantic, now largely covered by rock in the middle part of the breakwater.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: Royston, Comox Bay, Vancouver Island, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
-- **Difficulty Level**: Advanced
-- **Maximum Depth**: 28 meters
+- **Difficulty Level**: Intermediate
+- **Maximum Depth**: 8 meters
 
 ## Wreck History
 
-HMCS Gatineau (pennant H61) began her career as HMS Express (H61), an E-class destroyer built by Swan Hunter at Wallsend-on-Tyne. She was laid down 24 March 1932 and launched 29 May 1934. During the Second World War, Express saw exceptional service with the Royal Navy: she and HMS Shikari were the last two ships to leave Dunkirk with troops before the evacuation ended on 4 June 1940. Sources disagree on the exact number of troops she evacuated over the course of the operation — figures of roughly 2,800 and roughly 3,400 both appear in sources consulted, and this page does not assert a single precise count. On 19 December 1941, she rescued nearly 1,000 survivors of the battleship HMS Prince of Wales, sunk by Japanese aircraft off Malaya. Transferred to the Royal Canadian Navy on 15 June 1943 and renamed HMCS Gatineau, she joined the Mid-Ocean Escort Force. On 6 March 1944, while escorting Convoy HX 280, Gatineau participated in the sinking of the German submarine U-744. That May she transferred to Escort Group 11 and was present during the D-Day landings. She was paid off into reserve at Esquimalt on 10 January 1946, struck from the Navy List on 1 April 1947, and sold to Capital Iron & Steel Metals of Victoria. Her hull was used to form part of the Royston Wrecks breakwater at Royston, BC in 1948, protecting the Comox Logging & Railway Company's booming grounds in Comox Bay.
+Built as HMS Express, an E-class destroyer, by Swan Hunter at Wallsend-on-Tyne and launched on 29 May 1934. Sources give her length as 326 to 329 feet (99 to 100 m), and her size as 1,405 long tons standard displacement or 1,370 gross tons. In 1940 she evacuated about 3,400 to 3,500 troops from Dunkirk and later lost her bow to a mine. In December 1941 she rescued survivors of the battleship HMS Prince of Wales. Transferred to the Royal Canadian Navy in June 1943 and renamed Gatineau, she helped sink U-744 on 6 March 1944 and supported the D-Day operations. She was paid off on 10 January 1946 and sold in 1947. Sources disagree on whether the hull was placed at Royston in 1947 (the survey report gives 8 November 1947) or 1948.
 
 ## Marine Life
 
-The Royston Wrecks complex — including the Gatineau hulk — supports eel grass beds in the adjacent shallows, which provide habitat for juvenile fish and invertebrates. The metal hull remnants attract encrusting life: plumose anemones on exposed fittings, rockfish sheltering in hollow sections, and the occasional lingcod on elevated structure. The site is largely buried in rip-rap and sediment; what remains above the bottom is heavily colonized by sessile invertebrates typical of sheltered northern Vancouver Island waters.
+No site-specific marine life reports were found for this hulk. The regional cold-water fauna applies.
 
 ## Dive Profile
 
-The Gatineau hulk at Royston lies in Comox Bay in relatively shallow water. Like the other Royston breakwater vessels, the wreck is partially buried and dispersed — this is not an intact penetrable wreck like the ARSBC artificial reefs, but rather a historically significant collection of hull remnants spread along the breakwater line. Diving conditions are governed by the bay's exposure to southerly weather. Depths are shallow (under 10–12 m) along the breakwater line.
+The bow, facing shore beside the bow of Riversdale, is the easiest part to identify, with both hawse pipes. The forward gun mount is in place, and the port rail and deck aft of the collapsed bridge area are exposed. Rock covers most of the starboard side and after section. A 2011 archaeological survey of the breakwater used scuba to a maximum of 8 m, at low tide, and parts of the site were shallow enough to snorkel.
 
 ## Entry and Exit
 
-Shore or small-boat access from the Royston foreshore, accessible via the Royston Greenway trail south of Courtenay. The site is on private property and protected under the BC Heritage Conservation Act. Visitors access the intertidal zone of the wrecks at low tide from the adjacent public path, and diving is conducted from small boats or shore entries on calm days.
-
-## Tips and Recommendations
-
-Visit at low tide to see the upper portions of the wrecks before diving. Dive only on calm days — the bay is exposed to southerly swells and conditions become dangerous in wind. Respect the archaeological site designation: no artifacts may be removed or disturbed. Combining the Royston dive with Comox Valley kayak tours is a popular option when weather limits underwater access.
+The breakwater is not connected to shore, so access is by small boat or kayak. The wrecks can be viewed from the public park and Royston Seaside Trail, best at low tide.
 
 ## Safety Considerations
 
-The site is exposed to southerly winds and swells. Dive only in calm conditions. The shallow depth (under 12 m) reduces decompression risk, but visibility in Comox Bay is variable. Drysuit recommended (water temperature 8–12°C). BC Heritage Conservation Act prohibits disturbing or removing any part of the archaeological site.
+- Exposed site: dive only in calm conditions.
+- Much of the breakwater is rock rubble and collapsing wreckage; do not attempt penetration.
+- The wrecks are a registered archaeological site protected under the BC Heritage Conservation Act. Do not remove or disturb anything.
+- Cold water: a drysuit or thick wetsuit is needed.
 
 ---
-*Sources: [Wikipedia — HMS Express (H61)](https://en.wikipedia.org/wiki/HMS_Express_(H61)), [For Posterity's Sake — HMCS Gatineau H61](http://www.forposterityssake.ca/Navy/HMCS_GATINEAU_H61.htm), [Bigdoer.com — Royston Wrecks](https://www.bigdoer.com/63751/exploring-history/royston-wrecks-vancouver-island-bc/), [UASBC — Regional Shipwreck Surveys](https://www.uasbc.com/communications/regional-shipwreck-surveys). Last updated 2026-05-17.*
+*Sources: [UASBC/INA Royston Breakwater survey report](https://nauticalarch.org/wp-content/uploads/2016/01/Royston-status-report-FINAL-3.pdf), [Wikipedia: HMS Express (H61)](https://en.wikipedia.org/wiki/HMS_Express_(H61)), [For Posterity's Sake: HMCS Gatineau](http://www.forposterityssake.ca/Navy/HMCS_GATINEAU_H61.htm), [BIGDoer: Royston Wrecks](https://www.bigdoer.com/63751/exploring-history/royston-wrecks-vancouver-island-bc/). Last updated 2026-12-25.*

@@ -3,7 +3,7 @@ name: El Cantil
 lat: 23.44
 lng: -109.419
 difficulty: Intermediate
-maxDepth: 15
+maxDepth: 16
 entryType: boat
 siteType: reef
 ref: null
@@ -14,29 +14,36 @@ addedBy: osm_import
 # El Cantil
 
 ## Overview
-El Cantil ("The Cliff") is one of the largest reef systems in Cabo Pulmo National Marine Park. The reef topography features numerous nooks, canyons, tunnels, and cavern-like structures filled with hard and soft coral, making it one of the most structurally varied sites in the park. The site is divided into North and South sections plus the smaller adjacent "El Cantilito." El Cantil Norte is typically accessed from a rocky entry point and features canyon formations colonised by schools of dogtooth snapper and graybar grunt, along with moray eels and sea turtles. Whitetip and blacktip reef sharks are common residents, and nurse sharks rest under ledges. The shallow-to-moderate depth range (6–15 meters) makes this site accessible to intermediate divers while still delivering consistent shark and fish encounters. Note: while this site features some dramatic canyon edges, it is primarily a coral reef system, not a wall dive.
+El Cantil ("the cliff") is one of the longest reefs in Cabo Pulmo, a rock bar that starts near the shore and runs outward for roughly 2 kilometers or more. It has small canyons, cracks, tunnels and low walls, with coral on top and soft sea fans along the canyon edges. Operators often split it into north and south sections, with a shallow part known as El Cantilito.
 
 ## Site Information
-- **Location**: Cabo Pulmo National Marine Park, Baja California Sur
+- **Location**: Cabo Pulmo National Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 15 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Mild to moderate
-- **Best Time**: Year-round
+- **Maximum Depth**: 16 meters
+- **Current**: Variable; strong current is possible
 
 ## Marine Life
-Whitetip reef sharks, blacktip reef sharks, nurse sharks (resting under ledges), moray eels, dogtooth snapper schools, graybar grunt, sea turtles, stingrays, nudibranchs, parrotfish, wrasses. The canyon structure and coral coverage support high fish density. Regional Cabo Pulmo marine life includes bigeye trevally jack tornado formations, but no re-checked source specifically confirms this spectacle occurring at El Cantil — that claim has been removed pending a site-specific source.
+Reported at this site:
+
+- Whitetip, blacktip, nurse and, occasionally, bull sharks
+- Schools of dog snapper, yellow snapper, graybar grunt and goatfish
+- Bigeye trevally schools at times, plus amberjack and crevalle jacks
+- Groupers, king angelfish, parrotfish, wrasses and surgeonfish, with the rare Clarion angelfish
+- Green morays and garden eels
+- Electric rays and other rays buried in the sand
+- Turtles and guitarfish
+- Nudibranchs, sea urchins, crown-of-thorns stars, conchs and pearl oysters
+- Humpback whale song in winter
 
 ## Dive Profile
-Depths range from 8 to 15 meters. Guides typically choose either the North or South section per dive, navigating through the miniature canyons and swim-throughs. The rolling coral hills make for natural multi-level profiles. The 45-minute park dive limit applies.
+Depths run from about 6 meters at El Cantilito to around 16 meters in the north section. Divers follow the canyons and cracks on one side or the sand edge below them. The reef is long enough that a second dive is often used to see more of it. Shallow sections suit newer divers, while the deeper north section is better for those with more experience.
 
 ## Tips and Recommendations
-- Ask your guide which section they plan to dive — each has a different character
-- Peer into ledges and overhangs for resting nurse sharks
-- The swim-throughs are wide enough for comfortable passage but maintain buoyancy control
-- One of the best sites in the park for repeat visits — hard to see it all in one dive
+- Ask which section your guide plans to dive
+- Look under ledges for resting sharks without crowding them
+- Check the sand below the reef for rays and garden eels
 
 ---
-*Sources: [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico). Re-audited 2026-07-23: removed an unconfirmed "jack tornado" marine-life claim not supported by any re-checked source for this specific site. Last updated 2026-07-23.*
+*Sources: [Cabo Pulmo Diving](https://cabopulmodiving.com/el-cantil/), [East Cape Adventure](https://eastcapeadventurepul.wixsite.com/eastcapeadventures/el-cantil), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico/), [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Adventures in Baja](https://adventuresinbaja.com/2021/11/02/cabo-pulmo-dive-sites/), [Girls That Scuba](https://www.girlsthatscuba.com/scuba-diving-cabo-pulmo-mexico/). Last updated 2026-12-25.*

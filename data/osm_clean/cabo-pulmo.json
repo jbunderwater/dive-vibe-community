@@ -11,9 +11,9 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "myscubadivinggearguide.com,bajadiving.com,adventuresinbaja.com,costacoralmexico.com,girlsthatscuba.com,scubaboard.com",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "cabopulmodiving.com (prior source) is offline (account suspended) as of 2026-07-23 and was dropped. Wreck history has genuine cross-source conflicts on vessel type and length; documented in markdown rather than resolved by guesswork."
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,myscubadivinggearguide.com,cabopulmo.com,adventuresinbaja.com,bajadiving.com,temoanaexpeditions.com,girlsthatscuba.com,divechamp.com,scubaboard.com",
+      "last_qa_date": "2026-12-25",
+      "qa_note": "Sources conflict on vessel type (tuna boat vs small cargo boat), length (27-30 m) and sinking year (1978-1985). No Wikipedia coverage of the wreck; no source for build date or tonnage."
     }
   },
   {
@@ -28,15 +28,16 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "cabopulmo.com,adventuresinbaja.com,myscubadivinggearguide.com,diveoclock.com",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,myscubadivinggearguide.com,cabopulmo.com,adventuresinbaja.com,bajadiving.com,girlsthatscuba.com,temoanaexpeditions.com",
+      "last_qa_date": "2026-12-25",
+      "qa_note": "Sources conflict on reef length (500 m vs 800 m)."
     }
   },
   {
     "name": "La Esperanza",
     "lat": 23.455,
     "lon": -109.415,
-    "depth": 21,
+    "depth": 26,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -44,32 +45,31 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "adventuresinbaja.com,myscubadivinggearguide.com,cabopulmo.com",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,myscubadivinggearguide.com,cabopulmo.com,temoanaexpeditions.com,adventuresinbaja.com",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
     "name": "Las Navajas",
     "lat": 23.435,
     "lon": -109.428,
-    "depth": 15,
+    "depth": 10,
     "site_type": "reef",
     "entry_type": "boat",
-    "difficulty": "Intermediate",
+    "difficulty": "Beginner",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "cabopulmo.com,mexicotravelbuddy.com",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "UNRESOLVED (2026-07-23 re-audit): prior validation_source (cabopulmodiving.com, scubaboard.com, diveoclock.com) does not actually mention Las Navajas anywhere in re-checked content - none confirmed on re-fetch. Only two thin sources found naming the site as a snorkel-tour stop; no independent source confirms the canyon topography or reef-shark/ray specifics previously in the markdown. Left validated=true per instruction not to flip on re-audit, but this site does not meet the 3-independent-source bar and needs further research. Description hedged accordingly."
+      "validation_source": "eastcapeadventurepul.wixsite.com,cabopulmo.com,eluniversal.com.mx",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
     "name": "El Cantil",
     "lat": 23.44,
     "lon": -109.419,
-    "depth": 15,
+    "depth": 16,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
@@ -77,8 +77,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "cabopulmo.com,adventuresinbaja.com,myscubadivinggearguide.com",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,myscubadivinggearguide.com,cabopulmo.com,adventuresinbaja.com,girlsthatscuba.com",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -93,15 +93,15 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "cabopulmo.com,adventuresinbaja.com,myscubadivinggearguide.com,diveoclock.com",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,myscubadivinggearguide.com,cabopulmo.com,williamdrumm.com",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
     "name": "El Islote",
     "lat": 23.432,
     "lon": -109.426,
-    "depth": 18,
+    "depth": 20,
     "site_type": "pinnacle",
     "entry_type": "boat",
     "difficulty": "Beginner",
@@ -109,15 +109,15 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "cabopulmo.com,adventuresinbaja.com,myscubadivinggearguide.com,bajadiving.com",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,myscubadivinggearguide.com,cabopulmo.com,adventuresinbaja.com,bajadiving.com,scubaboard.com",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
     "name": "Las Casitas",
     "lat": 23.438,
     "lon": -109.423,
-    "depth": 15,
+    "depth": 16,
     "site_type": "cave",
     "entry_type": "boat",
     "difficulty": "Beginner",
@@ -125,16 +125,15 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "cabopulmo.com,costacoralmexico.com,scubaboard.com",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "cabopulmodiving.com and myscubadivinggearguide.com (prior sources) dropped: former is offline, latter does not mention this site on re-check. Replaced with confirmed sources."
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,cabopulmo.com,temoanaexpeditions.com,scubaboard.com",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
     "name": "La Lobera",
     "lat": 23.38,
     "lon": -109.41,
-    "depth": 18,
+    "depth": 12,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
@@ -142,9 +141,9 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "cabopulmo.com,costacoralmexico.com,bajadiving.com,myscubadivinggearguide.com",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "cabopulmodiving.com (prior source) is offline as of 2026-07-23 and was dropped."
+      "validation_source": "eastcapeadventurepul.wixsite.com,myscubadivinggearguide.com,bajadiving.com,cabopulmo.com",
+      "last_qa_date": "2026-12-25",
+      "qa_note": "Depth sources range 11-18 m; sea lion season reports conflict."
     }
   },
   {
@@ -159,15 +158,15 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "adventuresinbaja.com,myscubadivinggearguide.com,cabopulmo.com,scubaboard.com",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,myscubadivinggearguide.com,adventuresinbaja.com,scubaboard.com",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
     "name": "Los Chopitos",
     "lat": 23.437,
     "lon": -109.425,
-    "depth": 10,
+    "depth": 12,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
@@ -175,9 +174,8 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "cabopulmo.com,costacoralmexico.com,moontravelguides.com,bajadiving.com",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "cabopulmodiving.com (prior source) is offline as of 2026-07-23 and was dropped. Replaced with confirmed sources."
+      "validation_source": "cabopulmodiving.com,eastcapeadventurepul.wixsite.com,moontravelguides.com,bajadiving.com,cabopulmo.com",
+      "last_qa_date": "2026-12-25"
     }
   },
   {
@@ -185,16 +183,16 @@
     "lat": 23.45,
     "lon": -109.418,
     "depth": 18,
-    "site_type": "pinnacle",
+    "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "adventuresinbaja.com,girlsthatscuba.com,scubaboard.com",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "cabopulmodiving.com and cabopulmo.com (prior sources) dropped: former is offline, latter does not mention Meros on re-check. Replaced with confirmed sources."
+      "validation_source": "adventuresinbaja.com,girlsthatscuba.com",
+      "last_qa_date": "2026-12-25",
+      "qa_note": "UNRESOLVED: only 2 independent site-specific sources; does not meet the 3-source bar. Possibly a duplicate of El Bajo (El Bajo de los Meros)."
     }
   }
 ]

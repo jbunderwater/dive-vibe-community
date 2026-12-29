@@ -13,39 +13,37 @@ addedBy: osm_import
 
 ## Min Rock
 
-Min Rock is a reef dive site in British Columbia, North America.
+Min Rock is a named marine feature in the Discovery Islands north of Campbell River, British Columbia.
 
 ## Overview
 
-Min Rock is a submerged rocky reef in Discovery Passage near Quadra Island, one of the most current-swept and biologically productive marine corridors on the BC coast. The powerful tidal flows that race through the passage deliver a constant supply of nutrients, coating the rock surfaces in thick growths of plumose anemones and encrusting invertebrates, with lingcod, rockfish, and giant Pacific octopus sheltering in the structure. Diving requires careful timing around slack water, as the passage's currents can make off-slack conditions dangerous even for experienced divers.
+Min Rock is listed here as a boat-access reef site in the Discovery Islands north of Campbell River. No published dive reports or operator descriptions were found for it, so its underwater topography, depth and diving conditions are unverified. Confirm the location and suitability with a local dive charter and a current nautical chart before planning a dive.
 
 ## Site Information
 
-- **Location**: British Columbia, North America
+- **Location**: In the Discovery Islands north of Campbell River, British Columbia (50.2825, -125.3814)
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
+- **Depth**: Not verified
 
 ## Marine Life
 
-Discovery Passage's high-nutrient, high-current environment produces some of the densest invertebrate life on the BC coast. Plumose anemones — some reaching half a metre in length — cover exposed rock surfaces. Strawberry anemones and encrusting sponges colonise every available substrate. Lingcod and multiple rockfish species shelter in the rocky structure. Giant Pacific octopus occupy crevices throughout the reef. Wolf eels, kelp greenling, and cabezon are regular sightings. Harbour seals patrol the shallower areas and spiny dogfish are common at depth.
+British Columbia's regional cold-water fauna applies, but no site-specific reports were found for Min Rock.
 
 ## Dive Profile
 
-Min Rock is a submerged rocky reef in Discovery Passage near Quadra Island. Maximum depth reaches approximately 18 metres. The reef sits within a tidal corridor where current speeds can exceed 15 knots in Seymour Narrows and remain significant throughout the passage — diving is only safe during slack tide windows. Visibility in Discovery Passage rarely drops below 9 metres due to constant upwelling of clear water, and can exceed 30 metres during optimal conditions.
+No published dive profile was found. Plan depth and bottom time from charted soundings and what you observe on the day.
 
 ## Entry and Exit
 
-Boat access only. Charters operate from Campbell River and Quadra Island; operators include Abyssal Diving Charters and Oceanfix Dive Centre. The site is typically reached within 30 minutes from Campbell River's Fisherman's Wharf. Precise slack-water timing from the local tide tables is essential — divers should plan to be in the water only during slack and exit before current begins to build.
-
-## Tips and Recommendations
-
-Check the Canadian Hydrographic Service tide tables specifically for Discovery Passage — the slack at Min Rock may differ from the reference station times. Dive duration is dictated by the slack window, often 20–40 minutes. Local charter operators have the most accurate knowledge of when slack occurs at specific sites and are strongly recommended for visitors unfamiliar with the passage.
+Boat access. No confirmed mooring or anchoring information was found.
 
 ## Safety Considerations
 
-Currents in Discovery Passage can reach dangerous speeds with very little warning as the tide turns. Only dive during confirmed slack water; abort if current begins to build before planned exit. Water temperature is 7–12°C year-round — a drysuit is strongly recommended. Brief your dive plan with the boat crew before descending, and ensure the crew is monitoring conditions from the surface.
+- The water is cold year-round; use appropriate exposure protection.
+- Check tide and current predictions and plan around slack water.
+- Carry a surface marker buoy and arrange boat cover.
 
 ---
-*Sources: [Abyssal Diving Charters — Campbell River Scuba Diving](https://www.abyssal.com/blog/campbell-river-scuba-diving), [DIVER Magazine — Discovery Passage](https://divermag.com/diving-discovery-passage-bc/), [Scubaverse — Diving Discovery Passage](https://www.scubaverse.com/diving-discovery-passage/). Last updated 2026-05-17.*
+*Description based on regional diving characteristics. No site-specific sources found. Last updated 2026-12-25.*

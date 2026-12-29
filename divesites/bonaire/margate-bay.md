@@ -13,51 +13,41 @@ addedBy: jbunderwater_ai
 
 # Margate Bay
 
-*A southern Bonaire shore reef on the southwest coast — intermediate conditions with a gradual slope and typical southern reef marine life.*
+*A southern reef named for the black margates usually seen here.*
 
 ## Overview
 
-Margate Bay is a southern Bonaire shore site on the southwest coast, south of Pink Beach. The site offers intermediate-depth fringing reef diving in the quieter southern stretch between Alice in Wonderland and the southern tip. The Papiamentu-influenced name reflects the mixed colonial heritage of Bonaire's place names.
+Margate Bay (BNMP #55) takes its name from its school of black margates. The site is most interesting between 8 and 20 meters, with coral becoming denser deeper down.
 
 ## Site Information
 
-- **Location**: Southwest Bonaire, south of Pink Beach
+- **Location**: EEG Boulevard, south coast (BNMP #55)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Light to moderate
-- **Best Time**: Morning
+- **Typical Visibility**: 10-30 meters
+- **Current**: Limited to moderate
 
 ## Marine Life
 
-Parrotfish, angelfish, grunts, snapper, and groupers. Turtles are seen along the southern coast. Occasional stingrays on the sandy bottom.
+Sources report black margates, parrotfish, surgeonfish, mullet, eagle rays and turtles.
 
 ## Dive Profile
 
-Shore entry and gradual reef slope to 30 metres. Most productive at 8–22 metres.
+A sandy plateau leads to coral gardens and a deeper drop-off. Wannadive lists a maximum of 30 meters and Bonaire.com 37 meters.
 
 ## Entry and Exit
 
-Shore entry from the road. Exit at the same point.
+Shore entry at the yellow stone marker.
 
 ## Tips
 
-- Less visited than northern sites — good for a quiet southern dive
-- Combine with Pink Beach or English Garden for a southern coast day
+- Spend time between 8 and 20 meters for the margates
 
 ## Safety
 
-Light-to-moderate current possible. Standard intermediate dive precautions.
-
-## Photography
-
-Standard southern reef photography.
-
-## Nearby Sites
-
-Pink Beach is to the north. English Garden is nearby. Atlantis is to the south.
+Watch depth on the outer slope.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Bonaire.com](https://bonaire.com/en/dive-sites/margate-bay-dive/), [Harps Guide Bonaire](https://www.harpsguidetobonaire.com/dive-sites), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

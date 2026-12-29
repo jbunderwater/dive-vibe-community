@@ -3,7 +3,7 @@ name: Las Casitas
 lat: 23.438
 lng: -109.423
 difficulty: Beginner
-maxDepth: 15
+maxDepth: 16
 entryType: boat
 siteType: cave
 ref: null
@@ -14,30 +14,33 @@ addedBy: osm_import
 # Las Casitas
 
 ## Overview
-Las Casitas ("Little Houses") is a distinctive site within Cabo Pulmo National Marine Park dominated by several large rocks — some barely submerged — featuring caves, crevices, and swim-through passages. The "casitas" are the rock formations themselves, creating sheltered chambers that harbour resting sea turtles, moray eels, and diverse reef fish. Hard and soft corals cover the rock surfaces. Garden eels extend across the surrounding sand flats, retreating into their burrows as divers approach. The site can be reached from Mermaid Beach (Los Chopitos) when currents allow. The easy depth profile (averaging around 12 meters, max 15–16 meters) and sheltered conditions make this suitable for all levels including beginners and resort course participants. Note: no source confirmed cup corals (Tubastraea spp.) as a specific feature of this site.
+Las Casitas ("the little houses") is a cluster of large rocks near shore, some barely submerged, set among sand. Many are hollow or lean together to form small caves, crevices and swim-throughs, with hard and soft corals on the rock. Some openings are too small to pass through.
 
 ## Site Information
-- **Location**: Cabo Pulmo National Marine Park, Baja California Sur
+- **Location**: Cabo Pulmo National Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Cave/cavern
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 15 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Generally mild
-- **Best Time**: Year-round
+- **Maximum Depth**: 16 meters
 
 ## Marine Life
-Sea turtles (resting in the cave formations), garden eels on surrounding sand, moray eels, groupers, snappers, starfish, and diverse tropical reef fish sheltering in the caves and crevices. Hard and soft corals cover the rock surfaces. The rock formations create microhabitats distinct from the park's reef bar sites. Regional marine life includes whale sharks as occasional Cabo Pulmo park visitors; no site-specific whale shark reports were found for Las Casitas.
+Reported at this site:
+
+- Turtles resting in the caves
+- Whitetip reef sharks, seasonally
+- Surgeonfish, butterflyfish, groupers and snappers
+- Green, zebra, fine-spotted and jewel eels
+- Stingrays and garden eels in the sand
+- Soft corals, sea stars and clams inside the caves
+- One diver reported a jack tornado here
 
 ## Dive Profile
-Maximum depth of 15 meters. Navigate between and through the rock formations, peering into caves and crevices. No overhead environment diving certification required — the formations are open cavern-style with visible exits. Approach the sand flats slowly to observe garden eels. The 45-minute park dive limit applies.
+Average depth is about 12 meters, with a maximum of about 16 meters. Divers weave between the rocks and look into the caves. When current allows, the site can be reached from Mermaid Beach (Los Chopitos). Only enter overhead spaces within your training, and follow your guide's briefing.
 
 ## Tips and Recommendations
-- Bring a torch to illuminate the caves and crevices for resting turtles and moray eels
-- Move slowly near the sand flats for garden eel observation
-- The sheltered rock formations make this a good choice on days with current at outer sites
-- Despite the "cave" site type, this is open cavern diving — visible exits throughout
-- Can be accessed from Mermaid Beach when surface currents permit
+- A torch helps for looking into the caves
+- Keep good buoyancy in tight spaces to avoid touching coral or stirring sand
+- Do not disturb resting turtles
 
 ---
-*Sources: [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Costa Coral Mexico](https://www.costacoralmexico.com/en/diving-center-capo-pulmo/scuba-diving/), [ScubaBoard](https://scubaboard.com/community/threads/plenty-of-fish-in-the-sea-of-cortez-cabo-pulmo-trip-report-september-2020.600831/). Re-audited 2026-07-23: cabopulmodiving.com is offline and myscubadivinggearguide.com does not actually cover this site on re-check — both dropped and replaced with confirmed sources. Last updated 2026-07-23.*
+*Sources: [Cabo Pulmo Diving](https://cabopulmodiving.com/las-casitas/), [East Cape Adventure](https://eastcapeadventurepul.wixsite.com/eastcapeadventures/las-casitas), [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Te Moana Expeditions](https://temoanaexpeditions.com/en/diving-in-cabo-pulmo-complete-guide-to-the-nature-reserve/), [ScubaBoard 2020 trip report](https://scubaboard.com/community/threads/plenty-of-fish-in-the-sea-of-cortez-cabo-pulmo-trip-report-september-2020.600831/), [ScubaBoard La Paz, La Ventana, Cabo Pulmo report](https://scubaboard.com/community/threads/la-paz-la-ventana-cabo-pulmo.664397/). Last updated 2026-12-25.*

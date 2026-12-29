@@ -3,7 +3,7 @@ name: La Lobera
 lat: 23.38
 lng: -109.41
 difficulty: Beginner
-maxDepth: 18
+maxDepth: 12
 entryType: boat
 siteType: reef
 ref: null
@@ -14,29 +14,32 @@ addedBy: osm_import
 # La Lobera
 
 ## Overview
-La Lobera ("The Sea Lion Place") sits just before Los Frailes bay at the southern end of the park and is home to a resident California sea lion colony. The playful pinnipeds are the main attraction — they regularly approach divers, spinning and darting through the water column in close proximity. The site descends from the sea lion rocks at around 5 meters to a sandy bottom at approximately 18 meters maximum, giving divers and snorkellers alike room to explore. Tropical fish — including surgeonfish, damselfish, parrotfish, and mackerel — populate the rocky substrate, along with resident schools of jacks and barracuda. Eagle rays are occasionally seen in the sandy areas. The colony is present year-round except roughly August through early October, when most members relocate to the sheltered bay of La Paz during hurricane season.
+La Lobera is the sea lion colony at the southern end of the park near Los Frailes. Rocks close to shore serve as a haul-out for several dozen California sea lions, and the animals, especially juveniles, often come to investigate divers and snorkelers. The bottom is rocky, with little or no coral reef.
 
 ## Site Information
-- **Location**: Cabo Pulmo National Marine Park, near Los Frailes (southern end)
+- **Location**: Los Frailes area, Cabo Pulmo National Park, Baja California Sur
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 10-25 meters
-- **Current**: Minimal
-- **Best Time**: Year-round except August–October when most sea lions relocate seasonally; May–June for newborn sea lion interactions
+- **Maximum Depth**: 12 meters
+- **Best Time**: Sources differ on when sea lions are present; several note they are scarce around late summer
 
 ## Marine Life
-Resident California sea lion colony (interactive with divers), surgeonfish, damselfish, parrotfish, mackerel, resident jacks and barracuda schools, eagle rays. The sea lions are the star attraction. Humpback whales are a seasonal presence in Cabo Pulmo waters (December–March) and their songs can sometimes be heard underwater, though no source specifically confirmed whale encounters at La Lobera dive site versus the broader park area.
+Reported at this site:
+
+- California sea lions
+- Surgeonfish, Moorish idols and seasonal schools of sardines
+- Groupers, including cabrilla, in deeper water
+- Mackerel, tuna, dorado and wahoo sometimes off the rocks
+- Eagle rays
 
 ## Dive Profile
-The active zone is shallow — most of the dive is spent in 3–8 meters of water near the sea lion colony rocks. Sandy areas extend to approximately 18 meters for those who want to explore beyond the colony. Let the sea lions come to you. The 45-minute park dive limit applies, though air consumption at this depth is minimal. May–June brings newborn sea lions that attempt to interact while mothers herd them away.
+Most of the activity is in shallow water around the rocks. Reported maximum depths are mostly about 10-12 meters (35-40 feet), with one guide giving 18 meters. The site is used by both divers and snorkelers.
 
 ## Tips and Recommendations
-- Do not chase or touch the sea lions — they will approach on their own
-- Wide-angle lens recommended for sea lion portraits and interaction shots
-- Also excellent as a snorkeling site
-- Often scheduled as the final dive of the day due to its shallow, relaxing profile
+- Do not chase or touch the sea lions; let them approach
+- Keep a respectful distance from the haul-out rocks
+- Wide-angle lens for sea lion photos
 
 ---
-*Sources: [Cabo Pulmo Beach Resort Dive Sites](https://www.cabopulmo.com/dive-sites-cabo-pulmo), [Costa Coral Mexico](https://www.costacoralmexico.com/en/diving-center-capo-pulmo/scuba-diving/), [Baja Diving](https://bajadiving.com/cabo-pulmo/), [Joe's Scuba Shack / My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico) (as "Sea Lion Colony / Frailes Rock"). Re-audited 2026-07-23: cabopulmodiving.com is offline and was dropped and replaced with confirmed sources. Last updated 2026-07-23.*
+*Sources: [East Cape Adventure](https://eastcapeadventurepul.wixsite.com/eastcapeadventures/la-lobera), [My Scuba Diving Gear Guide](https://myscubadivinggearguide.com/scuba-diving-cabo-pulmo-mexico/), [Baja Diving](https://bajadiving.com/cabo-pulmo/), [Cabo Pulmo Beach Resort](https://www.cabopulmo.com/dive-sites-cabo-pulmo). Last updated 2026-12-25.*

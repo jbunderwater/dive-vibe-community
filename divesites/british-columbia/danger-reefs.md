@@ -13,53 +13,38 @@ addedBy: osm_import
 
 # Danger Reefs
 
-A reef complex near Gabriola Island with excellent rockfish populations and cold-water invertebrates.
+Danger Reefs: charted reefs in the Stuart Channel area north-east of Ladysmith.
 
 ## Overview
 
-Danger Reefs is located in the Strait of Georgia near Gabriola Island, one of the Gulf Islands that lies just east of Nanaimo. The reef complex — named for its navigational hazard status for surface vessels — creates an excellent underwater terrain with varied depth profiles and diverse microhabitats. The site is accessible from Nanaimo or Gabriola Island and offers typical intermediate-level Strait of Georgia diving. Water temperatures are 8–11°C and visibility averages 8–15 metres.
+Danger Reefs are listed in this database from OpenStreetMap chart data, in the Stuart Channel area north-east of Ladysmith. No site-specific dive description has been found, so the underwater terrain, depth, currents and suitability for diving are not confirmed.
 
 ## Site Information
 
-- **Location**: Strait of Georgia, near Gabriola Island, Nanaimo area, British Columbia
+- **Location**: In the Stuart Channel area north-east of Ladysmith, British Columbia
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 18 meters
-- **Typical Visibility**: 8–15 metres
-- **Current**: Moderate tidal currents in the Nanaimo area
-- **Best Time**: Late spring through autumn
 
 ## Marine Life
 
-No site-specific marine life reports were found for Danger Reefs in this research pass (only generic regional BC dive directories were available as sources, not site-specific descriptions or trip reports). The broader region is known for species such as rockfish, lingcod, plumose anemones, giant Pacific octopus, and nudibranchs, but none of these are confirmed as observed at this specific site -- treat any such mentions elsewhere on this page as regional context only, not a site-specific report.
-
+No site-specific marine life reports were found. The region's cold-water fauna applies in general, but no species are confirmed for this site.
 
 ## Dive Profile
 
-The reef complex spans multiple rock structures from shallow to 18 metres depth. A systematic approach to the dive is recommended — navigate from one reef structure to the next using a compass. Spend the deeper portion of the dive exploring the base sections of the larger rocks, then work upward toward the reef crests for safety stops. The complexity of the site rewards multiple visits.
+No documented dive profile was found. The maximum depth in this listing is a placeholder, not a surveyed figure. Check Canadian Hydrographic Service charts.
 
 ## Entry and Exit
 
-Boat access from Nanaimo or Gabriola Island. The reef complex is identifiable on navigational charts as a hazard area. Use GPS to mark individual dive entry and exit points within the complex. Anchor on sand between the reef structures. BC Ferries to Gabriola Island passes nearby — deploy SMB before any ascent.
+Listed as a boat dive. Access and anchoring arrangements have not been confirmed.
 
 ## Tips and Recommendations
 
-- Multiple reef structures mean this site benefits from planning your dive route in advance
-- Gabriola Island dive sites are part of the broader Nanaimo-area dive scene with good charter availability
-- The Nanaimo area's artificial reefs can be combined with Danger Reefs for a full dive day
-- Wolf eels at this site have been visited by divers for many years — approach slowly
+Confirm the site with a local dive operator before planning a dive, and check current and tide predictions for the area.
 
 ## Safety Considerations
 
-Tidal currents in the Nanaimo/Gabriola area require careful planning. Heavy ferry traffic to Gabriola Island makes this a high-traffic surface area — SMB deployment is critical. Complex reef navigation requires compass skills. Cold water (8–11°C) demands drysuit protection.
-
-## Photography
-
-The reef complex offers diverse photographic compositions at multiple depths. Wolf eels and octopus in den entrances are classic Pacific Northwest subjects. Wide-angle reef panoramas capture the rock structure and invertebrate growth. For macro work, carefully inspect sponge surfaces for nudibranchs and other invertebrates.
-
-- Nanaimo and Gabriola Island dive operators
-- Fisheries and Oceans Canada tide tables: tides.gc.ca
+British Columbia is cold water: use a dry suit or suitable thick wetsuit. Conditions at this site are unverified, so plan for tidal current and boat traffic, carry a surface marker buoy and arrange surface support.
 
 ---
-*Description based on OSM/hydrographic geographic data and general regional diving characteristics. No site-specific dive sources were found for Danger Reefs in this research pass -- the sources previously cited here were generic destination-level homepages, not site-specific descriptions, and have been removed as misleading attribution. Last updated 2026-07-19.*
+*Description based on regional diving characteristics. No site-specific sources found. Position from [OpenStreetMap](https://www.openstreetmap.org/node/1796612554). Last updated 2026-12-25.*

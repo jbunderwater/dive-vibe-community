@@ -13,50 +13,42 @@ addedBy: jbunderwater_ai
 
 # Larry's Lair
 
-*A southern Bonaire shore reef in the productive Hilma Hooker–Salt Pier corridor, with intermediate-depth fringing reef and good coral diversity.*
+*A double reef beyond a wide shallow plateau, about 1.4 km north of Salt Pier.*
 
 ## Overview
 
-Larry's Lair is a southern Bonaire shore site located in the busy dive belt between the Hilma Hooker and Salt Pier, a stretch of coastline known for consistently good diving. The site offers intermediate-depth fringing reef diving with the healthy coral and diverse fish life characteristic of this part of the southern coast.
+Larry's Lair (BNMP #47) has a wide shallow plateau followed by two reefs with dense growth. Bonaire.com notes that the site has no yellow mooring buoy, so it is located by compass and landmarks.
 
 ## Site Information
 
-- **Location**: Southern Bonaire, in the Hilma Hooker–Salt Pier corridor
+- **Location**: About 1.4 km north of Salt Pier (BNMP #47)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning
+- **Typical Visibility**: About 25 meters
+- **Current**: Limited, can be strong
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, snapper, grunts, groupers, and moray eels. Turtles are seen along the coast.
+Sources report filefish on the coral fields, with barracuda, mackerel and groupers deeper.
 
 ## Dive Profile
 
-Shore entry and gradual reef slope to 30 metres. Most productive in the 8–25 metre range.
+Cross the plateau to the first reef; a sand flat separates it from the second. Listed maximum depths range from 30 to 45 meters.
 
 ## Entry and Exit
 
-Shore entry from roadside. Exit at the same point.
+Shore entry over sharp ironshore; choose a natural gap in the rock.
 
 ## Tips
 
-- In the same area as Hilma Hooker — a good pairing for a day's diving
+- Take a compass bearing before descending
+- Wear sturdy boots
 
 ## Safety
 
-Intermediate depth requires attention to gas management and decompression limits.
-
-## Photography
-
-Standard Bonaire reef photography.
-
-## Nearby Sites
-
-Jeannie's Glory is nearby to the south. Aquarius is to the north. Hilma Hooker and Salt Pier bracket this corridor.
+The second reef calls for deep-diving and navigation experience.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [PADI – Bonaire Sites](https://www.padi.com/dive-site/bonaire/), [Divers-Guide](https://www.divers-guide.com/en/bonaire). Last updated 2026-05-24.*
+*Sources: [Bonaire.com](https://bonaire.com/en/dive-sites/larrys-lair/), [Harps Guide Bonaire](https://www.harpsguidetobonaire.com/dive-sites), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

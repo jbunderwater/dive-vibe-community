@@ -13,54 +13,53 @@ addedBy: osm_import
 
 ## Great Tobago
 
-A protected National Park island six miles west of Jost Van Dyke featuring over 15 dive sites around its rocky coastline, highlighted by the Mercurious Rock cave system with its 75-foot ceiling and black corals in deeper waters.
+A remote, uninhabited National Park island west of Jost Van Dyke with rocky coral reefs, a wall and black coral in deeper water.
 
 ## Overview
 
-Great Tobago and neighboring Little Tobago lie approximately six miles west of Jost Van Dyke, making them the most remote of the BVI's regularly dived locations. The islands are protected as a National Park under the BVI National Parks Trust, with a strict no-anchor policy that has helped preserve both the terrestrial environment and the surrounding coral reefs. The island complex hosts over 15 individual dive and snorkel sites along its varied coastline. The most celebrated of these is the Mercurious Rock cave system on the eastern side of Great Tobago, where a cave interior reaches a ceiling height of approximately 75 feet, with painted coral walls, shallow canyons carved through the rock, and vivid sponge and soft coral colouring the surfaces. In deeper water, black corals have established colonies that are rarely encountered at other BVI sites. The island also hosts the third-largest seabird population in the Caribbean, including the only Caribbean nesting ground for frigatebirds.
+Great Tobago, with its sister island Little Tobago, lies west of Jost Van Dyke (sources give about 6 miles or 4 miles). The island is a National Park with one of the Caribbean's larger seabird colonies, including frigatebirds, and anchoring is prohibited to protect the coral.
+
+This entry covers the island area as a whole, which has several dive spots. Jost Van Dyke Scuba names Coral Dome, Tobago Canyons, North Point Grand Central Station and Gardens of the Queen among its Great Tobago sites. A ScubaBoard trip report describes a wall dive to about 30 m (100 ft), and another diver in the same thread calls the wall one of the best places to see black coral. BVI Dive Map lists depths up to 50 m (165 ft) and also mentions black coral in deeper water and the Mercurious Rock cave system, a separate offshore seamount nearby.
 
 ## Site Information
 
-- **Location**: Six miles west of Jost Van Dyke, western BVI
+- **Location**: West of Jost Van Dyke
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 50 meters
-- **Typical Visibility**: Good; conditions vary by site around the island
-- **Current**: Low to moderate depending on site
-- **Swell**: High on exposed aspects
-- **Best Time**: Year-round; calmer in dry season (December–April)
+- **Current**: Low (per BVI Dive Map)
+- **Swell**: High
 
 ## Marine Life
 
-Underwater, the rocky reef structures support coral-covered boulder gardens with diverse Caribbean reef fish including blue stripe grunts, French grunts, and various wrasse species. Black corals grow in the deeper sections (30+ meters). The Mercurious Rock cave system shelters large groupers, hogfish, snappers, lobsters, and nurse sharks, along with an unusual variety of invertebrates. Above the surface, the islands support blue-footed boobies, brown pelicans, terns, long-tailed tropic birds, laughing gulls, and nesting frigatebirds.
+Reported around the island: French grunts and bluestriped grunts, black coral in deeper water, turtles, nurse sharks, barracuda, large hogfish, juvenile spotted drum and flamingo tongue snails. ScubaBoard divers mention occasional blacktip sharks and large pelagics.
 
 ## Dive Profile
 
-With over 15 sites available around the island, dive planning depends on which area is visited and the conditions on the day. The Mercurious Rock cave system is the signature dive: locate the cave entrance on the eastern side of Great Tobago, then explore the interior cavern whose ceiling reaches approximately 75 feet above the floor. Coral-painted walls and sponge-covered surfaces line the shallow canyons leading through the rock. The cave should only be entered by trained cave/cavern divers with appropriate lighting and equipment. Reef dives around the island's perimeter offer coral-covered boulders at moderate depths, accessible to Advanced open-water divers. Landing on shore is not permitted under National Parks rules.
+The profile depends on which part of the island is dived. Set a depth limit in advance: the listed maximum of 50 m is beyond recreational limits.
 
 ## Entry and Exit
 
-Access by boat only — the remote location requires a dedicated day charter or liveaboard. The no-anchor policy means all boats must use moorings where available. Deploy SMB for ascent and pickup. Entry and exit via giant stride or back roll depending on conditions.
+Boat dive from dive moorings. Anchoring is prohibited.
 
 ## Tips and Recommendations
 
-- Engage a local BVI operator familiar with this area; Jost Van Dyke Scuba offers trips here
-- The Mercurious Rock cave requires proper cavern/cave training and underwater lighting
-- Multiple sites around the island allow operators to select the most sheltered aspect given the day's conditions
-- Surface intervals on the boat are recommended as shore access is not permitted
+- Ask the operator which Great Tobago mooring will be dived
+- Landing and anchoring rules are set by the National Parks Trust; follow the operator's briefing
+- Visibility varies with swell
 
 ## Safety Considerations
 
-The remote location means limited emergency response — conservative dive planning is essential. The Mercurious Rock cave system requires appropriate overhead environment training; it should not be entered by open-water divers. Swell can be significant on exposed sides of the island. Always dive with a buddy. Carry a surface marker buoy (SMB).
+The location is remote and exposed to swell, and the wall goes deep. Plan conservatively. Dive with a buddy, stay within your training and carry a surface marker buoy (SMB).
 
 ## Photography
 
-Mercurious Rock's cave interior offers rare dramatic cavern photography opportunities. The painted coral walls and colourful sponges create vivid subjects when illuminated with video lights or strobes. The seabird colonies visible from the surface provide unique topside photography opportunities not found elsewhere in the BVI.
+Coral-covered rock, the wall and black coral suit wide-angle work; seabirds offer topside subjects.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/great-tobago/), [Jost Van Dyke Scuba](https://jostvandykescuba.com/diving/dive-sites/), [BVI Sail – Great Tobago Island](https://www.bvisail.com/yacht-charter-destinations/british-virgin-islands-yacht-charters/great-tobago-island/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/great-tobago/), [Jost Van Dyke Scuba: Great Tobago](https://jostvandykescuba.com/jvd-the-bvi/birds-great-tobago/), [Jost Van Dyke Scuba: dive sites](https://jostvandykescuba.com/diving/dive-sites/), [ScubaBoard](https://scubaboard.com/community/threads/st-thomas-bvi-dive-resport.42743/). Last updated 2026-12-25.*

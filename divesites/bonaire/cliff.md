@@ -13,52 +13,41 @@ addedBy: jbunderwater_ai
 
 # Cliff
 
-*A steep wall drop-off on Bonaire's central west coast (BNMP #26) — a straightforward shore-entry wall dive with a dramatic underwater cliff face, healthy coral cover, and good fish diversity in an uncrowded setting.*
+*A shore dive in front of Hamlet Oasis with a short, sheer wall and Captain Don's memorial.*
 
 ## Overview
 
-Cliff (BNMP #26) is a wall dive on the central west coast, a short drive north of Kralendijk between Buddy's Reef and Andrea II. The underwater topography gives the site its name: a steep drop-off that descends from a shallow terrace into the blue, with the wall face covered in hard and soft corals. The site is less heavily visited than the famous southern sites, giving it a quieter atmosphere. Fish diversity is typical of central Bonaire's healthy fringing reef system.
+Cliff (InfoBonaire: marked site BNMP #26) lies in front of the Hamlet Oasis villas, just north of Habitat. A small but sheer wall sits below the buoy, and the site holds Captain Don's underwater stone memorial to 'the divers who have gone before us'. InfoBonaire gives 6–23 metres; Bonaire.com describes depths beyond 40 metres.
 
 ## Site Information
 
-- **Location**: Central-north Bonaire, BNMP Site #26
+- **Location**: Central west coast, north of Kralendijk, off Hamlet Oasis
 - **Entry Type**: Shore entry
 - **Site Type**: Wall dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 40 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning
+- **Current**: Variable; Bonaire.com reports it can be strong at depth
 
 ## Marine Life
 
-The wall face is colonised with brain corals, soft corals, and encrusting sponges providing habitat for parrotfish, angelfish, grunts, and snappers. Barracuda patrol the open water along the wall edge. Groupers hold territory in the reef crevices. Turtles are seen along the central west coast reefs. The shallow terrace has good fish density including sergeant majors and chromis schools.
+InfoBonaire shows a sailfin blenny from this site. Bonaire.com reports French angelfish, parrotfish, moray eels, seahorses, frogfish, turtles and tarpon. The Surly Diver notes tarpon on night dives.
 
 ## Dive Profile
 
-Shore entry over ironshore or rocky beach. Swim out to the reef edge and descend along the wall face. The drop-off begins fairly quickly from shore. Most divers work the wall in the 10–25 metre range and return to the shallow terrace for the safety stop. The wall extends deeper for those qualified and equipped to go there.
+Swim out from the entry to the drop-off and follow the wall, which is covered in plate corals and sea whips.
 
 ## Entry and Exit
 
-Shore entry via the standard western-coast ironshore entry. Wetsuit or dive skin is recommended for the rocky shore. Exit at the same point.
+Shore or boat. From shore, use the steps and follow the pipe out from the yellow stone.
 
 ## Tips
 
-- The less-visited location means this site is often quieter than sites closer to town
-- Bring a light for the deeper sections of the wall to bring out sponge colours
-- Check the shallow terrace on the way back for macro subjects
+- A well-known night dive
+- Parking by the resort is restricted
 
 ## Safety
 
-Standard wall-dive precautions: monitor depth to avoid unintended descent, track gas for the return swim, carry an SMB.
-
-## Photography
-
-The wall face offers wide-angle opportunities with coral formations and schooling fish. Macro subjects on the encrusted surfaces reward close-up work.
-
-## Nearby Sites
-
-Buddy's Reef and La Machaca are immediately to the south. Andrea II is to the north. Bari Reef (Sand Dollar Resort) is nearby.
+Avoid other entry points because of sharp rock and surge. Watch depth on the wall.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [123 Car Rental Bonaire – Dive Sites](https://123carrentalbonaire.com/bonaire-dive-sites/), [Divers-Guide – Cliff](https://www.divers-guide.com/en/cliff). Last updated 2026-05-24.*
+*Sources: [InfoBonaire](https://infobonaire.com/cliff/), [Bonaire.com](https://bonaire.com/en/dive-sites/the-cliff/), [The Surly Diver](http://thesurlydiver.blogspot.com/p/bonaire-diving-guide.html). Last updated 2026-12-25.*

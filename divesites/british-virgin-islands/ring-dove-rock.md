@@ -13,54 +13,51 @@ addedBy: osm_import
 
 ## Ring Dove Rock
 
-A quietly spectacular reef known for low diver traffic and outstanding invertebrate life — giant barrel sponges, golden zoanthids, crinoids, and gorgonians form the backdrop for a diverse cast of fish including yellowhead jawfish, harlequin basslets, and moray eels.
+A small seamount off Norman Island covered in gorgonians, sponges and sea fans, with jawfish on the surrounding sand.
 
 ## Overview
 
-Ring Dove Rock appeals particularly to divers who prefer less-crowded sites. While it lacks the celebrity status of the RMS Rhone or The Indians, the reef's patient divers are rewarded with one of the BVI's most diverse invertebrate communities and a fish population that includes several species rarely seen at busier sites. The reef structure features excellent hard and soft coral development with a rich assemblage of filter-feeding invertebrates — giant barrel sponges, golden zoanthids, crinoids, red rope sponges, gorgonians, and flowing water plants create layered habitat across the reef surface. The calm conditions and low current make it accessible to intermediate divers and ideal for long, exploratory dives.
+Ring Dove Rock is a modest-sized pinnacle rising from a sandy area at about 17 m (55 ft). BVI Diving describes a sloping bottom covered in gorgonians and sea fans, undercut coral heads and two sand canyons cutting through the summit, their walls lined with crinoids, encrusting sponges and lacy gorgonians. Just Gotta Dive gives a depth range of 5-21 m (15-70 ft). The site is described as less crowded than many.
 
 ## Site Information
 
-- **Location**: BVI (Norman Island area)
+- **Location**: Off Norman Island
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 18 meters
-- **Typical Visibility**: Good; calm conditions typical
-- **Current**: Low
+- **Current**: Low per BVI Dive Map; can run hard over the pinnacle
 - **Swell**: Moderate
-- **Best Time**: Year-round
 
 ## Marine Life
 
-The reef supports an exceptionally broad species list. Butterflyfish and rock beauties are abundant on the coral surfaces. Bar jacks move in loose schools above the reef. Filefishes hover near coral heads. Yellowhead jawfish are found in the sandy areas adjacent to the reef — watch for them hovering above their burrow entrances. Sergeant majors patrol the reef crest. Juvenile angelfish add color to the ledge faces. Lizardfish rest on flat surfaces, nearly invisible. Moray eels occupy crevices throughout the reef. Lobsters shelter under the larger overhangs. Harlequin basslets inhabit deeper reef sections. Red and white heart urchins appear in the sandy patches. Tube worms and tunicates colonize available rock surfaces throughout. Sea turtles are occasionally sighted.
+Reported at the site: a dense cloud of sergeant majors over the top of the rock, butterflyfish, rock beauties, bar jacks, filefish, parrotfish, trumpetfish, juvenile angelfish, lizardfish, small moray eels, lobsters, harlequin basslets, yellowhead jawfish, red heart urchins, tube worms, tunicates, golden zoanthids, giant barrel sponges and red rope sponges. Liveaboard divers have logged a feeding turtle.
 
 ## Dive Profile
 
-Enter the water and settle into an exploratory loop pattern around the reef — the site lends itself to relaxed, unhurried diving rather than linear navigation. Begin by scanning the large barrel sponge formations and gorgonian fans in the middle reef zone (8–15 meters), then work down toward the base at 18 meters where morays and lobsters concentrate in the larger overhangs. Sandy patches around the reef edges are worth examining for yellowhead jawfish activity. The reef crest at 5–8 meters supports the brightest invertebrate colours with good natural light. Divers can make multiple loops without repeating themselves given the diversity of small species to find. The calm conditions and low current support extended bottom times.
+Spiral up and around the formation, starting near the sand to look for jawfish dens and finishing over the summit.
 
 ## Entry and Exit
 
-Access by boat only. Entry via giant stride or back roll. Conditions are typically calm with low current, making this an easy dive for intermediate-level divers. Deploy SMB during safety stop for boat pickup.
+Boat dive.
 
 ## Tips and Recommendations
 
-- Move slowly and scan horizontally along the reef face — the most interesting species are often small and easily missed
-- Yellowhead jawfish are found near the sandy-reef interface; look for their heads protruding from burrow entrances
-- Harlequin basslets occupy specific ledge areas in the deeper sections — note their locations to return during a second dive
-- The site's low diver traffic means animals are often less skittish than at more popular BVI sites
+- Look for jawfish on the sandy bottom
+- Sergeant majors guarding purple egg patches are often mobbed by butterflyfish
+- Ask about current: at least one liveaboard log records moving off the site because it was too strong
 
 ## Safety Considerations
 
-Ring Dove Rock is one of the BVI's more accessible dives with low current and moderate maximum depth. Be aware of occasional swell. Dive within your certification limits. Always dive with a buddy. Carry a surface marker buoy (SMB).
+Current can be strong on some days. Dive with a buddy, stay within your training and carry a surface marker buoy (SMB).
 
 ## Photography
 
-Ring Dove Rock is outstanding for invertebrate and fish macro photography. The richness and variety of species provides subjects that more famous sites often lack. Yellowhead jawfish require patience — a slow approach from a distance with strobes preset rewards the patient photographer. Giant barrel sponges and gorgonians make compelling wide-angle foreground elements with the reef in the background. Tube worms and tunicates reward extreme close-up work. The calm, low-current conditions allow strobes to be positioned precisely without drift interference.
+Good for both macro (jawfish, zoanthids, tunicates) and wide-angle sponge and gorgonian scenes.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-04-11
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/ring-dove-rock/), [Blue Water Divers BVI](https://bluewaterdiversbvi.com/dive-sites/), [Dive BVI](https://divebvi.com/dive-sites/). Last updated 2026-05-20.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/ring-dove-rock/), [BVI Diving (Cuan Law)](https://www.bvidiving.com/diving-ringdove-rock.html), [Just Gotta Dive](https://www.justgottadive.com/dive_resources/travel_articles/touring-bvis-norman-island-five-great-dive-sites-your-bucket-list), [BVI Aggressor trip log](https://www.aggressor.com/captains-logs-view.php?id=4107), [BVI Aggressor trip log](https://www.aggressor.com/captains-logs-view.php?id=3229). Last updated 2026-12-25.*

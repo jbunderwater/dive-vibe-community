@@ -13,50 +13,41 @@ addedBy: jbunderwater_ai
 
 # Atlantis
 
-*A southern Bonaire shore reef on the southwest coast, in the quiet stretch between Margate Bay and Red Beryl — intermediate conditions with typical southern reef diving.*
+*A southern sand-and-soft-coral dive, shared with kitesurfers.*
 
 ## Overview
 
-Atlantis is a southern Bonaire shore site on the southwest coast, south of Margate Bay and north of Red Beryl. The site is in a less-visited stretch of the southern coast and offers quiet fringing reef diving with the healthy coral typical of the Bonaire National Marine Park's protected reef belt. The intermediate difficulty reflects the moderate exposure of the southwest coast.
+Atlantis (BNMP #57) begins on a sandy bottom, followed by an area dominated by soft corals before the reef drops away.
 
 ## Site Information
 
-- **Location**: Southwest Bonaire
+- **Location**: EEG Boulevard, south coast (BNMP #57)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 30 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Light to moderate
-- **Best Time**: Morning
+- **Typical Visibility**: 15-30 meters
+- **Current**: Medium to strong
 
 ## Marine Life
 
-Southern Bonaire reef species: parrotfish, angelfish, grunts, snapper, groupers, and turtles.
+Sources report turtles, eagle rays, surgeonfish, schools of tangs, stingrays and barracuda.
 
 ## Dive Profile
 
-Shore entry and gradual reef slope to 30 metres. Most productive at 8–22 metres.
+Listed maximum depths range from 30 to 40 meters.
 
 ## Entry and Exit
 
-Shore entry from the road. Exit at the same point.
+Shore entry over a small ledge and ridges to a smooth bottom; boat dives are also possible.
 
 ## Tips
 
-- Quiet, less-visited site — good choice for escaping the busy central corridor
+- Kitesurfers are generally absent before 10:00 and after 16:00
 
 ## Safety
 
-Intermediate depth and some current exposure. Standard precautions.
-
-## Photography
-
-Clear southern water with good reef photography opportunities.
-
-## Nearby Sites
-
-Margate Bay is to the north. Red Beryl is to the south. Vista Blue is further south.
+Do not ascend without a surface marker buoy, and avoid swimming shallower than 1 meter, because of kitesurfers. Watch for fire coral.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Divers-Guide](https://www.divers-guide.com/en/bonaire), [Bonaireisland.com](https://bonaireisland.com/experiences/diving/sites/). Last updated 2026-05-24.*
+*Sources: [Divers Guide](https://www.divers-guide.com/en/atlantis), [Bonaire.com](https://bonaire.com/en/dive-sites/atlantis/), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*

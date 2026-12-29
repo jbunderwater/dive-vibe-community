@@ -13,54 +13,50 @@ addedBy: osm_import
 
 ## Blackbeard's
 
-A novice-friendly coral reef northeast of Dead Chest Island, where brain, sheet, and star corals share the rocky formations with jawfish, squirrelfish, and barracuda in low-current, calm conditions.
+A coral-covered rocky reef northeast of Dead Chest Island.
 
 ## Overview
 
-Blackbeard's sits northeast of Dead Chest Island, roughly 12 minutes by boat from Spanish Town on Virgin Gorda. The site takes its name from the pirate Edward Teach (Blackbeard), whose legend is woven throughout this stretch of the BVI. The underwater terrain is rocky formations and sandy bottom blanketed in brain, sheet, and star corals with large sea fans and flowing aquatic plants. Conditions here are typically calm — low swell and low current — making it one of the more accessible sites in the area for novice divers and snorkelers. Visibility on the northern side is reported at around 9 meters (30 feet), somewhat reduced compared to other BVI sites, but the fish life more than compensates.
+Blackbeard's is northeast of Dead Chest Island. Brain, sheet and star corals, large sea fans and water plants cover rock formations on sand. Sources give different depths: about 11 m (35 ft) from Yacht Warriors and 15 m (49 ft) from BVI Dive Map. BVI Dive Map reports low swell and current, and visibility of about 9 m on the northern side.
 
 ## Site Information
 
-- **Location**: Northeast of Dead Chest Island, ~12 minutes by boat from Spanish Town, Virgin Gorda
+- **Location**: Northeast of Dead Chest Island
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 15 meters
-- **Typical Visibility**: ~9 meters (30 feet) on the northern side
 - **Current**: Low
 - **Swell**: Low
-- **Best Time**: Year-round; calm conditions make this site accessible in most seasons
 
 ## Marine Life
 
-The rocky crevices and coral formations host an impressive variety of smaller reef species. Jawfish are a highlight — look for them hovering at the entrance to their burrows in the sandy bottom. Squirrelfish and damselfish are abundant, along with puffer fish, filefish, chub, large snappers, goatfish, and grunts. Barracuda patrol mid-water. Green moray eels and hawksbill turtles are regularly spotted, and nurse sharks rest in the deeper crevices.
+Reported here: jawfish, squirrelfish, damselfish, pufferfish, filefish, chub, large snappers, goatfish, grunts and barracuda.
 
 ## Dive Profile
 
-Begin at the reef crest and work horizontally through the rocky formations, spending time at the coral heads where the greatest fish density is found. The sandy bottom between formations is worth checking for jawfish activity. Depths are manageable throughout — maximum 15 meters — making this an excellent site for thorough, unhurried exploration. The site rewards patient divers who look closely into every crevice rather than swimming quickly over the top.
+Explore the coral formations slowly, checking crevices and the sand between them.
 
 ## Entry and Exit
 
-Access is by dive boat from Virgin Gorda or day-trip operators serving the Dead Chest area. Entry via giant stride or back roll. Conditions are typically calm; follow the crew's briefing for descent and ascent procedures. Deploy an SMB during your safety stop for boat pickup.
+Boat dive. The Dead Chest sites are exposed in unsettled weather, so check on the day.
 
 ## Tips and Recommendations
 
-- This is an ideal site for newer divers — calm conditions and manageable depths
-- Slow down and look into crevices for jawfish, moray eels, and lobsters
-- The sandy patches between coral heads are productive for bottom-dwelling species
-- Snorkelers can enjoy the shallower sections while divers explore deeper
+- Look into crevices for small residents
+- Watch the sand for jawfish burrows
 
 ## Safety Considerations
 
-Conditions are generally mild at this site, but always check local weather before diving. Be aware of fire coral on the formations. Dive within your certification limits. Carry an SMB for boat pickup.
+Keep clear of the coral and carry a surface marker buoy.
 
 ## Photography
 
-Blackbeard's rewards macro photographers. The fish diversity — jawfish, squirrelfish, filefish — offers countless close-focus subjects in the crevices. The star and brain corals provide attractive framing elements for wide-angle reef compositions.
+Coral heads and sea fans; small fish in crevices.
 
 ## Additional Resources
 
-- **Last Updated**: 2026-07-23
+- **Last Updated**: 2026-12-25
 
 ---
-*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/blackbeards/), [Dive BVI](https://divebvi.com/dive-sites/), [BVI Diving](https://www.bvidiving.com/). Last updated 2026-07-23.*
+*Sources: [BVI Dive Map](https://bvi-dive-map.com/site/blackbeards/), [Yacht Warriors](https://yachtwarriors.com/destinations/british-virgin-islands/islands/dead-chest-island). Last updated 2026-12-25.*

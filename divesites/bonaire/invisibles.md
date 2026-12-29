@@ -13,52 +13,41 @@ addedBy: jbunderwater_ai
 
 # Invisibles
 
-*A double-reef site on southern Bonaire's west coast — the "invisibles" refer to a second outer reef that is difficult to spot from the shallows, with the first reef ending at 20 metres and the outer reef extending to 35 metres.*
+*A double reef south of Salt Pier with garden eels on the sand.*
 
 ## Overview
 
-Invisibles is a southern Bonaire shore dive named for its unusual double-reef structure. The inner reef runs from the shallows to about 20 metres, where it gives way to a sandy channel. The "invisible" second reef is the defining feature: it lies further out and is not visible from the surface or the inner reef without swimming the sand channel to find it. This second reef extends to 18–35 metres and is separated from the inner reef by the sand channel. Garden eels inhabit the sandy channel between the two reef systems. The structure and layout are similar to Alice in Wonderland, and the two sites are not far apart on the southern coast.
+Invisibles (BNMP #51) is the southernmost of the double-reef sites described by Beyond the Corals. The first reef ends at about 20 meters; the second begins at about 18 meters and continues past 35 meters, breaking into coral islands.
 
 ## Site Information
 
-- **Location**: Southern Bonaire west coast
+- **Location**: South of Salt Pier (BNMP #51)
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 35 meters
-- **Typical Visibility**: 20–30 metres
-- **Current**: Usually light
-- **Best Time**: Morning
+- **Typical Visibility**: About 20 meters
+- **Current**: Limited to moderate
 
 ## Marine Life
 
-The sand channel between the reefs hosts garden eels. The inner reef supports schools of grunts, parrotfish, angelfish, and snapper. The outer reef's deeper sections host larger groupers and barracuda. Turtles are seen along this stretch of coast.
+Sources report garden eels near the mooring at about 6 meters, spotted eagle rays, palometas, filefish, peacock flounders, jawfish and juvenile reef fish.
 
 ## Dive Profile
 
-Enter from shore and follow the inner reef to 20 metres where it meets the sand channel. Cross the channel to locate the outer reef. Most divers explore the inner reef first, cross to the outer reef at depth, and return to the inner reef for the safety stop ascent. Careful depth management is required in the sand channel area.
+Cross the sand, then follow the reef north or south. A sand channel aligned with the mooring helps locate the second reef. Listed maximum depths range from 25 to 40 meters.
 
 ## Entry and Exit
 
-Shore entry from the road. Exit at the same point.
+Beyond the Corals describes an easy shore entry with a swim of about 50 meters to the mooring buoy. Bonaire.com describes the site as offshore and boat-access only. Confirm access with a local operator.
 
 ## Tips
 
-- The outer reef is the reward — take time finding it before descending too deep in the channel
-- Garden eels in the sand channel are worth pausing for
-- The double-reef layout means two distinct environments on one dive
+- Take a compass bearing before crossing to the second reef
 
 ## Safety
 
-The outer reef extends to 35 metres — this is the deepest section and requires careful no-decompression limit management. Gas planning should account for the channel crossing and return.
-
-## Photography
-
-Wide-angle compositions across the sand channel from one reef to the other are unusual and distinctive. Garden eels in the sand make strong close-up subjects. The outer reef's larger coral formations photograph well with a strobe at depth.
-
-## Nearby Sites
-
-Salt City is immediately north. The Rock is nearby. Alice in Wonderland is south along the same coast with a very similar double-reef structure.
+The second reef is too deep for beginners and requires navigation skills.
 
 ---
-*Sources: [InfoBonaire Dive Site Map](https://infobonaire.com/scuba-diving/dive-site-map/), [Beyond the Corals Bonaire – Invisibles](https://beyondthecorals.com/bonaire/dive-sites/), [Divers-Guide](https://www.divers-guide.com/en/bonaire). Last updated 2026-05-24.*
+*Sources: [Beyond the Corals](https://beyondthecorals.com/bonaire/dive-sites/), [Bonaire.com](https://bonaire.com/en/dive-sites/invisibles/), [Harps Guide Bonaire](https://www.harpsguidetobonaire.com/dive-sites), [Buddy Dive Resort brochure](https://buddydive.com/wp-content/uploads/2024/08/All-Brochure-2024-25-English-web.pdf), [Wannadive](https://www.wannadive.net/spot/Central_America/Bonaire/Bonnaire_South/index.html). Last updated 2026-12-25.*
