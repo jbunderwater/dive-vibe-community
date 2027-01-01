@@ -2,9 +2,9 @@
 name: Ethel Beach
 lat: -10.4639
 lng: 105.7085
-difficulty: Beginner
-maxDepth: 12
-entryType: shore
+difficulty: Intermediate
+maxDepth: 14
+entryType: both
 siteType: reef
 ref: null
 osmId: null
@@ -13,19 +13,25 @@ addedBy: osm_import
 
 ## Ethel Beach
 
-Ethel Beach is a sheltered shore dive on Christmas Island's northern coast with a fringing reef noted for its unspoiled coral formations and accessible conditions.
+Ethel Beach is a sloping coral reef on Christmas Island's northeastern side, diveable from shore or by boat depending on the season.
 
 ## Overview
 
-Ethel Beach sits on the eastern coast of Christmas Island, reached by a short (~50 m) path from the road. A boat ramp cut through the rock at the beach is used by dive operators as an alternative launch point during the northwest monsoon season (roughly November–March), when swell makes the main Flying Fish Cove ramp unusable and boats work the west coast from here instead. The fringing reef just offshore is described by local sources as among the most pristine on the island, with colourful corals and abundant fish life visible in shallow water, and the site is suitable for beginners and snorkellers. Sources disagree on turtle nesting here: Christmas Island National Park names Dolly Beach and Greta Beach as the island's primary green turtle nesting sites and does not mention Ethel Beach in that context, while several tourism sources describe occasional turtle nesting and sightings at Ethel Beach too. No site-specific species counts have been verified beyond general reef fish observations; the broader reef fauna that applies to Christmas Island's north coast generally includes surgeonfish, wrasse, and butterflyfishes. Strong currents can develop beyond the reef, so divers should stay within the protected shallows.
+The beach is reached by a short path of about 50 metres. Extra Divers describes a colourful sloping reef from the shore to 14 metres, rated Intermediate and dived from shore or boat. There is also a boat ramp here, which operators use when seas are too rough to launch from Flying Fish Cove, typically during the November to March swell season.
+
+Parks Australia and Australian Traveller suggest Ethel Beach for snorkelling when Flying Fish Cove is too rough, although conditions should still be checked on the day. Christmas Island Tourism warns that strong currents can form beyond the reef. Wear reef shoes on the entry.
+
+## Marine Life
+
+Extra Divers reports tropical reef fish and occasional visits from giant Maori wrasse. Australian Traveller mentions wahoo in the water and whale shark tails sighted from shore in season.
 
 ## Site Information
 
 - **Location**: Christmas Island, Oceania
-- **Entry Type**: Shore entry
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Reef
-- **Difficulty Level**: Beginner
-- **Maximum Depth**: 12 meters
+- **Difficulty Level**: Intermediate
+- **Maximum Depth**: 14 meters
 
 ---
-*Sources: [Christmas Island Tourism – Beaches](https://www.christmas.net.au/beaches), [Australian Traveller – Christmas Island Diving Sites](https://www.australiantraveller.com/territories/christmas-island/snorkelling-and-diving-sites-around-christmas-island/), [Christmas Island National Park – Turtles](https://christmasislandnationalpark.gov.au/discover/nature/animals/turtles/). Last updated 2026-07-23.*
+*Sources: [Extra Divers Christmas Island](https://www.extradivers.com.au/dive-sites), [Christmas Island Tourism – Beaches](https://www.christmas.net.au/beaches), [Australian Traveller](https://www.australiantraveller.com/territories/christmas-island/snorkelling-and-diving-sites-around-christmas-island/), [Parks Australia – Snorkelling](https://christmasislandnationalpark.gov.au/things-do/activities/snorkelling/), [Indian Ocean Experiences](https://www.indianoceanexperiences.com.au/packages/dive-christmas-island-25-26/), [Arrival Guides – Christmas Island](https://www.arrivalguides.com/en/Travelguide/AUSTRALIASINDIANOCEANISLANDS/top/dolly-beach-113181). Last updated 2027-01-01.*

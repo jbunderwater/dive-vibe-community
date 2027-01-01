@@ -13,13 +13,13 @@ addedBy: osm_import
 
 # Fujisan Maru
 
-A 9,527-ton oil tanker discovered in 1976 from an oil slick spotted by Air Micronesia pilots -- an excellent deep wreck that sees few divers and rewards those who make the effort with outstanding visibility.
+A deep naval tanker with an intact bridge house, reported to have little marine growth and usually good visibility.
 
 ## Overview
 
-The Fujisan Maru was a 9,527-ton oil tanker that sank during the American attacks on Truk Lagoon. The wreck remained undiscovered for over three decades until 1976, when Air Micronesia pilots spotted an oil slick on the lagoon surface emanating from the wreck below. She lies on the lagoon floor at 58 meters, listing approximately 30 degrees to port, with the bridge at 38 meters.
+Fujisan Maru was a tanker of 9,524 tons displacement and about 156 meters, built in 1931 according to Dive3D, and used by the Japanese Navy as a fleet oiler. She was bombed at Truk during Operation Hailstone, was hit again on 17 February 1944 and sank. Two airline pilots located the wreck in 1976 after spotting an oil slick.
 
-As one of the less frequently dived wrecks in Chuuk, the Fujisan Maru offers an experience largely free of other dive groups. Visibility on this wreck is nearly always excellent, consistently 30 meters or more. The combination of a large, relatively intact tanker, superb water clarity, and solitude makes the Fujisan Maru one of the lagoon's hidden gems for divers with the training and experience to reach her depth.
+Sources describe her position differently: nearly upright, listing about 30 degrees to port, listing about 45 degrees, or lying on her port side. The bow is intact with its starboard anchor in place, two minesweeping paravanes lie on the starboard deck near the forward mast, the forward deck is partly collapsed and bomb damage is extensive around the stern. A catwalk runs aft from the superstructure toward the engine room.
 
 ## Site Information
 
@@ -28,38 +28,33 @@ As one of the less frequently dived wrecks in Chuuk, the Fujisan Maru offers an 
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 58 meters
-- **Typical Visibility**: 30+ meters (100+ feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Typical Visibility**: Usually about 30 meters or more, as reported for this wreck
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Fujisan Maru. Chuuk Lagoon's regional reef fauna -- fish species, sharks, and turtles reported across the lagoon's wrecks generally, along with coral growth typical of a wreck submerged for eight decades -- likely applies here as well, but no site-specific marine life reports were found.
+The wreck is reported to have little marine growth. No site-specific fish reports were found.
 
 ## Dive Profile
 
-The bridge at 38 meters offers the shallowest major structure and is the primary focus for most dives. The 30-degree list to port means that interior spaces are tilted but still navigable. From the bridge, divers can explore along the deck in either direction, though the depth increases rapidly toward the hull bottom at 58 meters. The excellent visibility allows the wreck's overall form to be appreciated even from a distance. Bottom time is severely limited at these depths -- most of the dive should be planned around the 38-meter bridge level, with only brief excursions deeper.
+Approximate depths: mast top 30 meters, bridge 37-38 meters, seabed 58-60 meters, with one source giving 64 meters. Guides usually anchor at the bridge; the forward section makes a good first dive.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators. As a less frequently visited site, advance arrangement with your operator is advisable. Entry is by giant stride. Descend along the mooring line to the wreck. The consistently excellent visibility makes orientation straightforward. Deploy an SMB for ascent if you drift from the mooring. Surface conditions inside the lagoon are typically calm.
+Boat dive, arranged through a Chuuk dive operator or liveaboard.
 
 ## Tips and Recommendations
 
-- Advanced or technical diving certification is required for this depth
-- The consistently superb visibility (30+ meters) makes this one of Chuuk's most visually rewarding deep wrecks
-- Focus your bottom time on the bridge area at 38 meters to maximize exploration within decompression limits
-- Nitrox or trimix is strongly recommended; plan gas management carefully for the depth
-- Request this wreck specifically from your operator -- it is often overlooked in favor of shallower, more famous sites, but well worth the effort
-- Carry primary and backup torches for any interior exploration
+- Technical or decompression training is appropriate
+- Concentrate on the bridge and forward section on a first visit
+- Carry primary and backup lights
 
 ## Safety Considerations
 
-The Fujisan Maru is a war grave -- removing any artifacts is strictly illegal under Chuuk State law. At 58 meters maximum depth, this wreck is firmly in technical diving territory and mandatory decompression stops will be required. The 30-degree list to port affects interior navigation -- orient yourself carefully before any penetration. As an oil tanker, residual petroleum products may be present in some compartments. Maintain proper trim and buoyancy at all times. Carry adequate gas reserves for ascent and decompression, and always dive with a buddy.
+This is a wartime wreck and grave site. Do not touch, move or remove anything. Depth and decompression are the principal hazards, and collapsed deck areas call for care. Any penetration requires wreck training, redundant lights and a planned exit; interiors are overhead environments where silt can remove visibility.
 
 ## Photography
 
-The Fujisan Maru's greatest photographic asset is its exceptional visibility. With 30+ meters of water clarity, wide-angle shots can capture substantial portions of the wreck in a single frame -- a rarity at this depth in many dive destinations. The bridge structure at 38 meters provides the most accessible and compositionally interesting subject. Powerful strobes are essential to restore color at depth, where ambient light is significantly reduced. The lack of other dive groups means clean compositions without stray bubbles or divers in the background.
+The bridge house, bow anchors and paravanes are the main subjects.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Fujisan Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=823), [Scuba Diving Earth - Truk Lagoon Deep Wrecks](https://www.scubadivingearth.com/truk-lagoon-deep-wrecks-the-chuuk-wrecks-for-the-tech-divers/), [Dirty Dozen Expeditions - Truk Lagoon Wrecks below 40m](https://thedirtydozenexpeditions.com/truk-lagoon-wrecks). Exact tonnage, sinking date, and 1976 Air Micronesia discovery story not confirmed to 2-source standard; description based on confirmed diving characteristics. Last updated 2026-07-26.*
+*Sources: [Michael McFadyen's Scuba Diving](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=823), [Pacific Wrecks](https://pacificwrecks.com/ship/maru/fujisan.html), [Dive3D](https://dive3d.eu/?p=5547), [Divernet](https://divernet.com/world-dives/deeper-into-truk/), [Dirty Dozen Expeditions - Truk Lagoon Wrecks](https://thedirtydozenexpeditions.com/truk-lagoon-wrecks). Last updated 2027-01-01.*

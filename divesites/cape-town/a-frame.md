@@ -13,32 +13,35 @@ addedBy: osm_import
 
 ## A-Frame
 
-A-Frame is a popular shore dive on the False Bay side of the Cape Peninsula near Simon's Town, a rocky granite reef with kelp forest, swim-throughs, and abundant cold-water marine life at 5–12 metres depth.
+A-Frame is a shore dive on granite boulder reef at Oatlands Point, Simon's Town, with swim-throughs, overhangs, kelp and a small cave.
 
 ## Overview
 
-A-Frame is one of the most popular shore dives on the False Bay coast — reportedly the third most-dived site in the area after Long Beach and Windmill Beach. The site sits near Oatlands Point in Simon's Town, where a granite corestone reef descends from a flat rocky entry plateau through kelp forest and large boulders to about 10–12 metres of sand, with a deeper 30-metre contour accessible approximately 500 metres offshore.
+The site, also known as Oatlands Point, is one of the popular shore dives on the False Bay coast and is used for open water training as well as fun diving. It is named after a wooden tripod navigation beacon that has since been replaced by a simple post. A large flat-topped granite boulder just offshore is the main landmark.
 
-The defining features are the swim-throughs packed with anemones, sponges, and crinoids. Documented marine life at the site includes cuttlefish, helmet shells, leopard catsharks, soles, red fanworms, juvenile abalone, common and elegant feather stars, nudibranchs, and reef fish species including blacktail, Cape Hottentot, galjoen, and Red Roman. The site is also known for octopus, cape rock lobster (crayfish), and big gully sharks in the kelp margins. Cape fur seals visit from nearby colonies.
+The reef is granite boulders and outcrops on sand, mostly 5-10 metres deep, with sources giving a maximum of up to 12 metres. Features include a swim-through under the northern exposed rocks, narrow gaps between boulders, a deep overhang near the seaward end of the big rock and a small cave. Overhead environments carry risk: check both openings before entering any swim-through.
 
-Conditions are fairly sheltered from south-westerly swell, making it diveable on more days than Atlantic seaboard sites. The site is also suitable for night dives. Cold Benguela water keeps temperatures at 12–18°C on the False Bay side.
-
-*Note: a previous version of this description mentioned eagle rays and short-tail stingrays as regular sightings. Eagle rays are not confirmed at this specific site by reviewed sources; stingrays are a regional possibility but not documented specifically at A-Frame. Those claims have been removed.*
+The site is fairly sheltered from south-westerly swell, is usually at its best in winter with offshore winds, and is used for night dives. It can silt up, especially at the start of winter.
 
 ## Site Information
 
-- **Location**: Oatlands Point, Simon's Town, False Bay, Cape Town
+- **Location**: Oatlands Point, Simon's Town, False Bay
 - **Entry Type**: Shore entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 12 meters
-- **Water Temperature**: 12–18°C — 5mm wetsuit minimum; 7mm recommended in winter
-- **Visibility**: 5–10 meters
-- **Best Time**: Winter with offshore (northwesterly) winds
+- **Typical Depth**: 5-10 meters
+- **Visibility**: Typically 5-10 meters
+- **Water Temperature**: 12-18°C
+- **Protection**: Marine Protected Area, partly inside a restricted (no-take) zone; permit required
 
 ## Marine Life
 
-Cuttlefish, helmet shells, leopard catsharks, soles, red fanworms, juvenile abalone, common feather stars, elegant feather stars, nudibranchs, Cape rock lobster, octopus, blacktail, Cape Hottentot, galjoen, Red Roman, and gully sharks are documented at this site. Cape fur seals visit.
+Reported at this site: anemones, sponges, crinoids including common and elegant feather stars, spiny starfish on the outer mussel beds, red fanworms, helmet shells, juvenile abalone, nudibranchs, cuttlefish, octopus, west coast rock lobster (crayfish), leopard catshark, sole, blacktail, Cape Hottentot, galjoen and red roman. Dive Team Cape Town also reports eagle rays and short-tail stingrays over the sand patches in summer.
+
+## Entry and Exit
+
+Enter from the rocks below the road. The flat rock to the north is slippery but usually gives a good entry and exit. A strong south-easterly wind during the dive can make the exit difficult.
 
 ---
-*Sources: [Wikivoyage — A-Frame](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/A-Frame), [Scuba Shack Cape Town — A-Frame](https://scubashack.co.za/2017/05/16/a-frame/), [Apnea Addicts — A-Frame](https://www.aaddicts.co.za/freediving/diving-aframe-simonstown/). Last updated 2026-07-23.*
+*Sources: [Wikivoyage: A-Frame](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/A-Frame), [Scuba Shack Cape Town: A-Frame](https://scubashack.co.za/2017/05/16/a-frame/), [Cape Town Dive Centre: A-Frame](https://www.capetowndivecentre.com/freediving/diving-aframe-simonstown/), [Dive Team Cape Town: Simon's Town dive spots](https://diveteam.co.za/blogs/news/dive-cape-town-like-a-pro-the-real-top-5-dive-spots-part-1-simons-town). Last updated 2027-01-01.*

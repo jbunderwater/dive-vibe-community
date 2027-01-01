@@ -3,7 +3,7 @@ name: Bajo Alcyone
 lat: 5.509
 lng: -87.023
 difficulty: Advanced
-maxDepth: 40
+maxDepth: 36
 entryType: liveaboard
 siteType: pinnacle
 ref: null
@@ -13,43 +13,41 @@ addedBy: osm_import
 
 # Bajo Alcyone
 
-The world's most famous hammerhead shark aggregation site, a submerged seamount battered by converging currents
+Flat-topped offshore seamount off southeastern Cocos, known for schooling scalloped hammerheads
 
 ## Overview
-Bajo Alcyone is a submerged seamount off the southeastern coast of Cocos Island, named after the Cousteau Society's research vessel Alcyone, whose crew discovered and named the site. The site is a flat-topped seamount with cleaning stations at approximately 25 meters that draw extraordinary concentrations of pelagic life. This is widely regarded as the premier hammerhead shark diving site in the world, where schools of hundreds of scalloped hammerheads gather in the current during peak season. It is also the most challenging dive at Cocos Island, demanding advanced skills, strong fitness, and comfort in extreme current.
+Bajo Alcyone is a flat-topped seamount lying more than a kilometre off the southeastern side of Cocos Island. It takes its name from Alcyone, the Cousteau Society's expedition vessel. Its cleaning stations draw schools of scalloped hammerheads that can number in the hundreds, and it is widely regarded as the island's signature dive.
 
 ## Site Information
 - **Location**: Off the southeastern coast of Cocos Island, Costa Rica
 - **Entry Type**: liveaboard
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 40 meters
-- **Typical Visibility**: 15-30 meters
-- **Current**: Strong to extreme, often unpredictable
-- **Best Time**: June to December for largest hammerhead aggregations; January to May for better visibility
+- **Maximum Depth**: 36 meters
+- **Typical Visibility**: Variable; reports range from about 20 meters upward
+- **Current**: Often strong; conditions vary from mild to very strong
+- **Best Time**: June to November (rainy season) for the largest hammerhead schools
 
 ## Marine Life
-Bajo Alcyone delivers the densest shark encounters at Cocos Island. Schools of 100 or more scalloped hammerhead sharks patrol the seamount, often passing within meters of divers holding position on the rocks. Blacknosed butterflyfish operate cleaning stations where hammerheads queue for parasite removal. Silvertip sharks, silky sharks, blacktip sharks, and whitetip reef sharks are regular visitors. Manta rays and mobula rays cruise the current lines. Whale sharks make seasonal appearances. Massive schools of yellowfin tuna and bigeye jacks hunt in the blue water surrounding the seamount.
+Scalloped hammerhead sharks are the main attraction, gathering at cleaning stations where butterflyfish and king angelfish remove parasites. Galapagos, silky, whitetip reef and blacktip sharks are also reported, and whale sharks are seen here more often than at most Cocos sites. Marbled, eagle, mobula and manta rays, dolphins, sea turtles, yellowfin tuna, jacks, snappers, sailfish, octopus, moray eels and the endemic Cocos barnacle blenny have all been recorded at this site.
 
 ## Dive Profile
-This is a rapid negative entry descent to approximately 25 meters, hand-over-hand down a mooring line in extremely strong current. Divers settle behind boulders on the seamount top and hold position to watch hammerhead schools pass. The exposed seamount position means current can come from multiple directions, requiring constant awareness. Bottom time is typically 25-35 minutes at depth before ascending the line. Air consumption is high due to exertion against current.
+The plateau sits at roughly 25 to 27 meters, and sources give maximum depths between 30 and 40 meters. Divers descend a mooring line, settle among the rocks near the cleaning stations and wait for the sharks to approach.
 
 ## Entry and Exit
-Negative entry from the liveaboard panga directly onto the descent line. There is no time for surface adjustment. Divers must be fully equipped and ready to descend immediately upon entering the water. Exit requires ascending the mooring line against current and surfacing near the panga for pickup.
+Boat entry from a liveaboard skiff, about 10 to 20 minutes from the Chatham Bay or Yglesias anchorages. Descend promptly using the mooring line.
 
 ## Tips and Recommendations
-- This is the most demanding dive at Cocos Island; save it until you are comfortable with conditions
-- Bring reef hooks or be prepared to wedge behind boulders to hold position
-- Nitrox is strongly recommended to extend bottom time at 25-35 meters
-- Stay low and behind the rock formations to avoid being swept off the seamount
-- Carry a safety sausage and audible signaling device in case of separation from the group
-- Morning dives tend to produce the largest hammerhead schools
+- Morning is the recommended time to dive the site
+- Nitrox is strongly recommended because of the working depth
+- Stay low among the rocks and keep still so hammerheads come closer
+- A reef hook or a sheltered crevice helps in current
 
 ## Safety Considerations
-Bajo Alcyone has the strongest and most unpredictable currents of any Cocos dive site. Divers must be able to execute a rapid negative entry and descend immediately. Getting swept off the seamount means a blue-water ascent and potential long surface drift. Divemaster briefings are critical and instructions must be followed exactly. This site is strictly for experienced divers with excellent buoyancy control, fitness, and comfort at depth in strong current. Minimum 50 logged dives is typical, though 100+ is recommended.
+This is an advanced dive with depth, surge and potentially strong current on an exposed offshore seamount. The nearest recompression chamber is on the mainland, about 36 hours away by boat. Carry a surface marker buoy and signaling devices.
 
 ## Photography
-Wide-angle is essential here. The hammerhead schools passing overhead or alongside the seamount are the signature shot. Fisheye lenses in the 10-17mm range work best. Strobes help fill shadows but ambient light shooting can capture the scale of the schools. Holding a camera steady while bracing against current is the main challenge. Forget macro at this site.
+Wide-angle is the natural choice for hammerhead schools silhouetted against the blue.
 
 ---
-*Sources: [Visit Cocos Island - Bajo Alcyone](http://visitcocosisland.com/bajo-alcyone/), [DAN Alert Diver - Cocos Island: The Pelagic Crossroads](https://dan.org/alert-diver/article/cocos-island-the-pelagic-crossroads/), [Dive The World - Cocos Island Dive Sites](https://www.dive-the-world.com/diving-sites-cocos.php), [Aqua-Firma - Cocos Island Dive Sites](https://www.aqua-firma.com/cocos-dive-sites-island-alcyone-dirty-rock-amigos), [Wikipedia - Alcyone (1985 ship)](https://en.wikipedia.org/wiki/Alcyone_(1985_ship)). Re-audited 2026-07-26: depth (40m), naming origin, and marine life all re-confirmed against current source content; no changes required. Last updated 2026-07-26.*
+*Sources: [DAN Alert Diver - The Pelagic Crossroads](https://dan.org/alert-diver/article/cocos-island-the-pelagic-crossroads/), [DAN Alert Diver - Cocos Island](https://dan.org/alert-diver/article/cocos-island/), [Undersea Hunter](https://underseahunter.com/cocos-island/), [ZuBlu - Best Dive Sites](https://www.zubludiving.com/articles/zublu-insights/best-dive-sites-of-cocos-island), [ZuBlu - Cocos Island](https://www.zubludiving.com/destination/costa-rica/puntarenas/cocos-island), [Dive The World](https://www.dive-the-world.com/diving-sites-cocos.php), [Visit Cocos Island](http://visitcocosisland.com/bajo-alcyone/), [Galapagos Shark Diving](https://www.galapagossharkdiving.com/en/cocos-liveaboard/itinerary/), [Divearoo](https://divearoo.com/destinations/costa-rica/cocos-island), [Costa Rica Spirit](https://www.costarica-spirit.com/guides/cocos-island-liveaboards/). Last updated 2027-01-01.*

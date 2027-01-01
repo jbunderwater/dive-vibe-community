@@ -13,11 +13,19 @@ addedBy: osm_import
 
 ## Perpendicular Wall
 
-Perpendicular Wall is Christmas Island's signature wall dive, located at the northwest tip of the island, where the reef drops nearly vertically from the surface to beyond 36 metres.
+Perpendicular Wall is Christmas Island's signature wall dive, at the northwestern tip of the island.
 
 ## Overview
 
-Located at the northwest tip of Christmas Island, Perpendicular Wall is considered the premier wall dive on the island. The cliff face runs almost exactly perpendicular to the ocean's surface, dropping from a shallow reef at around 5 metres to depths beyond 36 metres, with the wall dropping far beyond recreational limits. Corals grow out horizontally from the face to catch the passing current, and large gorgonian fans extend perpendicular to the wall. Fusiliers school vertically along the wall, while other reef fish — including blue-lined angelfish and feather stars — travel horizontally along it. DivePlanit and X-Ray Mag both note the presence of hydrocorals and abundant sea fans. Nigel Marsh's dive log documents an overhang thick with gorgonians at the start of the dive, soft corals, whip corals and sponges along the wall face, masked morays, and a harlequin hind (a rockcod normally found deeper) — plus batfish, trevally, and barracuda cruising past in open water. The exposed location means strong currents and open-ocean swell are common — this is an Advanced site. One scalloped hammerhead sighting is documented in Nigel Marsh's dive log, in which the shark departed before other divers could see it; schooling hammerheads are not confirmed for this site. **Correction (2026-07-23 re-audit):** earlier text claimed dolphins were "frequently encountered before entry" and that manta rays and whale sharks were "occasionally seen along the wall" — neither claim is supported by any of the three cited sources for this specific site, and both have been removed. Whale sharks and mantas are documented Christmas Island regional species (seen at other sites and around the island generally) but are not confirmed at Perpendicular Wall specifically in available sources.
+The dive starts in an overhang or shallow cave decorated with sea fans and gorgonians, then follows a near-vertical wall that drops far beyond recreational limits. Extra Divers describes it as bottomless; DivePlanit lists a 36-metre bottom for the dive. Large gorgonians, soft corals, whip corals, sponges and hydrocorals grow out from the face, and the return leg can finish on a shallow reef at about 5 metres.
+
+The site is exposed to open ocean and can only be dived when wind and swell allow. Currents can be strong, and Extra Divers rates it Advanced. Watch your depth, as there is no bottom to stop a descent.
+
+## Marine Life
+
+- **On the wall**: fusiliers, blue-lined angelfish, triggerfish, pyramid butterflyfish, batfish, masked morays, feather stars and harlequin hind
+- **In the blue**: trevally, barracuda, whitetip reef sharks and other sharks
+- **Occasional sightings**: scalloped hammerhead, oceanic manta ray, sailfish and whale sharks in season; dolphins are often seen before the first dive
 
 ## Site Information
 
@@ -28,4 +36,4 @@ Located at the northwest tip of Christmas Island, Perpendicular Wall is consider
 - **Maximum Depth**: 36 meters
 
 ---
-*Sources: [DivePlanit – Perpendicular Wall](https://www.diveplanit.com/dive-site/christmas-islands-perpendicular-wall/), [X-Ray Mag – Christmas Island](https://xray-mag.com/content/christmas-island-australias-own-galapagos), [Nigel Marsh Photography – Christmas Island Divelog](https://www.nigelmarshphotography.com/blog-posts/christmas-island-divelog). Last updated 2026-07-23.*
+*Sources: [Extra Divers Christmas Island](https://www.extradivers.com.au/dive-sites), [DivePlanit – Perpendicular Wall](https://www.diveplanit.com/dive-site/christmas-islands-perpendicular-wall/), [Nigel Marsh Photography](https://www.nigelmarshphotography.com/blog-posts/christmas-island-divelog), [Australian Traveller](https://www.australiantraveller.com/territories/christmas-island/snorkelling-and-diving-sites-around-christmas-island/), [X-Ray Mag](https://xray-mag.com/content/christmas-island-australias-own-galapagos), [ADC Diving](https://www.adcdiving.be/travel-diving-photos/christmas-island-diving-2018.html). Last updated 2027-01-01.*

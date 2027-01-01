@@ -10,10 +10,10 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "en.wikipedia.org,masterliveaboards.com,thorfinn.net,pacificwrecks.com,thedirtydozenexpeditions.com",
+    "validation_source": "en.wikipedia.org,masterliveaboards.com,thorfinn.net,pacificwrecks.com,dive-the-world.com,thedirtydozenexpeditions.com,dan.org",
     "tags": {
       "name": "Fujikawa Maru",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "scuba_diving:dangers:current": "no",
       "scuba_diving:dangers:dangerous_species": "no",
       "scuba_diving:dangers:depth": "no",
@@ -80,10 +80,10 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "en.wikipedia.org,thorfinn.net,thedirtydozenexpeditions.com,dive3d.eu,scubadivingearth.com",
+    "validation_source": "en.wikipedia.org,thedirtydozenexpeditions.com,scubadivingearth.com,dive-the-world.com",
     "tags": {
       "name": "Heian Maru",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "scuba_diving:dangers:current": "no",
       "scuba_diving:dangers:dangerous_species": "no",
       "scuba_diving:dangers:depth": "no",
@@ -150,10 +150,10 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "dive3d.eu,evolutionunderwater.com,divertrek.com",
+    "validation_source": "masterliveaboards.com,dive3d.eu,wrecksandreefs.com,thedirtydozenexpeditions.com",
     "tags": {
       "name": "Kensho Maru",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "scuba_diving:dangers:current": "no",
       "scuba_diving:dangers:dangerous_species": "no",
       "scuba_diving:dangers:depth": "no",
@@ -215,15 +215,15 @@
     "lon": 151.843667,
     "osm_id": 4031617724,
     "osm_type": "node",
-    "depth": 30,
+    "depth": 36,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "dive3d.eu,argunners.com,tracesofwar.com,petelepage.com",
+    "validation_source": "perthscuba.com,argunners.com,dive3d.eu,dan.org",
     "tags": {
       "name": "Kiyosumi Maru",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "scuba_diving:dangers:current": "no",
       "scuba_diving:dangers:dangerous_species": "no",
       "scuba_diving:dangers:depth": "no",
@@ -290,10 +290,10 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,scubadivingearth.com,dive3d.eu,argunners.com",
+    "validation_source": "michaelmcfadyenscuba.info,masterliveaboards.com,dive3d.eu,wrecksandreefs.com,dan.org",
     "tags": {
       "name": "Rio de Janeiro Maru",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "scuba_diving:dangers:current": "no",
       "scuba_diving:dangers:dangerous_species": "no",
       "scuba_diving:dangers:depth": "no",
@@ -355,15 +355,15 @@
     "lon": 151.868944,
     "osm_id": 4031617726,
     "osm_type": "node",
-    "depth": 30,
+    "depth": 48,
     "site_type": "wreck",
     "entry_type": "boat",
-    "difficulty": "Intermediate",
+    "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "thorfinn.net,thedirtydozenexpeditions.com,dive3d.eu,scubadivingearth.com",
+    "validation_source": "thorfinn.net,dive3d.eu,wrecksandreefs.com,thedirtydozenexpeditions.com,pacificwrecks.com",
     "tags": {
       "name": "Sankisan Maru",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "scuba_diving:dangers:current": "no",
       "scuba_diving:dangers:dangerous_species": "no",
       "scuba_diving:dangers:depth": "no",
@@ -430,10 +430,10 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "dive3d.eu,scubadivingearth.com,tracesofwar.com,thedirtydozenexpeditions.com",
+    "validation_source": "pacificwrecks.com,dive3d.eu,divernet.com,dan.org,dive-the-world.com,thedirtydozenexpeditions.com",
     "tags": {
       "name": "Shinkoku Maru",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "scuba_diving:dangers:current": "no",
       "scuba_diving:dangers:dangerous_species": "no",
       "scuba_diving:dangers:depth": "no",
@@ -499,8 +499,8 @@
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Advanced",
-    "validated": "true",
-    "validation_source": "en.wikipedia.org,military-history.fandom.com",
+    "validated": "false",
+    "validation_source": "pacificwrecks.com,en.wikipedia.org,combinedfleet.com",
     "tags": {
       "name": "HIJMS Tachikaze",
       "historic": "wreck",
@@ -509,7 +509,7 @@
       "wreck:date_sunk": "1944-02-17",
       "wreck:length": "102.6m",
       "wreck:width": "9.1m",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "osm_extended",
       "addedBy": "extended_overpass"
     }
@@ -523,12 +523,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,en.wikipedia.org,dive3d.eu,diveplanit.com",
+    "validation_source": "en.wikipedia.org,pacificwrecks.com,michaelmcfadyenscuba.info,diveplanit.com,thedirtydozenexpeditions.com,divernet.com,dive-the-world.com",
     "tags": {
       "name": "Aikoku Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -542,12 +542,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,scubadivingearth.com,thedirtydozenexpeditions.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,divernet.com,thedirtydozenexpeditions.com",
     "tags": {
       "name": "Amagisan Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -561,12 +561,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,thedirtydozenexpeditions.com,scubadivingearth.com",
+    "validation_source": "michaelmcfadyenscuba.info,submerged.co.uk,thedirtydozenexpeditions.com,dive-the-world.com",
     "tags": {
       "name": "Mitsubishi G4M Betty Bomber",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -580,12 +580,12 @@
     "entry_type": "boat",
     "difficulty": "Beginner",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,thedirtydozenexpeditions.com,scubadivingearth.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,diveplannerpro.com",
     "tags": {
       "name": "Kawanishi H8K Emily Flying Boat",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -599,12 +599,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,scubadivingearth.com,thedirtydozenexpeditions.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,divernet.com,thedirtydozenexpeditions.com",
     "tags": {
       "name": "Fujisan Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -618,12 +618,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,scubadivingearth.com,masterliveaboards.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,thetechnicaldiver.com",
     "tags": {
       "name": "Gosei Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -637,12 +637,12 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,thorfinn.net,trukwreckdiving.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,thetechnicaldiver.com",
     "tags": {
       "name": "Hanakawa Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -656,12 +656,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,argunners.com,truk-lagoon.com,thedirtydozenexpeditions.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,argunners.com,thetechnicaldiver.com",
     "tags": {
       "name": "Hoki Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -670,17 +670,17 @@
     "name": "Hoyo Maru",
     "lat": 7.37114,
     "lon": 151.84453,
-    "depth": 24,
+    "depth": 36,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,thorfinn.net,dive3d.eu,scubadivingearth.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,thetechnicaldiver.com",
     "tags": {
       "name": "Hoyo Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -689,17 +689,17 @@
     "name": "Kikukawa Maru",
     "lat": 7.35736,
     "lon": 151.91197,
-    "depth": 40,
+    "depth": 37,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,scubadivingearth.com,thedirtydozenexpeditions.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,thetechnicaldiver.com",
     "tags": {
       "name": "Kikukawa Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -708,17 +708,17 @@
     "name": "Momokawa Maru",
     "lat": 7.37319,
     "lon": 151.90797,
-    "depth": 41,
+    "depth": 43,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,thedirtydozenexpeditions.com,scubadivingearth.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,thetechnicaldiver.com",
     "tags": {
       "name": "Momokawa Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -732,12 +732,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,dive3d.eu,scubadivingearth.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,thetechnicaldiver.com,thedirtydozenexpeditions.com",
     "tags": {
       "name": "Nagano Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -751,12 +751,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,dive3d.eu,masterliveaboards.com,scubadivingearth.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,masterliveaboards.com,thetechnicaldiver.com",
     "tags": {
       "name": "Nippo Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -770,12 +770,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "thorfinn.net,dive3d.eu,argunners.com,scubadivingearth.com",
+    "validation_source": "thorfinn.net,dive3d.eu,argunners.com,scubadivingearth.com,thetechnicaldiver.com",
     "tags": {
       "name": "Yamagiri Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -789,12 +789,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,thedirtydozenexpeditions.com,argunners.com,masterliveaboards.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,thedirtydozenexpeditions.com,argunners.com,masterliveaboards.com,thetechnicaldiver.com",
     "tags": {
       "name": "San Francisco Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -808,12 +808,12 @@
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,trukwreckdiving.com,thedirtydozenexpeditions.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,thetechnicaldiver.com",
     "tags": {
       "name": "Seiko Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }
@@ -822,17 +822,17 @@
     "name": "Shotan Maru",
     "lat": 7.362167,
     "lon": 151.917972,
-    "depth": 40,
+    "depth": 50,
     "site_type": "wreck",
     "entry_type": "boat",
-    "difficulty": "Intermediate",
+    "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "michaelmcfadyenscuba.info,dive3d.eu,trukwreckdiving.com",
+    "validation_source": "michaelmcfadyenscuba.info,pacificwrecks.com,dive3d.eu,thetechnicaldiver.com,thedirtydozenexpeditions.com",
     "tags": {
       "name": "Shotan Maru",
       "historic": "wreck",
       "sport": "scuba_diving",
-      "last_qa_date": "2026-07-26",
+      "last_qa_date": "2027-01-01",
       "source": "mcfadyen",
       "addedBy": "mcfadyen_scrape"
     }

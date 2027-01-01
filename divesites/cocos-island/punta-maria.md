@@ -13,42 +13,40 @@ addedBy: osm_import
 
 # Punta Maria
 
-A remote seamount off the southwestern coast where Galapagos sharks rule and silky sharks emerge from the deep blue
+Offshore seamount on the western side of Cocos, one of the best places to see Galapagos sharks
 
 ## Overview
-Punta Maria is an underwater mountain located approximately 500 meters off the southwestern coast of Cocos Island. The main seamount rises from a deep sandy seafloor to around 25 meters, with two additional nearby pinnacles — visitable only when current permits — creating a complex of submerged peaks. This is the premier Galapagos shark site at Cocos Island — large Galapagos sharks are the dominant predators here, often approaching divers more boldly than at other sites. The remote southwestern position means Punta Maria receives less traffic than the marquee northern sites, and its exposure to open ocean currents brings a steady parade of pelagic visitors.
+Punta Maria is the top of an underwater mountain about 500 meters off the southwestern side of Cocos Island. A main plateau at roughly 24 to 27 meters is separated by a sandy channel from pinnacles that rise to about 17 to 20 meters. Cleaning stations here are frequented by Galapagos sharks, some reported at up to 3.5 meters long.
 
 ## Site Information
-- **Location**: 500 meters off southwestern coast of Cocos Island, Costa Rica
+- **Location**: About 500 meters off the southwestern coast of Cocos Island, Costa Rica
 - **Entry Type**: liveaboard
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 37 meters
-- **Typical Visibility**: 15-25 meters
-- **Current**: Moderate to strong
-- **Best Time**: June to December for peak shark activity; year-round for Galapagos sharks
+- **Typical Visibility**: Reported at 20 to 30 meters, varying with season
+- **Current**: Often strong, especially on the exposed northern side
+- **Best Time**: Morning to midday; year-round for Galapagos sharks
 
 ## Marine Life
-Large Galapagos sharks are the main attraction and the reason divemasters return to this site. They patrol the seamount in numbers, often circling divers with evident curiosity. Schools of burrito grunts and blue-striped snappers blanket the pinnacle structure. Cortez rainbow wrasse add color to the volcanic rock. Silky sharks appear from the blue water beyond the seamount. Manta rays pass through on current lines. Scalloped hammerhead sharks visit, though generally in smaller numbers than at Bajo Alcyone or Dirty Rock. Tiger sharks have been sighted here with increasing regularity.
+Galapagos sharks are the signature sighting, with scalloped hammerheads, silky, whitetip reef and blacktip sharks and occasional tiger sharks, whale sharks and manta rays. The reef holds blue-striped and yellow snappers, burrito grunts, soldierfish, surgeonfish, Cortez rainbow wrasse, barberfish, jacks, marbled rays, octopus, eels, lobsters and sea turtles.
 
 ## Dive Profile
-Descent is along the mooring line to the seamount top at approximately 25 meters. The dive centers on the main pinnacle, with excursions to the two adjacent pinnacles if current and air supply permit. Most of the action occurs at 20-30 meters around the seamount crown where Galapagos sharks circle. The deep sandy bottom at 37 meters is worth a brief visit to scan for pelagics in the blue but consumes air and bottom time quickly. Ascent back along the mooring line.
+Descend the mooring line to the buoy and cross to the plateau. Wait behind the rock lip to watch the sharks at the cleaning station, then, current permitting, cross the sand to a pinnacle near 20 meters before drifting off into the blue for ascent. Maximum depth is reported between 30 and 37 meters.
 
 ## Entry and Exit
-Negative entry from the panga onto the mooring line. The southwestern exposure can produce choppy surface conditions. Descent must be immediate — the mooring line is essential for reaching the seamount efficiently against current. Exit via mooring line ascent with safety stop at 5 meters and panga pickup.
+Boat entry from a liveaboard skiff, about 10 to 20 minutes from the Wafer Bay or Chatham Bay anchorages. The mooring line is the route down.
 
 ## Tips and Recommendations
-- Nitrox is strongly recommended given the 25-30 meter working depth
-- Galapagos sharks here are bolder than at other Cocos sites; remain calm and hold your position
-- Check between the three pinnacles for different species concentrations
-- Reef hooks are useful for holding position on the exposed seamount top
-- This site is sometimes available when northern sites are blown out by weather
+- Keep your body hidden behind the rock at the plateau edge so the sharks are not spooked
+- Nitrox helps, as there is little opportunity to move shallower
+- The pinnacles are only visited when the current permits
 
 ## Safety Considerations
-The southwestern exposure brings strong open-ocean currents and can create difficult surface conditions. Mooring line descent is essential — free descents risk missing the seamount entirely. The 25-meter minimum working depth means air management is critical, especially for divers also visiting the deeper sandy areas. Galapagos sharks here are more inquisitive than at other sites; do not make sudden movements or attempt to touch them. Carry an SMB, whistle, and signaling mirror. The nearest recompression chamber is approximately 36 hours away on the mainland.
+Strong currents and depth make this an advanced dive; no part of the main site is shallow. Stay close to the structure until your guide signals the ascent, and carry a surface marker buoy. The nearest recompression chamber is about 36 hours away by boat.
 
 ## Photography
-Wide-angle is the priority for Galapagos shark portraits and silky shark fly-bys in the blue water. The schooling burrito grunts and snappers on the pinnacle create excellent foreground subjects with sharks behind. Strobes are essential at the 25-meter working depth. The relatively compact seamount means encounters happen at close range, favoring rectilinear wide-angle lenses over fisheye for shark portraits.
+Wide-angle for Galapagos sharks at the plateau and schooling fish on the pinnacle.
 
 ---
-*Sources: [DAN Alert Diver - Cocos Island: The Pelagic Crossroads](https://dan.org/alert-diver/article/cocos-island-the-pelagic-crossroads/), [Dive The World - Cocos Island Dive Sites](https://www.dive-the-world.com/diving-sites-cocos.php), [Aqua-Firma - Cocos Island Dive Sites](https://www.aqua-firma.com/cocos-dive-sites-island-alcyone-dirty-rock-amigos). Re-audited 2026-07-26: the 500m offshore distance, the two-pinnacle complex, and Galapagos shark size (3-3.5m) all re-confirmed directly against current source content. ScubaDivingEarth could not be re-fetched this cycle (persistent rate-limiting) and was dropped from the source list pending re-verification. Last updated 2026-07-26.*
+*Sources: [DAN Alert Diver - The Pelagic Crossroads](https://dan.org/alert-diver/article/cocos-island-the-pelagic-crossroads/), [DAN Alert Diver - Cocos Island](https://dan.org/alert-diver/article/cocos-island/), [Undersea Hunter](https://underseahunter.com/cocos-island/), [Dive The World](https://www.dive-the-world.com/diving-sites-cocos.php), [Visit Cocos Island](http://www.visitcocosisland.com/punta-maria/), [ZuBlu - Best Dive Sites](https://www.zubludiving.com/articles/zublu-insights/best-dive-sites-of-cocos-island), [Galapagos Shark Diving](https://www.galapagossharkdiving.com/en/cocos-liveaboard/itinerary/), [Divearoo](https://divearoo.com/destinations/costa-rica/cocos-island). Last updated 2027-01-01.*

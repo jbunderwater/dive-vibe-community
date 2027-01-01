@@ -13,32 +13,31 @@ addedBy: osm_import
 
 ## Clan Stewart
 
-Clan Stewart is a shallow shore-entry wreck dive in Mackerel Bay, Simon's Town — the remains of the SS Clan Stuart, a 3,594-ton British turret steamer that grounded in a SE gale on 21 November 1914, lying at 7–9 metres with its engine block still projecting above the waterline.
+Clan Stewart is a shallow shore-entry wreck in Mackerel Bay, Simon's Town: the British turret steamer SS Clan Stuart, whose engine still breaks the surface.
 
 ## Overview
 
-The SS Clan Stuart (the dive site is widely known as "Clan Stewart") was a 3,594-ton British turret steamer built in 1900 by W. Doxford and Son in Sunderland, England. On 21 November 1914, she was caught by a severe southeasterly gale while carrying coal; her anchor dragged and she was blown ashore near Glencairn. Crew were rescued via lifelines. The salvage tug Ludwig Wiener pulled her off the rocks, but she was refused entry into Simon's Town dry dock. Her captain deliberately ran her aground on the sandy bottom of nearby Mackerel Bay, running cables to shore and using two anchors to keep her upright. Despite four months of salvage attempts, she could not be refloated. The steam engine block still projects above the waterline today.
+The SS Clan Stuart (the dive site is often spelled "Clan Stewart") was a 3,594-ton steel turret steamer built by William Doxford in Sunderland in 1900, about 108 metres long with a 13.9 metre beam. On 21 November 1914, carrying coal, she dragged her anchor in a south-easterly gale and ran aground near Glencairn. She was pulled off and then deliberately run up at Mackerel Bay, as she was at risk of sinking and was not admitted to dry dock. Attempts to refloat her failed.
 
-This shallow shore dive sits at 7–9 metres in the Benguela's cold water, within the Table Mountain National Park Marine Protected Area (protected since 2004). The hull is encrusted with red bait (ascidians), coralline algae, bryozoans, and nudibranchs. Entry is from Mackerel Beach approximately 100 metres from the wreck. A TMNP permit is required.
-
-*Note: a previous version of this description mentioned great white shark sightings at this specific site. Great whites have been absent from False Bay since approximately 2017–2018 (peer-reviewed research, 2025); this claim has been removed.*
+The wreck lies about 100-130 metres off the beach at a maximum of about 9 metres. It is broken up, but the engine, crankshaft, propeller shaft, cast-iron propeller and two boilers are still recognisable.
 
 ## Site Information
 
-- **Location**: Mackerel Bay, Simon's Town, False Bay, Cape Town (~100m offshore from Mackerel Beach)
+- **Location**: Mackerel Bay, Simon's Town, False Bay
 - **Entry Type**: Shore entry
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 9 meters
-- **Depth Range**: 7–9 meters
-- **Water Temperature**: 10–18°C (False Bay) — 5mm wetsuit minimum
-- **Permit**: TMNP permit required (Table Mountain National Park MPA)
+- **Typical Depth**: About 7 meters
+- **Protection**: Marine Protected Area; the wreck is a protected archaeological site and a permit is required
 
 ## Marine Life
 
-The wreck is colonised by red bait ascidians, coralline algae, bryozoans, and nudibranchs — cold-water invertebrates typical of False Bay. No additional site-specific species are confirmed at this location by reviewed sources. Regional marine life in this area of False Bay includes reef fish and occasional Cape fur seal visits.
+Reported on this wreck: red bait, coralline algae, corals and bryozoans inside the structure, crowned and other nudibranchs, pyjama catsharks, puffadder shysharks, occasional cuttlefish, klipfish, blacktail, zebra, sole and strepie, with occasional reports of white steenbras shoals.
 
-*Difficulty upgraded from Beginner to Intermediate (2026-07-23 re-audit): cold False Bay water and an offshore wreck approach mean this does not meet a true "Beginner" bar despite the shallow 7-9m depth. Applying the destination-wide minimum-Intermediate policy for this cold-water kelp-forest destination.*
+## Entry and Exit
+
+Enter from the beach at Mackerel Bay after crossing the railway line. The site is exposed to south-easterly wind and waves, which can make entry and exit hazardous; dive during or after westerly winds. Surge is usual around the wreck. It is also used for night dives and can be reached by boat from Simon's Town.
 
 ---
-*Sources: [SA History Online — SS Clan Stuart](https://sahistory.org.za/article/ss-clan-stuart), [Wikivoyage — SS Clan Stuart](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/SS_Clan_Stuart), [Scuba Shack Cape Town — Clan Stuart](https://scubashack.co.za/2017/05/16/the-clan-stuart-1914/). Last updated 2026-07-23.*
+*Sources: [Wikivoyage: SS Clan Stuart](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/SS_Clan_Stuart), [South African History Online: SS Clan Stuart](https://sahistory.org.za/article/ss-clan-stuart), [Wikipedia: Shipwrecks of Cape Town](https://en.wikipedia.org/wiki/Shipwrecks_of_Cape_Town), [Scuba Shack Cape Town: Clan Stuart](https://scubashack.co.za/2017/05/16/the-clan-stuart-1914/). Last updated 2027-01-01.*

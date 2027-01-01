@@ -3,7 +3,7 @@ name: Smitswinkel Bay Wrecks
 lat: -34.25
 lng: 18.47
 difficulty: Advanced
-maxDepth: 38
+maxDepth: 36
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,51 +13,39 @@ addedBy: osm_import
 
 ## Smitswinkel Bay Wrecks
 
-Smitswinkel Bay Wrecks is a collection of five deliberately scuttled vessels in False Bay, forming one of southern Africa's most celebrated artificial reef dive sites, with wrecks spanning depths of 22–38 metres across 400 metres of sandy bay floor.
+Five vessels scuttled as artificial reefs lie close together on the sand of Smitswinkel Bay, forming one of the best-known boat dives in the Cape Town area.
 
 ## Overview
 
-Between 1972 and 1983, the South African Navy scuttled five vessels in Smitswinkel Bay to create an artificial reef — the most ambitious such project in South African diving history. The five wrecks are: the diamond dredger MV Rockeater (scuttled 15 December 1972, ~30m), the Loch-class frigates SAS Good Hope (18 June 1978, ~36m) and SAS Transvaal (3 August 1978, 34m), and the fishing trawlers MFV Princess Elizabeth (27 June 1983, 22m) and MFV Orotava (August 1983, 24m).
+The five wrecks are the frigates SAS Good Hope and SAS Transvaal, the trawlers Princess Elizabeth and Orotava (also spelled Oratava), and the former marine prospecting vessel Rockeater. They were sunk between 1972 and 1983. Depths run from about 22 to 36 metres, with one source noting some features at 40 metres.
 
-All five are densely colonised by soft corals, sea fans, sponges, and anemones, with rich fish life sheltering in the fractured superstructures. The wrecks are spread across roughly 400 metres of flat sandy bottom, and experienced navigators attempt the "Smits Swim" — visiting all five in a single no-decompression dive on exceptional visibility days. Visibility in the bay often surpasses inshore sites, reaching 10–20 metres on good days. The site is best dived in winter when southeast winds ease and the bay calms.
+The wrecks are large, easy to find and heavily encrusted. They are deteriorating: penetration is dangerous, with unstable structure, sharp edges and cables, and should not be attempted without wreck training and appropriate equipment. Seeing all five in one dive (the "Smits Swim") demands careful navigation and gas planning.
+
+Visibility is often better than at inshore sites: 6-10 metres is common and it occasionally exceeds 20 metres. Winter is usually the best season.
 
 ## Site Information
 
-- **Location**: Smitswinkel Bay, False Bay, near Miller's Point, Cape Town
+- **Location**: Smitswinkel Bay, False Bay, south of Miller's Point
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 38 meters
-- **Depth Range**: 22–38 meters across all five wrecks
-- **Water Temperature**: 10–18°C — drysuit or thick wetsuit recommended
-- **Best Time**: Winter (April–September) when SE winds relent
-
-## The Five Wrecks
-
-| Vessel | Type | Scuttled | Depth |
-|--------|------|----------|-------|
-| MV Rockeater | Diamond dredger (ex-US Army FS-168, 1944) | 15 Dec 1972 | ~30m |
-| SAS Good Hope | Loch-class frigate (ex-HMS Loch Boisdale) | 18 Jun 1978 | ~36m |
-| SAS Transvaal | Loch-class frigate (ex-HMS Loch Ard) | 3 Aug 1978 | 34m |
-| MFV Princess Elizabeth | Steel side trawler (built 1962) | 27 Jun 1983 | 22m |
-| MFV Orotava | Fishing trawler (built 1958) | Aug 1983 | 24m |
-
-*Note: sources conflict on SAS Transvaal's displacement — Wikivoyage rounds to 2,000 tonnes while Wikipedia gives 1,435–2,260 long tons depending on load condition. See the [SAS Transvaal Wreck](sas-transvaal-wreck.md) page for detail.*
+- **Maximum Depth**: 36 meters
+- **Depth Range**: About 22-36 meters
+- **Protection**: Marine Protected Area; permit required
 
 ## Marine Life
 
-The wrecks are heavily colonised by soft corals, sea fans, sponges, nudibranchs, starfish, and anemones. Dense fish populations shelter in the superstructures and between deck plates. Bring a torch to illuminate the colours properly — ambient light at depth in the bay does not reveal the full range of the invertebrate growth.
+Reported on these wrecks: soft corals, sponges, sea fans, anemones including walking anemones, starfish, feather stars, mauve sea cucumbers, nudibranchs including the gas flame nudibranch, pyjama sharks and dense fish life.
 
-## Entry and Exit
+## The Five Wrecks
 
-Boat access only. Operators depart from Miller's Point slipway (approximately 4 km) or Kalk Bay harbour. Divers descend on the anchor or mooring line. An SMB is essential for ascent due to boat traffic in the bay.
-
-## Tips
-
-- Nitrox is strongly recommended for extended bottom time at 30–38m
-- Plan dive order by starting at the deepest wreck (Good Hope or Transvaal) and working shallower
-- The "Smits Swim" (all five in one dive) requires strong navigation and careful air management
-- Always bring a torch — colours are dramatic but require light at depth
+| Vessel | Background | Scuttled | Depth |
+|--------|------------|----------|-------|
+| Rockeater | Built in New Orleans (sources say 1944 or 1945) for US military service, bought in 1964 for marine prospecting. Length given as 53.95 m or 65 m | 15 December 1972 | About 33-34 m |
+| SAS Good Hope | Loch-class frigate, laid down as HMS Loch Boisdale, launched 1944 | 18 June 1978 | About 36 m to the sand |
+| SAS Transvaal | Loch-class frigate, laid down as HMS Loch Ard, launched 1944 | 3 August 1978 | About 34 m to the sand |
+| Princess Elizabeth | Steel side trawler built 1961, about 42 m long | June or August 1983 (sources differ) | About 33-36 m to the sand |
+| Orotava | Trawler built 1958 | August 1983 | About 34 m to the sand |
 
 ---
-*Sources: [Wikivoyage — SAS Transvaal](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/SAS_Transvaal), [Wikivoyage — SAS Good Hope](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/SAS_Good_Hope), [Scuba Shack Cape Town — Smitswinkel Bay](https://scubashack.co.za/2017/05/16/smitswinkel-bay/), [Just Gotta Dive — Smitswinkel Bay](https://www.justgottadive.com/dive_resources/travel_articles/diving-wrecks-smitswinkel-bay-south-africas-amazing-artificial-reef), [Wikipedia — SAS Transvaal](https://en.wikipedia.org/wiki/SAS_Transvaal). Last updated 2026-07-23.*
+*Sources: [Wikivoyage: Cape Peninsula east coast sites](https://en.wikivoyage.org/wiki/Dive_sites_of_the_Cape_Peninsula_east_coast), [Wikipedia: Shipwrecks of Cape Town](https://en.wikipedia.org/wiki/Shipwrecks_of_Cape_Town), [Scuba Shack Cape Town: Smitswinkel Bay](https://scubashack.co.za/2017/05/16/smitswinkel-bay/), [Just Gotta Dive: wrecks of Smitswinkel Bay](https://www.justgottadive.com/dive_resources/travel_articles/diving-wrecks-smitswinkel-bay-south-africas-amazing-artificial-reef), [Wikivoyage: SAS Good Hope](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/SAS_Good_Hope), [Wikivoyage: SAS Transvaal](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/SAS_Transvaal). Last updated 2027-01-01.*

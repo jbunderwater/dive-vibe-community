@@ -13,15 +13,15 @@ addedBy: osm_import
 
 ## S.S. Chickasaw
 
-S.S. Chickasaw is a historic wreck dive in California Channel Islands, North America.
+The freighter Chickasaw grounded near South Point on Santa Rosa Island in 1962 and has since broken up into the surf line.
 
 ## Overview
 
-The S.S. Chickasaw is a 439-foot C-2-type steel-hulled cargo freighter (ex-USS *Thurston*) that grounded on the south side of Santa Rosa Island on February 7, 1962. Two independent wreck-diving sources — cawreckdivers.org and opendivesites.org — report that essentially nothing of the ship remains visible today: the hull "slowly fell into the sea, piece by piece" over the following four decades of surf exposure, leaving only a smokestack section visible on the beach and rocky reef underwater at 3–12 meters. Because of the exposed location and lack of substantial remaining structure, the site is rarely dived. What draws divers here now is less the wreck and more the shallow, kelp-covered reef itself, where large sheephead are a highlight.
+Chickasaw was a prominent hulk for many years, but the exposed site gradually destroyed it. Dive sources report that nothing of the ship now remains visible above water apart from a smokestack on the shore. Underwater the area is shallow rocky reef with plenty of kelp, and the site is rarely dived.
 
 ## Site Information
 
-- **Location**: California Channel Islands, North America
+- **Location**: California Channel Islands, North America (Santa Rosa Island, South Point)
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
@@ -29,27 +29,31 @@ The S.S. Chickasaw is a 439-foot C-2-type steel-hulled cargo freighter (ex-USS *
 
 ## Wreck History
 
-The Chickasaw was a 439-foot (134 m), 6,131-ton steel American-flag freighter built in New Jersey in 1942 as a C-2-type cargo transport. She served as the U.S. Navy transport USS Thurston in both the European and Pacific theaters of World War II before being sold to the Waterman Steamship Company of Mobile, Alabama in 1946, demilitarized, and renamed Chickasaw. On the evening of February 7, 1962, bound for Wilmington, California, from Yokohama, Japan, the Chickasaw encountered 8–10-foot seas, rain, and dense fog south of the northern Channel Islands. The vessel went hard aground on the south side of Santa Rosa Island, just west of South Point, between Cluster Point and South Point. Her cargo at the time included plywood, children's toys, dishes, optical supplies, and general merchandise valued at approximately $1.5 million. All aboard were rescued without loss of life by the U.S. Coast Guard. Sources differ on the exact count: NOAA gives "36 crew and passengers," while Islapedia and the Santa Barbara Independent report 46 crew plus four elderly tourists (50 total). Salvage efforts removed the most valuable cargo, along with brass, copper, wiring, and electric motors. By February 18, 1962, the vessel was officially abandoned. In May 1962, a Ventura scrap dealer was arrested by Santa Barbara County sheriff's deputies for stealing remaining electronics and navigational gear from the wreck.
+The ship was laid down on December 9, 1941, by the Federal Shipbuilding and Drydock Company at Kearny, New Jersey, as Delsantos and launched in April 1942. She served in World War II as the Navy transport USS Thurston (AP-77) and later became the Waterman Steamship Company freighter Chickasaw (sources date the sale to 1946 or 1948). Sources give her length as 439 or 459 feet (134-140 m); gross tonnage is given as 6,131.
+
+On February 7, 1962, sailing from Japan to Southern California in rain, fog and heavy seas, she went hard aground just west of South Point. Her cargo included plywood, toys, dishes and other general merchandise. There were no deaths, and those aboard were brought ashore by breeches buoy. NOAA counts 32 crew and four passengers; other sources give 46 crew and four passengers.
+
+Some cargo and fittings were salvaged, but efforts to pull the ship off failed. In May 1962 a Ventura scrap dealer was arrested for taking electronics and navigation gear from the wreck.
 
 ## Marine Life
 
-opendivesites.org and channelislandsdiveadventures.com both specifically credit this site with large sheephead, and opendivesites.org adds rockfish and kelp bass to the list — these are the only species confirmed at this specific location. A previous version of this description also named lingcod, garibaldi, cabezon, and "various wrasse," none of which are confirmed by any source consulted; they have been removed. The site is also noted as a good spearfishing spot on calm days, which is consistent with a healthy population of the confirmed reef fish species.
+Large sheephead are reported at the site.
 
 ## Dive Profile
 
-The site extends from the surf zone down to approximately 12 meters (40 ft) across a rocky, kelp-covered reef. Per cawreckdivers.org and opendivesites.org, essentially no identifiable wreck structure remains underwater — the vessel disintegrated into the surf zone piece by piece over four decades, and only a smokestack section is visible today, on shore rather than underwater. Divers visiting this site should expect a shallow rocky-reef dive with sparse or no wreckage, not a substantially intact shipwreck.
+Depths run from 10 to 40 feet (3-12 m) over rocky reef and kelp. Visibility is reported at 5-15 feet by one wreck-diving source.
 
 ## Entry and Exit
 
-Boat dive only. Santa Rosa Island lies approximately 34 miles southwest of Santa Barbara. Larger liveaboard vessels (M/V Truth, M/V Peace) are the practical access route. The south-facing coast around South Point is more sheltered from northwest swell than the island's west end, making it more frequently diveable — but the site can still be surgy.
+Boat dive only.
 
 ## Tips and Recommendations
 
-Chickasaw is best dived as a secondary site on a Santa Rosa liveaboard trip, in conjunction with the Aggi or Goldenhorn. Conditions on the south coast are often better than the north or west, but check forecasts carefully. Set expectations for a shallow rocky-reef dive rather than a substantial wreck — large sheephead are the standout fish encounter here, and this is a genuinely rarely-dived, out-of-the-way site.
+Expect a reef dive with little or no recognizable wreckage. Spearfishing is described as good on calm days; check current marine protected area boundaries and regulations first.
 
 ## Safety Considerations
 
-Water temperature at Santa Rosa Island is typically 10–16°C (50–61°F). A 7 mm wetsuit with hood and gloves is minimum; drysuit preferred in winter. The shallow, surf-zone, exposed location is a significant hazard, and the remote location requires diver self-sufficiency.
+High surf, surge and sharp wreckage are reported hazards at this unprotected location. The wreck is within Channel Islands National Park and Channel Islands National Marine Sanctuary. Do not remove or disturb anything.
 
 ---
-*Sources: [NOAA Channel Islands NMS - Shipwrecks](https://channelislands.noaa.gov/maritime/shipwrecks.html), [Islapedia - Chickasaw](https://www.islapedia.com/index.php?title=Chickasaw), [NPS - Channel Islands Shipwrecks](https://www.nps.gov/chis/learn/photosmultimedia/shipwreck.htm), [California Wreck Divers - Chickasaw](http://www.cawreckdivers.org/Wrecks/Chickasaw.htm), [Santa Barbara Independent - Channel Islands Shipwrecks](https://www.independent.com/2020/02/26/channel-island-shipwrecks-tell-stories-of-heroism-heartbreak-and-high-seas-scalawaggery/), [OpenDiveSites.org - Santa Rosa Island](https://opendivesites.org/Santa_Rosa_Island). Last updated 2026-07-23.*
+*Sources: [NOAA Channel Islands NMS - Shipwrecks](https://channelislands.noaa.gov/maritime/shipwrecks.html), [California Wreck Divers - Chickasaw](https://cawreckdivers.org/Wrecks/Chickasaw.htm), [Wikipedia - USS Thurston (AP-77)](https://en.wikipedia.org/wiki/USS_Thurston_(AP-77)), [Santa Barbara Independent - Channel Island Shipwrecks](https://www.independent.com/2020/02/26/channel-island-shipwrecks-tell-stories-of-heroism-heartbreak-and-high-seas-scalawaggery/), [Channel Islands Dive Adventures](https://channelislandsdiveadventures.com/california-channel-islands-diving/northern-channel-islands/), [OpenDiveSites - Santa Rosa Island](https://opendivesites.org/Santa_Rosa_Island), [U.S. Navy Salvage Report, Ex-Tortuga](https://www.governmentattic.org/2docs/SUPSALV-Report_Ex-Tortuga_1989.pdf). Last updated 2027-01-01.*

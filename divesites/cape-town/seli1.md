@@ -3,8 +3,8 @@ name: SELI1
 lat: -33.8246505
 lng: 18.4710634
 difficulty: Advanced
-maxDepth: 20
-entryType: boat
+maxDepth: 10
+entryType: both
 siteType: wreck
 ref: null
 osmId: 1594626525
@@ -13,29 +13,27 @@ addedBy: osm_import
 
 ## SELI1
 
-SELI1 is a modern wreck in Table Bay off Bloubergstrand — a Panamanian-flagged bulk carrier (Turkish ownership) that grounded on 8 September 2009 after engine failure, whose demolished remains lie scattered on sand to 20 metres and now function as an artificial reef.
+The Seli 1 was a bulk carrier that ran aground off Bloubergstrand in September 2009; broken wreckage remains on a shallow sandy bottom.
 
 ## Overview
 
-The MV Seli 1 was a Panamanian-flagged bulk carrier of 30,500 DWT, 176 metres long and 26 metres beam, built in 1980. On 8 September 2009, en route carrying approximately 30,000 tons of coal, 660 tons of heavy fuel oil, and 60 tons of diesel, she suffered engine failure and a snapped anchor chain in strong westerly conditions and grounded off Bloubergstrand in Table Bay.
+Seli 1, a Panamanian-registered, Turkish-operated bulk carrier of about 30,500 DWT, was carrying coal to Gibraltar when engine failure and a parted anchor chain in strong westerly winds led to her grounding off Bloubergstrand in early September 2009. Reported lengths range from 171 to 178 metres. Fuel oil and much of the cargo were recovered, salvors accidentally set the superstructure alight in 2010, the hull broke up in storms, and further dismantling followed, including controlled blasting in 2013 that released oil.
 
-The vessel was declared a total loss. Fuel removal took several weeks. In June 2010, the bridge and crew quarters were deliberately demolished with oxy-acetylene cutting torches. Continued storm damage and an oil slick in August 2012 prompted the Department of Transport to authorise a R40 million removal operation; wreckage was cut and dispersed on the seabed, and the operation was completed by March 2013. A hazard marker buoy was installed in 2015. An unintended consequence of the wreck's position was the creation of a sand bank that generates surfable waves at Dolphin Beach, which became a popular surf spot.
-
-The submerged wreckage lies on sand at up to 20 metres. The dispersed debris field, encrusting invertebrate growth, and associated fish life make it a functioning artificial reef, though the site lacks the structural drama of intact wrecks such as the Smitswinkel Bay frigates.
+The wreck lies about 500 metres off the beach, roughly parallel to the shore, in a maximum of about 10 metres, with the stern reported awash at low tide. The hull plating has largely collapsed outwards into a debris field around 200 metres long, with deep scour and sand cover in places. Swell causes strong surge among sharp metal. A marker buoy was placed on the shallowest point in 2015.
 
 ## Site Information
 
-- **Location**: Bloubergstrand, Table Bay, Cape Town
-- **Entry Type**: Boat dive
+- **Location**: Off Bloubergstrand, Table Bay
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 20 meters
-- **Water Temperature**: 12–18°C (Table Bay, warmer than Atlantic side)
-- **Navigation Hazard**: Marker buoy marks shallowest point of wreck; approach with caution
+- **Maximum Depth**: 10 meters
+- **Conditions**: Best in calm seas or easterly winds with little westerly swell
+- **Permit**: Not within a Marine Protected Area
 
 ## Marine Life
 
-The wreckage now supports an encrusting invertebrate community and associated fish life typical of artificial reef substrates in Table Bay. No site-specific species reports were found for this wreck beyond general reef fish and invertebrate communities.
+No site-specific marine life reports were found. The regional Table Bay fauna applies.
 
 ---
-*Sources: [Wikipedia — Seli 1](https://en.wikipedia.org/wiki/Seli_1), [IOL — Seli 1 Shipwreck Removal](https://infrastructurenews.co.za/2012/09/10/seli-1-shipwreck-to-be-removed/), [Learn to Dive Today — Seli 1](http://www.learntodivetoday.co.za/blog/2010/12/08/seli-1/). Last updated 2026-07-23.*
+*Sources: [Wikipedia: Seli 1](https://en.wikipedia.org/wiki/Seli_1), [Wikivoyage: MV Seli 1](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/MV_Seli_1), [Stellenbosch University: impact of the Seli One wreck](https://scholar.sun.ac.za/items/04299afc-5376-4102-9ec9-f5c6d461add1), [IOL: controlled blasts cause Seli 1 spill](https://iol.co.za/news/south-africa/western-cape/2013-05-29-controlled-blasts-cause-seli-1-spill/), [Learn to Dive Today: Seli 1](http://www.learntodivetoday.co.za/blog/2010/12/08/seli-1/). Last updated 2027-01-01.*

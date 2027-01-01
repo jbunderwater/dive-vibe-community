@@ -2,8 +2,8 @@
 name: Shotan Maru
 lat: 7.362167
 lng: 151.917972
-difficulty: Intermediate
-maxDepth: 40
+difficulty: Advanced
+maxDepth: 50
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,53 +13,55 @@ addedBy: osm_import
 
 # Shotan Maru
 
-A 1,999-ton Standard Type 1D wartime freighter sitting upright with a slight list -- under-dived but worthwhile for those wanting to explore beyond Chuuk's marquee wrecks.
+A small, deep wartime freighter east of Eten Island with trucks, a large compressor and a stern gun.
 
 ## Overview
 
-The Shotan Maru was a 1,999-ton vessel of the Standard Type 1D class, a standardized wartime freighter design (approximately 87 meters long) built in 1942 to meet Japan's urgent need for cargo tonnage as the Pacific War consumed merchant shipping. She sank when a bomb hit the aft hold during the American attacks on Truk Lagoon and now rests upright on the lagoon floor with a slight list to port. The hold depths range from approximately 36 meters at the shallowest structure to 45--53 meters at the hold bottoms, with the maximum depth around 53 meters.
+The Shotan Maru (also recorded as Matsutan or Matsutani Maru) was a Standard 1D wartime freighter of 1,999 tons and about 87 meters. Sources give her build year as 1942 or 1943.
 
-The Shotan Maru is one of Chuuk's under-dived wrecks. She lacks the famous cargo of the San Francisco Maru or the aircraft parts of the Fujikawa Maru, but she offers a worthwhile dive for those wanting to move beyond the marquee sites. The bow sits at approximately 40 meters, the bridge at about 37 meters, and the hold bottoms at 47 to 49 meters. Her compact size -- typical of the Type 1D standard design -- means the entire wreck can be explored on a single dive.
+A bomb sank her during Operation Hailstone in February 1944. Accounts differ on the date (17 or 18 February) and on whether the hit was amidships or in an after hold. Several sources report that she was under way at the time, and McFadyen notes that both anchors are still in place at the bow.
+
+The wreck sits upright with a slight list to port, not far from the San Francisco Maru.
 
 ## Site Information
 
 - **Location**: Chuuk Lagoon, Chuuk State, Micronesia
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
-- **Difficulty Level**: Intermediate
-- **Maximum Depth**: 40 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Difficulty Level**: Advanced
+- **Maximum Depth**: 50 meters
+- **Typical Visibility**: Often 30 meters or more
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Shotan Maru. Chuuk Lagoon's regional reef fauna -- fish species and coral growth reported across the lagoon's wrecks generally -- likely applies here as well, but no site-specific marine life reports were found.
+Pacific Wrecks reports little marine growth on the wreck. No site-specific species reports were found.
 
 ## Dive Profile
 
-The bridge at approximately 37 meters provides the shallowest superstructure and a natural starting point. From the bridge, divers can move forward to the bow at 40 meters or aft to explore the holds. The hold bottoms at 47 to 49 meters represent the deeper reaches of the dive. The upright position with only a slight list to port makes the layout intuitive and interior navigation relatively straightforward compared to the severely listed wrecks elsewhere in the lagoon. The compact size of the Type 1D design means the entire vessel can be covered efficiently. Plan deepest excursions first and work progressively shallower.
+The bridge is at about 36 to 37 meters, the bow about 40 meters and the hold bottoms 47 to 49 meters. Reported maximum depth is 50 to 53 meters.
+
+- **Hold 1**: remains of trucks, shells and bottles.
+- **Hold 2**: a large wheeled compressor, a diesel engine, shells, cement bags and drums.
+- **Superstructure**: partly collapsed, with fallen anti-aircraft guns, a galley and the engine room.
+- **After section**: heavily bomb-damaged, with a gun on the stern.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators. The Shotan Maru is not commonly requested, so arrange the dive in advance with your operator. Entry is by giant stride. Descend along the mooring line to the wreck. The upright position makes the wreck easy to orient to on arrival. Surface at the mooring line or deploy an SMB. Lagoon conditions are generally calm.
+Access is by boat. Boats anchor in the bridge area.
 
 ## Tips and Recommendations
 
-- Request this wreck for a change of pace from the heavily dived marquee wrecks -- it offers a quieter, more personal experience
-- The near-upright position makes navigation easy and the compact design means nothing is far away
-- The bridge at 37 meters is the most accessible feature and a good focus for a first dive on this wreck
-- Nitrox or trimix is recommended given the hold bottoms at 47-49 meters
-- Carry primary and backup torches for engine room and hold exploration
-- Consider combining with a shallower second dive on one of the aircraft wrecks or the Gosei Maru
+- Ask your operator in advance, as the wreck is not dived often
+- The funnel rises to about 33 meters and gives a route back towards the anchor line in good visibility
+- Carry primary and backup torches
 
 ## Safety Considerations
 
-The Shotan Maru is a war grave -- removing any artifacts is strictly illegal under Chuuk State law. While rated as Intermediate difficulty, the hold bottoms at 47-49 meters and maximum depth of 50 meters mean that the deepest portions of the wreck are in technical diving territory where mandatory decompression may be required. The bridge and upper structure at 37-40 meters are more accessible but still demand careful gas planning. The near-upright position reduces disorientation risk compared to wrecks with extreme lists, but standard wreck penetration precautions still apply: wreck training, redundant lights, and a clear exit plan for any overhead environments. Maintain proper trim and buoyancy to avoid silt disturbance in enclosed spaces.
+The whole dive is deep and involves decompression. The collapsed bridge levels are cluttered with wires and are best avoided, and any penetration requires wreck training. The holds contain shells. The wreck is a war grave.
 
 ## Photography
 
-The Shotan Maru offers the opportunity for wreck photography without other dive groups in the frame -- a genuine advantage for clean compositions. The near-upright position provides conventional wreck perspectives that are easy to compose. The bridge at 37 meters and the bow at 40 meters provide accessible exterior subjects. Interior shots of the holds and engine room require powerful strobes at these depths. The wreck's compact size means a single wide-angle lens can serve for the entire dive. The absence of spectacularly famous cargo means photographic interest lies more in the wreck's structure, coral growth, and overall atmosphere.
+The compressor, trucks, funnel and stern gun are the main subjects.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Shotan Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=243), [Dive3D - Shotan Maru](https://dive3d.eu/models/chuuk-lagoon-truk/shotan-maru/), [trukwreckdiving.com - Shotan Maru](http://trukwreckdiving.com/index.php/wreck-site-map/21-30/30-shotan-maru). Last updated 2026-07-26.*
+*Sources: [Michael McFadyen - Shotan Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=243), [Pacific Wrecks - Shotan Maru](https://pacificwrecks.com/ship/maru/shotan.html), [Dive3D - Shotan Maru](https://dive3d.eu/models/chuuk-lagoon-truk/shotan-maru/), [The Technical Diver - Chuuk Lagoon](https://thetechnicaldiver.com/chuuk-lagoon/), [Dirty Dozen Expeditions - Truk Lagoon Wrecks](https://thedirtydozenexpeditions.com/truk-lagoon-wrecks). Last updated 2027-01-01.*

@@ -13,54 +13,49 @@ addedBy: osm_import
 
 # Fujikawa Maru
 
-The crown jewel of Chuuk Lagoon -- a 133-meter refrigerated cargo vessel sitting upright on sand, her holds containing nine disassembled WWII aircraft and her superstructure draped in 80 years of coral growth.
+A 133-meter aircraft ferry sitting upright off Eten Island, with disassembled fighters in her forward hold and soft corals across her structure.
 
 ## Overview
 
-The Fujikawa Maru was a 133-meter (437 ft), 6,938-ton refrigerated cargo vessel built in 1938 by Mitsubishi Zosensho in Nagasaki for Toyo Kaiun Kisen Kaisha. Requisitioned by the Imperial Japanese Navy, she was reclassified as an auxiliary armed aircraft transport and ferry. She was already damaged before Operation Hailstone -- torpedoed by USS Permit in September 1943 and again hit by aircraft from USS Yorktown in December 1943. Anchored at Truk Lagoon for repairs, she was struck repeatedly by U.S. bombers and torpedo planes on February 17--18, 1944, finally sinking upright onto a sandy bottom at 33 meters in the early hours of February 18. She remains today the single most popular wreck dive in Chuuk Lagoon.
+Fujikawa Maru was a 6,938-ton refrigerated cargo ship built by Mitsubishi in Nagasaki, launched in April 1938 and completed that July. The Imperial Japanese Navy used her as an armed aircraft ferry. Her length is given as about 132-133 meters (437 ft).
 
-The wreck is remarkably intact. Her bow gun still points skyward, the bridge structure is accessible, and the masts and king posts rise to within 6 meters of the surface, covered in spectacular hard and soft coral growth. The forward holds are the main attraction, containing nine disassembled Mitsubishi fighter aircraft: eight A6M Zero fighters and one A5M Claude -- the sole known surviving example of the A5M type. Parts include wings, fuselages, propeller blades, wheels, and cockpit sections. The midships and aft holds contain additional war cargo including ammunition, machine parts, and supplies.
+The US submarine Permit torpedoed her in September 1943, and aircraft from USS Yorktown caused further damage that December. She was at Truk when US carrier aircraft attacked her repeatedly on 17-18 February 1944 during Operation Hailstone, and she sank upright.
+
+The forward hold contains at least nine disassembled Mitsubishi fighters, reported as eight A6M Zeros and one A5M "Claude". The second hold holds a Zero cockpit with dials and switches, plus ammunition. The bow carries a 6-inch gun made by the Elswick Ordnance Company and dated 1899. The engine room retains gauges, instruments, tools and an air compressor nicknamed "R2D2". In the superstructure are the pilothouse, baths, staterooms and galley, with bottles, plates, gas masks, boots and brass lamps.
 
 ## Site Information
 
-- **Location**: Chuuk Lagoon, Chuuk State, Micronesia
+- **Location**: Chuuk Lagoon, Chuuk State, Micronesia, close to Eten Island
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 33 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
 
 ## Marine Life
 
-The Fujikawa Maru is adorned with corals and sponges after eight decades of colonization, per SS Thorfinn's account of the wreck. The same source notes that schools of fish move through the ship's corridors, and that barracuda and reef sharks patrol the wreck's perimeter -- this is the only site-specific marine life confirmation found for the Fujikawa Maru during this QA pass. Beyond these confirmed sightings, Chuuk Lagoon's regional reef fauna -- additional fish species, sharks, and turtles reported across the lagoon's wrecks generally -- likely applies here as well, but no further site-specific reports were found.
+Pink and white soft corals and sponges cover the wreck. Reported fish include schools of tuna and reef fish, angelfish, butterflyfish and a large barracuda that often stays by the bow gun. Reef sharks and turtles are also reported, and a large anemone on the wreck hosts pink anemonefish.
 
 ## Dive Profile
 
-Most dives begin at the permanent mooring line attached near the bow. Descend along the line to the foredeck at approximately 18 meters (the main deck level). The bow gun is immediately forward -- an iconic photo stop. Move aft to Hold No. 1 and No. 2, where the aircraft parts are stacked in the lower levels. Hold 2 contains a Zero cockpit still fitted with instruments. The holds are large and well-lit from above, making them accessible to divers with a guide, though formal wreck penetration training is strongly recommended.
-
-Continue aft along the deck past the bridge superstructure, which can be entered at multiple levels. The engine room is accessible but dark and silty -- for experienced wreck divers only. The aft holds contain additional cargo. On the return, ascend the masts for the coral garden at 6-9 meters, which serves as an excellent extended safety stop. Bottom time at 33 meters is limited, so most divers spend the deeper portion in the forward holds and the remaining time on the shallower superstructure.
+The shallowest structure is at about 9 meters and the main deck at about 18 meters. Reported seabed depth varies from about 30 to 37 meters. A common plan is to visit the forward holds and bow gun first, then work up through the superstructure.
 
 ## Entry and Exit
 
-Access is by dive boat from Blue Lagoon Resort or other Weno-based operators, with a 20-30 minute ride depending on departure point. A permanent mooring buoy marks the site. Entry is by giant stride. Descend along the mooring line directly to the wreck. Surface at the mooring line or deploy an SMB if current has carried you off the wreck. The sheltered lagoon location means surface conditions are typically calm.
+Boat dive, arranged through a Chuuk dive operator or liveaboard.
 
 ## Tips and Recommendations
 
-- Dedicate at least two dives to this wreck -- one focused on the forward holds and Zero parts, another on the superstructure, engine room, and coral-covered masts
-- Carry a primary torch and backup light for hold exploration; the Zero fighter parts are in the lower holds where ambient light is limited
-- Visit the mast coral garden during your safety stop -- it is one of the most photographed features in all of Chuuk
-- Plan your deepest penetration first while air supply is full, then work shallower as the dive progresses
-- Nitrox (EANx32) significantly extends bottom time at the 15-18 meter deck level and is available from most operators
+- Plan more than one dive: one for the holds and one for the superstructure and engine room
+- Carry a torch for the holds and engine room
+- Use the shallower structure for the later part of the dive
 
 ## Safety Considerations
 
-The Fujikawa Maru is a war grave -- removing any artifacts is strictly illegal under Chuuk State law and carries severe penalties. The holds contain live ordnance including ammunition and shells; do not touch or disturb any cargo. Silt accumulation inside the holds and engine room can reduce visibility to zero with careless fin kicks -- maintain proper trim and buoyancy at all times. Overhead environments within the superstructure and engine room require wreck penetration training, a continuous guideline or clear exit plan, and redundant lights. The maximum depth of 33 meters limits bottom time on air; plan gas management carefully and always maintain adequate reserves for ascent and a 3-5 minute safety stop.
+This is a wartime wreck and grave site. Do not touch, move or remove anything. The holds contain ammunition. Any penetration requires wreck training, redundant lights and a planned exit; interiors are overhead environments where silt can remove visibility.
 
 ## Photography
 
-The Fujikawa Maru offers world-class wreck photography at every level. Wide-angle shots of the bow gun silhouetted against blue water are iconic Chuuk images. The Zero fighter parts in the forward holds reward careful lighting with strobes or video lights -- the wing sections and engine cowlings are instantly recognizable. The coral-encrusted masts and king posts in shallow water provide spectacular wide-angle compositions with natural light. Macro subjects include coral polyps on railings and the encrusted hull surfaces generally, though no specific macro species have been confirmed for this wreck by independent sources. The relatively good visibility and calm conditions inside the lagoon make this one of the more forgiving wreck photography sites in Chuuk.
+Subjects include the bow gun, the aircraft parts in the holds, the engine room fittings and the soft corals on the upper structure.
 
 ---
-*Sources: [Wikipedia - Fujikawa Maru](https://en.wikipedia.org/wiki/Fujikawa_Maru), [Master Liveaboards - Fujikawa Maru](https://masterliveaboards.com/fujikawa-maru-truk-wreck/), [SS Thorfinn - Fujikawa Maru](https://thorfinn.net/ghosts-of-the-past-the-haunting-beauty-of-the-fujikawa-maru/), [Pacific Wrecks - A5M4 Claude (Fujikawa Maru)](https://pacificwrecks.com/aircraft/a5m4/fujikawa.html), [Dirty Dozen Expeditions - Wrecks Above 40m](https://thedirtydozenexpeditions.com/wrecks-40m). Last updated 2026-07-26.*
+*Sources: [Wikipedia](https://en.wikipedia.org/wiki/Fujikawa_Maru), [Master Liveaboards](https://masterliveaboards.com/fujikawa-maru-truk-wreck/), [SS Thorfinn](https://thorfinn.net/ghosts-of-the-past-the-haunting-beauty-of-the-fujikawa-maru/), [Pacific Wrecks](https://img.pacificwrecks.com/ship/maru/fujikawa.html), [Dive The World](https://www.dive-the-world.com/diving-sites-chuuk.php), [Dirty Dozen Expeditions - Wrecks Above 40m](https://thedirtydozenexpeditions.com/wrecks-40m), [DAN](https://dan.org/?p=62483). Last updated 2027-01-01.*

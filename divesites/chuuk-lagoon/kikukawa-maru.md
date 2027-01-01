@@ -3,7 +3,7 @@ name: Kikukawa Maru
 lat: 7.35736
 lng: 151.91197
 difficulty: Advanced
-maxDepth: 40
+maxDepth: 37
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,13 +13,15 @@ addedBy: osm_import
 
 # Kikukawa Maru
 
-A 3,833-ton cargo vessel that sank months before Operation Hailstone, lying nearly upside down with holds packed with aircraft parts -- one of Chuuk's most underrated and rarely visited wrecks.
+A cargo ship destroyed by fire and explosion months before Operation Hailstone, lying mostly upside down with aircraft parts in her forward holds.
 
 ## Overview
 
-The Kikukawa Maru was a 3,833-ton cargo vessel that met a different fate from most of Chuuk's ghost fleet. She sank on October 7, 1943, following an ammunition explosion -- more than four months before Operation Hailstone devastated the anchorage in February 1944. The explosion destroyed the rear third of the vessel, and she now lies approximately three-quarters upside down on the lagoon floor at around 40 meters.
+The Kikukawa Maru was a cargo-passenger ship built by Kawasaki at Kobe and launched in December 1938. She was 3,833 tons and about 108 meters long.
 
-Despite the damage to her stern, the Kikukawa Maru's holds contain a remarkable collection of aircraft parts. Radial engines, hundreds of propeller blades, propeller spinners, seaplane floats, and 200-litre drums fill the cargo spaces. The wreck is rarely visited -- she sits in the shadow of more famous neighbors -- but those who make the dive consistently rate her as underrated and well worth the effort. Human remains are present on the wreck, demanding appropriate respect from visiting divers.
+Unlike most of the lagoon's wrecks, she was not lost in Operation Hailstone. On 7 October 1943 a fire broke out while she was at anchor with a cargo including ammunition and fuel. The resulting explosion destroyed her after part and also sank the firefighting vessel Ojima alongside. Pacific Wrecks records the loss of five crew and 39 passengers.
+
+The forward part lies on a sloping bottom, about three quarters upside down. Accounts differ on how much of the ship survives, from about the front half or less to about two thirds.
 
 ## Site Information
 
@@ -27,39 +29,38 @@ Despite the damage to her stern, the Kikukawa Maru's holds contain a remarkable 
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 40 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Maximum Depth**: 37 meters
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Kikukawa Maru. Chuuk Lagoon's regional reef fauna -- fish species and coral growth reported across the lagoon's wrecks generally -- likely applies here as well, but no site-specific marine life reports were found.
+No site-specific marine life reports were found.
 
 ## Dive Profile
 
-The near-inverted orientation of the Kikukawa Maru makes for a disorienting but fascinating dive. The destroyed rear third presents a debris field, while the forward and midships sections retain their hold structure despite the extreme roll. The aircraft parts in the holds are the primary attraction -- radial engines, hundreds of propeller blades, propeller spinners, and seaplane floats are all identifiable. The 200-litre drums are stacked throughout the cargo spaces. At approximately 40 meters, bottom time is limited but sufficient for a focused exploration of the main cargo areas. The nearly inverted position means accessing the holds requires navigating through openings that are now oriented differently from their original configuration.
+Sources put the depth at about 36 to 37 meters.
+
+- **Hold 2**: radial aircraft engines, many propeller blades and spinners, aircraft bodies, drums and bottles, with coal spilling in from the neighbouring hold.
+- **Hold 1**: reached from Hold 2, with more aircraft parts, what appears to be a motorcycle with sidecar, aircraft wheels and seaplane floats.
+- **Debris**: aircraft parts and a truck are scattered on the bottom.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators. The Kikukawa Maru is rarely requested by visiting divers, so advance arrangement with your operator is recommended. Entry is by giant stride. Descend along the mooring line to the wreck. Deploy an SMB for ascent if you drift from the mooring. Surface conditions inside the lagoon are typically calm.
+Access is by boat. The inverted hull gives an anchor little to hold, so finding and mooring on the wreck can take more than one attempt.
 
 ## Tips and Recommendations
 
-- Request this wreck specifically -- it is consistently described as underrated and well worth diving
-- The aircraft parts in the holds are exceptional; hundreds of propeller blades and multiple radial engines create a remarkable collection
-- The near-inverted position requires mental spatial adjustment -- brief yourself thoroughly on the wreck's orientation before descending
-- Carry primary and backup torches; the inverted orientation means much of the interior receives limited ambient light
-- Nitrox is recommended to extend bottom time at 40 meters
-- Be aware that human remains are present on the wreck -- conduct yourself with appropriate dignity and respect
+- Ask your operator in advance, as the wreck is rarely dived
+- Brief carefully on the orientation before descending
+- Carry primary and backup torches
+- Ascending via the highest part of the hull helps limit decompression
 
 ## Safety Considerations
 
-The Kikukawa Maru is a war grave containing human remains -- removing any artifacts is strictly illegal under Chuuk State law, and divers should treat the site with solemn respect. The near-inverted orientation (approximately three-quarters upside down) makes interior navigation disorienting and increases the risk of becoming lost in enclosed spaces. Do not enter hold or interior spaces without wreck penetration training, redundant lights, and a clear exit plan. The destroyed rear third presents loose debris and structural instability -- approach with caution. At approximately 40 meters, mandatory decompression may be required on longer profiles. The wreck sank from an ammunition explosion -- unexploded ordnance may be present.
+The inverted position is disorienting, and entering the holds requires overhead-environment training. Human bones are present in Hold 1 and should not be disturbed. The ship carried ammunition, so treat all debris as potentially live. The wreck is a war grave.
 
 ## Photography
 
-The Kikukawa Maru's aircraft cargo provides exceptional photographic subjects. The hundreds of propeller blades stacked in the holds create striking repetitive patterns, and individual radial engines are instantly recognizable subjects. The seaplane floats and propeller spinners add variety to the cargo portfolio. The near-inverted orientation creates unusual visual perspectives that differ from other Chuuk wrecks. Powerful strobes are essential at 40 meters to restore color and illuminate the interior spaces. The lack of other dive groups means clean compositions without interference.
+The aircraft engines and stacked propeller blades in Hold 2 are the main subjects.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Kikukawa Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=825), [Scuba Diving Earth - Truk Lagoon Deep Wrecks](https://www.scubadivingearth.com/truk-lagoon-deep-wrecks-the-chuuk-wrecks-for-the-tech-divers/), [Dirty Dozen Expeditions - Truk Lagoon Wrecks below 40m](https://thedirtydozenexpeditions.com/truk-lagoon-wrecks). Exact tonnage, precise sinking circumstances, and full cargo manifest not confirmed to 2-source standard; the Oct 7, 1943 sinking from ammunition explosion is from McFadyen (single source). Last updated 2026-07-26.*
+*Sources: [Michael McFadyen - Kikukawa Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=825), [Pacific Wrecks - Kikukawa Maru](https://pacificwrecks.com/ship/maru/kikukawa.html), [The Technical Diver - Chuuk Lagoon](https://thetechnicaldiver.com/chuuk-lagoon/). Last updated 2027-01-01.*

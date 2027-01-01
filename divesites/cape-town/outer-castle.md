@@ -3,7 +3,7 @@ name: Outer Castle
 lat: -34.21
 lng: 18.458
 difficulty: Intermediate
-maxDepth: 22
+maxDepth: 25
 entryType: boat
 siteType: reef
 ref: null
@@ -13,26 +13,27 @@ addedBy: osm_import
 
 ## Outer Castle
 
-Outer Castle (also known as Castle Blinder) is a rocky reef structure off the Cape Peninsula in False Bay, featuring large boulders and swim-throughs dropping to around 22 metres, with kelp-draped rocks that break the surface at low tide and visiting Cape fur seals.
+Outer Castle, also called Castle Blinder, is an offshore granite reef off Castle Rocks with a large swim-through under its main boulder.
 
 ## Overview
 
-Outer Castle is a granite boulder reef structure off the Cape Peninsula, also referred to as Castle Blinder. Large rocky outcrops rise to break the surface at low tide and descend to sand at approximately 22 metres, with the characteristic Cape kelp forest colonising the boulders throughout. The site features swim-throughs between the large boulders and significant invertebrate cover — red bait (ascidians), false corals, feather stars, and sea cucumbers coat the rock surfaces. Cape fur seals visit from nearby colonies and are regularly encountered in and around the kelp canopy.
+Outer Castle is the northern part of the Pie Rock reefs, about 600 metres east of Castle Rocks. The blinder is a large submerged rock that causes breaking seas in swell; sources describe its top as less than 3 metres down or breaking the surface at low tide.
 
-Water temperatures sit between 10–16°C year-round under Benguela influence, so a drysuit or thick wetsuit is essential.
+The main feature is a huge granite boulder resting on a rock base with a swim-through gap underneath. A small air-trap overhang sits at about 9 metres: do not breathe the trapped air, which may be low in oxygen. Surrounding pinnacles, boulders and sand-bottomed gullies extend the dive. Sources give maximum depths from about 21 to 33 metres, with about 25 metres on the sand to the east and typical dive depths of 15-18 metres.
 
 ## Site Information
 
-- **Location**: False Bay, Cape Peninsula, Cape Town
+- **Location**: Off Castle Rocks, False Bay
 - **Entry Type**: Boat dive
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 22 meters
-- **Water Temperature**: 10–16°C — 7mm wetsuit or drysuit required
+- **Maximum Depth**: 25 meters
+- **Typical Depth**: About 15-18 meters
+- **Protection**: Castle Rocks restricted (no-take) zone; permit required
 
 ## Marine Life
 
-Red bait (ascidians), false corals, feather stars, sea cucumbers, shoaling fish, Cape fur seals, and kelp-associated invertebrates are documented at this site.
+Reported at this site: red bait and some kelp on top of the rock, false corals, feather stars, colonial ascidians, red sea cucumbers, colonial hydroids, klipfish, puffadder shyshark, gully sharks, large rays, yellowtail, John Brown, stumpnose, fransmadam and zebra. Seals have been photographed on the adjoining Pie Rock reefs.
 
 ---
-*Sources: [Wikivoyage — Cape Peninsula Dive Sites](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Dive_sites), [Apnea Addicts — Cape Town Dive Sites](https://www.aaddicts.co.za/snorkeling/dive-sites-in-cape-town/), [Scuba Shack Cape Town](https://scubashack.co.za/category/dive-sites/). Last updated 2026-07-23.*
+*Sources: [Wikivoyage: Pie Rock and Outer Castle reefs](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Outer_Castle), [Scuba Shack Cape Town: Outer Castle](https://scubashack.co.za/2017/05/16/outer-castle/), [ScubaDive.co.za: Dive Cape Town](https://www.scubadive.co.za/dive-cape-town.php). Last updated 2027-01-01.*

@@ -13,51 +13,37 @@ addedBy: osm_import
 
 ## Balboa Wreck
 
-A steel cargo freighter sunk by the catastrophic 1932 hurricane and subsequently dynamited in 1957, its coral-encrusted debris field now harboring tarpon and tropical fish off George Town harbor.
+A freighter wrecked at George Town in the 1932 hurricane and later dynamited, now a shallow debris field in the harbour.
 
 ## Overview
 
-The Balboa was a steel cargo ship carrying lumber from Texas to Jamaica when she stopped in Grand Cayman for repairs and was battered and sunk during the catastrophic November 1932 hurricane. Sources describe the vessel as approximately 375 feet and 1,389 gross tons. The hull was subsequently dynamited in 1957 to reduce the threat to navigation. Her scattered remains now lie off the west coast of George Town in approximately 7.6–12 meters (25–40 feet) of water — a true debris-field wreck where most of the ship's structure is no longer intact. The shattered hull plates and remnants have become encrusted with coral over the decades, and large sections of her distinctive three-bladed propellers remain visible and are confirmed by multiple dive operator accounts. Access increasingly requires clearance coordination due to the site's location in or near the cruise ship transfer channel. The Balboa is noted as an excellent night dive site.
+The Balboa was a steel freighter, reported as 375 feet (114 m) long, that had stopped at Grand Cayman for repairs when the hurricane of 1932 wrecked her. Accounts describe her as a Jamaican ship carrying lumber from Texas to Jamaica. The hulk was dynamited in 1957 because it was a hazard to navigation.
+
+The wreckage lies scattered at about 25–40 feet (8–12 m) among small reefs. The stern section and three-bladed propellers are described as features to look for.
 
 ## Site Information
 
-- **Location**: Off George Town harbor, West Bay, Grand Cayman
+- **Location**: George Town harbour, Grand Cayman
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 12 meters
-- **Typical Visibility**: 15–30 meters (50–100 feet)
-- **Current**: Light to moderate
-- **Water Temperature**: 26–29°C (79–84°F)
-- **Best Time**: Year-round (permit required)
 
 ## Marine Life
 
-Large tarpon are specifically documented at the Balboa site by multiple sources. Colorful sponges and coral growth on the debris are confirmed. The site's scattered nature and night dive popularity suggest octopus and lobster in crevices, though these are not specifically confirmed in reviewed sources as Balboa-specific sightings. Reef fish including grunt, snapper, and tropical species are generally documented throughout the George Town area reef. The three-bladed propellers are a confirmed, still-visible signature feature of the site per multiple independent dive operator accounts.
+The wreckage is reported to hold corals and a variety of fish. No site-specific species reports were found; the destination's regional fauna applies.
 
 ## Dive Profile
 
-The wide scatter of debris allows exploration across a large area at consistent shallow depth (7.6–12 meters). Begin with the most identifiable structural elements and work across the debris field. The shallow, flat profile allows very extended bottom time. This is cited as one of Grand Cayman's better night dive options — many structures and crevices are easier to explore in the focused beam of a torch.
+Explore the scattered sections at a shallow, fairly even depth. It is a well-known night dive.
 
 ## Entry and Exit
 
-Boat dive with advance coordination required — call Port Security at (345) 914-3700 before diving, as the site sits in the cruise ship transfer channel. Giant stride entry. Operators familiar with the site manage the required clearances. SMB deployment on ascent is essential given the harbor traffic.
-
-## Tips and Recommendations
-
-- Always pre-arrange Port Security clearance before attempting this dive — do not assume access is available
-- The large tarpon are a highlight not to be missed
-- The Balboa is specifically recommended as a night dive by local operators
-- Combine with the nearby Cali wreck for a paired wreck day in the George Town area
-- Early morning access before cruise ship activity typically provides the easiest clearance
+Permission from Port Security is required. The site is by the cruise ship area and is not accessible while cruise ships are in port. Use a dive operator or boat.
 
 ## Safety Considerations
 
-The harbor-adjacent location means active boat traffic is a constant concern — SMB deployment on every ascent is mandatory. The shallow 7.6–12 meter depth means no-decompression limits are not a concern, but harbor navigation awareness is. Coordinate all dives with Port Security to ensure the channel is clear. Never surface without confirming your position relative to vessel traffic.
-
-## Photography
-
-The Balboa's coral-encrusted hull plates and large propellers are classic Caribbean wreck photography subjects. Large tarpon in clear water make impressive natural light subjects. The scattered nature of the debris field allows varied compositions across a single dive. Ambient light penetration in George Town's clear shallow water provides excellent natural light photography conditions.
+Harbour traffic is the main hazard. Do not dive without clearance, and take care around broken metal.
 
 ---
-*Sources: [Red Sail Sports – Shipwreck Dive Guide](https://redsailcayman.com/a-guide-to-shipwreck-dives-in-the-cayman-islands/), [Tortuga Divers – Best Shipwreck Dives Grand Cayman](https://tortugadivers.com/the-best-shipwreck-dives-in-grand-cayman/), [NUMA – Shipwrecks in Grand Cayman](https://numa.net/2014/02/shipwrecks-in-grand-cayman-you-betcha/). Last updated 2026-07-23. Re-audited 2026-07-23: depth range widened to 7.6–12m per Tortuga Divers; propeller feature upgraded from unverified to confirmed.*
+*Sources: [Cayman Islands National Museum – George Town Harbour Shipwrecks](https://museum.ky/trail_sites/george-town-harbour-shipwrecks/), [Cayman Resident – Wreck Diving](https://caymanresident.com/things-to-do/diving/wreck-diving), [NUMA – Shipwrecks in Grand Cayman](https://numa.net/2014/02/shipwrecks-in-grand-cayman-you-betcha/), [Morritts – Best Wrecks to Dive in Grand Cayman](https://morritts.com/blog/wreck-diving-in-grand-cayman/), [ScubaBoard – Wreck Diving from Shore](https://scubaboard.com/community/threads/grand-cayman-wreck-diving-from-shore.28220/). Last updated 2027-01-01.*

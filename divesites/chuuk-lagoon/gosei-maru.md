@@ -13,13 +13,15 @@ addedBy: osm_import
 
 # Gosei Maru
 
-One of the smallest wrecks in Chuuk Lagoon, with her stern breaking the surface at just 2.5 meters -- a compact, accessible dive with good visibility and warm water.
+A small coastal freighter off Uman Island, lying on a steep incline with her propeller in shallow water and her bow at depth.
 
 ## Overview
 
-The Gosei Maru is one of the smallest wrecks in Chuuk Lagoon. She sank during the American attacks on Truk in February 1944 and now rests in relatively shallow water, with the stern section only 2.5 meters deep and visible from the surface on calm days. The vessel has almost completely rolled onto her port side, giving the wreck a pronounced list and creating a steep incline from stern to bow as the wreck descends to a maximum depth of 35 meters.
+The Gosei Maru was built in 1937 by the Tsurumi Iron Works in Yokohama for Koun Kisen. She was 1,931 gross tons and about 80 to 83 meters long. The Imperial Japanese Navy took her over and used her to supply submarines of the Sixth Fleet with torpedoes, depth charges and spare parts.
 
-The Gosei Maru's compact size means she can be thoroughly explored in a single dive. Visibility is typically good, ranging from 15 to 30 meters, and the warm lagoon water of 28 to 30 degrees Celsius makes this a comfortable dive. The shallow stern section provides an extended safety stop area with interesting wreck structure, while the deeper bow offers a more challenging excursion for those wanting to explore the full length.
+She was at anchor off Uman Island when she was hit by an aerial torpedo on 17 February 1944, during Operation Hailstone. McFadyen places the hit on the starboard side near Hold 1, from a USS Monterey aircraft.
+
+The wreck lies almost completely over on her port side on a slope, with the stern shallow enough to be seen from the surface and the bow the deepest part.
 
 ## Site Information
 
@@ -28,39 +30,39 @@ The Gosei Maru's compact size means she can be thoroughly explored in a single d
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 35 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Water Temperature**: 28-30°C (82-86°F)
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Typical Visibility**: Typically 15-20 meters, occasionally up to 30 meters
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Gosei Maru. Chuuk Lagoon's regional reef fauna -- fish species and coral growth reported across the lagoon's wrecks generally -- likely applies here as well, but no site-specific marine life reports were found.
+The wreck is reported to be encrusted with coral and to shelter marine life. No site-specific reports naming particular species were found.
 
 ## Dive Profile
 
-The pronounced roll onto the port side and the steep incline from stern to bow define the dive profile. Beginning at the stern in just 2.5 meters of water, divers can work progressively deeper along the wreck toward the bow at 35 meters. The almost-complete roll means that the starboard side faces upward and the port side rests on the bottom -- interior spaces are dramatically reoriented. The shallow stern section allows extended exploration and serves as an excellent area for the safety stop on ascent. Plan the deepest excursion to the bow area first, then work back toward the shallower stern.
+Reported stern depths range from about 2 to 6 meters, and reported maximum depths from 34 to about 37 meters. McFadyen gives the bow as 31 meters, with 35 meters beneath it.
+
+- **Torpedo hole**: a large opening beside Hold 1, which holds drums, artillery shells, rifle rounds and coal.
+- **Hold 2**: torpedo bodies, warheads and engines, plus oxygen cylinders. Some torpedoes exploded during the 1970s and the remainder were deliberately blown up for safety.
+- **Engine room**: a compact, very dark space with a triple expansion steam engine, reached from the Hold 3 area or through skylights.
+- **Stern**: the four-bladed propeller sits in shallow water.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators. Entry is by giant stride. The stern is visible from the surface in calm conditions, making the wreck easy to locate. Descend directly to the wreck structure. Surface near the boat or at the shallow stern section. Lagoon conditions are generally calm.
+Access is by boat. Dive boats normally anchor at the shallow stern.
 
 ## Tips and Recommendations
 
-- The wreck's small size means a single dive covers the entire vessel -- no need for multiple dives to see everything
-- Start deep at the bow (35 meters) and work progressively shallower toward the stern to maximize bottom time
-- The near-surface stern section makes an interesting extended safety stop with wreck structure to explore at 3-5 meters
-- Good visibility and warm water (28-30°C) make this a comfortable dive suitable for intermediate-level divers
-- Carry a torch to examine the interior spaces, which are reoriented by the severe roll
-- An excellent wreck to combine with one of the deeper dives as a second dive of the day
+- Head to the bow first and work back up the slope
+- Finish at the propeller, which is a good place to spend the end of the dive
+- Carry a torch for the holds and engine room
+- Often done as a second dive of the day
 
 ## Safety Considerations
 
-The Gosei Maru's shallow stern section and moderate maximum depth of 35 meters make this one of Chuuk's more accessible wreck dives. However, the nearly complete roll onto the port side means interior spaces are disorienting -- what were once walls are now floors and ceilings. Exercise caution in any enclosed space. The steep incline from 2.5 meters at the stern to 35 meters at the bow means depth can increase rapidly if divers are not monitoring their gauges. The wreck is a war grave -- removing any artifacts is strictly illegal under Chuuk State law.
+The severe list makes interior spaces disorienting, and the engine room is tight, particularly with twin tanks. Depth changes quickly along the slope, so watch gauges. The holds contain munitions: do not touch anything. The wreck is a war grave, so nothing should be removed.
 
 ## Photography
 
-The Gosei Maru offers a range of photographic opportunities across its depth range. The shallow stern in 2.5 meters of water allows natural-light wide-angle shots with vibrant color. The dramatic roll angle creates unusual compositions with the wreck structure at unexpected orientations. The transition from near-surface to 35 meters along a single wreck provides varied lighting conditions in one dive. The good visibility (15-30 meters) supports clean wide-angle compositions of the overall wreck profile.
+The shallow propeller is the best-known subject. From beyond the bow, the mast can be framed against the sand.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Gosei Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=228), [Scuba Diving Earth - Truk Lagoon Wrecks](https://www.scubadivingearth.com/blogs/blog/truk-lagoon-wrecks-the-deepest-biggest-most-popular-wrecks), [Master Liveaboards - Truk Dive Sites](https://www.masterliveaboards.com/truk-dive-sites/). Exact vessel dimensions and sinking date not confirmed across 2+ independent sources; description based on confirmed diving characteristics. Last updated 2026-07-26.*
+*Sources: [Michael McFadyen - Gosei Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=228), [Pacific Wrecks - Gosei Maru](https://pacificwrecks.com/ship/maru/gosei.html), [Dive3D - Gosei Maru](https://dive3d.eu/models/chuuk-lagoon-truk/gosei-maru/), [The Technical Diver - Chuuk Lagoon](https://thetechnicaldiver.com/chuuk-lagoon/). Last updated 2027-01-01.*

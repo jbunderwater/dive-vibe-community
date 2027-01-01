@@ -3,7 +3,7 @@ name: Kiyosumi Maru
 lat: 7.373806
 lng: 151.843667
 difficulty: Intermediate
-maxDepth: 30
+maxDepth: 36
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,55 +13,49 @@ addedBy: osm_import
 
 # Kiyosumi Maru
 
-A large armed merchant cruiser lying on her port side, with gun mounts still in place, torpedo holes in the hull, and a cargo including bicycles and spare propeller blades.
+An armed auxiliary lying on her port side, with bicycles and spare propeller blades in her holds and black coral and jellyfish around her hull.
 
 ## Overview
 
-The Kiyosumi Maru was a large passenger-cargo vessel built in 1934 by Kawasaki Dockyard in Kobe, originally operated by Kokusai Kisen Kabushiki Kaisha. Note: sources give conflicting dimensions -- tonnage figures range from approximately 8,613 to 8,614 tons, and length figures range from approximately 137 to 140 meters across different sources. She was requisitioned by the Imperial Japanese Navy in November 1941 and converted into an armed merchant cruiser -- fitted with gun mounts, fire control equipment, and defensive armament. She was already undergoing repairs at Truk when Operation Hailstone struck on February 17--18, 1944. Hit by U.S. dive bombers, she sank and now lies on her port side with the starboard hull at approximately 14--15 meters and the deepest point at 30 meters.
+Kiyosumi Maru (also spelled Kiyozumi) was a passenger-cargo ship built in 1934, about 137 meters (450 ft) long and roughly 8,614 tons. The Imperial Japanese Navy converted her into an armed auxiliary cruiser in 1941.
 
-The Kiyosumi Maru stands out among Chuuk's wrecks for her military conversion features. Gun turrets and anti-aircraft mounts remain in position, distinguishing her from the unarmed transports. Large torpedo holes are clearly visible in the hull at approximately 30 meters, telling the story of her final moments. The holds contain bicycles (parts of two bikes in Hold 5) and two massive spare propeller blades in Hold 6, along with shells and other military supplies -- a fascinating time capsule of Pacific War logistics.
+She was damaged before Operation Hailstone and was at Truk for repairs; sources differ on whether the damage came from a submarine torpedo attack or from aircraft. US carrier aircraft from USS Yorktown and USS Enterprise hit her with bombs, and she sank off Fefan Island on 17 February 1944.
+
+Hold 2 can be reached through a torpedo hole, Hold 5 contains parts of bicycles and Hold 6 carries large spare propeller blades. Gas masks, bottles and lanterns have been reported, and the engine room diesel, gauges and switches are still visible. Sources disagree on the armament: one lists anti-aircraft guns and gun turrets among the remains, another says the guns are gone and only the mounting platforms are left.
 
 ## Site Information
 
-- **Location**: Chuuk Lagoon, Chuuk State, Micronesia
+- **Location**: Chuuk Lagoon, Chuuk State, Micronesia, off Fefan Island
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April for calmest conditions
+- **Maximum Depth**: 36 meters
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Kiyosumi Maru. Chuuk Lagoon's regional reef fauna -- fish species, sharks, and turtles reported across the lagoon's wrecks generally, along with coral growth typical of a wreck submerged for eight decades -- likely applies here as well, but no site-specific marine life reports were found.
+The hull is heavily encrusted with corals and sponges, including long, branching bushes of black coral. Large numbers of jellyfish have been reported around the wreck.
 
 ## Dive Profile
 
-The wreck lies on its port side, so the starboard hull faces upward at approximately 14--15 meters -- this is the entry point and shallowest accessible structure. The gun turrets and anti-aircraft mounts are visible on what was the deck, now facing to the side. Explore the port-side exterior at depth (approximately 25--30 meters) to see the large torpedo holes, which are among the most visible examples of battle damage on any Chuuk wreck.
-
-The bridge superstructure amidships is accessible with ship's fittings and navigation equipment. The holds contain the most interesting cargo: Hold 5 has bicycle parts and Hold 6 contains two massive spare propeller blades. Anti-aircraft guns, gun turrets, and shells are distributed throughout. The side-lying orientation means interior navigation is more disorienting than on upright wrecks. The maximum depth of 30 meters at the lagoon floor makes this wreck accessible for experienced recreational divers.
+The upper side of the wreck is reached at about 12 meters. Sources give the seabed depth as anywhere from about 30 to 37 meters, so plan for the deeper figure.
 
 ## Entry and Exit
 
-Boat dive from Weno-based operators, approximately 20-30 minutes to the site. A permanent mooring buoy is in place. Enter by giant stride and descend the mooring line to the deck. The lagoon location provides calm surface conditions. Ascend via the mooring line for your safety stop at 5 meters.
+Boat dive, arranged through a Chuuk dive operator or liveaboard.
 
 ## Tips and Recommendations
 
-- Start at the gun turrets -- they are distinctive military hardware that sets this vessel apart from the unarmed merchant fleet
-- Swim the exterior port hull at depth to view the torpedo holes; among the most dramatic battle damage visible on any Chuuk wreck
-- The large propeller blades in Hold 6 are a highlight -- ask your guide for their exact location to save bottom time
-- The side-lying orientation requires mental spatial adjustment -- dive with a guide on first visits
-- Nitrox extends bottom time comfortably at the 14-15 meter starboard hull level
-- This wreck is less crowded than the Fujikawa Maru or Shinkoku Maru, making it a good choice when multiple boats are on the popular sites
+- Ask your guide to point out the propeller blades and bicycles to save bottom time
+- Orient yourself to the port-side list before entering holds
+- Carry a torch for the holds and engine room
 
 ## Safety Considerations
 
-The Kiyosumi Maru is a war grave and artifact removal is illegal under Chuuk State law. The gun mounts and military hardware should be observed but not climbed on or manipulated. The holds contain miscellaneous military cargo that must not be disturbed. The side-lying orientation is the primary navigation hazard -- spaces are rotated 90 degrees from their original configuration, increasing disorientation risk in enclosed spaces. Silt in the holds can reduce visibility rapidly -- maintain good buoyancy and trim. The torpedo damage areas may have weakened hull structure; approach for viewing but avoid entering the blast holes. Interior penetration beyond the open holds and bridge requires wreck certification and redundant lights. The 30-meter maximum depth is manageable for experienced recreational divers but demands standard gas management discipline.
+This is a wartime wreck and grave site. Do not touch, move or remove anything. Any penetration requires wreck training, redundant lights and a planned exit; interiors are overhead environments where silt can remove visibility.
 
 ## Photography
 
-The gun turrets and anti-aircraft mounts are the signature photographic subjects -- wide-angle shots with a diver for scale tell a powerful story. The torpedo holes in the port hull provide dramatic wide-angle compositions showing raw battle damage. Inside the holds, the large propeller blades and bicycle remnants make unusual still-life subjects -- use strobes to bring out detail in the darker lower holds. The bridge area offers good artifact close-ups. The starboard hull at 14--15 meters receives good ambient light for natural-light wide-angle work. The side-lying orientation creates unusual compositional angles compared to upright wrecks.
+Black coral growth, jellyfish, the spare propeller blades and the bicycles are the distinctive subjects.
 
 ---
-*Sources: [Dive3D - Kiyosumi Maru](https://dive3d.eu/models/chuuk-lagoon-truk/kiyosumi-maru/), [Argunners - Kiyosumi Maru](https://www.argunners.com/kiyosumi-maru-shipwreck-in-truk-lagoon/), [TracesOfWar - Kiyosumi Maru](https://www.tracesofwar.com/sights/9132/Shipwreck-Kiyosumi-Maru.htm), [Pete LePage - Kiyosumi Maru](https://petelepage.com/scuba/sites/kiyosumi-maru/). Last updated 2026-07-26.*
+*Sources: [Perth Scuba](https://perthscuba.com/blogs/news/departure-for-a-truk-lagoon-holiday-and-first-day-of-diving-the-kiyosumi-yamagiri-maru), [Argunners](https://www.argunners.com/kiyosumi-maru-shipwreck-in-truk-lagoon/), [Dive3D](https://dive3d.eu/models/chuuk-lagoon-truk/kiyosumi-maru/), [DAN](https://dan.org/?p=62483). Last updated 2027-01-01.*

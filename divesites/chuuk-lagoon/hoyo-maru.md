@@ -3,7 +3,7 @@ name: Hoyo Maru
 lat: 7.37114
 lng: 151.84453
 difficulty: Intermediate
-maxDepth: 24
+maxDepth: 36
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,13 +13,15 @@ addedBy: osm_import
 
 # Hoyo Maru
 
-An 8,629-ton oil tanker lying upside down in two sections -- her hull visible from the surface at just 3 to 4 meters, with a large four-bladed propeller and accessible oil tank interiors.
+A large tanker lying upside down and broken in two, with her coral-covered hull only a few meters below the surface.
 
 ## Overview
 
-The Hoyo Maru was an 8,691-ton oil tanker (some sources give 8,629 tons; Thorfinn and Dive3D cite approximately 8,691-8,700 tons; the discrepancy has not been resolved across 2+ independent sources), approximately 143-150 meters long, that sank during the American attacks on Truk Lagoon on February 17, 1944. She was already damaged -- torpedoed in November 1943 and undergoing repairs -- when Operation Hailstone struck. Unlike most wrecks in Chuuk that rest upright or on their sides, the Hoyo Maru lies completely upside down, broken into two separate sections. The inverted hull is so shallow that it is visible from the surface at just 3 to 4 meters below the waterline.
+The Hoyo Maru was a commercial tanker built in 1936 for Nippon Tanker. Sources give her size as 8,629 or 8,691 gross tons and her length as 143 to 150 meters, and they name different builders. The Japanese Navy took her over as a fleet oiler before the Pacific War.
 
-The wreck's inverted orientation creates a unique diving experience. The large four-bladed propeller is one of the most accessible and photogenic features, and the oil tanks can actually be entered by divers. The dive depth ranges from 12 to 24 meters, making it accessible to intermediate divers and even suitable for beginners on the shallowest sections. Visibility is typically 10 to 15 meters -- lower than many Chuuk wrecks, likely influenced by the shallow position and residual oil still seeping from the wreck.
+An American submarine attack in November 1943 disabled her, and she was towed back to Truk for repairs. Accounts usually credit USS Haddock. She was still awaiting repair when carrier aircraft bombed her on 17 February 1944, and she capsized and sank.
+
+The wreck lies inverted between Dublon and Fefan islands, broken into two sections, with the bow section shallower than the stern.
 
 ## Site Information
 
@@ -27,39 +29,40 @@ The wreck's inverted orientation creates a unique diving experience. The large f
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 24 meters
-- **Typical Visibility**: 10-15 meters (33-50 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Maximum Depth**: 36 meters
+- **Typical Visibility**: Typically 10-15 meters
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Hoyo Maru. Chuuk Lagoon's regional reef fauna -- fish species and coral growth reported across the lagoon's wrecks generally -- likely applies here as well, but no site-specific marine life reports were found.
+The upturned hull is heavily encrusted with coral, in places more than a meter thick. McFadyen reports corals, sponges, gorgonians and fish on top of the bow section, and Dive3D reports soft corals, sponges and schools of reef fish.
 
 ## Dive Profile
 
-The dive begins at the hull, which is visible from the surface at 3 to 4 meters. The inverted orientation means divers swim along the bottom of the ship, which is now the uppermost surface. The two sections of the wreck can be explored separately. The large four-bladed propeller at the stern section is a highlight and primary photo stop. The oil tanks can be entered -- their interiors are cavernous spaces accessed through openings in the hull plates. The dive depth ranges from the surface down to approximately 24 meters at the deepest hull sections. Most of the dive takes place at shallower depths along the hull itself, allowing generous bottom times.
+The top of the hull is only about 3 to 4 meters deep. McFadyen gives the sand under the stern section as about 34 to 36 meters, rising to about 15 meters at the bow. Other sources quote shallower ranges, such as 12 to 24 meters.
+
+- **Engine room**: reached through a torpedo or bomb hole on the port side, with the inverted engine, catwalks and a switchboard.
+- **Propeller**: large and four-bladed, near the stern.
+- **Under the decks**: sections where the deck is clear of the sand.
+- **Oil tanks**: accessible through hatches and at the break in the hull.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators. The wreck's hull is visible from the surface, making it easy to locate. Entry is by giant stride directly above the wreck. The shallow starting depth allows a gradual descent along the hull. Surface near the boat. The sheltered lagoon location means surface conditions are typically calm.
+Access is by boat. The hull is visible from the surface. Boats anchor at the break in the hull.
 
 ## Tips and Recommendations
 
-- The four-bladed propeller is the signature feature -- allocate time for photography here
-- Entering the oil tanks is a unique experience but constitutes overhead environment diving -- proper training and equipment are essential
-- The shallow hull (3-4 meters) makes an excellent extended safety stop area with interesting wreck structure to explore
-- Visibility is lower than typical Chuuk standards (10-15 meters) -- plan compositions accordingly and carry a torch
-- The two separated sections each deserve exploration -- plan your dive to cover both
-- An excellent second dive of the day given the shallow starting depth and generous bottom times
+- Explore the deeper stern section first
+- Finish on top of the bow section for a long, interesting safety stop
+- Carry a torch
+- Keep good buoyancy over the coral
 
 ## Safety Considerations
 
-The Hoyo Maru's inverted position creates unusual diving conditions. The oil tanks, while accessible, are overhead environments that require wreck penetration training, redundant lights, and careful awareness of exits. Oil residue from the tanks may be present -- avoid contact with skin and equipment where possible. The lower visibility (10-15 meters) compared to other Chuuk wrecks requires closer attention to buddy contact and navigation. The wreck is a war grave -- removing any artifacts is strictly illegal under Chuuk State law. The maximum depth on the wreck is approximately 24 meters -- this is one of the shallower accessible Chuuk wrecks and is accessible to intermediate and some beginner divers.
+Swimming under the wreck and entering the engine room or oil tanks are overhead environments that require appropriate training; the interior is silty and dark. Pacific Wrecks warns that the wreck is dangerous to enter. Oil has been observed leaking from her. The shallow hull does not mean the whole wreck is shallow. The wreck is a war grave.
 
 ## Photography
 
-The Hoyo Maru's inverted orientation provides photographic opportunities unlike any other wreck in Chuuk. The four-bladed propeller is a striking subject, accessible enough for careful composition. Wide-angle shots along the inverted hull create disorienting, dramatic images. The entrance points to the oil tanks frame interior shots with light coming through the hull openings. The lower visibility (10-15 meters) means tighter compositions work better than distant wide-angle shots. The shallow hull sections at 3-4 meters receive excellent ambient light for natural-light photography.
+The propeller and the reef-like upturned hull are the main subjects. The limited visibility favours closer compositions.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Hoyo Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=233), [SS Thorfinn - Hoyo Maru](https://thorfinn.net/diving-the-hoyo-maru-wreck-a-unique-experience-with-the-thorfinn/), [Dive3D - Hoyo Maru](https://dive3d.eu/models/chuuk-lagoon-truk/hoyo-maru/), [Scuba Diving Earth - Truk Lagoon Wrecks](https://www.scubadivingearth.com/blogs/blog/truk-lagoon-wrecks-the-deepest-biggest-most-popular-wrecks). Tonnage varies across sources (8,629–8,700 tons); exact figure unresolved. Correction 2026-06-16: maxDepth corrected from 36m to 24m per multiple sources; sinking date corrected to Feb 17 1944 per Thorfinn (was undergoing repairs after Nov 1943 torpedo damage). JSON depth also updated. Last updated 2026-07-26.*
+*Sources: [Michael McFadyen - Hoyo Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=233), [Pacific Wrecks - Hoyo Maru](https://pacificwrecks.com/ship/maru/hoyo.html), [Dive3D - Hoyo Maru](https://dive3d.eu/models/chuuk-lagoon-truk/hoyo-maru/), [The Technical Diver - Chuuk Lagoon](https://thetechnicaldiver.com/chuuk-lagoon/). Last updated 2027-01-01.*

@@ -2,13 +2,6 @@
   "rotation_started": "2026-11-27",
   "destinations_per_day": 6,
   "queue": [
-    "california-channel-islands",
-    "canada",
-    "cape-town",
-    "cayman-islands",
-    "christmas-island",
-    "chuuk-lagoon",
-    "cocos-island",
     "coiba-national-park",
     "colombia",
     "cook-islands-rarotonga",
@@ -182,7 +175,14 @@
     "bonaire",
     "british-columbia",
     "british-virgin-islands",
-    "cabo-pulmo"
+    "cabo-pulmo",
+    "california-channel-islands",
+    "canada",
+    "cape-town",
+    "cayman-islands",
+    "christmas-island",
+    "chuuk-lagoon",
+    "cocos-island"
   ],
   "history": [
     {
@@ -4187,6 +4187,76 @@
       },
       "errors": [],
       "pr_url": "https://github.com/jbunderwater/dive-vibe-community/pull/188"
+    },
+    {
+      "date": "2027-01-01",
+      "slugs": [
+        "california-channel-islands",
+        "canada",
+        "cape-town",
+        "cayman-islands",
+        "christmas-island",
+        "chuuk-lagoon",
+        "cocos-island"
+      ],
+      "notes": "canada is an isGroup=true parent slug with no own data file -- skipped per prior-cycle precedent; cocos-island pulled forward to keep six real destinations. Mainly a re-audit pass against the 3-source rule. chuuk-lagoon was split across two sub-agents (max 3 running at once). Perplexity MCP not used; research via WebSearch/WebFetch, with domains returning 403/404 dropped from citations. hallucinations_removed and marine_life_stripped were not tallied per claim by sub-agents. No coordinates were changed. Open items for a human decision: entries that sources do not describe as dive sites (california-channel-islands Ex-Tortuga and Jane L. Stanford; christmas-island The Grotto; chuuk-lagoon HIJMS Tachikaze, now validated=false; cape-town Nolloth, Phyllisia, Shark Alley); coordinates that differ from sourced positions for 14 cape-town sites and 10 cayman-islands sites (suggested values listed in the PR), plus christmas-island Thundercliff Cave and california-channel-islands Equator; cape-town Tafelberg Reef (2 domains) and Finlay's Point (1 domain) keep validated=true from the earlier pass; cape-town SAS Transvaal Wreck overlaps Smitswinkel Bay Wrecks; california-channel-islands La Jenelle covers two separate dives; chuuk-lagoon sites deeper than 30 m still rated Intermediate (Kensho, Shinkoku, Kiyosumi, Fujikawa, Rio de Janeiro, Gosei, Hanakawa, Hoyo); overview.md for california-channel-islands, cayman-islands, christmas-island, chuuk-lagoon and cocos-island not audited and still carry template text.",
+      "summary": {
+        "sites_total": 89,
+        "sites_validated_today": 86,
+        "sites_newly_validated": 2,
+        "sites_re_audited": 89,
+        "hallucinations_removed": "not tallied per claim (unsupported claims trimmed on most of the 89 pages)",
+        "marine_life_stripped": "not tallied per claim (species lists rebuilt from site-specific sources on most pages)",
+        "wreck_conflicts_flagged": 43,
+        "sites_unresolved": 3,
+        "by_destination": {
+          "california-channel-islands": {
+            "sites_total": 10,
+            "sites_validated_today": 10,
+            "sites_re_audited": 10,
+            "wreck_conflicts_flagged": 8,
+            "sites_unresolved": 0
+          },
+          "cape-town": {
+            "sites_total": 22,
+            "sites_validated_today": 20,
+            "sites_re_audited": 22,
+            "wreck_conflicts_flagged": 8,
+            "sites_unresolved": 2
+          },
+          "cayman-islands": {
+            "sites_total": 16,
+            "sites_validated_today": 16,
+            "sites_newly_validated": 2,
+            "sites_re_audited": 16,
+            "wreck_conflicts_flagged": 4,
+            "sites_unresolved": 0
+          },
+          "christmas-island": {
+            "sites_total": 8,
+            "sites_validated_today": 8,
+            "sites_re_audited": 8,
+            "wreck_conflicts_flagged": 0,
+            "sites_unresolved": 0
+          },
+          "chuuk-lagoon": {
+            "sites_total": 25,
+            "sites_validated_today": 24,
+            "sites_re_audited": 25,
+            "wreck_conflicts_flagged": 23,
+            "sites_unresolved": 1
+          },
+          "cocos-island": {
+            "sites_total": 8,
+            "sites_validated_today": 8,
+            "sites_re_audited": 8,
+            "wreck_conflicts_flagged": 0,
+            "sites_unresolved": 0
+          }
+        }
+      },
+      "errors": [],
+      "pr_url": "https://github.com/jbunderwater/dive-vibe-community/pull/189"
     }
   ]
 }

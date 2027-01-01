@@ -13,13 +13,15 @@ addedBy: osm_import
 
 # Nagano Maru
 
-A 3,810-ton freighter featuring a rare quadruple expansion steam engine -- one of Chuuk's deeper wrecks at 59 meters, rewarding technical divers with unique engineering history.
+A deep, upright freighter launched in 1917, with an unusual steam engine and vehicles and construction equipment among her cargo.
 
 ## Overview
 
-The Nagano Maru was a 3,810-ton freighter, 105 meters long, sunk on February 17, 1944, the first day of Operation Hailstone. She now rests on the lagoon floor as one of the deeper wrecks in Chuuk, with the bridge at 45 meters, the engine room at approximately 54 meters, and the holds reaching 59 meters.
+The Nagano Maru was a passenger-cargo ship launched on 25 April 1917 for Nippon Yusen Kaisha. Sources give 3,810 or 3,824 tons and a length of about 105 meters, and they differ on whether Mitsubishi or Kawasaki built her.
 
-The Nagano Maru's most distinctive feature is her rare quadruple expansion steam engine -- a propulsion system seldom encountered on wrecks anywhere in the world. The engine room is accessible via skylights, offering technical divers the chance to examine this unusual piece of marine engineering. The holds contain coal, corrugated iron, and drums. While her depth places her firmly in technical diving territory, the Nagano Maru rewards experienced divers with a wreck that offers something genuinely different from the rest of the Chuuk fleet.
+She was anchored east of Eten Island on 17 February 1944 when aircraft from USS Essex attacked. Near misses and the resulting fires caused her to leak, the crew abandoned ship, and she sank around noon. Her captain was killed.
+
+The wreck is upright with a slight list to port. Her engine is a point of disagreement: McFadyen and Pacific Wrecks describe a quadruple expansion steam engine, but McFadyen notes that Lloyd's Register lists a three-cylinder engine, and Dive3D lists a steam turbine.
 
 ## Site Information
 
@@ -28,38 +30,39 @@ The Nagano Maru's most distinctive feature is her rare quadruple expansion steam
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 59 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Typical Visibility**: Around 30 meters
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Nagano Maru. Chuuk Lagoon's regional reef fauna -- fish species and coral growth reported across the lagoon's wrecks generally -- likely applies here as well, but no site-specific marine life reports were found.
+Dive3D reports colorful coral in the engine room and cargo holds. No site-specific species reports were found.
 
 ## Dive Profile
 
-The bridge at 45 meters is the shallowest major structure and the most practical focus for a dive. From the bridge, divers can work aft to the engine room at approximately 54 meters, where the rare quadruple expansion steam engine is the standout feature. Access to the engine room is via skylights in the deck above. The holds, reaching 59 meters, contain coal, corrugated iron, and drums. Bottom time at these depths is extremely limited -- most divers must choose between the engine room and the holds rather than attempting both on a single dive. Careful gas planning is essential, and mandatory decompression stops will be significant.
+The bridge is at about 45 meters, the engine room about 54 meters and the bottom of the after holds about 59 meters. Some sources report maximum depths of 64 to 66 meters.
+
+- **Bridge**: the funnel has fallen to port and the telegraph lies a level down. Dive3D reports that the bridge structure collapsed in 2015.
+- **Engine room**: entered through the skylights, with a door leading out to the deck.
+- **Hold 3**: two large spare propeller blades.
+- **Hold 4**: many 200-liter drums.
+- **Other cargo**: trucks, a bulldozer and other machinery are reported.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators. Entry is by giant stride. Descend along the mooring line to the wreck. The depth means a long descent -- maintain awareness of depth and descent rate. Deploy an SMB for ascent. The sheltered lagoon location provides calm surface conditions for the extended decompression stops required after deep profiles.
+Access is by boat. Guides normally anchor near the bridge.
 
 ## Tips and Recommendations
 
-- Technical diving certification and experience with mandatory decompression are essential for this wreck
-- The quadruple expansion steam engine is the unique feature -- if you dive the Nagano Maru, prioritize the engine room
-- Access the engine room via the skylights in the deck above; carry primary and backup torches
-- Choose between an engine room dive and a holds dive -- attempting both on a single dive wastes precious bottom time on transit
-- Trimix is the appropriate breathing gas for extended exploration at 54-59 meters
-- The bridge at 45 meters provides the most accessible exploration point and a useful reference during ascent
+- Choose one or two areas per dive, as bottom time is very short
+- McFadyen's 17-minute bottom time required about 24 minutes of decompression
+- Carry primary and backup torches
 
 ## Safety Considerations
 
-The Nagano Maru is a war grave -- removing any artifacts is strictly illegal under Chuuk State law. At 59 meters, this is one of the deepest regularly dived wrecks in Chuuk and is strictly a technical dive. Extended mandatory decompression stops are unavoidable. The engine room, accessed via skylights, is an overhead environment requiring wreck penetration training, redundant lights, and a clear exit plan. Trimix or advanced nitrox mixes are necessary for the depth. Gas management must account for the extended decompression obligation. The holds contain coal and other cargo that should not be disturbed. Always dive with a qualified buddy and carry appropriate bailout gas.
+This is a technical dive requiring appropriate training, gas (trimix is advisable) and decompression planning. The engine room is small and an overhead environment. Oil has been seen rising from the drums in Hold 4. The wreck is a war grave.
 
 ## Photography
 
-The Nagano Maru's quadruple expansion steam engine is a subject of genuine rarity -- photographs of this engine room are unlike those from any other wreck dive. The challenge is the depth: at 54 meters, ambient light is minimal and powerful strobes are essential. The engine room skylights provide some overhead light that can be used for atmospheric compositions. The bridge at 45 meters offers more accessible photography with slightly better ambient light. The extreme depth and limited bottom time demand that compositions be pre-planned to make efficient use of the available minutes.
+The engine, the vehicles and the spare propeller blades are the distinctive subjects. Strong lights are needed at this depth.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Nagano Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=821), [Dive3D - Nagano Maru](https://dive3d.eu/models/chuuk-lagoon-truk/nagano-maru/), [Scuba Diving Earth - Truk Lagoon Deep Wrecks](https://www.scubadivingearth.com/truk-lagoon-deep-wrecks-the-chuuk-wrecks-for-the-tech-divers/). Last updated 2026-07-26.*
+*Sources: [Michael McFadyen - Nagano Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=821), [Pacific Wrecks - Nagano Maru](https://pacificwrecks.com/ship/maru/nagano.html), [Dive3D - Nagano Maru](https://dive3d.eu/models/chuuk-lagoon-truk/nagano-maru/), [The Technical Diver - Chuuk Lagoon](https://thetechnicaldiver.com/chuuk-lagoon/), [Dirty Dozen Expeditions - Truk Lagoon Wrecks](https://thedirtydozenexpeditions.com/truk-lagoon-wrecks). Last updated 2027-01-01.*

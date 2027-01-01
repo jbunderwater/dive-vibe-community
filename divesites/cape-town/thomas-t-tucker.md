@@ -13,34 +13,27 @@ addedBy: osm_import
 
 ## Thomas T. Tucker
 
-Thomas T. Tucker is a US Liberty ship wrecked on its maiden voyage at Olifantsbos Point, Cape Point, on 27 November 1942, now lying in 5–10 metres of cold Atlantic water within Table Mountain National Park.
+The Thomas T. Tucker was a US Liberty ship that ran aground at Olifantsbos Point in November 1942; its remains lie on the rocks and in the shallows.
 
 ## Overview
 
-The SS Thomas T. Tucker (Hull Number 269) was a Liberty ship built by the Houston Shipbuilding Corporation, laid down 16 June 1942, launched 31 August 1942, and completed 21 September 1942. On her maiden voyage from New Orleans to Suez carrying cargo for British forces in North Africa — including 25 Sherman tanks, 16 tank cars, and 200 motor vehicles — she ran aground at Olifantsbos Point on 27 November 1942. The captain had misjudged the ship's position, in part because the large quantity of iron in the cargo caused a compass deviation of approximately 37 degrees. He believed the ship was near Robben Island; she had in fact missed Cape Town by some 23 nautical miles. There were no casualties, and a rescue operation over approximately five months removed crew and some equipment.
+The Liberty ship (hull number 269) was built by the Houston Shipbuilding Corporation and launched on 31 August 1942; she was about 135 metres long. On her maiden voyage from New Orleans to Suez, carrying war material including Sherman tanks, lorries and barbed wire, she ran aground at Olifantsbos Point on 27 November 1942. Her compass was found to be 37 degrees out. Accounts differ on the circumstances: heavy fog with the crew believing they were near Robben Island, evasive manoeuvring after a reported submarine sighting, or both.
 
-The wreck is now split into three main sections strewn across a rocky reef in 5–10 metres of water, with the boiler positioned higher on the beach. The hull plates, machinery, and scattered metal are thoroughly colonised by Cape kelp and cold-water invertebrates. Visibility at the exposed, surf-washed site is generally poor. Access is on foot from the Olifantsbos parking area within Table Mountain National Park — this is a shore-entry dive, not a boat dive. A TMNP permit is required.
+The wreck is split into sections strewn across the shoreline rocks, with a boiler higher up the beach and wreckage in shallow water. It can be viewed on foot from the Olifantsbos parking area. Diving is in very shallow, fully exposed Atlantic water; one dive guide lists it as boat access only.
 
 ## Site Information
 
-- **Location**: Olifantsbos Point, Cape Point, Table Mountain National Park (MPA), Cape Town
+- **Location**: Olifantsbos Point, Cape of Good Hope section of Table Mountain National Park
 - **Entry Type**: Shore entry
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 10 meters
-- **Water Temperature**: 8–14°C — thick wetsuit or drysuit required
-- **Visibility**: Generally poor due to surge and particle load
-- **Access**: TMNP permit required; site diveable only on exceptionally calm days
+- **Access**: Walk from Olifantsbos parking area; some sources say dive by boat
+- **Conditions**: Exposed to Atlantic swell; calm seas only
 
 ## Marine Life
 
-The wreck is heavily colonised by Cape kelp (Ecklonia maxima) and cold-water invertebrates typical of the Atlantic seaboard. No site-specific marine life species reports were found for this site beyond general kelp and encrusting invertebrate communities.
-
-## Tips
-
-- Check surf forecast rigorously — the site is exposed to full Atlantic swell and rarely calm
-- The most rewarding approach is the Olifantsbos Shipwreck Trail on foot, combining Thomas T. Tucker with the nearby Nolloth wreck (~3km)
-- At low tide, wreck sections are partially exposed on the beach and can be inspected without diving
+No site-specific underwater marine life reports were found. The regional Atlantic seaboard fauna applies.
 
 ---
-*Sources: [Wikipedia — SS Thomas T. Tucker](https://en.wikipedia.org/wiki/SS_Thomas_T._Tucker), [Cape of Storms Distillery — Thomas T. Tucker](https://capeofstormsdistillery.com/2021/08/16/ss-thomas-t-tucker-shipwreck-2/), [Submerged — Thomas T. Tucker](https://www.submerged.co.uk/tucker/). Last updated 2026-07-23.*
+*Sources: [Wikipedia: SS Thomas T. Tucker](https://en.wikipedia.org/wiki/SS_Thomas_T._Tucker), [Cape of Storms: Thomas T. Tucker](https://capeofstormsdistillery.com/2021/08/16/ss-thomas-t-tucker-shipwreck-2/), [Cape Point: Cape of Storms](https://capepoint.co.za/cape-of-storms/), [Wikivoyage: Cape Peninsula west coast sites](https://en.wikivoyage.org/wiki/Dive_sites_of_the_Cape_Peninsula_west_coast). Last updated 2027-01-01.*

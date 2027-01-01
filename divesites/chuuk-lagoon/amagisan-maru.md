@@ -13,52 +13,48 @@ addedBy: osm_import
 
 # Amagisan Maru
 
-A 7,620-ton cargo vessel discovered in 1973 by Sam Redford, listing heavily to port and packed with wartime cargo including aircraft parts -- one of Chuuk Lagoon's less-visited deep wrecks.
+A deep cargo ship listing steeply to port, carrying a car, bicycles, aircraft parts and fuel drums, with a tanker truck on the sand nearby.
 
 ## Overview
 
-The Amagisan Maru was a 7,620-ton cargo vessel that sank during the American attacks on Truk Lagoon in February 1944. The wreck remained unknown for nearly three decades until diver Sam Redford discovered it in 1973. She lies on the lagoon floor at 58 meters, listing 45 to 50 degrees to port.
+Amagisan Maru was a passenger-cargo ship of 7,620 tons and about 137 meters, built by Mitsui and launched on 6 November 1933. The Japanese Navy took her into service for the war. During Operation Hailstone in February 1944, aircraft from USS Bunker Hill hit her with a 1,000 lb bomb and a torpedo, and she sank quickly. Sam Redford located the wreck in 1973.
 
-The holds contain a remarkable variety of wartime cargo. Hundreds of 200-litre drums fill much of the hold space, and divers have found a car, bicycles, and aircraft parts including wings and propeller blades. The heavy list makes navigation inside the wreck disorienting, as decks become near-vertical walls and bulkheads become floors. Visibility on the Amagisan Maru is typically excellent, often 30 to 40 meters, making the wreck's dramatic angle and cargo clearly visible even from a distance.
+She lies with a port list of about 45-50 degrees. A large torpedo hole ahead of the bridge opens into No. 3 hold and its 200-liter drums. No. 2 hold contains a sedan, bicycles and timber, and No. 1 hold has aircraft wings, propeller blades and drums. A tanker truck stands on the sand near the bow, minesweeping paravanes are on deck, and there are guns at bow and stern. Some fuel still leaks from the wreck.
 
 ## Site Information
 
-- **Location**: Chuuk Lagoon, Chuuk State, Micronesia
+- **Location**: Chuuk Lagoon, Chuuk State, Micronesia, off the southern end of Uman Island
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 58 meters
-- **Typical Visibility**: 30-40 meters (100-130 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Typical Visibility**: 30-40 meters (100-130 feet), as reported for this wreck
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Amagisan Maru. Chuuk Lagoon's regional reef fauna -- fish species, sharks, and turtles reported across the lagoon's wrecks generally, along with coral growth typical of a wreck submerged for eight decades -- likely applies here as well, but no site-specific marine life reports were found.
+Chuuk Lagoon's regional wreck fauna applies, but no site-specific marine life reports were found for this wreck.
 
 ## Dive Profile
 
-This is a deep wreck requiring careful planning. The severe 45-50 degree list to port means that interior spaces are dramatically tilted -- what were once horizontal decks are now steep inclines. Divers typically descend the mooring line to the upper (starboard) side of the hull, then work their way along the wreck to access the holds. The cargo of drums, aircraft wings, propeller blades, car, and bicycles can be observed from hold openings or with careful penetration. Bottom time at 58 meters is severely limited; plan gas consumption meticulously and begin ascent with substantial reserves.
+Approximate depths: starboard rail 31-34 meters, No. 2 and No. 3 holds 45-50 meters, stern 52-58 meters (sources differ). The bow is reported at between 29 and just under 40 meters. Maximum depth figures run to about 61 meters. One suggested approach is a first dive forward of the bridge and a second aft.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators. The site is less frequently visited than the marquee wrecks, so advance arrangement with your operator may be needed. Entry is by giant stride. Descend along the mooring line to the wreck. Deploy an SMB for ascent if you drift from the mooring. Surface conditions inside the lagoon are typically calm.
+Boat dive, arranged through a Chuuk dive operator or liveaboard.
 
 ## Tips and Recommendations
 
-- Advanced or technical diving certification is essential for this depth
-- The excellent visibility (often 30-40 meters) makes this one of the clearest wreck dives in Chuuk -- bring a wide-angle lens to capture the full scale
-- The severe list requires careful spatial awareness inside the wreck; orient yourself to exits before entering any hold
-- Carry primary and backup torches for hold exploration
-- Nitrox or trimix is strongly recommended; discuss appropriate gas mixes with your operator
+- Several dives are needed to see the ship
+- Technical or decompression training is appropriate
+- Orient yourself to the list before entering any space
 
 ## Safety Considerations
 
-The Amagisan Maru is a war grave -- removing any artifacts is strictly illegal under Chuuk State law. At 58 meters, this wreck is in technical diving territory and mandatory decompression stops will be required on most profiles. The 45-50 degree list makes interior navigation disorienting and increases the risk of silt disturbance as fins contact surfaces at unexpected angles. Maintain excellent buoyancy control and proper trim throughout. The holds contain wartime cargo that may include unstable materials -- do not touch or disturb any items. Overhead environments require wreck penetration training, redundant lights, and a clear exit plan.
+This is a wartime wreck and grave site. Do not touch, move or remove anything. Fuel drums and leaking fuel are present. Depth and decompression are the principal hazards. Any penetration requires wreck training, redundant lights and a planned exit; interiors are overhead environments where silt can remove visibility.
 
 ## Photography
 
-The exceptional visibility on the Amagisan Maru (30-40 meters) combined with the dramatic 45-50 degree list creates striking compositional opportunities. Wide-angle shots capturing the full angle of the wreck against blue water are particularly effective. The aircraft parts in the holds -- wings, propeller blades -- make compelling subjects with proper lighting. The depth limits ambient light considerably, so powerful strobes are essential to restore color and detail.
+The sedan, bicycles, aircraft parts and tanker truck are the signature subjects.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Amagisan Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=223), [Scuba Diving Earth - Truk Lagoon Deep Wrecks](https://www.scubadivingearth.com/truk-lagoon-deep-wrecks-the-chuuk-wrecks-for-the-tech-divers/), [Dirty Dozen Expeditions - Truk Lagoon Wrecks below 40m](https://thedirtydozenexpeditions.com/truk-lagoon-wrecks). Tonnage, builder, and exact sinking date not confirmed to 2-source standard; description based on confirmed diving characteristics from 3+ sources. Last updated 2026-07-26.*
+*Sources: [Michael McFadyen's Scuba Diving](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=223), [Pacific Wrecks](https://pacificwrecks.com/ship/maru/amagisan.html), [Dive3D](https://dive3d.eu/?p=5407), [Divernet](https://divernet.com/world-dives/deeper-into-truk/), [Dirty Dozen Expeditions - Truk Lagoon Wrecks](https://thedirtydozenexpeditions.com/truk-lagoon-wrecks). Last updated 2027-01-01.*

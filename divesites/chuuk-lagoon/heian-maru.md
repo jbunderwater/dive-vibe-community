@@ -13,56 +13,49 @@ addedBy: osm_import
 
 # Heian Maru
 
-The largest diveable wreck in Chuuk Lagoon -- a 163-meter submarine tender lying on her port side, with periscopes in the holds and torpedo tubes visible along the hull.
+A former ocean liner turned submarine tender, lying on her port side with torpedoes, shells and submarine periscopes aboard. She is described as the largest wreck still in the lagoon.
 
 ## Overview
 
-The Heian Maru was a 163-meter (536 ft), 11,615-ton passenger liner built in 1930 by Osaka Iron Works for Nippon Yusen Kaisha (NYK Line), originally operating the trans-Pacific route between Yokohama and Seattle. Requisitioned by the Imperial Japanese Navy on October 3, 1941, she was converted into an auxiliary submarine tender at Mitsubishi Heavy Industries in Kobe, fitted with four 15cm naval guns and anti-aircraft armament. When Operation Hailstone struck Truk Lagoon on February 17--18, 1944, the Heian Maru was struck by two pairs of bombs and then a torpedo from aircraft launched by USS Bunker Hill, which hit amidships on the port side. She rolled to port and sank to her resting place at 33--35 meters.
+Heian Maru was built by Osaka Iron Works for the NYK Line, laid down in 1929, launched in April 1930 and completed in November 1930. She carried passengers and cargo on the trans-Pacific route to Seattle. Sources give her tonnage as about 11,614-11,615 and her length as between 155 and 163 meters.
 
-As the largest diveable wreck in Chuuk Lagoon, the Heian Maru is a massive dive requiring multiple visits to explore thoroughly. Her size is immediately apparent on descent -- the hull stretches over one and a half football fields. The holds contain her most distinctive cargo: submarine periscopes, spare parts, and supplies intended for Japan's submarine fleet. Torpedo tubes are visible along the exterior hull where they were stored as deck cargo. The wreck's orientation on her side creates an unusual diving experience, with corridors becoming vertical shafts and decks becoming walls.
+The Imperial Japanese Navy requisitioned her in October 1941 and converted her into an auxiliary submarine tender. US carrier aircraft attacked her during Operation Hailstone; bombs started fires, a torpedo strike followed, and she sank on 18 February 1944.
+
+Divers can see 53 cm torpedoes in No. 1 hold, shells, submarine periscopes, two large diesel engines and a medical kit. There is a large deck gun at the stern, and her name can be read on the bow in English and Japanese.
 
 ## Site Information
 
-- **Location**: Chuuk Lagoon, Chuuk State, Micronesia
+- **Location**: Chuuk Lagoon, Chuuk State, Micronesia, west of Tonoas (Dublon)
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 35 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild; occasional moderate current
-- **Best Time**: Year-round; December to April for calmest conditions
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Heian Maru. Chuuk Lagoon's regional reef fauna -- fish species, sharks, and turtles reported across the lagoon's wrecks generally, along with the coral growth typical of a structure submerged for eight decades -- likely applies here as well, but no site-specific marine life reports were found.
+Reported on the wreck are butterflyfish, angelfish, barracuda, jacks, reef sharks, rays, nudibranchs and shrimp, along with schools of fish and coral growth.
 
 ## Dive Profile
 
-The Heian Maru demands careful dive planning due to her size. Most divers focus on a single section per dive. A common first dive begins at the mooring line near amidships, descending to the exposed starboard hull at around 15--18 meters. Drop over the side to reach the main deck level at approximately 20 meters. The forward and mid holds contain the submarine periscopes -- approximately 15-meter (50 ft) tubes standing in storage -- along with torpedoes, shells, china, radio equipment, and medical kits. The periscopes are immediately recognizable and deeply impressive.
-
-A second dive can focus on the stern section, where the engine room is accessible but requires advanced wreck penetration skills due to the disorienting side-lying orientation. The bridge area amidships offers accessible exploration. Torpedo tubes stored as deck cargo are visible along the exterior hull. The bow section at the far forward end requires a long swim but rewards with good structural integrity and less diver traffic.
-
-The side-lying orientation means that what were once horizontal corridors now run vertically, and internal navigation is more challenging than on upright wrecks. A guide familiar with the layout is essential for any interior exploration.
+The wreck lies on her port side. The upper starboard side is reported at about 12 meters and the seabed at about 33-35 meters, although one operator quotes 135 feet (41 meters). The ship is too large to cover in one dive, so divide it into sections such as the bow and forward holds, then midships and stern.
 
 ## Entry and Exit
 
-Boat dive from Weno-based operators, approximately 20-30 minutes to the site. A permanent mooring is in place. Enter by giant stride and descend the mooring line to the wreck. The upper hull (starboard side) is at only 10 meters, giving a comfortable starting point before descending deeper. Surface at the mooring line. The lagoon location provides generally calm surface conditions.
+Boat dive, arranged through a Chuuk dive operator or liveaboard.
 
 ## Tips and Recommendations
 
-- Plan a minimum of two dives: one for the forward holds with periscopes, one for the stern, engine room, and exterior features
-- The periscopes in the holds are the signature feature -- make them a priority on your first dive and bring adequate lighting
-- The side-lying orientation makes internal navigation confusing; always dive with a guide on your first visit
-- Carry a primary light and at least one backup for any hold or interior exploration
-- Nitrox extends bottom time significantly on the 20-25 meter deck areas and is strongly recommended for this deep, large wreck
+- Plan at least two dives
+- Agree a route with your guide before entering holds, as the side-lying position rotates every compartment
+- Carry primary and backup lights
 
 ## Safety Considerations
 
-The Heian Maru is a war grave and protected site -- artifact removal is illegal. The side-lying orientation creates the primary hazard: corridors that were designed as horizontal passages now function as vertical shafts, and rooms have walls where floors should be. Spatial disorientation is a real risk inside the wreck, particularly for divers accustomed to upright wrecks. Interior passages accumulate heavy silt that can obliterate visibility instantly. The 35-meter maximum depth combined with the size of the wreck means air consumption is a critical concern -- it is easy to spend too long at depth exploring the holds. Wreck penetration certification, redundant lights, and a conservative gas plan are essential. The holds contain ordnance and military cargo that must not be touched or disturbed.
+This is a wartime wreck and grave site. Do not touch, move or remove anything. Torpedoes and shells remain aboard. Any penetration requires wreck training, redundant lights and a planned exit; interiors are overhead environments where silt can remove visibility.
 
 ## Photography
 
-The submarine periscopes standing in the holds are among the most iconic photographic subjects in Chuuk -- plan lighting carefully as the holds are dark at 30+ meters. Wide-angle shots along the massive hull create dramatic perspective compositions emphasizing the wreck's scale. The torpedo tubes on the exterior hull are distinctive subjects. The coral-covered upper hull in shallow water provides colorful wide-angle work with natural light. The side-lying orientation offers unusual framing opportunities where structural features create unexpected patterns. Fisheye lenses are particularly effective for capturing the interior hold spaces.
+Periscopes, torpedoes, the bow lettering and the long sweep of the hull are the main subjects.
 
 ---
-*Sources: [Wikipedia - Heian Maru (1930)](https://en.wikipedia.org/wiki/Heian_Maru_(1930)), [SS Thorfinn - Heian Maru](https://thorfinn.net/exploring-the-heian-maru-wreck-a-journey-through-truk-lagoons-largest-shipwreck/), [Dirty Dozen Expeditions - Heian Maru](https://thedirtydozenexpeditions.com/blog/a-wreck-in-depth-heian-maru-truk-lagoon), [Dive3D - Heian Maru](https://dive3d.eu/models/chuuk-lagoon-truk/heian-maru/), [Scuba Diving Earth - Heian Maru](https://www.scubadivingearth.com/blogs/blog/heian-maru-wreck-of-truk-lagoon-details-of-truk-lagoon-wrecks). Last updated 2026-07-26.*
+*Sources: [Wikipedia](https://en.wikipedia.org/wiki/Heian_Maru_(1930)), [Dirty Dozen Expeditions - Heian Maru](https://thedirtydozenexpeditions.com/blog/a-wreck-in-depth-heian-maru-truk-lagoon), [Scuba Diving Earth](https://www.scubadivingearth.com/blogs/blog/heian-maru-wreck-of-truk-lagoon-details-of-truk-lagoon-wrecks), [Dive The World](https://www.dive-the-world.com/diving-sites-chuuk.php). Last updated 2027-01-01.*

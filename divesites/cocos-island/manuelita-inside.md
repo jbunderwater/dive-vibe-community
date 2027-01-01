@@ -13,42 +13,40 @@ addedBy: osm_import
 
 # Manuelita Inside
 
-The sheltered side of Manuelita Island, home to Cocos' only true coral reef and the legendary whitetip shark night dive
+The sheltered side of Manuelita islet, a shallow coral garden known for whitetip reef sharks
 
 ## Overview
-Manuelita Inside is the east-facing, sheltered side of Manuelita Island, tucked into Chatham Bay off the northeast corner of Cocos Island. It is one of the few locations at Cocos with actual hard coral reef formations, set along a gentle sand slope from 6 to 22 meters. The relatively calm conditions make this the standard first dive and check-out dive of any Cocos liveaboard trip. But Manuelita Inside is far more than a warm-up site. By day it delivers a mix of reef life and pelagic encounters rare for such a shallow, sheltered dive. By night, it transforms into one of the most extraordinary night dives in the world, as dozens of whitetip reef sharks hunt in the beams of divers' torches.
+Manuelita Inside, also listed as Manuelita Coral Garden, lies on the protected side of Manuelita islet facing Chatham Bay. Boulders, coral and sand slope gently to about 22 meters, sheltered from most current and swell. It is one of the few true coral gardens at Cocos and is often used as an early dive on liveaboard trips.
 
 ## Site Information
-- **Location**: East side of Manuelita Island, Chatham Bay, Cocos Island, Costa Rica
+- **Location**: Sheltered side of Manuelita Island, Chatham Bay, Cocos Island, Costa Rica
 - **Entry Type**: liveaboard
 - **Site Type**: Reef
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 22 meters
-- **Typical Visibility**: 15-25 meters
-- **Current**: Mild to moderate (calmest site at Cocos Island)
-- **Best Time**: Year-round; night dives available throughout the season
+- **Typical Visibility**: About 20 meters is typical of reports; it varies
+- **Current**: Usually little to mild
+- **Best Time**: Year-round; diveable at any time of day
 
 ## Marine Life
-Despite the sheltered setting, Manuelita Inside delivers genuine pelagic encounters alongside its reef residents. Schools of soldierfish cluster under coral overhangs, and orange frogfish are also reported on this sheltered side of the islet. Lobsters, parrotfish, snappers, and goatfish populate the hard coral formations. Blacktip and whitetip reef sharks patrol the sand channels between coral heads. Marble rays rest on the sandy slope. Scalloped hammerhead sharks regularly pass through even in this calm environment. Tiger sharks — largely absent from Cocos for decades before reappearing around 2008-2009 — cruise the deeper sand slope. The night dive is the main event: whitetip reef sharks gather in large numbers and use divers' torch beams to hunt sleeping reef fish, creating a frenzied spectacle of sharks darting through the light in all directions.
+Whitetip reef sharks are abundant. Bigscale soldierfish, blue-striped snappers, goatfish, parrotfish, trumpetfish, yellowtail damselfish, bluefin trevally, spiny lobsters, garden eels, sea turtles and frogfish (including orange individuals) are reported. Marbled, eagle and manta rays, blacktip sharks, scalloped hammerheads and tiger sharks also visit.
 
 ## Dive Profile
-The site is a gradual sand and coral slope from approximately 6 meters near the island's base to 22 meters at the deeper sand flats. Daytime dives typically work along the coral formations at 10-18 meters, checking sand channels for resting rays and sharks. The shallow depth and gentle profile allow extended bottom times, especially on nitrox. Night dives follow the same terrain but focus on positioning torches to attract the whitetip hunting frenzy, typically at 12-18 meters on the sand slope.
+A gentle slope from about 6 meters to 21 or 22 meters. The best of the coral garden lies between roughly 12 and 21 meters, with rubble and sand beyond.
 
 ## Entry and Exit
-Negative entry from the panga, though conditions here are far calmer than the exposed sites. This is often the gentlest water entry of a Cocos trip. For night dives, entry is the same procedure with torch secured and ready. Exit via ascent to 5 meters for safety stop and panga pickup.
+Boat entry from a liveaboard skiff, about 2 minutes from the Chatham Bay anchorage.
 
 ## Tips and Recommendations
-- Do not skip the night dive here — it is consistently rated as the highlight of Cocos trips by experienced divers
-- For the night dive, use a focused beam torch rather than a wide flood to concentrate the whitetip hunting activity
-- Keep your torch pointed at the reef substrate, not into open water, to draw sharks closer
-- Daytime visits are excellent for macro photography and a relaxed pace after demanding deep sites
-- This is the best site at Cocos to observe tiger sharks in relatively calm, shallow conditions
+- Look under overhangs for soldierfish and check the coral closely for frogfish
+- The shallow profile allows long bottom times
+- Watch the outer slope for hammerheads and tiger sharks
 
 ## Safety Considerations
-This is the calmest and most sheltered dive site at Cocos Island, but it is still a remote liveaboard destination with no nearby recompression chamber. During night dives, the whitetip shark frenzy brings sharks into very close proximity with divers — maintain awareness of sharks approaching from behind and avoid sudden movements. Tiger sharks may appear on deeper portions of the slope; remain calm, maintain eye contact, and give them space. Even at this protected site, carry an SMB and signaling devices.
+Manuelita is famous for night dives among hunting whitetip reef sharks, but sources differ on whether night diving is currently offered or permitted; confirm with your operator. Tiger sharks are present: a diver was killed by a tiger shark at Manuelita on 30 November 2017 while surfacing at the end of a dive. Follow your guide's shark protocol. The nearest recompression chamber is about 36 hours away by boat.
 
 ## Photography
-The night dive is the star attraction for photographers. Wide-angle with powerful strobes captures the chaos of whitetip sharks hunting through torch beams — fast shutter speeds (1/200+) are essential to freeze the action. Daytime offers both wide-angle reef scenes and macro opportunities among the coral formations. The shallow depth and good ambient light make this the best site at Cocos for natural light photography. Tiger shark portraits are possible for patient photographers on the deeper slope.
+Good light and shallow depth suit both reef scenes and close-up subjects such as frogfish.
 
 ---
-*Sources: [DAN Alert Diver - Cocos Island](https://dan.org/alert-diver/article/cocos-island/), [DAN Alert Diver - Cocos Island: The Pelagic Crossroads](https://dan.org/alert-diver/article/cocos-island-the-pelagic-crossroads/), [Dive The World - Cocos Island Dive Sites](https://www.dive-the-world.com/diving-sites-cocos.php), [Costa Rica Star News - Tiger Sharks Return to Cocos Island](https://news.co.cr/cocos-island-costa-rica-welcomes-the-return-of-the-tiger-shark/17598/). Re-audited 2026-07-26: depth range (6-22m), the whitetip night-dive frenzy, and the orange frogfish sighting all re-confirmed directly against current DAN source content. The tiger shark "late 2008" date was softened to an approximate 2008-2009 window — sources disagree on the precise year and the Costa Rica Star News article's full text is no longer retrievable to pin it down. ScubaDivingEarth could not be re-fetched this cycle (persistent rate-limiting) and was dropped from the source list pending re-verification. Last updated 2026-07-26.*
+*Sources: [DAN Alert Diver - The Pelagic Crossroads](https://dan.org/alert-diver/article/cocos-island-the-pelagic-crossroads/), [DAN Alert Diver - Cocos Island](https://dan.org/alert-diver/article/cocos-island/), [Undersea Hunter](https://underseahunter.com/cocos-island/), [Dive The World](https://www.dive-the-world.com/diving-sites-cocos.php), [Visit Cocos Island](http://www.visitcocosisland.com/manuelita/), [ScubaDivingEarth](https://www.scubadivingearth.com/blogs/blog/scuba-diving-in-cocos-island-the-best-cocos-islands-dive-sites), [Galapagos Shark Diving](https://www.galapagossharkdiving.com/en/cocos-liveaboard/itinerary/), [Divearoo](https://divearoo.com/destinations/costa-rica/cocos-island), [DiveZone](https://divezone.net/diving/cocos-island-costa-rica), [Equator Diving trip report](https://www.equatordiving.com/cocos-trip-report-2016/), [Divernet](https://divernet.com/scuba-diving/cocos-shark-fatality-named/), [CBS News](https://www.cbsnews.com/news/rohina-bhandari-death-tiger-shark-costa-rica), [We Love Sharks](https://welovesharks.org/sharks-of-cocos-island-costa-rica/). Last updated 2027-01-01.*
