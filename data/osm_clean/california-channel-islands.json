@@ -5,12 +5,12 @@
     "lon": -120.4533995,
     "osm_id": 2780214729,
     "osm_type": "node",
-    "depth": 20,
+    "depth": 6,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "wikipedia.org,channelislands.noaa.gov,scubadiverlife.com,nationalgeographic.com,independent.com,cawreckdivers.org,scubaboard.com",
+    "validation_source": "channelislands.noaa.gov,wikipedia.org,sbbotanicgarden.org,cawreckdivers.org,scubadiverlife.com,independent.com,nps.gov,nationalgeographic.com,oceansafariscuba.com,cadivingnews.com",
     "tags": {
       "historic": "wreck",
       "name": "Cuba",
@@ -18,8 +18,8 @@
       "seamark:type": "wreck",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Passenger/crew count conflict persists and is still unresolved: scubadiverlife.com gives 41 passengers + 71 crew (112 total); SB Independent and cawreckdivers.org give 115 passengers + 65 crew. Ship dimensions (307.7ft/3,168.8 tons per cawreckdivers.org, close to prior 306ft/3,169 GRT) and cargo ($2.5M silver bullion) reconfirmed. MARINE LIFE CORRECTION: no source consulted (NOAA, National Geographic, Scuba Diver Life, cawreckdivers.org, ScubaBoard) confirms wolf eels, spiny lobster, halibut, or nudibranchs specifically at the Cuba wreck itself — these were unsupported site-specific attributions and have been replaced with an explicit statement that no site-specific marine-life source was found."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Depth 20 m had no source; set to 6 m (cawreckdivers 20 ft, single wreck-specific figure - maintainer should confirm). Removed unsourced 65-crew figure, pinniped-interaction claims, trip operator claims. Marine life limited to sheephead (Wikipedia). Conflicts flagged: length, GRT, strike time, persons aboard."
     }
   },
   {
@@ -28,12 +28,12 @@
     "lon": -120.3109867,
     "osm_id": 2780226631,
     "osm_type": "node",
-    "depth": 20,
+    "depth": 6,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Advanced",
     "validated": "true",
-    "validation_source": "wikipedia.org,channelislands.noaa.gov,nps.gov,seaforces.org,islapedia.com",
+    "validation_source": "governmentattic.org,nps.gov,seaforces.org,wikipedia.org",
     "tags": {
       "historic": "wreck",
       "name": "Ex-Tortuga",
@@ -41,8 +41,8 @@
       "seamark:type": "wreck",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Vessel identity/location/date reconfirmed (USS Tortuga LSD-26, Casa Grande-class dock landing ship, 457ft 9in/139.5m, 4,490 long tons, grounded Cardwell Point, San Miguel Island, Dec 15 1987 after breaking tow while en route to a Tomahawk missile target exercise). NEW CONFLICT FOUND on final disposition: Wikipedia states the ship was 'scrapped on site' over 8+ months. seaforces.org and Islapedia both independently state the dismantled hull was raised, towed offshore, and deliberately scuttled on August 21, 1988 to become a reef ('Final Disposition: scuttled... partially dismantled, raised and towed offshore and scuttled on this date' - seaforces.org). This conflict is now documented in the markdown rather than asserting either version. Validation upgraded to true: 5 independent domains now confirm core facts. Marine life: still no site-specific source found; disclaimer retained."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Navy salvage report and NPS confirm main hull was scuttled ~20 mi SW in 1988; detached stern's fate unrecorded. Depth 20 m replaced with approximate 6 m. Removed regional species list and island-wide fauna claims. MAINTAINER: consider removing this entry (no confirmed diveable wreck)."
     }
   },
   {
@@ -51,12 +51,12 @@
     "lon": -120.2339267,
     "osm_id": 2780228543,
     "osm_type": "node",
-    "depth": 15,
+    "depth": 18,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "channelislands.noaa.gov,islapedia.com,nps.gov,independent.com,channelislandsdiveadventures.com,opendivesites.org",
+    "validation_source": "channelislands.noaa.gov,cawreckdivers.org,cadivingnews.com,independent.com,channelislandsdiveadventures.com,nps.gov",
     "tags": {
       "historic": "wreck",
       "name": "Aggi",
@@ -64,8 +64,8 @@
       "seamark:type": "wreck",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Wreck history reconfirmed (3-masted steel full-rigger, wrecked May 4 1915, Talcott Shoal, Santa Rosa Island; cargo 600 tons beans/2,500 tons barley; anchor recovered 1960s by Glenn Miller). DEPTH CORRECTED: 21m was inconsistent with the site's own dive profile (6-9m main debris, up to 15m/50ft per channelislandsdiveadventures.com and opendivesites.org) — depth field changed from 21 to 15 to match the deepest reported debris. MARINE LIFE CORRECTED: channelislandsdiveadventures.com and a NOAA photo caption are the only site-specific sources found, confirming sheephead, lingcod, rockfish, and a seabass photographed nearby. Previous markdown's wolf eels, spiny lobster, nudibranchs, cabezon, garibaldi, corynactis anemones, and sunflower stars were not confirmed at this specific site and have been removed."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Depth 15->18 m. Corrected location (northwest end, not south side). Removed unsupported sheephead/lingcod/seabass attributions, Eaton rescue account and grain-company resale. Conflicts flagged: rig, stranding date, crew number, depth."
     }
   },
   {
@@ -79,7 +79,7 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "channelislands.noaa.gov,islapedia.com,nps.gov,cawreckdivers.org,opendivesites.org",
+    "validation_source": "channelislands.noaa.gov,cawreckdivers.org,governmentattic.org,channelislandsdiveadventures.com,nps.gov",
     "tags": {
       "historic": "wreck",
       "name": "Goldenhorn",
@@ -87,8 +87,8 @@
       "seamark:type": "wreck",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Prior corrections (Scottish-built, Santa Rosa Island 1892) reconfirmed via cawreckdivers.org and opendivesites.org — depth 15-30ft/4.6-9.1m and visibility 5-30ft consistent with existing markdown. MARINE LIFE CORRECTED: no source consulted (NOAA, Islapedia, NPS, cawreckdivers.org, opendivesites.org) names any specific species at the Goldenhorn wreck itself. Previous markdown's purple sea urchins, garibaldi, kelp bass, and lingcod were regional Santa Rosa Island generalizations, not confirmed at this site — replaced with an explicit no-site-specific-source statement."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: History and depth reconfirmed; tonnage corroborated by Navy environmental assessment. Removed kelp-forest claim and access/operator filler."
     }
   },
   {
@@ -102,7 +102,7 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "channelislands.noaa.gov,islapedia.com,nps.gov,cawreckdivers.org,independent.com,opendivesites.org",
+    "validation_source": "channelislands.noaa.gov,cawreckdivers.org,wikipedia.org,independent.com,channelislandsdiveadventures.com,opendivesites.org,governmentattic.org",
     "tags": {
       "historic": "wreck",
       "name": "S.S. Chickasaw",
@@ -110,8 +110,8 @@
       "seamark:type": "wreck",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Crew count conflict persists, unresolved (NOAA '36 crew and passengers' vs. Islapedia/SB Independent '46 crew + 4 tourists = 50'). MAJOR CORRECTION: cawreckdivers.org and opendivesites.org (two independent sources) both state the wreck has almost entirely disintegrated into the surf line over the decades and 'nothing remains visible of the ship now' except a smokestack section visible on shore; the site is rarely dived ('few have dived her') due to exposed, hazardous conditions. Previous markdown implied a substantial intact wreck still lies on the reef — this has been corrected to reflect the site is now primarily a shallow rocky reef with minimal visible wreckage. Marine life corrected: sheepshead, rockfish, and kelp bass are confirmed at the site by both opendivesites.org and channelislandsdiveadventures.com; lingcod, cabezon, and wrasse claims were not confirmed and have been removed."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Removed unsupported rockfish/kelp bass (listed for neighbouring Bee Rock, not Chickasaw). Conflicts flagged: length, sale year, persons aboard."
     }
   },
   {
@@ -125,7 +125,7 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "nps.gov,channelislands.noaa.gov,independent.com,islapedia.com",
+    "validation_source": "nps.gov,independent.com,islapedia.com",
     "tags": {
       "historic": "wreck",
       "name": "Jane L. Stanford",
@@ -133,8 +133,8 @@
       "seamark:type": "wreck",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Key facts reconfirmed (26 naval wrecking mines, 215+ ft four-masted barkentine, ramming Aug 31 1929, towed by USCGC Tamaroa, demolished at Skunk Point over four days beginning ~Sept 19 1929; largest wooden shipwreck in Channel Islands National Park per NPS). MARINE LIFE CORRECTED: no source consulted (NPS, NOAA, Islapedia, SB Independent) confirms garibaldi, perch, or sheephead specifically at this wreck — these were regional Channel Islands generalizations. Replaced with an explicit no-site-specific-source statement."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Removed unsourced underwater reef/5 m/snorkel claims; NPS describes beach remains. Depth 5 m unverified. MAINTAINER: likely not a dive site."
     }
   },
   {
@@ -148,7 +148,7 @@
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "channelislands.noaa.gov,islapedia.com,nps.gov,channelislandsdiveadventures.com",
+    "validation_source": "channelislands.noaa.gov,lamaritimemuseum.org,wikipedia.org",
     "tags": {
       "historic": "wreck",
       "name": "Del Rio",
@@ -156,8 +156,8 @@
       "seamark:type": "wreck",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Facts reconfirmed (fire Oct 10 1952, crew of 11 rescued by Sea Ranger/Western Monarch, sank at Frenchy's Cove West Anacapa). Islapedia's dedicated Frenchy's Cove page confirms the cove is named for resident fisherman Raymond 'Frenchy' LeDreau and is the island's most popular anchorage/landing, but does NOT confirm a sea lion rookery there specifically — other sources identify Cathedral Cove and Underwater Arch, not Frenchy's Cove, as Anacapa's noted sea lion sites. MARINE LIFE CORRECTED: garibaldi/kelp bass/sheephead/lingcod claims for this wreck were regional Anacapa generalizations without site-specific confirmation; softened accordingly and sea lion claim qualified rather than removed since sea lions are still plausible/commonly reported there, just not documented as a rookery."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Added sourced build/naval history. Removed unsourced shallow-reef layout, visibility and sea lion claims. Depth 12 m unverified - maintainer decision."
     }
   },
   {
@@ -166,12 +166,12 @@
     "lon": -119.3855184,
     "osm_id": 2780241696,
     "osm_type": "node",
-    "depth": 9,
+    "depth": 12,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "cadivingnews.com,islapedia.com,channelislands.noaa.gov,channelislandsdiveadventures.com",
+    "validation_source": "cadivingnews.com,cawreckdivers.org,theoutbound.com",
     "tags": {
       "historic": "wreck",
       "name": "Equator",
@@ -179,8 +179,8 @@
       "seamark:type": "wreck",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23 CORRECTION TO PRIOR QA: The 2026-05-20 pass removed a claim that 'explosive charges were used to open the hull' as a suspected fabrication. Re-reading California Diving News (cadivingnews.com/dive-spots/anacapas-wreck-of-the-equator/) directly confirms this detail is TRUE and site-specific: salvagers used explosives shortly after the sinking to open the hull and retrieve the vessel's diesel engine. This fact has been restored to the markdown, correctly framed as a post-sinking salvage detail (not the cause of sinking). MARINE LIFE ENRICHED: cadivingnews.com confirms garibaldi, ghost gobies, feather duster worms, Christmas tree worms, anemones, nudibranchs, and sea hares specifically at this site — markdown updated to reflect the actually-sourced list; unconfirmed 'sheephead' claim removed."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Depth 9->12 m (conflict flagged). Removed tuna-seiner label and operator claims. Nearby-reef species now attributed to nearby reefs."
     }
   },
   {
@@ -189,12 +189,12 @@
     "lon": -119.3859321,
     "osm_id": 2780241699,
     "osm_type": "node",
-    "depth": 10,
+    "depth": 11,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "nps.gov,channelislands.noaa.gov,wikipedia.org,scubadiverlife.com,independent.com",
+    "validation_source": "nps.gov,channelislands.noaa.gov,independent.com,wikipedia.org,cadivingnews.com,opendivesites.org,scubadiverlife.com,channelislandsdiveadventures.com",
     "tags": {
       "historic": "wreck",
       "name": "Winfield Scott",
@@ -204,8 +204,8 @@
       "wikipedia": "en:SS Winfield Scott",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Gold bullion ($1-2M, sources vary) and passenger count (~450, up to 500 per some sources) conflicts persist, unresolved, retained as flagged. Ship dimensions, builder, and wreck date reconfirmed. MARINE LIFE VERIFIED, NOT STRIPPED: scubadiverlife.com photo caption directly confirms 'A garibaldi swims between Winfield Scott's paddle-wheel flanges' — this specific claim is genuinely site-sourced and retained. However kelp bass, sheephead, and 'various rockfish species' were NOT confirmed at this specific wreck by any source (only generic 'fish and kelp' per channelislandsdiveadventures.com) and have been removed from the markdown to avoid unsupported specificity."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Restored kelp bass and sheephead (site-specific at cadivingnews). Depth 10->11 m. Removed tonnage/builder/WWII salvage (single source), gull and 30 m visibility claims. Conflicts flagged: persons aboard, gold."
     }
   },
   {
@@ -214,12 +214,12 @@
     "lon": -119.2168501,
     "osm_id": 1363693419,
     "osm_type": "way",
-    "depth": 25,
+    "depth": 26,
     "site_type": "wreck",
-    "entry_type": "boat",
+    "entry_type": "both",
     "difficulty": "Intermediate",
     "validated": "true",
-    "validation_source": "captainstableblog.com,hmdb.org,cadivingnews.com,wikipedia.org,atlasobscura.com",
+    "validation_source": "wikipedia.org,cadivingnews.com,captainstableblog.com,hmdb.org,oceandefenders.org",
     "tags": {
       "alt_name": "Borinquen",
       "description": "Remains of the ship SS La Jenelle, wrecked on Silver Strand Beach in April, 1970 and later cut and hull filled with rock to form part of Port Hueneme breakwater.",
@@ -234,8 +234,8 @@
       "wreck:visible_at_low_tide": "yes",
       "source": "osm_extended",
       "addedBy": "extended_overpass",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Key facts reconfirmed (launched Sept 24 1930 as SS Borinquen; renamed Puerto Rico, Arosa Star, Bahama Star, La Jenelle; rescued 373 Yarmouth Castle survivors Nov 13 1965; grounded April 13 1970 at Port Hueneme; incorporated into breakwater). Length conflict persists (467 ft vs 'nearly 500 ft' per Captain's Table Blog), retained as flagged. MARINE LIFE RECONFIRMED: cadivingnews.com independently confirms cabezon, sand bass, calico bass (kelp bass), sculpin, sheephead, garibaldi, rockfish, crabs, and lobster specifically at this artificial reef — matches existing markdown closely, no changes needed. Depth (~85ft/26m offshore reef) reconfirmed."
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "RE-AUDIT 2027-01-01: Separated jetty and offshore reef; entry boat->both; depth 25->26 m (85 ft). Removed single-source Reagan funding claim. Conflicts flagged: length, tonnage, rescue count, rename year. MAINTAINER: consider splitting into two sites; mainland location."
     }
   }
 ]

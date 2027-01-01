@@ -13,15 +13,15 @@ addedBy: osm_import
 
 ## Goldenhorn
 
-Goldenhorn is a historic wreck dive in California Channel Islands, North America.
+The iron four-masted bark Goldenhorn lies scattered in shallow, surgy water off the southwest coast of Santa Rosa Island.
 
 ## Overview
 
-The Goldenhorn was a Scottish-built, iron-hulled four-masted bark that ran onto the rocks on the southwest coast of Santa Rosa Island on September 12, 1892, and her remains now lie scattered across a shallow rocky reef at 4.6–9.1 meters (15–30 ft). The wreck site sits within the giant kelp forests typical of the northern Channel Islands. Swell and surge are the primary hazards at this shallow, exposed site; glassy conditions are essential for a comfortable dive.
+Goldenhorn went onto offshore rocks in fog in 1892 with a cargo of Australian coal. Her remains are scattered in 15-30 feet (4.5-9 m) of water on the seaward side of the island.
 
 ## Site Information
 
-- **Location**: California Channel Islands, North America
+- **Location**: California Channel Islands, North America (Santa Rosa Island, southwest coast)
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Intermediate
@@ -29,27 +29,29 @@ The Goldenhorn was a Scottish-built, iron-hulled four-masted bark that ran onto 
 
 ## Wreck History
 
-The Goldenhorn was a Scottish-built, four-masted sailing bark, 268 feet (82 m) in length, used for international cargo runs. On the evening of September 12, 1892, the Goldenhorn was bound from Newcastle, New South Wales, Australia to San Pedro, California, carrying coal intended for the Southern Pacific Railroad. Sailing in heavy fog along the southwest coast of Santa Rosa Island, the wind failed, and the current carried the vessel onto offshore rocks before the crew could maneuver clear. The 28 crew escaped in lifeboats, rowing across the channel to reach Santa Barbara safely. Almost a year later, the salvage scow San Pedro removed approximately 65 tons of iron and other wreckage from the site. The remains were still visible for years afterward and are documented by NOAA's Channel Islands National Marine Sanctuary as one of the region's historic wrecks.
+Goldenhorn was an iron-hulled, four-masted bark built in 1883 by Russell and Co. of Greenock, Scotland, about 268 feet (82 m) long and about 1,915 gross tons. She was carrying coal from Newcastle, New South Wales, to San Pedro for eventual use by the Southern Pacific Railroad.
+
+On the evening of September 12, 1892, sailing in heavy fog, she lost the wind and the current carried her ashore. The crew of 28 left in two lifeboats and rowed to Santa Barbara by way of Becher's Bay. The ship soon broke apart and was a total loss.
 
 ## Marine Life
 
-No source consulted for this destination — NOAA, Islapedia, NPS, cawreckdivers.org, or opendivesites.org — names specific species at the Goldenhorn wreck itself. A previous version of this description attributed purple sea urchins, garibaldi, kelp bass, and lingcod to the site; these were regional Santa Rosa Island generalizations rather than confirmed sightings and have been removed. Santa Rosa Island's kelp forests broadly support species such as these at other named sites nearby (e.g. Rhodes Reef, Talcott Shoals), but no source ties them specifically to the Goldenhorn wreck.
+No site-specific marine-life reports were found for this wreck. The destination's regional fauna applies.
 
 ## Dive Profile
 
-The wreck lies in 4–9 meters (15–30 ft) of surgy water on the seaward side of Santa Rosa Island's southwest coast, between Sandy Point and South Point. The site is highly broken up after more than 130 years of Pacific exposure. Iron frames and fastenings are the primary identifiable wreck elements, scattered among the rocky reef.
+Wreckage lies scattered between 15 and 30 feet (4.5-9 m). Reported visibility is 5-30 feet.
 
 ## Entry and Exit
 
-Boat dive only, accessible from Santa Barbara or Ventura via liveaboard or larger day-charter vessels. The exposed southwest coast of Santa Rosa Island is accessible only in very calm sea states — surge makes the site undiveable in any significant swell.
+Boat dive only.
 
 ## Tips and Recommendations
 
-This site can only be dived in the calmest of conditions — check forecasts carefully and be prepared to abort. The shallow depth means excellent natural light for photography in good visibility. Survey the entire reef area rather than focusing only on a single section of wreckage.
+This is a calm-day dive; have an alternative site in mind.
 
 ## Safety Considerations
 
-The southwest coast of Santa Rosa Island is one of the most exposed positions in the Channel Islands, prone to surge and swell from multiple directions. Dive only on the flattest days. Water temperature requires a minimum 7 mm wetsuit with hood and gloves. The shallow depth amplifies surge effects significantly.
+Surge is the main hazard, and the site can only be dived in the calmest seas. The wreck is within Channel Islands National Park and Channel Islands National Marine Sanctuary. Do not remove or disturb anything.
 
 ---
-*Sources: [NOAA Channel Islands NMS - Shipwrecks](https://channelislands.noaa.gov/maritime/shipwrecks.html), [Islapedia - Goldenhorn](https://www.islapedia.com/index.php?title=Goldenhorn), [NPS - Channel Islands Shipwrecks](https://www.nps.gov/chis/learn/photosmultimedia/shipwreck.htm), [California Wreck Divers - Goldenhorn](http://www.cawreckdivers.org/Wrecks/GldnHorn.htm), [OpenDiveSites.org - Santa Rosa Island](https://opendivesites.org/Santa_Rosa_Island). Last updated 2026-07-23.*
+*Sources: [NOAA Channel Islands NMS - Shipwrecks](https://channelislands.noaa.gov/maritime/shipwrecks.html), [California Wreck Divers - Goldenhorn](https://cawreckdivers.org/Wrecks/GldnHorn.htm), [U.S. Navy Salvage Report, Ex-Tortuga](https://www.governmentattic.org/2docs/SUPSALV-Report_Ex-Tortuga_1989.pdf), [Channel Islands Dive Adventures](https://channelislandsdiveadventures.com/california-channel-islands-diving/northern-channel-islands/), [NPS - Channel Islands Shipwrecks](https://www.nps.gov/chis/learn/photosmultimedia/shipwreck.htm). Last updated 2027-01-01.*

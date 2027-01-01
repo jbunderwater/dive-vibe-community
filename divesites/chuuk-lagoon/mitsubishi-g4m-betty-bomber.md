@@ -13,13 +13,13 @@ addedBy: osm_import
 
 # Mitsubishi G4M Betty Bomber
 
-A near-intact Japanese twin-engine bomber resting in just 15 meters of water off Eten Island -- one of Chuuk Lagoon's easiest and most rewarding aircraft dives.
+A Japanese twin-engine bomber lying in shallow water off the Eten Island runway, with a fuselage divers can swim through.
 
 ## Overview
 
-This Mitsubishi G4M "Betty" medium bomber lies just off the end of the runway on Eten Island, where it likely crashed during a failed takeoff. The Betty was the Imperial Japanese Navy's primary land-based bomber throughout the Pacific War -- a long-range, twin-engine aircraft notorious among its crews for its vulnerability to enemy fire due to unprotected fuel tanks.
+This Mitsubishi G4M "Betty" lies on sand off the end of the old Eten Island runway. It appears to have come down just short of the runway or during an aborted take-off; sources do not agree on which.
 
-The fuselage is nearly intact and large enough to be entered from either the front or the rear gunner's position. The two radial engines have separated from the wings and lie approximately 75 meters closer to the island. The aircraft rests on a sandy bottom at only 15 meters, making this an easy shallow dive accessible to divers of all experience levels. The combination of historical significance, good condition, and shallow depth makes the Betty Bomber an ideal first wreck dive in Chuuk or a relaxing second dive of the day.
+The wings survive largely intact apart from a broken starboard tip, but the nose is badly damaged and has separated, and the tail has broken off. Both engines lie away from the airframe, roughly 75-90 meters toward the runway. Inside the fuselage are the side gunners' positions, radio compartment and cockpit. Radios, batteries, oxygen cylinders, the pilot's seat and a toilet lie on the sand around the aircraft.
 
 ## Site Information
 
@@ -28,38 +28,32 @@ The fuselage is nearly intact and large enough to be entered from either the fro
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Beginner
 - **Maximum Depth**: 15 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish or other fauna sightings at the Betty Bomber. Chuuk Lagoon's regional reef fauna -- fish species and coral growth reported across the lagoon's wrecks generally -- likely applies here as well, but no site-specific marine life reports were found.
+Dive listings report small reef fish, anemones and coral growth around the wreck.
 
 ## Dive Profile
 
-Descend to the aircraft at 15 meters. The fuselage is the main feature -- it can be entered from the front cockpit area or through the rear gunner's position, allowing a swim-through of the interior. Explore the wing structure and the fuselage exterior, noting the gun positions and cockpit layout. The two separated engines lie approximately 75 meters closer to Eten Island and can be visited on the same dive with plenty of bottom time available at this depth. The shallow depth allows extended bottom times on air, making this an excellent site for thorough exploration and photography.
+Maximum depth is about 15 meters, with some listings giving up to 18 meters. About 20 minutes covers the airframe, and it is often combined with the nearby Emily flying boat.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators, with a short ride to Eten Island. Entry is by giant stride into calm lagoon water. Descend to the wreck on the sandy bottom. The shallow depth and calm conditions make surface navigation straightforward. Surface near the boat or deploy an SMB for pickup.
+Boat dive, arranged through a Chuuk dive operator or liveaboard.
 
 ## Tips and Recommendations
 
-- An excellent first dive in Chuuk for newly arrived divers to orient themselves to lagoon conditions
-- Ideal as a second or third dive of the day when deeper wrecks have consumed bottom time on earlier dives
-- The fuselage swim-through is spacious and well-lit -- suitable for divers without formal wreck penetration training
-- Visit the separated engines 75 meters toward the island for the complete picture of the aircraft
-- The shallow depth and extended bottom time make this one of the best sites in Chuuk for unhurried photography
-- Consider combining with the nearby Emily Flying Boat for a full morning of aircraft dives
+- Swim out to the engines if time and guide allow
+- Take care entering the fuselage
+- Pair with the Emily flying boat
 
 ## Safety Considerations
 
-This is one of Chuuk's most accessible wreck dives. The shallow depth of 15 meters allows generous bottom times and eliminates decompression concerns for recreational divers. The fuselage swim-through is short, well-lit from multiple openings, and does not present a serious entrapment risk, though divers should still maintain awareness of their exit point. Maintain proper buoyancy to avoid disturbing the sandy bottom, which can reduce visibility quickly. The wreck is a war artifact -- removing any items is strictly illegal under Chuuk State law.
+Enter the fuselage only if comfortable in an overhead space, and avoid contact with the corroding airframe. Do not remove or move any item.
 
 ## Photography
 
-The Betty Bomber is an outstanding photography subject at a forgiving depth. The nearly intact fuselage can be captured in a single wide-angle frame, and the abundant ambient light at 15 meters allows natural-light shooting that brings out the coral encrustation in full color. Interior shots through the fuselage with a diver silhouetted at the far opening are classic compositions. The separated engines make interesting standalone subjects. Macro opportunities include coral polyps along the fuselage, though no specific macro species have been confirmed for this wreck by independent sources.
+The fuselage interior, the detached engines and the items on the sand are the main subjects.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Betty Bomber](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=224), [Dirty Dozen Expeditions - Wrecks Above 40m](https://thedirtydozenexpeditions.com/wrecks-40m), [Scuba Diving Earth - Truk Lagoon Wrecks](https://www.scubadivingearth.com/blogs/blog/truk-lagoon-wrecks-the-deepest-biggest-most-popular-wrecks). Last updated 2026-07-26.*
+*Sources: [Michael McFadyen's Scuba Diving](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=224), [Submerged](https://www.submerged.co.uk/bettybomber), [Dirty Dozen Expeditions - Wrecks Above 40m](https://thedirtydozenexpeditions.com/wrecks-40m), [Dive The World](https://www.dive-the-world.com/diving-sites-chuuk.php). Last updated 2027-01-01.*

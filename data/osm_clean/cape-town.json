@@ -11,10 +11,10 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,scubashack.co.za,aaddicts.co.za",
-      "marine_life": "cuttlefish, helmet shells, leopard catsharks, soles, red fanworms, anemones, feather stars, nudibranchs, reef fish (blacktail, Cape Hottentot, galjoen, Red Roman), gully sharks (occasional), octopus, Cape rock lobster, Cape fur seals",
-      "notes": "Difficulty upgraded to Intermediate: cold water (12-18\u00b0C), kelp navigation required, surge possible. Eagle rays NOT confirmed at this specific site. 2026-07-23 re-audit: marine_life tag expanded to match aaddicts.co.za-confirmed species already present in markdown (gully sharks, blacktail, Cape Hottentot, galjoen, Red Roman, octopus, seals) - this was a tag completeness gap, not a hallucination. scubashack.co.za returned HTTP 503 during this re-audit and could not be re-verified live.",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "en.wikivoyage.org,scubashack.co.za,capetowndivecentre.com,diveteam.co.za",
+      "marine_life": "anemones, sponges, feather stars, spiny starfish, red fanworms, helmet shells, juvenile abalone, nudibranchs, cuttlefish, octopus, west coast rock lobster, leopard catshark, sole, blacktail, Cape Hottentot, galjoen, red roman; eagle rays and short-tail stingrays in summer",
+      "notes": "Depth: Wikivoyage 5-10m, Scuba Shack 12m. Coordinates: Wikivoyage gives -34.2081, 18.4610 (about 1.5km from stored position).",
+      "last_qa_date": "2027-01-01"
     }
   },
   {
@@ -29,19 +29,18 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "frontiersin.org,sharkexplorers.com,saveourseas.com",
-      "marine_life": "Cape fur seals, bronze whaler sharks; great white sharks absent since approximately 2017-2018 (documented decline due to orca predation)",
-      "water_temp_c": "14-18",
-      "great_white_status": "absent_since_2018",
-      "notes": "Great white sharks disappeared from False Bay circa 2017-2018 per peer-reviewed research (Frontiers in Marine Science, 2025). Cage diving operations now primarily encounter bronze whalers. Description must reflect current status.",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "frontiersin.org,capedaily.co.za,sharkexplorers.com,saveourseas.com",
+      "marine_life": "Cape fur seals, bronze whaler sharks; single great white sighting September 2026",
+      "great_white_status": "largely_absent_since_2018; single sighting 2026-09-23",
+      "notes": "Maintainer review: mainly a cage-diving location; stored coordinates (-34.35, 18.49) are far from Seal Island (approx -34.137, 18.58). 10m depth not source-confirmed.",
+      "last_qa_date": "2027-01-01"
     }
   },
   {
     "name": "Smitswinkel Bay Wrecks",
     "lat": -34.25,
     "lon": 18.47,
-    "depth": 38,
+    "depth": 36,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Advanced",
@@ -49,19 +48,20 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,scubashack.co.za,justgottadive.com",
+      "validation_source": "en.wikivoyage.org,en.wikipedia.org,scubashack.co.za,justgottadive.com",
       "wreck_count": 5,
       "wrecks": [
-        "MV Rockeater (scuttled 15 Dec 1972, ~30m)",
-        "SAS Transvaal (scuttled 3 Aug 1978, 34m)",
-        "SAS Good Hope (scuttled 18 Jun 1978, ~36m)",
-        "MFV Princess Elizabeth (scuttled 27 Jun 1983, 22m)",
-        "MFV Orotava (scuttled Aug 1983, 24m)"
+        "Rockeater (scuttled 15 Dec 1972)",
+        "SAS Good Hope (18 Jun 1978)",
+        "SAS Transvaal (3 Aug 1978)",
+        "Princess Elizabeth (Jun/Aug 1983)",
+        "Orotava/Oratava (Aug 1983)"
       ],
-      "depth_range": "22-38m",
+      "depth_range": "22-36m (some features reported to 40m)",
       "scuttling_period": "1972-1983",
-      "notes": "Five scuttled vessels; scuttling spanned 1972-1983 (NOT 'early 1970s' alone). Correct spelling: MFV Orotava (not Oratava). SAS Transvaal and SAS Good Hope are Loch-class frigates. Advanced certification required. 2026-07-23 re-audit: SAS Transvaal displacement conflict - Wikipedia states 1,435-2,260 long tons vs. Wikivoyage's rounded 2,000 tonnes. See sas-transvaal-wreck.md for detail.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Source conflicts: Rockeater build year 1944/1945 and length 53.95m/65m; Princess Elizabeth scuttling June vs August 1983. Overlaps with the separate SAS Transvaal Wreck entry. Stored coordinates about 2km from Wikivoyage (-34.267, 18.480).",
+      "last_qa_date": "2027-01-01",
+      "marine_life": "soft corals, sponges, sea fans, anemones, starfish, feather stars, mauve sea cucumbers, nudibranchs, pyjama sharks"
     }
   },
   {
@@ -76,12 +76,11 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,diveteam.co.za,aaddicts.co.za,caperadd.com",
+      "validation_source": "en.wikivoyage.org,scubadive.co.za,capetowndivecentre.com,diveteam.co.za",
       "marine_protected_area": true,
-      "pinnacles": "rise from 14m to 5m",
-      "marine_life": "Cape fur seals, pyjama sharks, spotted gully sharks, Cape knifejaw, Roman sea bream, nudibranchs, sea cucumbers, brittle stars, octopus",
-      "notes": "Sevengill sharks listed as 'elusive since 2016' per diveteam.co.za; removed as reliable sighting. Great whites also absent from False Bay since ~2018. 2026-07-23 re-audit (caperadd.com): sevengill decline traced to a 2015 orca predation event that killed at least 9 cow sharks at this general Millers Point area; sharks have partly relocated to False Bay Yacht Club marina. Confirms 'elusive since 2016' framing remains accurate; sightings at this site remain rare, not reliable.",
-      "last_qa_date": "2026-07-23"
+      "marine_life": "kelp, red bait, sea urchins, feather stars, red sea cucumbers, nudibranchs, klipfish, red roman, stumpnose, Hottentot, galjoen, yellowtail, bank steenbras, fransmadam",
+      "notes": "Stored coordinates about 4.5km north of Castle Rocks (Wikivoyage -34.239, 18.477).",
+      "last_qa_date": "2027-01-01"
     }
   },
   {
@@ -90,20 +89,21 @@
     "lon": 18.35,
     "depth": 13,
     "site_type": "reef",
-    "entry_type": "boat",
+    "entry_type": "both",
     "difficulty": "Intermediate",
     "tags": {
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,capetownfreediving.com,aaddicts.co.za",
+      "validation_source": "en.wikivoyage.org,capetownfreediving.com,katejonker.com",
       "marine_protected_area": true,
       "permit_required": true,
       "specialty": "macro photography, nudibranchs, invertebrates",
       "depth_range": "3-13m",
       "alternate_name": "JJM Reef",
-      "notes": "Difficulty upgraded to Intermediate: cold Atlantic water, open-water conditions, exposed to swell. Also accessible by shore from North Windmill Beach but most commonly boat dive from Miller's Point (~4km).",
-      "last_qa_date": "2026-07-23"
+      "notes": "Stored coordinates (-34.08, 18.35, Hout Bay side) are wrong; Wikivoyage gives -34.1975, 18.4573 off Simon's Town.",
+      "last_qa_date": "2027-01-01",
+      "marine_life": "feather stars, red bait, sea cucumbers, false corals, sponges, sea fans, brachiopods, kelp, carpet flatworm, nudibranchs, electric ray, Cape knifejaw, red roman, Hottentot, klipfish, white seacatfish, rock lobster, sea pens"
     }
   },
   {
@@ -118,21 +118,21 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,oceansafrica.com,scubashack.co.za",
+      "validation_source": "en.wikivoyage.org,scubadive.co.za",
       "marine_protected_area": true,
       "permit_required": true,
       "location": "Hout Bay area, Atlantic seaboard (NOT Table Bay)",
       "depth_range": "8-30m",
-      "marine_life": "nudibranchs, basket stars, brittle stars, colonial ascidians, dreadlocks hydroids, sponges, soft corals, cape rock lobster; seals occasional",
-      "notes": "Located ~4.5km from Hout Bay Harbour on Atlantic seaboard. Previous description incorrectly said 'Table Bay'. Pyjama sharks NOT confirmed at this site \u2014 removed.",
-      "last_qa_date": "2026-07-23"
+      "marine_life": "algae, sponges, hard and soft corals, noble coral, ascidians, zoanthids, hydroids, walking anemones, sea fans, basket stars, sea spiders, nudibranchs, klipfish, seals",
+      "notes": "Only two independent sources found (Wikivoyage, ScubaDive.co.za). Stored coordinates (-33.9, 18.38) are wrong; Wikivoyage gives -34.070, 18.316.",
+      "last_qa_date": "2027-01-01"
     }
   },
   {
     "name": "Justin's Caves",
     "lat": -34.22,
     "lon": 18.455,
-    "depth": 15,
+    "depth": 17,
     "site_type": "cave",
     "entry_type": "shore",
     "difficulty": "Intermediate",
@@ -140,14 +140,15 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,scubashack.co.za,aaddicts.co.za",
+      "validation_source": "en.wikivoyage.org,wannadive.net,scubashack.co.za,capetowndivecentre.com",
       "features": "granite caves, swim-throughs, narrow gaps, overhangs, noble coral cavern",
-      "marine_life": "Cape sea urchins, dark sea cucumbers, spiny starfish, cape rock lobster, sponges, soft corals, noble corals (pink and purple in prize cavern), sea fans, ascidians",
+      "marine_life": "sponges, soft and noble corals, sea fans, ascidians, sea urchins, sea cucumbers, starfish, anemones, mussels, kelp, west coast rock lobster, nudibranchs, fish schools",
       "conditions": "strong swell in southwest winds, currents at passages",
       "visibility_m": "up to 20m on good summer days after SE wind",
       "anchor": "large iron anchor from Het Huis te Kraaienstein VOC wreck",
-      "notes": "Depth range 8-17m (centre 5m, seaward edge to 17m). Site is a rocky reef with cave/cavern features; properly classified as cave for its celebrated cavern and swim-throughs.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Stored coordinates (-34.22, 18.455, False Bay) are wrong; Wikivoyage gives -33.9808, 18.3583 (Oudekraal).",
+      "last_qa_date": "2027-01-01",
+      "depth_range": "5-18m"
     }
   },
   {
@@ -162,25 +163,25 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,wikipedia.org,southernpeninsulaexplorer.co.za",
+      "validation_source": "en.wikivoyage.org,en.wikipedia.org,southernpeninsulaexplorer.co.za",
       "ship_type": "Loch-class frigate (ex-HMS Loch Ard)",
-      "ship_displacement": "~1,435-2,300 tonnes (sources conflict; see notes)",
+      "ship_displacement": "1,435 long tons standard / 2,260 long tons deep load (Wikipedia)",
       "ship_length": "93.6m",
       "sunk": "1978-08-03",
-      "history": "Scuttled to form artificial reef; laid down 20 Jan 1944 Harland & Wolff Belfast, launched 2 Aug 1944",
       "condition": "deteriorating; bow broken off and fallen to starboard",
       "depth_main_deck": "~29m",
       "permit_required": true,
       "hazards": "unstable structure, fine silt, scorpionfish",
-      "last_qa_date": "2026-07-23",
-      "notes": "Displacement conflict identified 2026-07-23: Wikipedia gives 1,435 long tons (standard load) / 2,260 long tons (deep load) for this Loch-class frigate class; Wikivoyage and southernpeninsulaexplorer.co.za state a rounded 2,000 tonnes. Length (93.6m) and beam (~11.7-11.8m) agree across all sources. Reporting the range rather than a single figure."
+      "last_qa_date": "2027-01-01",
+      "notes": "Displacement from a single source (Wikipedia), attributed as such. Stored coordinates about 10km north of the wreck (Wikivoyage -34.2663, 18.4795; Wikipedia agrees).",
+      "marine_life": "sea fans, sponges, soft corals, anemones, walking anemones, mauve sea cucumbers, barred fingerfin, fish shoals"
     }
   },
   {
     "name": "Outer Castle",
     "lat": -34.21,
     "lon": 18.458,
-    "depth": 22,
+    "depth": 25,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
@@ -188,11 +189,12 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,aaddicts.co.za,scubashack.co.za",
+      "validation_source": "en.wikivoyage.org,scubashack.co.za,scubadive.co.za",
       "features": "large boulders, swim-throughs, breaks surface at low tide",
-      "marine_life": "Red bait ascidian, kelp, false corals, feather stars, sea cucumbers, fish shoals, Cape fur seals",
+      "marine_life": "red bait, kelp, false corals, feather stars, colonial ascidians, red sea cucumbers, hydroids, klipfish, puffadder shyshark, gully sharks, large rays, yellowtail, John Brown, stumpnose, fransmadam, zebra; seals on adjoining Pie Rock",
       "alternate_names": "Castle Blinder",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01",
+      "notes": "Depth conflict: Scuba Shack 22m, ScubaDive.co.za 15-21m, Wikivoyage 25m (33m on east coast list). Stored coordinates about 4km from Wikivoyage position (-34.2387, 18.4832)."
     }
   },
   {
@@ -201,90 +203,86 @@
     "lon": 18.47,
     "depth": 15,
     "site_type": "reef",
-    "entry_type": "shore",
+    "entry_type": "both",
     "difficulty": "Intermediate",
     "tags": {
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,aaddicts.co.za,scubashack.co.za,caperadd.com",
+      "validation_source": "en.wikivoyage.org",
       "features": "kelp forests, swim-throughs, rocky reef, Finlay's Pinnacle",
       "pinnacle": "Finlay's Pinnacle rises from 15m to 6m",
-      "marine_life": "bryozoans, sponges, colonial ascidians, anemones, pyjama catsharks, reef fish, nudibranchs",
+      "marine_life": "kelp, bryozoans, sponges, colonial ascidians, anemones, gorgonian sea fans, red bait, fransmadam, Hottentot, roman, janbruin, blacktail, bank steenbras",
       "alternate_names": "Jenga Reef",
-      "notes": "Sevengill sharks NOT confirmed as reliable sighting at this specific site \u2014 removed from marine life tag. 2026-07-23 re-audit (caperadd.com): sevengill decline traced to a 2015 orca predation event that killed at least 9 cow sharks at this general Millers Point area; sharks have partly relocated to False Bay Yacht Club marina. Confirms 'elusive since 2016' framing remains accurate; sightings at this site remain rare, not reliable.",
-      "last_qa_date": "2026-07-23"
+      "notes": "Only one independent domain (en.wikivoyage.org) found with site detail; does not meet the 3-source standard. Stored coordinates about 6.5km north of Wikivoyage position (-34.2488, 18.4776).",
+      "last_qa_date": "2027-01-01"
     }
   },
   {
     "name": "Bos 400 Wreck",
     "lat": -33.82,
     "lon": 18.36,
-    "depth": 20,
+    "depth": 22,
     "site_type": "wreck",
-    "entry_type": "shore",
-    "difficulty": "Intermediate",
-    "tags": {
-      "source": "curated",
-      "addedBy": "fill_new_destinations",
-      "validated": true,
-      "validation_source": "en.wikipedia.org,atlasobscura.com,nsri.org.za",
-      "ship_type": "French derrick/lay barge",
-      "ship_build_year": "1984",
-      "ship_length": "100m",
-      "ship_displacement": "12000 long tons",
-      "ship_crane_capacity": "1200 tons",
-      "sunk": "1994-06-26",
-      "tow_vessel": "Russian tugboat Tigr",
-      "origin_port": "Pointe-Noire, Republic of Congo",
-      "destination": "Cape Town",
-      "wreck_location": "Duiker Point, Sandy Bay, Cape Peninsula",
-      "underlying_wreck": "SS Oakburn (British cargo steamer, 1906, pre-existing wreck at same location)",
-      "warning": "Advanced stage of deterioration; rusted steel threatening collapse; area unsafe",
-      "conditions": "exposed location, strong surge in shallows; shore access via Sandy Bay beach",
-      "notes": "Previous description said 'capable of lifting 1,200 tons' \u2014 confirmed accurate per Wikipedia. Previous description said 'boat access from Hout Bay' \u2014 incorrect; entry_type is shore (Sandy Bay beach). Also Oakburn described as carrying 'railway lines and antique glassware' \u2014 no independent source confirms this specific cargo claim; removed.",
-      "last_qa_date": "2026-07-23"
-    }
-  },
-  {
-    "name": "Long Beach Kelp Forest",
-    "lat": -34.13,
-    "lon": 18.43,
-    "depth": 8,
-    "site_type": "reef",
-    "entry_type": "shore",
-    "difficulty": "Intermediate",
-    "tags": {
-      "source": "curated",
-      "addedBy": "fill_new_destinations",
-      "validated": true,
-      "validation_source": "en.wikivoyage.org,twobrothersdiving.co.za,aaddicts.co.za",
-      "specialty": "kelp forest, Great African Seaforest",
-      "marine_life": "octopus, biscuit skates, blue-fin gurnard, pineapple fish, stingrays, Cape fur seals; nearby SAS Pietermaritzburg minesweeper wreck at max 20m",
-      "depth_range": "0-10m",
-      "conditions": "calm sheltered site, most protected site on Cape Peninsula",
-      "notes": "WWII wrecks nearby confirmed: SAS Pietermaritzburg (A-class minesweeper, D-Day veteran, max 20m). 'Pyjama sharks, gully sharks, shysharks' not confirmed at THIS specific site; removed from tag. Southern Right whale sightings in bay not confirmed at dive site specifically. Difficulty upgraded from Beginner to Intermediate (2026-07-23 re-audit): cold Benguela/False Bay water (12-18C), sheltered but still requires cold-water skills; upgraded per destination-wide minimum-Intermediate policy for this cold-water kelp-forest destination.",
-      "last_qa_date": "2026-07-23"
-    }
-  },
-  {
-    "name": "Cow and Calf",
-    "lat": -34.205,
-    "lon": 18.462,
-    "depth": 12,
-    "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "tags": {
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,aaddicts.co.za,scubashack.co.za,caperadd.com",
-      "features": "twin reef outcrops (cow and calf), sand base at 10-12m",
-      "marine_life": "Cape fur seals, pyjama catsharks, spotted gully sharks, Cape knifejaw, Roman sea bream, nudibranchs, sea cucumbers, starfish, octopus",
-      "depth_range": "2-12m",
-      "notes": "Sevengill sharks listed in previous version; elusive since 2016 per diveteam.co.za, removed as reliable sighting. Palmate sea fans and feather stars retained as cold-water invertebrate fauna consistent with site. 2026-07-23 re-audit (caperadd.com): sevengill decline traced to a 2015 orca predation event that killed at least 9 cow sharks at this general Millers Point area; sharks have partly relocated to False Bay Yacht Club marina. Confirms 'elusive since 2016' framing remains accurate; sightings at this site remain rare, not reliable.",
-      "last_qa_date": "2026-07-23"
+      "validation_source": "en.wikipedia.org,nsri.org.za,en.wikivoyage.org,scubashack.co.za,atlasobscura.com",
+      "ship_type": "French derrick/lay barge",
+      "sunk": "1994-06",
+      "tow_vessel": "Russian tugboat Tigr",
+      "origin_port": "Pointe-Noire, Republic of Congo",
+      "destination": "Cape Town",
+      "wreck_location": "Duiker Point, Sandy Bay, Cape Peninsula",
+      "underlying_wreck": "Oakburn, British steamer, 1906",
+      "warning": "Advanced stage of deterioration; rusted steel threatening collapse; area unsafe",
+      "conditions": "exposed; boat access",
+      "notes": "Entry changed to boat (Wikivoyage, Scuba Shack). Build year, length, displacement appear in one source only and were dropped. Stored coordinates (-33.82, 18.36) are wrong; wreck is at -34.037, 18.309.",
+      "last_qa_date": "2027-01-01"
+    }
+  },
+  {
+    "name": "Long Beach Kelp Forest",
+    "lat": -34.13,
+    "lon": 18.43,
+    "depth": 9,
+    "site_type": "reef",
+    "entry_type": "shore",
+    "difficulty": "Intermediate",
+    "tags": {
+      "source": "curated",
+      "addedBy": "fill_new_destinations",
+      "validated": true,
+      "validation_source": "en.wikivoyage.org,capetowndivecentre.com,timeout.com",
+      "specialty": "sheltered training and night dive",
+      "marine_life": "octopus, klipfish, Hottentot, pipefish, sole, shysharks, pyjama sharks, crayfish, nudibranchs, sea hares, feather stars, red bait, biscuit skate, bluefin gurnard, stingrays, pineapple fish, Cape fur seals, southern right whales (occasional)",
+      "depth_range": "0-10m",
+      "conditions": "calm sheltered site, most protected site on Cape Peninsula",
+      "notes": "SAS Pietermaritzburg is off Miller's Point, not at Long Beach. Site is mainly sand; \"Kelp Forest\" in the name is questionable. Stored coordinates about 6km north of Wikivoyage position (-34.187, 18.426).",
+      "last_qa_date": "2027-01-01"
+    }
+  },
+  {
+    "name": "Cow and Calf",
+    "lat": -34.205,
+    "lon": 18.462,
+    "depth": 13,
+    "site_type": "reef",
+    "entry_type": "both",
+    "difficulty": "Intermediate",
+    "tags": {
+      "source": "curated",
+      "addedBy": "fill_new_destinations",
+      "validated": true,
+      "validation_source": "en.wikivoyage.org,xray-mag.com,indigoscuba.com,capetowndivecentre.com",
+      "features": "twin sandstone reef ridges close to shore near Gordon's Bay",
+      "marine_life": "gorgonian sea fans, soft corals, red bait, feather stars, urchins, anemones, starfish, nudibranchs, klipfish, triplefins, rock suckers, Cape knifejaw, red roman, Hottentot, puffadder shyshark, octopus, cuttlefish, Cape fur seals",
+      "depth_range": "5-13m",
+      "notes": "LOCATION ERROR: site is near Gordon's Bay (-34.1718, 18.8377); stored coordinates (-34.205, 18.462) are near Simon's Town.",
+      "last_qa_date": "2027-01-01"
     }
   },
   {
@@ -299,13 +297,14 @@
       "source": "curated",
       "addedBy": "fill_new_destinations",
       "validated": true,
-      "validation_source": "en.wikivoyage.org,diveteam.co.za,aaddicts.co.za",
+      "validation_source": "en.wikivoyage.org,diveteam.co.za,capetowndivecentre.com",
       "depth_range": "5-26m",
       "features": "boulder reef, Seal Rock, Big Rock, Deep Partridge (25m), Peter's Pinnacles, Gorgonian Forest",
-      "marine_life": "Cape fur seals, Hottentot sea bream, Fransmadam, Roman, Two-tone Fingerfin, Galjoen, klipfish, sea fans, nudibranchs, anemones, octopus",
+      "marine_life": "Cape fur seals, Hottentot, fransmadam, roman, John Brown, two-tone fingerfin, galjoen, klipfish, pipefish, gorgonian sea fans, basket stars, brittle stars, nudibranchs, sea cucumbers, anemones, octopus, crayfish, pyjama sharks, shysharks, short-tail stingrays, gully sharks",
       "site_type_correction": "Corrected from 'wall' to 'reef': site consists of boulder/granite reef topography, NOT vertical wall. Multiple authoritative sources confirm reef classification.",
       "marine_protected_area": true,
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01",
+      "notes": "Stored coordinates about 4km north of Wikivoyage position (-34.255, 18.478)."
     }
   },
   {
@@ -314,7 +313,7 @@
     "lon": 18.3562528,
     "osm_id": 270978722,
     "osm_type": "node",
-    "depth": 15,
+    "depth": 12,
     "site_type": "wreck",
     "entry_type": "shore",
     "difficulty": "Intermediate",
@@ -322,23 +321,22 @@
       "historic": "wreck",
       "name": "Antipolis",
       "validated": true,
-      "validation_source": "scubashack.co.za,sahistory.org.za,submerged.co.uk",
+      "validation_source": "scubashack.co.za,sahistory.org.za,en.wikipedia.org,en.wikivoyage.org,duikersgids.nl",
       "ship_type": "Greek oil tanker",
       "ship_build_year": "1959",
-      "displacement": "25000 tons",
-      "sunk": "1977-07-28",
+      "displacement": "about 25,000 tons (Wikipedia: 24,716)",
+      "sunk": "1977-07-28 or 29 (sources differ)",
       "sinking_cause": "Tow cable snapped/snagged on seabed during northwesterly gale; crew of tug Kiyo Maru 2 forced to cut cable; both Antipolis and companion tanker Romelia blown ashore",
       "companion_vessel": "MV Romelia (grounded simultaneously at Llandudno/Sunset Rocks)",
       "destination": "Scrap yards in Taiwan (Far East)",
-      "depth_range": "5-15m",
+      "depth_range": "up to 10-14m",
       "location": "Oudekraal, Atlantic seaboard (Victoria Road, near Twelve Apostles Hotel)",
-      "marine_life": "cape rock lobster, algae, encrusting invertebrates; limited fish diversity per dive operators",
-      "visibility_m": "5-10",
+      "marine_life": "kelp, rock lobster; limited variety",
       "conditions": "very cold water, boulder entry, offshore wind can make return swim strenuous",
-      "wreck_status": "partially washed further ashore in Jan 2022 storm; bow ribs near shoreline, boiler visible at low tide",
+      "wreck_status": "broken up; wreckage moved ashore in January 2022 storm",
       "wikidata": "Q14213801",
       "wikimedia_commons": "Category:Dive site Antipolis",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01"
     }
   },
   {
@@ -347,30 +345,29 @@
     "lon": 18.4710634,
     "osm_id": 1594626525,
     "osm_type": "node",
-    "depth": 20,
+    "depth": 10,
     "site_type": "wreck",
-    "entry_type": "boat",
+    "entry_type": "both",
     "difficulty": "Advanced",
     "tags": {
       "historic": "wreck",
       "name": "SELI1",
       "validated": true,
-      "validation_source": "en.wikipedia.org,iol.co.za,infrastructurenews.co.za",
+      "validation_source": "en.wikipedia.org,en.wikivoyage.org,scholar.sun.ac.za,iol.co.za,learntodivetoday.co.za",
       "ship_type": "bulk carrier",
       "ship_flag": "Panama (Turkish ownership)",
-      "ship_build_year": "1980",
-      "ship_length": "176m",
-      "ship_beam": "26m",
+      "ship_length": "171-178m (sources differ)",
       "ship_dwt": "30500",
       "sunk": "2009-09-08",
       "cargo": "30,000 tons coal, 660 tons heavy fuel oil, 60 tons diesel fuel",
       "cause": "Engine failure and snapped anchor chain in strong westerly winds",
       "location": "Bloubergstrand, Table Bay",
       "salvage": "Wreckage cut and dispersed underwater; R40m removal operation completed March 2013",
-      "condition": "submerged wreckage on sand to ~20m; marker buoy installed 2015",
+      "condition": "broken up; debris on sand to about 10m; marker buoy installed 2015",
       "marker_buoy": true,
       "seamark:wreck:category": "hull_showing",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01",
+      "notes": "Depth corrected from 20m (Wikivoyage about 10m; grounded in about 8m). Difficulty Advanced retained but not source-derived."
     }
   },
   {
@@ -388,7 +385,7 @@
       "name": "Het Huis te Kraaienstjin",
       "validated": true,
       "validation_source": "en.wikivoyage.org,diveteam.co.za,scubashack.co.za",
-      "ship_type": "Dutch East Indiaman (pinas/square-rigged galleon)",
+      "ship_type": "Dutch East India Company ship",
       "ship_tonnage": "1154 tons",
       "ship_built": "1697",
       "ship_yard": "Zeeland Yard, for Zeeland Chamber of the Dutch East India Company",
@@ -400,9 +397,10 @@
       "cannon": "Two iron cannon approximately 3m long in V-formation at southern end; two more cannon partly buried in sand",
       "artifacts": "Large iron anchor nearby; scattered wood pieces",
       "permit_required": true,
-      "notes": "Difficulty upgraded from Beginner to Intermediate: cold Atlantic water, 150m swim from shore, swell possible. Cannon are IRON not bronze \u2014 previous description was incorrect. Previous description said 'anchor cable parted in fog' \u2014 corrected: actual cause was striking rocks in thick mist.",
+      "notes": "Scuba Shack gives 1670 (conflict noted in description). Site name spelling is usually \"Het Huis te Kraaiestein\".",
       "seamark:type": "wreck",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01",
+      "marine_life": "kelp, anemones, starfish, shysharks, crayfish, nudibranchs, bream, red roman, klipfish"
     }
   },
   {
@@ -420,26 +418,24 @@
       "historic": "wreck",
       "name": "Thomas T. Tucker",
       "validated": true,
-      "validation_source": "en.wikipedia.org,capeofstormsdistillery.com,submerged.co.uk",
+      "validation_source": "en.wikipedia.org,capeofstormsdistillery.com,capepoint.co.za,en.wikivoyage.org",
       "ship_type": "Liberty ship (EC2-S-C1 class)",
       "ship_built": "1942",
       "ship_build_yard": "Houston Shipbuilding Corporation",
       "ship_length": "135m",
-      "ship_beam": "17.3m",
       "hull_number": 269,
       "sunk": "1942-11-27",
-      "cause": "Compass error of 37 degrees caused by iron cargo (tanks/vehicles); captain believed ship near Robben Island; ran aground in heavy fog on maiden voyage",
-      "cargo": "25 Sherman tanks, 16 tank cars, 200 motor vehicles, barbed wire; destined for British forces in North Africa via Suez",
+      "cause": "Aground on maiden voyage; compass 37 degrees out; accounts cite fog and/or submarine evasion",
+      "cargo": "war material including Sherman tanks, lorries and barbed wire",
       "route": "New Orleans to Suez, maiden voyage",
       "location": "Olifantsbos Point (Cape Point), Table Mountain National Park MPA",
       "conditions": "extremely exposed, divable only in flat seas; site split into three sections",
-      "visibility_m": "poor",
       "permit_required": true,
       "hazard": "dangerous wreck category",
       "entry": "shore access on foot to Olifantsbos; NOT boat-only",
-      "notes": "Previous markdown description incorrectly said 'boat only' \u2014 entry is actually SHORE on foot from Olifantsbos parking area. Cargo description corrected: 25 Sherman tanks confirmed, NOT 'ammunition' as previously tagged. Compass error 37 degrees confirmed (not 23 nautical miles as stated in markdown \u2014 both may be true: 37 degree error resulting in ~23 NM position error).",
+      "notes": "Tank count conflicts between sources (one cites six). Wikivoyage lists boat access only. 10m max depth not source-confirmed (described as shallow).",
       "seamark:wreck:category": "dangerous",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01"
     }
   },
   {
@@ -456,20 +452,20 @@
       "historic": "wreck",
       "name": "Nolloth",
       "validated": true,
-      "validation_source": "learntodivetoday.co.za,capeofstormsdistillery.com,capepoint.co.za",
+      "validation_source": "capeofstormsdistillery.com,capepoint.co.za,en.wikipedia.org",
       "ship_type": "Dutch coastal freighter (coaster)",
-      "displacement": "347 tons",
+      "displacement": "345-347 tons",
       "sunk": "1965-04-30",
       "cause": "Struck Albatross Rock off Olifantsbos; captain ran her aground to save crew",
       "cargo": "Mostly liquor and general goods (successfully salvaged)",
       "rescue": "First helicopter rescue in SA maritime history; crew transported by helicopter to safety",
       "location": "Olifantsbos, Cape Point (second wreck on Olifantsbos Shipwreck Trail)",
-      "depth_range": "0-5m",
-      "conditions": "visible at high tide, walkable at low tide; surge zone; dive only in flat conditions",
+      "conditions": "remains on the beach; surf zone",
       "history": "First helicopter rescue in SA maritime history",
       "seamark:type": "wreck",
-      "last_qa_date": "2026-07-23",
-      "notes": "Difficulty upgraded from Beginner to Intermediate (2026-07-23 re-audit): surge zone, exposed to Atlantic swell, cold water; upgraded per destination-wide minimum-Intermediate policy for this cold-water kelp-forest destination."
+      "last_qa_date": "2027-01-01",
+      "notes": "No source describes this as a dive site; 5m depth not source-confirmed. Maintainer review recommended.",
+      "ship_length": "41m"
     }
   },
   {
@@ -487,21 +483,17 @@
       "historic": "wreck",
       "name": "Phyllisia Shipwreck",
       "validated": true,
-      "validation_source": "learntodivetoday.co.za,capepoint.co.za,wikipedia.org",
+      "validation_source": "s2atravel.com,capepoint.co.za,ostrichtrails.com,kapstadt.org",
       "ship_type": "steam trawler",
       "ship_tonnage": "452 tons",
       "sunk": "1968-05-03",
-      "cause": "Struck submerged rocks offshore near midnight; holed in four places",
-      "cargo": "30 tons of fish",
-      "crew": "11 came ashore in life rafts; 14 airlifted by helicopter",
+      "cause": "Struck rocks about 100m offshore around midnight",
+      "crew": "11 reached shore in life rafts; 14 lifted off by SAAF helicopters",
       "location": "Hoek van Bobbejaan (Cape Point headland), Cape Point Nature Reserve",
-      "depth_range": "0-5m",
-      "conditions": "fully exposed, virtually never diveable; hull visible at low tide; access mainly on foot",
-      "access_type": "Phyllisia Circuit hiking trail (5km from Gifkommetjie parking area)",
-      "wreck_remains": "Part of stern remains on shore",
+      "conditions": "fully exposed headland",
       "seamark:wreck:category": "hull_showing",
-      "last_qa_date": "2026-07-23",
-      "notes": "Difficulty upgraded from Beginner to Intermediate (2026-07-23 re-audit): fully exposed Atlantic swell site, virtually never diveable, cold water when conditions do allow; upgraded per destination-wide minimum-Intermediate policy for this cold-water kelp-forest destination."
+      "last_qa_date": "2027-01-01",
+      "notes": "No source describes this as a dive site; 5m depth not source-confirmed. Maintainer review recommended."
     }
   },
   {
@@ -517,19 +509,19 @@
     "tags": {
       "name": "Whittle Rock",
       "validated": true,
-      "validation_source": "en.wikipedia.org,en.wikivoyage.org,scubashack.co.za",
+      "validation_source": "en.wikivoyage.org,en.wikipedia.org,scubashack.co.za,scubadive.co.za",
       "natural": "reef",
       "depth_range": "5-42m",
       "pinnacle_top": "5m (shallowest pinnacle, approximately 4.4-5m below MSL depending on tide)",
       "reef_area": "approximately 1 km\u00b2 (1300m E-W, 950m N-S)",
       "features": "granite corestone pinnacles, gullies, walls, overhangs, occasional swimthroughs; multiple named pinnacle clusters",
       "conditions": "8km offshore False Bay; exposed to southwest swell; boat access from Simon's Town jetty (14.5km) or Miller's Point (9km)",
-      "marine_life": "gully sharks in swimthroughs, large short-tailed stingrays, basket stars, feather stars, sea fans, sponges, yellowtail (seasonal)",
+      "marine_life": "red bait, sea fans, false corals, sponges, basket stars, feather stars, nudibranchs, Hottentot, red roman, stumpnose, janbruin, yellowtail, spotted gully sharks, short-tail stingrays, seals",
       "navigation_buoy": "Cardinal East marker buoy moored at ~21m",
       "notes": "Previous description mentioned 'bronze whalers and ragged-tooth sharks' \u2014 NOT confirmed at this specific site by reviewed sources; removed. Marine life updated to source-confirmed species only.",
       "wikidata": "Q110064499",
       "wikipedia": "en:Whittle Rock",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01"
     }
   },
   {
@@ -546,7 +538,7 @@
       "historic": "wreck",
       "name": "Clan Stewart",
       "validated": true,
-      "validation_source": "sahistory.org.za,en.wikivoyage.org,scubashack.co.za",
+      "validation_source": "en.wikivoyage.org,sahistory.org.za,en.wikipedia.org,scubashack.co.za",
       "ship_name_correct": "SS Clan Stuart (commonly misspelled Clan Stewart)",
       "ship_type": "British turret steamer",
       "ship_displacement": "3594 tons",
@@ -560,11 +552,11 @@
       "distance_from_shore": "100m from Mackerel Beach",
       "marine_protected_area": true,
       "permit_required": true,
-      "marine_life": "red bait (ascidians), coralline algae, bryozoans, nudibranchs",
+      "marine_life": "red bait, coralline algae, bryozoans, nudibranchs, pyjama catsharks, puffadder shysharks, cuttlefish, klipfish, blacktail, zebra, sole, strepie",
       "access": "shore entry from Mackerel Beach",
-      "notes": "Previous description said 'great white sharks have been sighted on several occasions' \u2014 NOT confirmed as specific to this site; great whites also absent from False Bay since ~2018. Statement removed. Previous description said 'squid, cuttlefish, rays, fish species' \u2014 these are not confirmed at this specific site by reviewed sources. Difficulty upgraded from Beginner to Intermediate (2026-07-23 re-audit): cold False Bay water (10-18C), MPA permit site; upgraded per destination-wide minimum-Intermediate policy for this cold-water kelp-forest destination.",
+      "notes": "Distance from shore reported as about 100m (Wikivoyage, SAHO) and 130m (Wikipedia). Scuba Shack states permission from Naval Headquarters is required; not corroborated.",
       "seamark:type": "wreck",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01"
     }
   }
 ]

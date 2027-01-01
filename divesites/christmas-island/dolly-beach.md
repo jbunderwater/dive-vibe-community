@@ -13,11 +13,19 @@ addedBy: osm_import
 
 ## Dolly Beach
 
-Dolly Beach is a remote, rarely-dived reef on Christmas Island's southeastern coast, accessible only after a 30-minute drive and a 2 km walk through rainforest.
+Dolly Beach is a secluded, palm-fringed beach with a coral reef on Christmas Island's southeastern coast.
 
 ## Overview
 
-Dolly Beach is on the southeastern coast of Christmas Island, about 30 minutes from Settlement by 4WD, followed by a roughly 2 km boardwalked jungle track and a descent via steep cliff stairs. The beach is a narrow crescent of sand fronted by a vibrant coral reef. The combination of difficult access and no regular commercial dive operations means the reef experiences minimal diving pressure and is reported to be in outstanding condition. Christmas Island National Park names Dolly Beach as one of the island's two primary green turtle nesting sites (with Greta Beach); nesting is best observed from roughly November to March, and adult and hatchling tracks are visible in the sand. The palm-fringed shoreline is also home to coconut (robber) crabs, the world's largest land crustacean. The site is suitable for snorkelling and shore diving in calm conditions. No site-specific marine species records have been confirmed by independent dive sources beyond turtles; the broader Christmas Island reef fauna applies generally. Conditions can change rapidly at this exposed location — swell and access to the beach vary seasonally.
+Dolly Beach is about a 30-minute drive from town (4WD essential), followed by a walk through rainforest, mostly on boardwalk. Published walk distances range from about 1 to 2 kilometres. There are shallow rock pools, a freshwater stream and a coral reef. There are no showers or other beach facilities, so all equipment has to be carried in and out.
+
+Tourism guides name Dolly Beach among locations that reward divers and snorkellers, but no operator dive-site description or published dive depth was found, so treat the listed depth as indicative only. Check conditions and access locally before planning a shore dive.
+
+Dolly Beach is an important turtle nesting beach. Keep clear of nesting turtles, hatchlings and nests, and follow National Park guidance.
+
+## Marine Life
+
+Green turtles nest on the beach, and some sources also report hawksbill turtles. Robber crabs live in the area behind the shore. No site-specific underwater species reports were found beyond these; the island's regional reef fauna applies generally.
 
 ## Site Information
 
@@ -28,4 +36,4 @@ Dolly Beach is on the southeastern coast of Christmas Island, about 30 minutes f
 - **Maximum Depth**: 15 meters
 
 ---
-*Sources: [Christmas Island Tourism – Beaches](https://www.christmas.net.au/beaches), [Australian Traveller – Christmas Island Diving Sites](https://www.australiantraveller.com/territories/christmas-island/snorkelling-and-diving-sites-around-christmas-island/), [Christmas Island Events – Marine Life Guide](https://christmasisland.com/things-to-do/how-to-experience-christmas-islands-marine-life-from-shorelines-to-reefs). Last updated 2026-07-23.*
+*Sources: [Parks Australia – Dolly Beach](https://christmasislandnationalpark.gov.au/things-do/activities/beaches/dolly-beach/), [Christmas Island Tourism – Beaches](https://www.christmas.net.au/beaches), [Arrival Guides – Dolly Beach](https://www.arrivalguides.com/en/Travelguide/AUSTRALIASINDIANOCEANISLANDS/top/dolly-beach-113181), [Australian Traveller](https://www.australiantraveller.com/territories/christmas-island/snorkelling-and-diving-sites-around-christmas-island/), [Dive Adventures](https://diveadventures.com.au/region/australia-christmas-island/). Last updated 2027-01-01.*

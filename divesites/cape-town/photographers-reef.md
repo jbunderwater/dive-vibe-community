@@ -4,7 +4,7 @@ lat: -34.08
 lng: 18.35
 difficulty: Intermediate
 maxDepth: 13
-entryType: boat
+entryType: both
 siteType: reef
 ref: null
 osmId: null
@@ -13,29 +13,27 @@ addedBy: osm_import
 
 ## Photographer's Reef
 
-Photographer's Reef — also known as JJM Reef — is a compact granite corestone reef near Seaforth in Simon's Town, sitting about 4 km from Miller's Point on the False Bay coast and rising from 13 metres on the sandy base to a flat top at 3 metres.
+Photographer's Reef, also called JJM Reef, is a compact cluster of high granite outcrops with small caverns and swim-throughs off Seaforth, Simon's Town.
 
 ## Overview
 
-Photographer's Reef (alternate name JJM Reef, from the initials of three divers who established it as a dive site in the 1980s) is a drowned granite tor: a compact cluster of high-profile outcrops and boulders with deep gaps, crevices, deep overhangs, and a few swim-throughs. It is usually considered a boat dive from Miller's Point (approximately 4 km), though it can also be accessed as a shore entry from North Windmill Beach or a gully south of the Penguin Point parking area.
+The reef is a drowned granite tor with deep gaps, narrow cracks, deep overhangs, small caverns and several swim-throughs. The top is at about 3 metres and the sand at about 13 metres (14 metres at high tide). The name JJM Reef dates from the 1980s and is said to come from the initials of three divers.
 
-The topography is densely varied for the reef's modest size: crevices, bowls, overhangs, caves, and swim-throughs on all faces, all encrusted with cold-water invertebrate communities — sponges, sea fans, anemones — fed by the Benguela Current. The site requires a TMNP permit. Visibility correlates with wind direction: northwesterly winds tend to produce better visibility than SE, and winter typically offers clearer water than summer.
-
-*Difficulty upgraded to Intermediate: cold Atlantic water conditions apply at this site despite its modest depth; open water boat dive with exposure to False Bay swell.*
+It is usually dived by boat from Miller's Point, about 4 km away, but fit divers can swim out from North Windmill Beach or Penguin Point (roughly 300-400 metres). Check bearings on the way, and use a surface marker because boats pass close by. Visibility of 10 metres is considered good; winter is usually best.
 
 ## Site Information
 
-- **Location**: Seaforth area, Simon's Town, False Bay, Cape Town (4 km from Miller's Point)
-- **Entry Type**: Boat dive
+- **Location**: Off Seaforth, Simon's Town, False Bay
+- **Entry Type**: Shore or boat entry
 - **Site Type**: Reef
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 13 meters
-- **Water Temperature**: 10–18°C — 5mm wetsuit minimum
-- **Permit**: TMNP permit required
+- **Depth Range**: 3-13 meters
+- **Protection**: Boulders restricted (no-take) zone; permit required
 
 ## Marine Life
 
-Regional marine life includes cold-water reef fish, nudibranchs, sponges, sea fans, and the encrusting invertebrate communities typical of False Bay granite reefs. No site-specific species reports were found for this site beyond the general cold-water invertebrate community described in Wikivoyage.
+Reported at this site: common feather stars, red bait, red-chested and mauve sea cucumbers, false corals, encrusting sponges, sea fans, brachiopods, kelp on the upper reef, carpet flatworm, orange clubbed nudibranch, electric ray, Cape knifejaw, red roman, Hottentot, klipfish, white seacatfish and large rock lobster. Sea pens occur on the surrounding sand.
 
 ---
-*Sources: [Wikivoyage — Photographer's Reef](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Photographer's_Reef), [Cape Town Freediving — Photographer's Reef](https://capetownfreediving.com/photographers-reef/), [Apnea Addicts — Cape Town Dive Sites](https://www.aaddicts.co.za/snorkeling/dive-sites-in-cape-town/). Last updated 2026-07-23.*
+*Sources: [Wikivoyage: Photographer's Reef](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/Photographer%27s_Reef), [Cape Town Freediving: Photographer's Reef](https://capetownfreediving.com/photographers-reef/), [Kate Jonker: underwater photography in Cape Town](https://katejonker.com/underwater_photography_cape_town/). Last updated 2027-01-01.*

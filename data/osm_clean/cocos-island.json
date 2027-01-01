@@ -5,17 +5,17 @@
     "lon": -87.023,
     "osm_id": null,
     "osm_type": null,
-    "depth": 40,
+    "depth": 36,
     "site_type": "pinnacle",
     "entry_type": "liveaboard",
     "difficulty": "Advanced",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-26"
+      "last_qa_date": "2027-01-01"
     },
     "validated": "true",
-    "validation_source": "visitcocosisland.com,dan.org,dive-the-world.com,aqua-firma.com,wikipedia.org"
+    "validation_source": "dan.org,underseahunter.com,zubludiving.com,dive-the-world.com,visitcocosisland.com,galapagossharkdiving.com,divearoo.com,costarica-spirit.com"
   },
   {
     "name": "Dirty Rock",
@@ -30,10 +30,10 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-26"
+      "last_qa_date": "2027-01-01"
     },
     "validated": "true",
-    "validation_source": "visitcocosisland.com,dan.org,dive-the-world.com,aqua-firma.com"
+    "validation_source": "dan.org,underseahunter.com,visitcocosisland.com,zubludiving.com,dive-the-world.com,divearoo.com"
   },
   {
     "name": "Manuelita Outside",
@@ -41,17 +41,17 @@
     "lon": -87.0483,
     "osm_id": null,
     "osm_type": null,
-    "depth": 35,
+    "depth": 39,
     "site_type": "wall",
     "entry_type": "liveaboard",
     "difficulty": "Advanced",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-26"
+      "last_qa_date": "2027-01-01"
     },
     "validated": "true",
-    "validation_source": "dan.org,dive-the-world.com,aqua-firma.com,news.co.cr"
+    "validation_source": "dan.org,underseahunter.com,dive-the-world.com,visitcocosisland.com,galapagossharkdiving.com,welovesharks.org,equatordiving.com,divernet.com,cbsnews.com"
   },
   {
     "name": "Manuelita Inside",
@@ -66,10 +66,10 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-26"
+      "last_qa_date": "2027-01-01"
     },
     "validated": "true",
-    "validation_source": "dan.org,dive-the-world.com,news.co.cr"
+    "validation_source": "dan.org,underseahunter.com,dive-the-world.com,visitcocosisland.com,scubadivingearth.com,galapagossharkdiving.com,divearoo.com,divezone.net,equatordiving.com,divernet.com,cbsnews.com,welovesharks.org"
   },
   {
     "name": "Punta Maria",
@@ -84,10 +84,10 @@
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-26"
+      "last_qa_date": "2027-01-01"
     },
     "validated": "true",
-    "validation_source": "dan.org,dive-the-world.com,aqua-firma.com"
+    "validation_source": "dan.org,underseahunter.com,dive-the-world.com,visitcocosisland.com,zubludiving.com,galapagossharkdiving.com,divearoo.com"
   },
   {
     "name": "Silverado",
@@ -95,17 +95,17 @@
     "lon": -87.0308,
     "osm_id": null,
     "osm_type": null,
-    "depth": 13,
+    "depth": 15,
     "site_type": "pinnacle",
     "entry_type": "liveaboard",
     "difficulty": "Advanced",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-26"
+      "last_qa_date": "2027-01-01"
     },
     "validated": "true",
-    "validation_source": "dan.org,aqua-firma.com,media.costarica.com"
+    "validation_source": "dan.org,underseahunter.com,visitcocosisland.com,galapagossharkdiving.com,scubadivingearth.com"
   },
   {
     "name": "Viking Rock",
@@ -113,17 +113,17 @@
     "lon": -87.0647,
     "osm_id": null,
     "osm_type": null,
-    "depth": 40,
+    "depth": 39,
     "site_type": "wall",
     "entry_type": "liveaboard",
     "difficulty": "Advanced",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-26"
+      "last_qa_date": "2027-01-01"
     },
     "validated": "true",
-    "validation_source": "aqua-firma.com,media.costarica.com,galapagossharkdiving.com,costarica-spirit.com"
+    "validation_source": "underseahunter.com,visitcocosisland.com,galapagossharkdiving.com,scubadivingearth.com,costarica-spirit.com,media.costarica.com,capturetheatlas.com"
   },
   {
     "name": "Lobster Rock",
@@ -132,15 +132,15 @@
     "osm_id": null,
     "osm_type": null,
     "depth": 33,
-    "site_type": "wall",
+    "site_type": "pinnacle",
     "entry_type": "liveaboard",
     "difficulty": "Advanced",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "last_qa_date": "2026-07-26"
+      "last_qa_date": "2027-01-01"
     },
     "validated": "true",
-    "validation_source": "media.costarica.com,ecooceanescapes.com,galapagossharkdiving.com"
+    "validation_source": "underseahunter.com,visitcocosisland.com,galapagossharkdiving.com,media.costarica.com,ecooceanescapes.com"
   }
 ]

@@ -2,8 +2,8 @@
 name: Sankisan Maru
 lat: 7.295472
 lng: 151.868944
-difficulty: Intermediate
-maxDepth: 30
+difficulty: Advanced
+maxDepth: 48
 entryType: boat
 siteType: wreck
 ref: null
@@ -13,55 +13,49 @@ addedBy: osm_import
 
 # Sankisan Maru
 
-A 112-meter cargo vessel with aircraft engines, ammunition, and truck chassis in her holds -- and some of the finest soft coral growth in Chuuk Lagoon on her masts and superstructure.
+A freighter with an intact forward half full of ammunition, aircraft engines and trucks, and a stern blown apart into deep water.
 
 ## Overview
 
-The Sankisan Maru was a 112-meter, 4,776-ton cargo vessel built in 1920 and captured from Allied interests in 1942, then pressed into service as a military supply transport for the Imperial Japanese Navy. On February 17--18, 1944, during Operation Hailstone, a bomb struck the aft hold where ammunition was stored. The resulting explosion was catastrophic, ripping the stern section away and creating a 500-foot-diameter crater on the lagoon floor. The forward section remains upright and intact, with the bow at just 1 meter below the surface; the destroyed stern section lies scattered at approximately 48 meters.
+Sankisan Maru was a freighter of about 112 meters; tonnage figures range from about 4,750 to 4,780. One source says she was built in 1920 and captured by Japan in 1942, while another gives 1942 as the build year.
 
-Multiple independent sources (Thorfinn, Dirty Dozen Expeditions, Dive3D) confirm the hold contents are: mixed ordnance and small-arms ammunition in Hold 1; three radial aircraft engines, aircraft cowlings, exhausts, and wheel assemblies in Hold 2; and truck chassis, machine guns, propeller blades, and ammunition throughout the remaining holds. No independent source consulted during this QA pass confirms "rows of aerial bombs" as a feature of this wreck -- that description has been removed as unverified. The Sankisan Maru's masts and upper superstructure carry some of the finest soft coral growth in Chuuk Lagoon, rivalling the Shinkoku Maru in density.
+She was lost during Operation Hailstone in February 1944. A bomb in the aft hold is reported to have set off stored ordnance, and the blast tore the after part of the ship away from the forepart. Pacific Wrecks notes that the exact sinking history is not clearly documented.
+
+The forward section is well preserved. Its holds contain large quantities of machine gun and rifle ammunition, aircraft engines and propellers, medicine bottles and truck frames, and vehicle remains lie on deck. Divers have removed 284 depth charges from the wreck.
 
 ## Site Information
 
-- **Location**: Chuuk Lagoon, Chuuk State, Micronesia
+- **Location**: Chuuk Lagoon, Chuuk State, Micronesia, southwest of Uman Island
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
-- **Difficulty Level**: Intermediate
-- **Maximum Depth**: 30 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April for calmest conditions
+- **Difficulty Level**: Advanced
+- **Maximum Depth**: 48 meters
 
 ## Marine Life
 
-The Dirty Dozen Expeditions' wreck guide identifies the Sankisan Maru's masts and deck as home to "some of the best soft corals in the lagoon" -- this is the one site-specific marine life confirmation found for this wreck during this QA pass. Beyond the soft coral growth, no independent source confirms specific fish or shark sightings here; Chuuk Lagoon's regional reef fauna likely applies as it does across the lagoon's wrecks generally, but no further site-specific reports were found.
+Hard and soft corals cover the forepart, with many small colorful fish. The soft corals on the decks and mast have been described as some of the best in the lagoon.
 
 ## Dive Profile
 
-The forward bow section is the accessible part of the wreck, with the bow at only 1 meter below the surface. Descend along the forward section to the mast structure and superstructure at 12--20 meters, where the soft coral growth is exceptional. Hold 1 contains mixed ordnance and small-arms ammunition; Hold 2 holds three radial aircraft engines plus cowlings and exhaust components -- these are the standout hold features. Truck chassis, machine guns, and propeller blades are distributed through the remaining holds.
-
-The destroyed stern section lies scattered at approximately 48 meters, where a large crater marks the explosion site. The bridge-to-stern section was obliterated in the explosion; only the forward hull is intact and accessible for standard recreational diving. Use the shallow mast and superstructure areas for safety stops at 3--10 meters -- this is where the soft coral growth is finest.
+The forward half is within recreational depths, and a large mast reaches up toward the surface. The stern frame and propeller sit on the floor of the blast crater at about 46-48 meters, which is a technical-range excursion.
 
 ## Entry and Exit
 
-Boat dive from Weno-based operators, approximately 30-40 minutes to the site. A permanent mooring buoy marks the wreck. Enter by giant stride and descend the mooring line. Surface conditions are typically calm in the sheltered lagoon. Ascend via the mooring line and complete your safety stop at 5 meters.
+Boat dive, arranged through a Chuuk dive operator or liveaboard.
 
 ## Tips and Recommendations
 
-- The soft coral growth on the masts and superstructure is the star feature -- plan time here at shallow depth
-- The aircraft engines in Hold 2 are the best hold subject -- carry a torch to pick out engine detail in the lower hold sections
-- The near-surface bow (1 meter) is an interesting snorkeling option and makes a great reference point for descending
-- The shallow deck depth makes this an excellent Nitrox dive with significantly extended bottom time
-- The Sankisan pairs well with the nearby Rio de Janeiro Maru for a two-wreck day
-- The destroyed stern section at 48 meters is for advanced divers only; the forward bow section is accessible to Open Water divers
+- Recreational divers should stay on the forward half
+- Finish the dive on the coral-covered mast
+- Carry a torch for the holds
 
 ## Safety Considerations
 
-The Sankisan Maru is a war grave -- artifact removal is illegal. The holds contain live ordnance including ammunition and aircraft components that may include unstable materials; do not touch or disturb any items. Note: the wreck depth range is more complex than it first appears. The forward bow section is accessible from near the surface down to approximately 20--30 meters; but the destroyed stern debris lies at 48 meters in and around the explosion crater. Silt on hold floors can reduce visibility rapidly. The wreck structure is aging and some sections may be weakened -- avoid contact with overhead structure inside the wreck. Interior penetration beyond the open holds requires wreck certification.
+This is a wartime wreck and grave site. Do not touch, move or remove anything. Do not handle ammunition: loaded rounds are unstable. The maximum depth and the Advanced rating reflect the detached stern. Any penetration requires wreck training, redundant lights and a planned exit; interiors are overhead environments where silt can remove visibility.
 
 ## Photography
 
-The soft coral-encrusted masts and superstructure at shallow depth are the primary photographic attraction -- wide-angle shots in natural light capture the vivid colors against blue water. The radial aircraft engines in Hold 2 reward careful strobe work. The near-surface bow provides unusual wide-angle perspectives of wreck structure bathed in full sunlight. The explosion crater at the stern and surrounding debris field make dramatic wide-angle subjects for divers with the experience to reach 48 meters. The manageable forward section depth and good ambient light make this one of the easier Chuuk wrecks to photograph well.
+Soft corals on the mast, ammunition, aircraft engines and truck frames are the main subjects.
 
 ---
-*Sources: [SS Thorfinn - Sankisan Maru](https://thorfinn.net/sankisan-maru-in-truk-lagoon/), [Dirty Dozen Expeditions - Wrecks Above 40m](https://thedirtydozenexpeditions.com/wrecks-40m), [Dive3D - Sankisan Maru](https://dive3d.eu/models/chuuk-lagoon-truk/sankisan-maru/), [Scuba Diving Earth - Sankisan Maru](https://www.scubadivingearth.com/blogs/blog/sankisan-maru-truk-lagoon-wreck-top-wrecks-to-scuba-dive). Last updated 2026-07-26.*
+*Sources: [SS Thorfinn](https://thorfinn.net/sankisan-maru-in-truk-lagoon/), [Dive3D](https://dive3d.eu/?p=5073), [Wrecks and Reefs](https://wrecksandreefs.com/sankisan.htm), [Dirty Dozen Expeditions - Wrecks Above 40m](https://thedirtydozenexpeditions.com/wrecks-40m), [Pacific Wrecks](https://pacificwrecks.com/ship/maru/sankisan.html). Last updated 2027-01-01.*

@@ -5,17 +5,18 @@
     "lon": 105.6904,
     "osm_id": null,
     "osm_type": null,
-    "depth": 12,
+    "depth": 22,
     "site_type": "cave",
-    "entry_type": "shore",
+    "entry_type": "boat",
     "difficulty": "Intermediate",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "diveplanit.com,scubadiverlife.com,xray-mag.com",
+      "validation_source": "extradivers.com.au,diveplanit.com,australiantraveller.com,nigelmarshphotography.com,divessi.com,arrivalguides.com,mudgeediveandtravel.com",
       "coordinate_source": "arrivalguides.com embedded page coords (-10.447525, 105.690449), cross-referenced with diveplanit north coast description",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01",
+      "qa_note": "depth 12->22 per Extra Divers (DivePlanit lists 12 m); entry shore->boat (operator boat dive; inferred). Coordinates appear to be inland and need checking."
     }
   },
   {
@@ -24,7 +25,7 @@
     "lon": 105.6731,
     "osm_id": null,
     "osm_type": null,
-    "depth": 18,
+    "depth": 20,
     "site_type": "reef",
     "entry_type": "shore",
     "difficulty": "Beginner",
@@ -32,9 +33,10 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "diveplanit.com,arrivalguides.com,scubadiverlife.com,christmasislandnationalpark.gov.au",
+      "validation_source": "extradivers.com.au,diveplanit.com,nigelmarshphotography.com,christmasislandnationalpark.gov.au,australiantraveller.com,arrivalguides.com,xray-mag.com",
       "coordinate_source": "OSM settlement node (-10.4213, 105.6744) + diveplanit description (western edge of cove, from boat ramp), offset slightly west/south into water",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01",
+      "qa_note": "depth 18->20 per Extra Divers (DivePlanit lists 25 m bottom)."
     }
   },
   {
@@ -43,18 +45,18 @@
     "lon": 105.7085,
     "osm_id": null,
     "osm_type": null,
-    "depth": 12,
+    "depth": 14,
     "site_type": "reef",
-    "entry_type": "shore",
-    "difficulty": "Beginner",
+    "entry_type": "both",
+    "difficulty": "Intermediate",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "christmas.net.au,australiantraveller.com,christmasislandnationalpark.gov.au",
+      "validation_source": "extradivers.com.au,christmas.net.au,australiantraveller.com,christmasislandnationalpark.gov.au,indianoceanexperiences.com.au,arrivalguides.com",
       "coordinate_source": "OSM beach polygon center (-10.4635, 105.7075), offset slightly offshore north",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "corrected validation_source domain to match footer link (christmasislandnationalpark.gov.au, not christmas-island.gov.au); softened turtle-nesting claim since Parks Australia names Dolly Beach and Greta Beach, not Ethel Beach, as the primary nesting sites"
+      "last_qa_date": "2027-01-01",
+      "qa_note": "depth 12->14, difficulty Beginner->Intermediate, entry shore->both per Extra Divers."
     }
   },
   {
@@ -71,55 +73,55 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "christmasislandnationalpark.gov.au,showcaves.com,tripadvisor.com",
+      "validation_source": "showcaves.com,christmas.net.au,bigaustraliabucketlist.com",
       "coordinate_source": "OSM cave_entrance node 5364260821 (-10.4232, 105.7023), offset slightly offshore north",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "MAJOR CORRECTION: re-audit found the site's previously-cited sources (australiangeographic.com.au, christmas.net.au) do not actually describe The Grotto specifically. Independent visitor/caving sources (TripAdvisor, showcaves.com) consistently describe the pool as roughly 1 metre deep and used primarily for swimming/snorkelling, not as a 12 m scuba dive. Depth corrected 12m -> 1m, difficulty corrected Intermediate -> Beginner. Whether this site is genuinely used for scuba diving (vs. swim/snorkel only) remains unconfirmed by any dive-specific source -- flagged in markdown."
+      "last_qa_date": "2027-01-01",
+      "qa_note": "sources describe a swimming cave pool; none establishes it as a scuba dive site. Maintainer review needed. Depth 1 m not confirmed by the current sources."
     }
   },
   {
     "name": "Egeria Point",
     "lat": -10.5115,
-    "lon": 105.5340,
+    "lon": 105.534,
     "osm_id": null,
     "osm_type": null,
     "depth": 22,
-    "site_type": "wall",
+    "site_type": "pinnacle",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "divessi.com,extradivers.com.au,justgottadive.com",
+      "validation_source": "extradivers.com.au,mudgeediveandtravel.com,divessi.com,justgottadive.com",
       "coordinate_source": "OSM cape node 6604198460 (-10.5115, 105.5350), offset slightly offshore west",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "re-audit found christmas.net.au and extradivers-worldwide.com do not specifically cover Egeria Point; replaced with extradivers.com.au (Extra Divers Christmas Island's own dive-site page, confirms 10-22m depth) and justgottadive.com (confirms Pig Rock adjacency and wave-eroded caves)"
+      "last_qa_date": "2027-01-01",
+      "qa_note": "site_type wall->pinnacle (sources describe reef slope and pinnacle); removed unsupported cave claim."
     }
   },
   {
     "name": "West White Beach",
-    "lat": -10.4610,
+    "lat": -10.461,
     "lon": 105.5795,
     "osm_id": null,
     "osm_type": null,
     "depth": 18,
     "site_type": "cave",
-    "entry_type": "shore",
+    "entry_type": "boat",
     "difficulty": "Beginner",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "diveplanit.com,arrivalguides.com,australiantraveller.com",
+      "validation_source": "extradivers.com.au,diveplanit.com,arrivalguides.com,australiantraveller.com,nigelmarshphotography.com,divessi.com,mudgeediveandtravel.com",
       "coordinate_source": "OSM beach polygon center (-10.4616, 105.5809), offset slightly offshore northwest",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "depth corrected 15m -> 18m to match the range confirmed by two sources (arrivalguides.com: 12-18m; diveplanit.com text: 'reef at 12 to 18m'); diveplanit's own stats block separately lists a 28m bottom depth for this dive that is not explained or corroborated elsewhere -- flagged as a source conflict in markdown rather than adopted"
+      "last_qa_date": "2027-01-01",
+      "qa_note": "entry shore->boat (reported boat dive; beach access needs rope descent)."
     }
   },
   {
     "name": "Perpendicular Wall",
-    "lat": -10.4410,
+    "lat": -10.441,
     "lon": 105.5505,
     "osm_id": null,
     "osm_type": null,
@@ -131,10 +133,10 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "diveplanit.com,xray-mag.com,nigelmarshphotography.com",
+      "validation_source": "extradivers.com.au,diveplanit.com,nigelmarshphotography.com,australiantraveller.com,xray-mag.com,adcdiving.be",
       "coordinate_source": "diveplanit describes as 'northwest tip of Christmas Island'; OSM Northwest Point cape (-10.4425, 105.5519); placed offshore slightly north between Northwest Point and Martin Point",
-      "last_qa_date": "2026-07-23",
-      "qa_note": "removed unsupported marine-life claims (dolphins before entry; manta rays and whale sharks along the wall) -- none of the three cited sources confirm these at this specific site. Replaced with site-specific species actually documented by nigelmarshphotography.com (batfish, trevally, barracuda, masked morays, harlequin hind) alongside the already-verified single scalloped hammerhead sighting"
+      "last_qa_date": "2027-01-01",
+      "qa_note": "restored dolphin and manta records supported by DivePlanit and Nigel Marsh."
     }
   },
   {
@@ -151,9 +153,10 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "christmas.net.au,australiantraveller.com,christmasisland.com",
+      "validation_source": "christmasislandnationalpark.gov.au,christmas.net.au,arrivalguides.com,australiantraveller.com,diveadventures.com.au",
       "coordinate_source": "OSM beach polygon center (-10.5215, 105.6754), offset slightly offshore east",
-      "last_qa_date": "2026-07-23"
+      "last_qa_date": "2027-01-01",
+      "qa_note": "15 m depth not confirmed by any source; no operator dive listing found."
     }
   }
 ]

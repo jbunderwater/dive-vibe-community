@@ -13,13 +13,15 @@ addedBy: osm_import
 
 # San Francisco Maru
 
-THE wreck of Chuuk Lagoon -- and arguably the world. The "Million Dollar Wreck" carries three Type-95 Ha-Go tanks on deck, a steamroller, fuel tankers, mines, torpedoes, and depth charges across 62 meters of depth.
+The "Million Dollar Wreck": a deep, upright freighter with three light tanks on her foredeck and holds full of munitions.
 
 ## Overview
 
-The San Francisco Maru is a 5,831-ton Taifuku Maru class cargo vessel built in March 1919 by Kawasaki Dockyard in Kobe. She sank during Operation Hailstone in February 1944 and is known universally as the "Million Dollar Wreck" -- widely considered the single greatest wreck dive in Chuuk Lagoon and a strong contender for the finest wreck dive in the world. The sheer volume, variety, and military significance of her cargo is unmatched anywhere in recreational or technical diving.
+The San Francisco Maru was built in 1919 by the Kawasaki Dockyard in Kobe, one of a large series of standard cargo ships. She was 5,831 gross tons and 117 meters long, and the Japanese Navy requisitioned her in 1942.
 
-Three Type-95 Ha-Go light tanks sit on the deck -- the most famous individual artifacts in all of Chuuk (two to starboard stacked on each other, one to port). The steamroller rests on the sand approximately 30 meters from the wreck's side, having fallen off the deck as the ship sank. The holds contain hundreds of hemispherical beach mines with detonators, crates of cordite, dozens of torpedoes, depth charges, fuel tankers, trucks, tractors, aircraft fuselage components, and 200-litre drums. The bridge sits at approximately 50 meters (sources conflict between 45 and 50 meters; Michael McFadyen's detailed survey gives 50 meters, and deck-level depths are approximately 55 meters). Every aspect of this wreck speaks to the massive logistics operation that sustained Japan's Pacific garrisons.
+She was sunk by carrier aircraft during Operation Hailstone, catching fire and going down stern first with the loss of five crew according to most accounts. Most sources date the sinking to 18 February 1944 and credit a USS Essex aircraft, while McFadyen gives 17 February. Reports of the number of bomb hits range from one to six.
+
+She sits upright on sand. Her deck cargo and holds make her one of the most celebrated wreck dives in the world.
 
 ## Site Information
 
@@ -28,38 +30,41 @@ Three Type-95 Ha-Go light tanks sit on the deck -- the most famous individual ar
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 62 meters
-- **Typical Visibility**: 15-30 meters (50-100 feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Typical Visibility**: Often 30 meters or more
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the San Francisco Maru. The tanks and deck cargo are visibly encrusted with coral and sponge growth after more than eight decades underwater, softening their military outlines, but beyond this structural growth, Chuuk Lagoon's regional reef fauna likely applies without site-specific confirmation.
+The bow and anchor chains carry whip corals, gorgonians and soft corals, and the bow gun is encrusted with coral and sponges. Argunners notes that growth is otherwise limited because of the depth. No site-specific fish reports were found.
 
 ## Dive Profile
 
-This is one of the most demanding recreational wreck dives in the world. The tanks on deck are the primary attraction, and they sit at approximately 50--55 meters. The bridge area is at approximately 50 meters -- even this shallowest significant structure is deep by any standard. The three Ha-Go tanks on the deck are immediately recognizable even with coral encrustation. The steamroller on the sand at 63 meters (approximately 30 meters off the wreck's side) requires a brief excursion to maximum depth. The holds contain hundreds of beach mines, crates of cordite, dozens of torpedoes, depth charges, fuel tankers, trucks, and tractors. Bottom time at 50--62 meters is extremely limited. Most divers must choose specific features for each dive rather than attempting to see everything. Multiple dives are virtually mandatory to appreciate the full extent of the cargo.
+The masts rise to about 30 to 32 meters, the deck is at about 50 meters and the sand is at about 62 to 63 meters.
+
+- **Tanks**: three Type 95 Ha-Go tanks forward of the bridge, two stacked to starboard and one to port.
+- **Steamroller**: on the sand off the port side.
+- **Hold 1**: hemispherical beach mines, detonators, cordite and aircraft bombs. Many mines have been removed over the years.
+- **Hold 2**: tanker trucks, other vehicles and aircraft parts.
+- **After holds**: ammunition, torpedoes, depth charges and fuel drums.
+- **Bow**: a deck gun.
+- **Engine room**: reached through the skylights.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators. Entry is by giant stride. Descend along the mooring line to the wreck -- the descent itself is significant, reaching 45 meters before the first structure appears. Deploy an SMB for ascent. The calm lagoon surface conditions are essential for the extended decompression stops required after deep profiles on this wreck.
+Access is by boat. There is a mooring off the bow, and boats also anchor on the bridge or midships.
 
 ## Tips and Recommendations
 
-- Technical diving certification with extensive decompression experience is essential -- this is not a dive for the inexperienced
-- Plan multiple dives: one focused on the tanks and bridge, another on the holds, another on the steamroller and deep features
-- The three Ha-Go tanks are the defining feature of Chuuk diving -- ensure your dive plan allocates maximum time with them
-- The steamroller at 63 meters requires the deepest excursion; visit it first and begin ascending immediately
-- Trimix is the appropriate breathing gas for this depth; discuss gas planning and bailout procedures with your operator
-- This wreck demands the most careful gas management and dive planning of any site in Chuuk
+- Treat the forward and after halves as separate dives
+- Decide in advance whether to drop to the steamroller
+- Bottom times are very short for the decompression incurred
 
 ## Safety Considerations
 
-The San Francisco Maru is a war grave -- removing any artifacts is strictly illegal under Chuuk State law. This wreck contains extensive live ordnance including torpedoes, depth charges, beach mines, and cordite -- do not touch, bump, or disturb any cargo under any circumstances. At 62 meters, this is unambiguously a technical dive requiring appropriate training, equipment, and gas planning. Extended mandatory decompression is unavoidable. The depth means narcosis is a serious concern on air -- trimix is strongly recommended. Hold penetration at these depths compounds the risk dramatically and should only be attempted by highly experienced wreck divers with redundant equipment. Every safety margin matters on this dive; plan conservatively and abort at the first sign of any problem.
+This is a technical dive: trimix or a normoxic trimix rebreather qualification is recommended. The holds contain mines, torpedoes, bombs and cordite that must not be touched. The superstructure has largely collapsed. The wreck is a war grave.
 
 ## Photography
 
-The San Francisco Maru offers the most iconic wreck photography in Chuuk -- and arguably anywhere. The three Ha-Go tanks on deck are the definitive image of Truk Lagoon diving, and capturing them well requires careful planning given the depth and limited bottom time. Pre-plan compositions to use the available minutes efficiently. A diver positioned beside a tank provides essential scale. Powerful strobes are mandatory at 45-62 meters to restore color. The variety of cargo -- tanks, steamroller, fuel tankers, mines, torpedoes -- means each dive can yield a completely different photographic portfolio. The depth and decompression obligation make post-processing flexibility important; shoot RAW if your camera supports it.
+The tanks are the defining subject, with the bow gun and the vehicles in Hold 2 close behind.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - San Francisco Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=240), [Dirty Dozen Expeditions - San Francisco Maru](https://thedirtydozenexpeditions.com/blog/san-fransisco-maru-wreck-in-depth-truk-lagoon), [Argunners - San Francisco Maru](https://www.argunners.com/san-francisco-maru-wreck-in-truk-lagoon/), [Master Liveaboards - San Francisco Maru](https://masterliveaboards.com/san-francisco-maru-wreck-truk/). Last updated 2026-07-26.*
+*Sources: [Michael McFadyen - San Francisco Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=240), [Pacific Wrecks - San Francisco Maru](https://pacificwrecks.com/ship/maru/san_francisco.html), [Dive3D - San Francisco Maru](https://dive3d.eu/models/chuuk-lagoon-truk/san-francisco-maru/), [Dirty Dozen Expeditions - San Francisco Maru](https://thedirtydozenexpeditions.com/blog/san-fransisco-maru-wreck-in-depth-truk-lagoon), [Argunners - San Francisco Maru](https://www.argunners.com/san-francisco-maru-wreck-in-truk-lagoon/), [Master Liveaboards - San Francisco Maru](https://masterliveaboards.com/san-francisco-maru-wreck-truk/), [The Technical Diver - Chuuk Lagoon](https://thetechnicaldiver.com/chuuk-lagoon/). Last updated 2027-01-01.*

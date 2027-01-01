@@ -3,7 +3,7 @@ name: Manuelita Outside
 lat: 5.5628
 lng: -87.0483
 difficulty: Advanced
-maxDepth: 35
+maxDepth: 39
 entryType: liveaboard
 siteType: wall
 ref: null
@@ -13,42 +13,40 @@ addedBy: osm_import
 
 # Manuelita Outside
 
-The exposed ocean-facing wall of Manuelita Island with three hammerhead cleaning stations and regular tiger shark sightings
+The open-ocean side of Manuelita islet: a boulder slope with three hammerhead cleaning stations and a steep northern wall
 
 ## Overview
-Manuelita Outside is the western, ocean-facing side of Manuelita Island, a small islet off the northeast corner of Cocos Island. The site features steep boulder-strewn volcanic slopes dropping into deep water, with the northern section presenting a true vertical wall plunging to 50 meters and beyond. Three distinct hammerhead cleaning stations sit at 20-25 meters depth along the wall, making this one of the most reliable sites at Cocos for close hammerhead encounters. Tiger sharks, largely absent from Cocos waters for decades before reappearing in growing numbers around 2008-2009 (sources vary on the exact year), are regular visitors to this site, adding another layer of excitement to an already impressive dive.
+Manuelita Outside, also called Manuelita Deep, runs along the seaward side of Manuelita, a small islet next to Chatham Bay off the north coast of Cocos Island. A steep, boulder-strewn slope carries three distinct cleaning stations used by scalloped hammerheads, and the northern end turns into a vertical wall. Tiger sharks are regularly encountered around Manuelita.
 
 ## Site Information
-- **Location**: Western side of Manuelita Island, northeast Cocos Island, Costa Rica
+- **Location**: Seaward side of Manuelita Island, north coast of Cocos Island, Costa Rica
 - **Entry Type**: liveaboard
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 35 meters
-- **Typical Visibility**: 15-30 meters
-- **Current**: Moderate to strong, "washing machine" conditions at extreme north
-- **Best Time**: June to December for hammerheads; year-round for tiger sharks (present since around 2008-2009)
+- **Maximum Depth**: 39 meters
+- **Typical Visibility**: Often good; the sandy bottom reflects light
+- **Current**: Moderate to strong; surge in the shallows and swirling water at the northern end
+- **Best Time**: Morning to midday; June to November for hammerhead schools
 
 ## Marine Life
-Three hammerhead cleaning stations at 20-25 meters draw large schools of scalloped hammerheads that circle in predictable patterns. Tiger sharks have been sighted regularly since around 2008-2009, often cruising the mid-water along the wall. Eagle rays pass in formation along the wall face. Galapagos sharks, manta rays, and whale sharks make appearances. Massive schools of bigeye jacks swirl in the current. The wall crevices hold whitetip reef sharks, moray eels, and lobsters. This is usually a drift dive, covering the length of the wall as current allows.
+Scalloped hammerheads visit the cleaning stations, attended by barberfish and king angelfish. Tiger, Galapagos, silky, blacktip and whitetip reef sharks are reported, with occasional mantas and whale sharks. Eagle and marbled rays, schooling jacks, yellowfin tuna, rainbow runners, mullet snapper, burrito grunts, razor surgeonfish, Pacific creolefish, triggerfish, lobsters and sea turtles are also recorded.
 
 ## Dive Profile
-Descent along the mooring line to the wall. The three cleaning stations at 20-25 meters are the primary targets, with divers settling on the boulder slope to observe. The northern section has the most dramatic vertical wall but also the strongest currents, including a turbulent "washing machine" zone at the extreme north end. Most diving occurs between 15-30 meters along the central and southern portions of the wall. The drift carries divers southward in typical conditions.
+Reports place the cleaning stations anywhere from about 21 to 35 meters. The slope reaches about 39 meters, and the northern wall drops beyond recreational limits to around 50 meters. Descend quickly through the surge in the shallows.
 
 ## Entry and Exit
-Negative entry from the panga. The exposed ocean-facing position means surface conditions can be rougher than sheltered sites. Exit involves ascending to 5 meters for a safety stop and deploying an SMB for panga pickup, as this is typically a drift dive ending away from the entry point.
+Boat entry from a liveaboard skiff, about 3 minutes from the Chatham Bay anchorage. Be prepared for a drift pickup if current carries the group along the islet.
 
 ## Tips and Recommendations
-- Position yourself near the cleaning stations and stay still; hammerheads will approach closely if divers remain calm
-- Look into the blue water regularly for tiger sharks cruising past at mid-depth
-- Avoid the extreme northern "washing machine" zone unless conditions are calm and your divemaster directs you there
-- Nitrox extends bottom time at the 20-25 meter cleaning station depth
-- This site pairs well with Manuelita Inside for a two-dive sequence on the same islet
+- Hold still near the cleaning stations and let the hammerheads approach
+- Keep checking the blue and behind you for tiger sharks
+- Stay clear of the northern end when the current is running unless your guide leads you there
 
 ## Safety Considerations
-The exposed ocean-facing position creates strong and sometimes unpredictable currents. The "washing machine" at the extreme north end can tumble divers and should be avoided in strong conditions. The vertical wall in the north drops well beyond recreational limits, making depth awareness critical. Tiger shark encounters require calm behavior; maintain eye contact and do not turn away. Carry an SMB, whistle, and mirror for surface signaling after drift ascents.
+The northern end can produce washing-machine currents, and the wall there continues well below safe depths. Tiger sharks are present: a diver was killed by a tiger shark at Manuelita on 30 November 2017 while surfacing at the end of a dive. Follow your guide's shark protocol, particularly during ascent and at the surface. Carry a surface marker buoy and signaling devices.
 
 ## Photography
-Wide-angle is essential for the hammerhead schools at the cleaning stations. The vertical wall in the north provides dramatic depth perspective for ambient light shots. Tiger sharks offer exceptional photo opportunities if they approach closely. The drift dive format means securing camera gear for the entry and exit is important. Strobes help at the 20-25 meter cleaning station depth where ambient light diminishes.
+Wide-angle for hammerheads at the cleaning stations and schooling jacks.
 
 ---
-*Sources: [DAN Alert Diver - Cocos Island](https://dan.org/alert-diver/article/cocos-island/), [DAN Alert Diver - Cocos Island: The Pelagic Crossroads](https://dan.org/alert-diver/article/cocos-island-the-pelagic-crossroads/), [Dive The World - Cocos Island Dive Sites](https://www.dive-the-world.com/diving-sites-cocos.php), [Aqua-Firma - Cocos Island Dive Sites](https://www.aqua-firma.com/cocos-dive-sites-island-alcyone-dirty-rock-amigos), [Costa Rica Star News - Tiger Sharks Return to Cocos Island](https://news.co.cr/cocos-island-costa-rica-welcomes-the-return-of-the-tiger-shark/17598/). Re-audited 2026-07-26: the three-cleaning-station wall layout and hammerhead/tiger shark presence re-confirmed directly against current source content ("Manuelita Outside" is DAN's own site name). The "late 2008" tiger shark return date could not be pinned down precisely on re-check (Costa Rica Star News's full article text is no longer retrievable, and other sources place the return anywhere from late 2008 to 2009), so the description now presents it as an approximate 2008-2009 window rather than a single date. Last updated 2026-07-26.*
+*Sources: [DAN Alert Diver - Cocos Island](https://dan.org/alert-diver/article/cocos-island/), [DAN Alert Diver - The Pelagic Crossroads](https://dan.org/alert-diver/article/cocos-island-the-pelagic-crossroads/), [Undersea Hunter](https://underseahunter.com/cocos-island/), [Dive The World](https://www.dive-the-world.com/diving-sites-cocos.php), [Visit Cocos Island](http://www.visitcocosisland.com/manuelita/), [Galapagos Shark Diving](https://www.galapagossharkdiving.com/en/cocos-liveaboard/itinerary/), [We Love Sharks](https://welovesharks.org/sharks-of-cocos-island-costa-rica/), [Equator Diving trip report](https://www.equatordiving.com/cocos-trip-report-2016/), [Divernet](https://divernet.com/scuba-diving/cocos-shark-fatality-named/), [CBS News](https://www.cbsnews.com/news/rohina-bhandari-death-tiger-shark-costa-rica). Last updated 2027-01-01.*

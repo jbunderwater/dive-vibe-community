@@ -13,42 +13,30 @@ addedBy: osm_import
 
 ## SAS Transvaal Wreck
 
-SAS Transvaal Wreck is the northernmost of five scuttled vessels in Smitswinkel Bay, False Bay — a Loch-class frigate lying upright at 34 metres that forms the centrepiece of one of South Africa's most celebrated artificial reef wreck complexes.
+SAS Transvaal is a Loch-class frigate scuttled in Smitswinkel Bay in 1978, lying upright on sand at about 34 metres. It is the northernmost of the bay's five wrecks.
 
 ## Overview
 
-The SAS Transvaal (HMSAS Transvaal F602) was a Loch-class frigate of 93.6 metres length and 11.7–11.8 metre beam, originally laid down on 20 January 1944 at Harland and Wolff in Belfast as HMS Loch Ard, and launched 2 August 1944. She was transferred to the South African Naval Defence Force during fitting-out and completed as HMSAS Transvaal on 21 May 1945. The vessel served in the South African Navy before being sold for scrap and scuttled in Smitswinkel Bay on 3 August 1978 to form an artificial reef.
+The ship was built by Harland and Wolff in Belfast. Ordered as HMS Loch Ard, she was transferred to South Africa before completion and launched on 2 August 1944 as HMSAS Transvaal, one of three Loch-class frigates in the South African Navy. Completed in May 1945, she was too late for wartime action and went on to repatriate troops from Egypt and take part in the 1947 annexation of the Prince Edward Islands. She was laid up in 1964, sold for scrap in 1977, and then scuttled on 3 August 1978 to form an artificial reef.
 
-*Sources report conflicting displacement figures: Wikivoyage and Southern Peninsula Explorer cite a rounded 2,000 tonnes, while Wikipedia gives 1,435 long tons (standard load) and 2,260 long tons (deep load) — a range of roughly 1,458–2,300 tonnes depending on loading condition. Length (93.6m) and beam agree across sources.*
+Length is 93.6 metres and beam 11.8 metres. Wikipedia gives displacement as 1,435 long tons at standard load and 2,260 long tons at deep load.
 
-The wreck lies upright on a flat sandy bottom with its bow pointing northeast at 34 metres, making it one of the deepest of the five Smitswinkel wrecks. The main deck lies at approximately 29 metres. The wreck is deteriorating: the bow section has broken from the hull just aft of the foredeck winch and fallen over to starboard, and upper deck structures have collapsed, though the quarterdeck remains in relatively good condition with intact rudder and shaft brackets. Internal compartments in the central section are accessible via vertical shafts but are structurally unstable — penetration carries significant risk and should not be attempted without proper training and equipment.
-
-Invertebrate colonisation is exceptional: the wreck hosts encrusting communities of sponges, soft corals, sea fans, walking anemones, and mauve sea cucumbers. Scorpionfish are well-camouflaged against the encrusted plating and present a sting hazard. Visibility typically ranges from 6–8 metres, with occasional days exceeding 20 metres in winter when the bay settles after SE winds.
+The main deck lies at about 29 metres, with the highest parts around 27 metres. The hull is collapsing: the bow has broken off and fallen to starboard, and the upper deck and forward superstructure have caved in, while the quarterdeck, rudder and shaft brackets are comparatively intact. Penetration is dangerous because of collapse, silt and entanglement hazards and should not be attempted without wreck training and appropriate equipment. The trawler Orotava lies a few metres off to starboard.
 
 ## Site Information
 
-- **Location**: Smitswinkel Bay, False Bay (northernmost of five wrecks), Cape Town
+- **Location**: Smitswinkel Bay, False Bay
 - **Entry Type**: Boat dive
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 34 meters
-- **Water Temperature**: 10–16°C — drysuit or 7mm wetsuit recommended
-- **Visibility**: 6–8m typical; up to 20m+ on good winter days
-- **Best Time**: Winter (April–September)
-- **Permit**: TMNP area — check current access requirements
+- **Visibility**: Often 6-8 meters; occasionally more than 20 meters
+- **Best Time**: Winter
+- **Protection**: Marine Protected Area; permit required
 
 ## Marine Life
 
-Sponges, soft corals, sea fans, walking anemones, mauve sea cucumbers, and barred fingerfish are documented at this wreck by authoritative sources. Scorpionfish are common and well-camouflaged. Fish density is high throughout the wreck structure. The site hosts invertebrates rarely documented elsewhere in the region.
-
-*Wreck penetration requires appropriate training and equipment — interior access carries risks of disorientation, silt-out, and structural collapse. This should not be characterized as routine.*
-
-## Tips
-
-- Bring a torch — invertebrate colours are dramatic but require light at depth
-- Fine silt inside the wreck becomes suspended instantly and reduces visibility to near zero; avoid fin kicks near the sediment
-- Surge from southerly swells can make the anchor descent uncomfortable; dive in settled conditions
-- Scorpionfish are easy to brush against; examine surfaces before touching
+Reported on this wreck: sea fans (including multicolour sea fans), sponges, soft corals, anemones including walking anemones, mauve sea cucumbers covering large areas, barred fingerfin and shoals of fish over the hull.
 
 ---
-*Sources: [Wikivoyage — SAS Transvaal](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/SAS_Transvaal), [Wikipedia — SAS Transvaal](https://en.wikipedia.org/wiki/SAS_Transvaal), [Southern Peninsula Explorer — SAS Transvaal](https://southernpeninsulaexplorer.co.za/shipwrecks-sas-transvaal/). Last updated 2026-07-23.*
+*Sources: [Wikivoyage: SAS Transvaal](https://en.wikivoyage.org/wiki/Diving_the_Cape_Peninsula_and_False_Bay/SAS_Transvaal), [Wikipedia: SAS Transvaal](https://en.wikipedia.org/wiki/SAS_Transvaal), [Southern Peninsula Explorer: SAS Transvaal](https://southernpeninsulaexplorer.co.za/shipwrecks-sas-transvaal/). Last updated 2027-01-01.*

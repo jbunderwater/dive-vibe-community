@@ -13,13 +13,15 @@ addedBy: osm_import
 
 # Hoki Maru
 
-The "Bulldozer Wreck" -- a 137.5-meter Scottish-built cargo ship whose holds are packed with bulldozers, trucks, aircraft engines, and military hardware, sitting upright on sand with visibility often exceeding 30 meters.
+The "Bulldozer Wreck": a Scottish-built former New Zealand cargo ship with trucks, tractors and bulldozers in her holds.
 
 ## Overview
 
-The Hoki Maru began life as MV Hauraki, built by William Denny & Brothers in Dumbarton, Scotland, launched November 28, 1921 for New Zealand's Union Steam Ship Company as their first diesel-powered vessel. She was 7,113 tons gross and 137.5 meters (450.3 ft) long. In 1940 she was requisitioned by the British Ministry; on July 12, 1942 she was captured by Japanese armed merchant cruisers and renamed Hoki Maru on December 31, 1942. She arrived at Truk Lagoon in February 1944. On February 17, 1944, during Operation Hailstone, she was torpedoed by an Avenger from USS Bunker Hill around 12:45 PM, igniting cargo fires. She burned and sank upright onto a sandy bottom, where she remains today at a maximum depth of approximately 49 meters.
+The Hoki Maru was launched on 28 November 1921 by William Denny & Brothers of Dumbarton, Scotland, as MV Hauraki for the Union Steam Ship Company of New Zealand. She was about 7,112 gross tons and 137 meters long. The Japanese armed merchant cruisers Hokoku Maru and Aikoku Maru captured her in July 1942, and she was renamed Hoki Maru.
 
-Known universally as the "Bulldozer Wreck," the Hoki Maru is famous for the extraordinary variety of military cargo preserved in her holds. Hold 5 contains bulldozers, tracked vehicles, steamrollers, compressors, six trucks, tractors, and mesh rolls. Hold 4 houses aircraft engines, depth charges, artillery shells, drums, and spare propeller components. The wreck sits upright with the bridge at 25 meters, the bow at 36 meters, and the stern at 30 meters. Visibility is typically excellent, often exceeding 30 meters, providing clear views of the cargo that makes this one of the most photographed wrecks in Chuuk Lagoon.
+She was carrying coal, military supplies and fuel when she was sunk during Operation Hailstone in February 1944. Sources disagree on the weapon: McFadyen records a torpedo from a USS Bunker Hill aircraft on 17 February, while Argunners reports two 1,000-pound bombs on the port side. Both describe the fuel cargo igniting.
+
+The wreck sits upright on sand. The forward part is badly damaged, with the deck peeled back, and the best cargo is in the after holds.
 
 ## Site Information
 
@@ -28,38 +30,38 @@ Known universally as the "Bulldozer Wreck," the Hoki Maru is famous for the extr
 - **Site Type**: Wreck dive
 - **Difficulty Level**: Advanced
 - **Maximum Depth**: 49 meters
-- **Typical Visibility**: 30+ meters (100+ feet)
-- **Current**: Generally mild inside the lagoon
-- **Best Time**: Year-round; December to April offers calmest conditions
+- **Typical Visibility**: Often 30 meters or more
 
 ## Marine Life
 
-No independent source consulted during this QA pass confirms specific fish, shark, or other fauna sightings at the Hoki Maru. Chuuk Lagoon's regional reef fauna -- fish species, sharks, and turtles reported across the lagoon's wrecks generally, along with coral growth typical of a wreck submerged for eight decades -- likely applies here as well, but no site-specific marine life reports were found.
+Coral and sponges cover the structure, and large schools of fish are reported to frequent the wreck. No site-specific reports naming particular species were found.
 
 ## Dive Profile
 
-The bridge at 25 meters is the shallowest significant structure and a good starting point for orientation. The holds are the main attraction -- bulldozers, trucks, and aircraft engines can be viewed from the hold openings or with careful entry. The cargo sits at various levels within the holds, with the deepest items approaching the 49-meter bottom. The stern at 30 meters and the bow at 36 meters bookend the wreck and offer additional exploration. An efficient dive plan focuses on the cargo-packed holds at their upper levels first, then works along the deck, saving the shallower bridge superstructure for the end of the dive to extend bottom time.
+McFadyen gives the bridge area as 25 meters, the stern deck as 30 meters, the bow as 36 meters and the deepest parts of the holds as 49 meters. Other sources report the deepest point at about 50 meters or slightly more.
+
+- **Hold 5**: bulldozers, a steamroller-type machine and compressors on the upper tween deck, with trucks and a tractor below.
+- **Hold 4**: aircraft radial engines, depth charges, artillery shells, drums and rolls of mesh.
+- **Stern**: both propellers and the rudder.
 
 ## Entry and Exit
 
-Access is by dive boat from Weno-based operators, with a 20-40 minute ride. A permanent mooring marks the site. Entry is by giant stride. Descend along the mooring line to the wreck. The excellent visibility usually allows the wreck to be seen from partway down the descent. Surface at the mooring line or deploy an SMB. Lagoon conditions are generally calm.
+Access is by boat. Boats generally anchor near the bridge.
 
 ## Tips and Recommendations
 
-- The bulldozers in the holds are the signature feature -- ensure your dive plan allocates adequate time to see them
-- The holds are large and reasonably well-lit from above, but carry a torch to illuminate the deeper cargo details
-- At 25 meters, the bridge provides a useful shallower area for extending the dive after deeper hold excursions
-- Visibility is typically outstanding (30+ meters) -- wide-angle photography is highly rewarding here
-- Multiple dives are recommended to appreciate the full range of cargo -- the variety is exceptional
-- Nitrox significantly extends useful bottom time at the 25-30 meter deck and bridge level
+- From the bridge, go aft first: the most rewarding holds are at the stern end
+- Carry a torch for the tween decks
+- Several dives are worthwhile to see the cargo
+- Silt builds up quickly in the holds, so keep clear of the decks
 
 ## Safety Considerations
 
-The Hoki Maru is a war grave -- removing any artifacts is strictly illegal under Chuuk State law. The holds contain depth charges and artillery shells, which are live ordnance -- do not touch or disturb any cargo under any circumstances. The maximum depth of 49 meters places significant portions of the wreck in technical diving territory; mandatory decompression may be required if exploring the deeper hold levels. The upright position makes the wreck layout relatively intuitive, but hold penetration still requires wreck training, proper equipment, and redundant lights. Maintain excellent buoyancy to avoid disturbing silt, particularly inside the holds where careless fin kicks can obscure the very cargo you came to see.
+This is a deep dive with decompression obligations on longer profiles. The holds contain depth charges and shells: do not touch cargo. Caustic fuel residues have been reported. Hold penetration requires appropriate training and redundant lights. The wreck is a war grave.
 
 ## Photography
 
-The Hoki Maru is one of Chuuk's most photogenic wrecks. The bulldozers, trucks, and aircraft engines in the holds are immediately recognizable subjects that tell a powerful historical story. The typically superb visibility (30+ meters) supports wide-angle compositions that capture the scale of both the wreck and its cargo. The bridge at 25 meters receives good ambient light for natural-light shots. Strobes bring out the colors of coral encrustation on the superstructure and the details of the military hardware in the holds. The variety of cargo means multiple dives can yield distinctly different photographic portfolios.
+The trucks and heavy machinery in Hold 5 are the signature subjects, and the propellers at the stern photograph well.
 
 ---
-*Sources: [Michael McFadyen's Scuba Diving - Hoki Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=232), [Argunners - Hoki Maru](https://www.argunners.com/hoki-maru-wreck-in-truk-lagoon/), [truk-lagoon.com - Hoki History](https://www.truk-lagoon.com/Hoki_History.html), [Dirty Dozen Expeditions - Wrecks Above 40m](https://thedirtydozenexpeditions.com/wrecks-40m). Last updated 2026-07-26.*
+*Sources: [Michael McFadyen - Hoki Maru](https://www.michaelmcfadyenscuba.info/viewpage.php?page_id=232), [Pacific Wrecks - Hoki Maru](https://pacificwrecks.com/ship/maru/hoki.html), [Dive3D - Hoki Maru](https://dive3d.eu/models/chuuk-lagoon-truk/hoki-maru/), [Argunners - Hoki Maru](https://www.argunners.com/hoki-maru-wreck-in-truk-lagoon/), [The Technical Diver - Chuuk Lagoon](https://thetechnicaldiver.com/chuuk-lagoon/). Last updated 2027-01-01.*

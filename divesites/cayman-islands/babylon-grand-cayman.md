@@ -3,7 +3,7 @@ name: Babylon Grand Cayman
 lat: 19.2833
 lng: -81.4333
 difficulty: Intermediate
-maxDepth: 45
+maxDepth: 30
 entryType: boat
 siteType: pinnacle
 ref: null
@@ -13,51 +13,35 @@ addedBy: osm_import
 
 ## Babylon Grand Cayman
 
-A freestanding coral pinnacle on Grand Cayman's North Wall with a top at approximately 14 meters, surrounded by a sheer wall face dropping into the Cayman Trench — rated among the Caribbean's top 10 dive sites.
+A North Wall site on the East End side of Grand Cayman, built around a tall freestanding pinnacle beside the wall.
 
 ## Overview
 
-Babylon is one of Grand Cayman's premier North Wall dives, located on the North Wall approximately 40 minutes from the dock. The defining feature is a large freestanding pinnacle with enough space between it and the main wall face for divers to swim through. The pinnacle top is at approximately 14 meters (45 feet) and the base extends into the depths. The wall topography here transitions from a sheer face to cascading sheets of plate coral below 30 meters, with large coral and sponge formations jutting into the clear Cayman Trench water. Ocean Frontiers, the East End operator, describes Babylon as one of the Caribbean's top 10 dives. Despite its remote location and impressive reputation, the site is accessible to first-timers as well as experienced divers. Vibrant elephant ear sponge, black coral, and giant sea fans adorn the pinnacle.
+Babylon, named after the Hanging Gardens, is on the North Wall off the Old Man Bay area. Its main feature is a pinnacle rising from more than 100 feet (30 m) to about 45 feet (14 m), separated from the wall by a narrow canyon where corals and sponges grow toward each other from both sides. Reports of where the wall top begins range from about 30 to 45 feet.
 
 ## Site Information
 
-- **Location**: North Wall, Grand Cayman (approximately 40 minutes from East End dock)
+- **Location**: North Wall, East End, Grand Cayman
 - **Entry Type**: Boat dive
 - **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Intermediate
-- **Maximum Depth**: 45 meters
-- **Typical Visibility**: 20–40 meters (65–130 feet)
-- **Current**: Moderate — can increase on the East End
-- **Water Temperature**: 26–29°C (79–84°F)
-- **Best Time**: December–April
+- **Maximum Depth**: 30 meters
 
 ## Marine Life
 
-The Ocean Frontiers dive operator specifically documents at Babylon: schools of Chromis, barracuda, stoplight parrotfish, and queen angelfish — confirmed from site-level accounts. Black coral, purple sea fans, and barrel sponges are confirmed on the pinnacle structure. Eagle rays and reef sharks are in the broader North Wall environment and may be encountered, but no site-specific source reviewed confirms them as regular Babylon residents. Flamingo tongue cowries are plausible on the sea fans but not specifically documented for this site. Regional Cayman North Wall fauna applies generally.
+Site reports mention chromis, barracuda, stoplight parrotfish, queen angelfish, eagle rays, Caribbean reef sharks, hawksbill turtles and lobsters, with black coral, purple sea fans and barrel sponges. Macro subjects include wire coral shrimp, arrow and secretary blennies and red clingfish.
 
 ## Dive Profile
 
-Descend to the top of the pinnacle at approximately 14 meters and work around its structure, including the passage between the pinnacle and the wall face. The wall topography changes to plate coral cascades below 30 meters. Spend the middle portion of the dive exploring the pinnacle faces before finishing with time on the shallower reef crest. Monitor depth carefully — the wall edge can draw divers deeper than planned.
+Circle the pinnacle at different depths and swim between it and the wall, then finish on the shallow sand and coral at the top of the wall. The wall continues well below recreational depths.
 
 ## Entry and Exit
 
-Boat dive from East End dive operators or operators who run East End excursions from George Town. East End conditions can include stronger current than the sheltered West Side — brief on current procedures before descending. SMB deployment on ascent.
-
-## Tips and Recommendations
-
-- The East End is quieter than Seven Mile Beach sites — plan early morning departures from East End operators
-- Monitor depth constantly near the wall edge — the blue water beyond creates a psychological pull deeper
-- Eagle ray encounters are most common along the wall face, typically at 15–30 meters
-- The pinnacle structure is best explored before working out to the wall edge
-- Nitrox is beneficial for extending no-decompression time at the working depths
+Boat dive; East End operators and liveaboards visit. The North Wall is weather-dependent.
 
 ## Safety Considerations
 
-The maximum depth of 45 meters touches the technical diving boundary — do not exceed 40 meters on recreational equipment. Wall diving can induce a false sense of depth due to the lack of visual bottom reference. Currents on the East End are less predictable than the West Side — monitor buoyancy continuously. Always carry an SMB for ascent.
-
-## Photography
-
-The pinnacle and wall combination provides exceptional wide-angle photography. Eagle rays against the infinite blue beyond the wall edge are classic Cayman images. The pinnacle structure covered in colorful soft corals and sea fans photographs beautifully in ambient Cayman light. A dome port handles the mixed near/far compositions most effectively.
+Watch your depth beside the wall and keep clear of the coral in the narrow canyon.
 
 ---
-*Sources: [Ocean Frontiers – Discovering Babylon](https://www.oceanfrontiers.com/babylon), [Tortuga Divers – East End vs North Wall](https://tortugadivers.com/grand-cayman-dive-sites-east-end-vs-north-wall/), [PADI – Babylon Dive Site](https://www.padi.com/dive-site/cayman-islands/babylon-2/). Last updated 2026-07-23. Re-audited 2026-07-23: all facts reconfirmed directly against Ocean Frontiers, no corrections needed.*
+*Sources: [Ocean Frontiers – Discovering Babylon](https://www.oceanfrontiers.com/news/babylon), [DAN Alert Diver – Cayman Islands](https://dan.org/alert-diver/article/cayman-islands/), [LiveAboard.com – Babylon](https://www.liveaboard.com/diving/cayman-islands/babylon). Last updated 2027-01-01.*

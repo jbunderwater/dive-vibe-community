@@ -3,7 +3,7 @@ name: Viking Rock
 lat: 5.5501
 lng: -87.0647
 difficulty: Advanced
-maxDepth: 40
+maxDepth: 39
 entryType: liveaboard
 siteType: wall
 ref: null
@@ -13,42 +13,40 @@ addedBy: osm_import
 
 # Viking Rock
 
-A helmet-shaped rock at the edge of Wafer Bay with a stepped wall, powerful currents, and Galapagos sharks more reliably seen here than almost anywhere else at Cocos
+Helmet-shaped islet at the entrance to Wafer Bay, with a stepped wall below
 
 ## Overview
-Viking Rock is a small helmet-shaped rock formation at the northern limit of Wafer Bay on Cocos Island. Below the surface, the rock drops away as a vertical wall with large stepped, staircase-like ledges cutting into the wall face, bottoming out around 39-40 meters. The site is known for powerful currents that sweep around the exposed rock, making it one of the more demanding dives at Cocos. Hammerhead sharks, whitetip reef sharks, and eagle rays are the most consistently reported species; Galapagos sharks are also seen here more often than at most other Cocos sites, and tiger sharks are occasionally encountered, though less reliably than at Manuelita or Dirty Rock. The shallower areas between 10 and 20 meters offer the best overall diving, with whitetip reef sharks, rays, and pufferfish among the volcanic rock formations.
+Viking Rock is a small helmet-shaped islet at the entrance to Wafer Bay on the north side of Cocos Island. Underwater, a vertical face gives way to a series of step-like ledges and small plateaus. It is commonly dived in the middle of the day or the afternoon.
 
 ## Site Information
-- **Location**: Northern limit of Wafer Bay, Cocos Island, Costa Rica
+- **Location**: Entrance to Wafer Bay, north coast of Cocos Island, Costa Rica
 - **Entry Type**: liveaboard
 - **Site Type**: Wall dive
 - **Difficulty Level**: Advanced
-- **Maximum Depth**: 40 meters
-- **Typical Visibility**: 15-25 meters
-- **Current**: Strong to very strong
-- **Best Time**: June to December for peak pelagic activity; best attempted in calmer current windows
+- **Maximum Depth**: 39 meters
+- **Typical Visibility**: Reported up to about 30 meters
+- **Current**: Variable; descriptions range from mild to strong
+- **Best Time**: Midday to afternoon
 
 ## Marine Life
-Hammerhead sharks, whitetip reef sharks, and eagle rays are the most consistently reported species at Viking Rock, along with Galapagos sharks, which sources note are more common here than at most other Cocos sites. Marble rays and pufferfish occupy the shallower zone at 10-20 meters, resting in wall recesses among the volcanic rock formations. Tiger sharks are occasionally seen along the deeper wall and stepped ledges, but sightings are described as unreliable compared to Manuelita or Dirty Rock — treat a tiger shark encounter here as a bonus, not an expectation. The stepped ledges at depth provide shelter for larger species and create natural observation points where divers can tuck in behind the rock to watch passing pelagics.
+Whitetip reef sharks, marbled rays and schooling fish are common around the rock. Hammerheads, eagle rays and sea turtles are also reported, with eels, lobsters, octopus, snappers, emperors, porcupinefish and frogfish on the ledges. Galapagos sharks are said to be more common here than elsewhere at Cocos, and silvertips are a lucky find. Tiger sharks have been seen, though guides disagree on how often.
 
 ## Dive Profile
-The best diving is concentrated in the 10-20 meter range along the wall, where the stepped ledges and volcanic rock formations hold the most life. Deeper excursions along the wall toward its 39-40 meter base bring the best chance of Galapagos shark and hammerhead encounters but consume air rapidly, especially when fighting current. The helmet shape of the rock means current splits around it, creating eddies on the lee side where divers can shelter. Work the sheltered side first, then drift along the current-exposed face if conditions allow.
+The upper wall drops to about 15 meters, below which the stepped reef continues downward. Reported maximum depths range from 30 to about 39 meters. The ledges lend themselves to a multi-level profile, finishing shallower around the rock.
 
 ## Entry and Exit
-Negative entry from the panga directly onto the descent line. The exposed position at the bay entrance means surface conditions are often rougher than at sheltered Chatham Bay sites. Descent must be immediate. Exit requires ascending along the wall to 5 meters for a safety stop, deploying an SMB for panga pickup. In strong current, divers may end the dive well away from the entry point.
+Boat entry from a liveaboard skiff, about 2 minutes from Wafer Bay and 5 minutes from Chatham Bay.
 
 ## Tips and Recommendations
-- Focus your dive in the 10-20 meter range where the wall features and marine life are richest
-- Use the stepped ledges on the lee side as shelter from current while scanning the blue for Galapagos sharks and the occasional tiger shark
-- Save this site for a day when you are comfortable with Cocos current conditions — it is not a good first-day dive
-- Reef hooks are useful for holding position on the wall in strong current
-- Nitrox is recommended if planning deeper excursions along the wall
+- Work the ledges from deep to shallow
+- Look closely in cracks for frogfish
+- Keep an eye on the blue for larger sharks
 
 ## Safety Considerations
-Viking Rock has some of the most powerful currents at Cocos Island. The exposed position at the edge of Wafer Bay channels current directly over and around the rock. Getting swept off the wall into open water is a real risk — maintain contact with the rock structure at all times. The wall's ~40-meter base sits at the edge of recreational limits, and the combination of current, depth, and reduced visibility at depth demands strict discipline. This site is strictly for experienced current divers with excellent buoyancy control. Carry an SMB, whistle, and signaling mirror.
+Check current conditions at the briefing, as accounts vary considerably. The lower ledges approach recreational depth limits. The nearest recompression chamber is about 36 hours away by boat. Carry a surface marker buoy and signaling devices.
 
 ## Photography
-The vertical wall provides dramatic depth perspective for wide-angle compositions. Galapagos sharks and hammerheads on the deeper ledges are the prize shots and require fast reactions and comfort at depth in current; a tiger shark sighting is a bonus rather than a sure thing. The 10-20 meter zone offers better light for ambient shooting of whitetip sharks and eagle rays against the wall. Strobes are essential for wall detail at any depth. Secure all camera equipment firmly for the rough entry and potential drift exit.
+Both wide-angle scenes on the ledges and macro subjects in the shallows are available.
 
 ---
-*Sources: [Aqua-Firma - Cocos Island Dive Sites](https://www.aqua-firma.com/cocos-dive-sites-island-alcyone-dirty-rock-amigos), [media.costarica.com - Cocos Island Dive Sites](https://media.costarica.com/activities/cocos-island-dive-sites), [Galapagos Shark Diving - Cocos Liveaboard Itinerary](https://www.galapagossharkdiving.com/en/cocos-liveaboard/itinerary/), [Costa Rica Spirit - Cocos Island Liveaboard Guide](https://www.costarica-spirit.com/guides/cocos-island-liveaboards/). Re-audited 2026-07-26: on direct re-fetch, ScubaDiverLife was confirmed to have no content about Viking Rock and ScubaDivingEarth could not be re-fetched (persistent rate-limiting) — both dropped and replaced with two newly verified sources. The unsourced "60 meter" wall depth was corrected to the sourced 39-40m range, and tiger shark claims were downgraded from "headline species" to "occasional, unreliable" per Costa Rica Spirit and cross-referenced against Aqua-Firma/media.costarica.com, neither of which lists tiger sharks for this site; Galapagos sharks (confirmed by two independent sources as more common here than elsewhere at Cocos) now lead the marine-life description. Last updated 2026-07-26.*
+*Sources: [Undersea Hunter](https://underseahunter.com/cocos-island/), [Visit Cocos Island](http://www.visitcocosisland.com/viking-rock/), [Galapagos Shark Diving](https://www.galapagossharkdiving.com/en/cocos-liveaboard/itinerary/), [ScubaDivingEarth](https://www.scubadivingearth.com/blogs/blog/scuba-diving-in-cocos-island-the-best-cocos-islands-dive-sites), [Costa Rica Spirit](https://www.costarica-spirit.com/guides/cocos-island-liveaboards/), [Costa Rica Media](https://media.costarica.com/activities/cocos-island-dive-sites), [Capture the Atlas](https://capturetheatlas.com/cocos-island-in-costa-rica/). Last updated 2027-01-01.*

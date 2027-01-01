@@ -7,19 +7,19 @@
     "osm_type": "node",
     "depth": 9,
     "site_type": "wreck",
-    "entry_type": "boat",
+    "entry_type": "both",
     "difficulty": "Beginner",
     "tags": {
       "location": "underwater",
       "name": "Cali Ship Wreck",
       "sport": "scuba_diving",
       "validated": "true",
-      "validation_source": "underanendlesssky.com,morritts.com,redsailcayman.com,padi.com,tortugadivers.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-pulled underanendlesssky.com, padi.com, tortugadivers.com. Length 220ft confirmed by 2 sources (Under An Endless Sky, PADI); the '206ft' figure could not be re-confirmed this pass. Sinking date conflict found: majority of sources (Under An Endless Sky, Red Sail, Tortuga) say 9 Jan 1948 (leak at sea, run aground, burned, then dynamited); PADI's site page instead states 1944 due to 'severe weather' — flagged as a source conflict in the description rather than silently picking one. Depth 6-9m (20-30ft) reconfirmed by Red Sail and Tortuga. No changes to marine life claims (tarpon/angelfish already site-confirmed)."
+      "validation_source": "museum.ky,underanendlesssky.com,numa.net,morritts.com,reefsmartguides.com,explorecayman.com,caymanresident.com,scubaboard.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Length conflict 206/220 ft noted. Removed 1900 builder/renaming details (single source), exact 9 Jan date (single source), PADI 1944 claim (PADI 403). Shore access added (entry_type both)."
     },
     "validated": true,
-    "validation_source": "underanendlesssky.com,morritts.com,redsailcayman.com,padi.com,tortugadivers.com"
+    "validation_source": "museum.ky,underanendlesssky.com,numa.net,morritts.com,reefsmartguides.com,explorecayman.com,caymanresident.com,scubaboard.com"
   },
   {
     "name": "USS Kittiwake Shipwreck",
@@ -43,12 +43,12 @@
       "wreck:visible_at_high_tide": "no",
       "wreck:visible_at_low_tide": "no",
       "validated": "true",
-      "validation_source": "en.wikipedia.org,sunsethouse.com,scubadiverlife.com,caymannewsservice.com,ambassadordivers.com,divetech.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23 — HALLUCINATION CORRECTED: The previous QA pass's claim that the Kittiwake 'recovered the Challenger's flight data recorder' is ITSELF FALSE and has been removed. Re-verified directly against en.wikipedia.org and divetech.com ('What did the Kittiwake do?'): the Space Shuttle Challenger was not equipped with a flight data recorder/black box at all — the Kittiwake recovered a large curved debris segment from the right Solid Rocket Booster (SRB) on 17 April 1986 from ~175 fsw. Description and qa_notes corrected accordingly. Length 251ft4in and displacement 1,780 tons reconfirmed directly against Wikipedia. Tropical Storm Nate (Oct 2017) cause of tipping reconfirmed."
+      "validation_source": "en.wikipedia.org,caymannewsservice.com,scubadiverlife.com,divetech.com,dreamwrecks.com,scubadiving.com,explorecayman.com,thescubanews.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Displacement conflict 1,780 vs 2,200 tons noted. Corrected booster side (salvage report says unknown, not 'right'). Depth range updated for post-2017 position; removed 5 m shallowest claim."
     },
     "validated": true,
-    "validation_source": "en.wikipedia.org,sunsethouse.com,scubadiverlife.com,caymannewsservice.com,ambassadordivers.com,divetech.com"
+    "validation_source": "en.wikipedia.org,caymannewsservice.com,scubadiverlife.com,divetech.com,dreamwrecks.com,scubadiving.com,explorecayman.com,thescubanews.com"
   },
   {
     "name": "Stingray City",
@@ -64,12 +64,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "en.wikipedia.org,redsailcayman.com,melissastraveljournal.com,doe.ky",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-checked population figure against Cayman Islands Department of Environment (doe.ky) bi-annual survey reporting, run with Guy Harvey Research Institute — recent counts range ~90-113 individuals, broadly stable around 100; existing '~100' description reconfirmed as accurate and now cited to the official DOE source rather than tourism blogs alone. Species (Hypanus americanus) and depth (4-5m) reconfirmed, no changes."
+      "validation_source": "guyharvey.com,oceanfrontiers.com,melissastraveljournal.com,en.wikipedia.org",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Reconfirmed. Replaced '90-115 DOE' wording (doe.ky unreachable) with dated census figures; removed unconfirmed nurse shark and reef fish list."
     },
     "validated": true,
-    "validation_source": "en.wikipedia.org,redsailcayman.com,melissastraveljournal.com,doe.ky"
+    "validation_source": "guyharvey.com,oceanfrontiers.com,melissastraveljournal.com,en.wikipedia.org"
   },
   {
     "name": "Bloody Bay Wall",
@@ -85,12 +85,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "littlecaymandivers.com,explorecayman.com,atlasobscura.com,destination360.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-checked wall start depth (18ft/~5.5m) and site count (destination360.com lists 22 named sites along Bloody Bay/Jackson Bight, consistent with 'a dozen+' framing) — no factual corrections needed. Nassau grouper habituation and 1-mile wall length reconfirmed."
+      "validation_source": "littlecaymandivers.com,explorecayman.com,atlasobscura.com,scubadiving.com,dtmag.com,destination360.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Added conflicts on start depth and total depth; removed unconfirmed 'one-mile' length and habituated-grouper wording; species trimmed to Bloody Bay sources."
     },
     "validated": true,
-    "validation_source": "littlecaymandivers.com,explorecayman.com,atlasobscura.com,destination360.com"
+    "validation_source": "littlecaymandivers.com,explorecayman.com,atlasobscura.com,scubadiving.com,dtmag.com,destination360.com"
   },
   {
     "name": "Devil's Grotto",
@@ -106,12 +106,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "padi.com,travel.usnews.com,insidescuba.online,divephotoguide.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Silverside season CORRECTED — multiple re-pulled sources (divephotoguide.com, general aggregation of dive blogs) most consistently describe June through August/early August as peak season, with some extending into September; the previous 'August-September only' framing was too narrow. Description widened to 'June-September, most reliable July-August'. Depth 4-15m and Eden Rock adjacency reconfirmed."
+      "validation_source": "insidescuba.online,divephotoguide.com,scubadiving.com,zentacle.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Silverside season now stated as a conflict; removed unsourced glassy sweepers/soldierfish/turtles; softened 'no overhead' claim."
     },
     "validated": true,
-    "validation_source": "padi.com,travel.usnews.com,insidescuba.online,divephotoguide.com"
+    "validation_source": "insidescuba.online,divephotoguide.com,scubadiving.com,zentacle.com"
   },
   {
     "name": "Babylon Grand Cayman",
@@ -119,7 +119,7 @@
     "lon": -81.4333,
     "osm_id": null,
     "osm_type": null,
-    "depth": 45,
+    "depth": 30,
     "site_type": "pinnacle",
     "entry_type": "boat",
     "difficulty": "Intermediate",
@@ -127,12 +127,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "oceanfrontiers.com,tortugadivers.com,padi.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-pulled oceanfrontiers.com directly — pinnacle rising from 100ft+ to 45ft top reconfirmed verbatim; black coral, purple sea fans, barrel sponges, chromis, barracuda, stoplight parrotfish, queen angels all reconfirmed as site-specific. No corrections needed. Eagle rays/reef sharks remain correctly excluded as unconfirmed site-specific claims."
+      "validation_source": "oceanfrontiers.com,dan.org,liveaboard.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Max depth 45 m had no source; set to 30 m. Eagle ray/reef shark/turtle now site-confirmed by DAN."
     },
     "validated": true,
-    "validation_source": "oceanfrontiers.com,tortugadivers.com,padi.com"
+    "validation_source": "oceanfrontiers.com,dan.org,liveaboard.com"
   },
   {
     "name": "Ghost Mountain",
@@ -148,12 +148,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "redsailcayman.com,divespot.app,scubadivingresource.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Coordinates and West Bay/North Wall location reconfirmed. Pinnacle top ~50ft/15m reconfirmed by independent re-search. Note: a cita.ky 'Dive 365: Ghost Mountain' page surfaced in search results describing a pass-through hole at ~110ft (33m) with a 'do not swim through' warning, but the live cita.ky page now 404s (CITA appears to have removed its Dive 365 site-guide pages entirely) — this detail could NOT be independently confirmed against live content and was deliberately NOT added to the markdown. Sponge/gorgonian marine life description reconfirmed, no changes."
+      "validation_source": "divein.com,advanceddivermagazine.com,zentacle.com,passengerpicks.com,dive365cayman.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Removed unconfirmed pass-through hole at 33 m and GPS claim; species now site-sourced."
     },
     "validated": true,
-    "validation_source": "redsailcayman.com,divespot.app,scubadivingresource.com"
+    "validation_source": "divein.com,advanceddivermagazine.com,zentacle.com,passengerpicks.com,dive365cayman.com"
   },
   {
     "name": "Orange Canyon",
@@ -169,12 +169,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "diveredsailcayman.com,activecaribbeantravel.com,divetech.com,divebooker.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-checked depth against divebooker.com, which describes 'best diving depth' at 30-40m (98-130ft) for advanced divers extending along the wall beyond the 30m recreational exit point already on file — noted in markdown as an option for advanced divers rather than changing the primary max depth field. Northwest Point location, blacktip/Caribbean reef shark sightings, and current-prone conditions all reconfirmed."
+      "validation_source": "diveredsailcayman.com,divetech.com,ibdivingmon.com,dan.org,scubadiving.com,activecaribbeantravel.com,divein.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Removed unsourced angelfish/barracuda claims and photography advice."
     },
     "validated": true,
-    "validation_source": "diveredsailcayman.com,activecaribbeantravel.com,divetech.com,divebooker.com"
+    "validation_source": "diveredsailcayman.com,divetech.com,ibdivingmon.com,dan.org,scubadiving.com,activecaribbeantravel.com,divein.com"
   },
   {
     "name": "Balboa Wreck",
@@ -190,12 +190,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "redsailcayman.com,tortugadivers.com,numa.net",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Depth WIDENED from 10m to 12m — tortugadivers.com gives 25-40ft (7.6-12.2m), a wider range than the previously recorded flat 10m; JSON depth field updated to 12m (upper bound) and markdown now states the 7.6-12m range explicitly. 1,389 gross tons / 375ft length reconfirmed via web cross-check (caymancompass.com wreck listing could not be re-fetched this pass — blocked by 403 — so it was not added as a source). Three-bladed propellers CONFIRMED as visible surviving structure by 2 independent sources (Red Sail, Tortuga) — the previous 'needs verification' hedge has been removed. One source (NUMA) recounts an unverified single-source anecdote about the captain funding a waterfront church with salvaged cargo proceeds — NOT added to markdown per 2-source historical-fact rule (no corroboration found)."
+      "validation_source": "museum.ky,caymanresident.com,numa.net,morritts.com,scubaboard.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Removed unsourced 1,389 gross tons and tarpon claims; dropped Red Sail/Tortuga (server errors). Coordinates flagged."
     },
     "validated": true,
-    "validation_source": "redsailcayman.com,tortugadivers.com,numa.net"
+    "validation_source": "museum.ky,caymanresident.com,numa.net,morritts.com,scubaboard.com"
   },
   {
     "name": "Chinese Wall",
@@ -203,20 +203,20 @@
     "lon": -81.45,
     "osm_id": null,
     "osm_type": null,
-    "depth": 45,
+    "depth": 30,
     "site_type": "wall",
     "entry_type": "boat",
     "difficulty": "Intermediate",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "false",
-      "validation_source": "activecaribbeantravel.com,caymanturtledivers.com,ambassadordivers.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-searched specifically for 'Chinese Wall' Grand Cayman South Side — still no site-specific source found (only generic South Side wall-diving pages, e.g. activecaribbeantravel.com noting South Side walls start ~70ft). validated remains false per policy — left as unresolved rather than padded with weak sources."
+      "validated": "true",
+      "validation_source": "blog.stevenwsmeltzer.com,caydive.com,dive365cayman.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Location corrected from South Side to North Side; previous generic South Side description replaced. Now validated. Depth 45 to 30 m."
     },
-    "validated": false,
-    "validation_source": "activecaribbeantravel.com,caymanturtledivers.com,ambassadordivers.com"
+    "validated": true,
+    "validation_source": "blog.stevenwsmeltzer.com,caydive.com,dive365cayman.com"
   },
   {
     "name": "Eagle Ray Pass",
@@ -232,12 +232,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "ibdivingmon.com,xtremespots.com,blog.stevenwsmeltzer.com,divessi.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-checked against divessi.com — average depth 16m/52.5ft, max depth 30m/98.4ft reconfirmed matching existing 30m figure. Best season April-October reconfirmed by an independent source and added as a markdown tip. Spotted eagle rays, groupers, moray eels reconfirmed as site-specific; Caribbean reef sharks remain correctly unconfirmed as regular residents."
+      "validation_source": "ibdivingmon.com,xtremespots.com,scubago.com,dive365cayman.com,blog.stevenwsmeltzer.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Removed unsourced black coral, archways, horse-eye jacks and barracuda."
     },
     "validated": true,
-    "validation_source": "ibdivingmon.com,xtremespots.com,blog.stevenwsmeltzer.com,divessi.com"
+    "validation_source": "ibdivingmon.com,xtremespots.com,scubago.com,dive365cayman.com,blog.stevenwsmeltzer.com"
   },
   {
     "name": "Japanese Garden Grand Cayman",
@@ -245,20 +245,20 @@
     "lon": -81.4167,
     "osm_id": null,
     "osm_type": null,
-    "depth": 7,
+    "depth": 15,
     "site_type": "reef",
     "entry_type": "boat",
     "difficulty": "Beginner",
     "tags": {
       "source": "curated",
       "addedBy": "gap_fill",
-      "validated": "false",
-      "validation_source": "activecaribbeantravel.com,caymanturtledivers.com,zubludiving.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-searched — one new source (a West Coast dive-region overview) confirms Japanese Garden is named for its staghorn/elkhorn coral abundance on the South Wall, but still no source gives site-specific depth, difficulty, or marine-life detail distinct from the general South Wall description. validated remains false — still short of 3 independent site-specific sources."
+      "validated": "true",
+      "validation_source": "activecaribbeantravel.com,caydive.com,deepbluediving.org,diveredsailcayman.com,dive365cayman.com,blog.stevenwsmeltzer.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Now validated. Removed staghorn/elkhorn, tarpon and summer baitfish claims (not site-confirmed). Depth 7 to 15 m, conflict noted."
     },
-    "validated": false,
-    "validation_source": "activecaribbeantravel.com,caymanturtledivers.com,zubludiving.com"
+    "validated": true,
+    "validation_source": "activecaribbeantravel.com,caydive.com,deepbluediving.org,diveredsailcayman.com,dive365cayman.com,blog.stevenwsmeltzer.com"
   },
   {
     "name": "Doc Poulson Wreck",
@@ -266,7 +266,7 @@
     "lon": -81.4083,
     "osm_id": null,
     "osm_type": null,
-    "depth": 16,
+    "depth": 18,
     "site_type": "wreck",
     "entry_type": "boat",
     "difficulty": "Beginner",
@@ -274,12 +274,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dreamwrecks.com,redsailcayman.com,blog.stevenwsmeltzer.com,liveaboard.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-checked against liveaboard.com — 1981 sinking date and 70-80ft length range reconfirmed as the majority figures; one outlier source states 100ft, kept as an acknowledged discrepancy rather than resolved. 1981/1982 date conflict persists across sources and remains flagged in the description. Named-after-Dr.-Poulson history and depth 15-18m reconfirmed. No new marine-life claims added."
+      "validation_source": "isdhf.visitcaymanislands.com,reefsmartguides.com,dreamwrecks.com,ibdivingmon.com,liveaboard.com,numa.net",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: 1981/1982 and 70/80 ft conflicts noted; removed '100 ft' outlier, turtle photo claim and 'no overhead navigation risk'. Depth 16 to 18 m."
     },
     "validated": true,
-    "validation_source": "dreamwrecks.com,redsailcayman.com,blog.stevenwsmeltzer.com,liveaboard.com"
+    "validation_source": "isdhf.visitcaymanislands.com,reefsmartguides.com,dreamwrecks.com,ibdivingmon.com,liveaboard.com,numa.net"
   },
   {
     "name": "Keith Tibbetts Wreck Cayman Brac",
@@ -295,12 +295,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "dreamwrecks.com,scubadiverlife.com,freedomtourtravel.com,caymancompass.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-checked ship specs (330ft, Koni II class, built 1984 in USSR for Cuban Navy) against scubadiverlife.com — reconfirmed. Sinking date reconfirmed as 17 September 1996; Hurricane Ivan (2004) break reconfirmed. Keith Tibbetts biography (23 years in Legislative Assembly, first Cayman Brac National Hero honoured 2025) reconfirmed via independent search aggregation. One source phrase ('renamed after a local dive operator') appears to be templated/copied across multiple dive-shop sites and could not be resolved into a coherent, distinct fact — not added to markdown. No corrections needed to existing content."
+      "validation_source": "scubadiverlife.com,dan.org,dreamwrecks.com,freedomtourtravel.com,explorecayman.com,scubago.com,en.wikipedia.org",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Bow/stern depth conflict noted; removed 'first National Hero' link (namesake identity unverified), 'only Soviet warship in Western Hemisphere' claim."
     },
     "validated": true,
-    "validation_source": "dreamwrecks.com,scubadiverlife.com,freedomtourtravel.com,caymancompass.com"
+    "validation_source": "scubadiverlife.com,dan.org,dreamwrecks.com,freedomtourtravel.com,explorecayman.com,scubago.com,en.wikipedia.org"
   },
   {
     "name": "Trinity Caves",
@@ -316,12 +316,12 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "diveredsailcayman.com,underwaterphotography.com,diveadvisor.com,yachtscaymans.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23: Re-confirmed against yachtscaymans.com — three converging coral canyons on the West Wall near Northwest Point, max depth ~24m (just over 24m/79ft cited), The Firm (1993) connection all reconfirmed. No corrections needed."
+      "validation_source": "liveaboard.com,scubadiving.com,scubago.com,diveredsailcayman.com,underwaterphotography.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Removed unsourced snapper/grunt/grouper/barracuda/nurse and reef shark claims and 'not overhead' statement."
     },
     "validated": true,
-    "validation_source": "diveredsailcayman.com,underwaterphotography.com,diveadvisor.com,yachtscaymans.com"
+    "validation_source": "liveaboard.com,scubadiving.com,scubago.com,diveredsailcayman.com,underwaterphotography.com"
   },
   {
     "name": "Mixing Bowl Little Cayman",
@@ -337,11 +337,11 @@
       "source": "curated",
       "addedBy": "gap_fill",
       "validated": "true",
-      "validation_source": "littlecaymandivers.com,cayman-islands.greatestdivesites.com,justgottadive.com",
-      "last_qa_date": "2026-07-23",
-      "qa_notes": "RE-AUDIT 2026-07-23 — SOURCE SWAP: the previously cited cita.ky 'Dive 365: Mixing Bowl' page now returns 404 (CITA has removed its Dive 365 site-guide pages site-wide, confirmed by checking cita.ky root nav). Replaced with justgottadive.com, which independently confirms: junction of Bloody Bay Wall/Jackson's Bight, vertical wall to 45ft sandy area on one side, shallow 18ft reef on the other, sponges/sea fans/coral, and popularity as a night dive. Also known as Three Fathom Wall reconfirmed. Marine life list (reef sharks, jacks, turtles, jawfish, chubs, eagle rays, groupers, snappers) reconfirmed by Little Cayman Divers."
+      "validation_source": "littlecaymandivers.com,scubadiving.com,dtmag.com,justgottadive.com",
+      "last_qa_date": "2027-01-01",
+      "qa_notes": "QA 2027-01-01: Removed unsourced horse-eye jacks and tarpon-in-tunnels claims."
     },
     "validated": true,
-    "validation_source": "littlecaymandivers.com,cayman-islands.greatestdivesites.com,justgottadive.com"
+    "validation_source": "littlecaymandivers.com,scubadiving.com,dtmag.com,justgottadive.com"
   }
 ]

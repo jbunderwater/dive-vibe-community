@@ -5,7 +5,7 @@ lng: 105.534
 difficulty: Intermediate
 maxDepth: 22
 entryType: boat
-siteType: wall
+siteType: pinnacle
 ref: null
 osmId: null
 addedBy: osm_import
@@ -13,19 +13,25 @@ addedBy: osm_import
 
 ## Egeria Point
 
-Egeria Point is a wall and pinnacle dive at the southwestern corner of Christmas Island, consistently cited as one of the island's best sites for shark encounters.
+Egeria Point is an exposed reef and pinnacle dive at the southwestern corner of Christmas Island, known for sharks.
 
 ## Overview
 
-Located at the southwestern tip of Christmas Island, Egeria Point sits adjacent to Pig Rock and offers a combination of fringing reef slopes and a pinnacle structure teeming with life. Extra Divers Christmas Island's own site listing and SSI both confirm a 10-22 metre depth range. Wave erosion has carved caves into the limestone cliffs — confirmed independently by Just Gotta Dive's Christmas Island trip report — and these formations provide shelter for resting whitetip reef sharks, described across sources as a reliable, near-guaranteed sighting at this site. Barracuda are also regularly seen. Grey reef sharks patrol the open water at the site, and the site attracts attention from large open-ocean species. SSI and Extra Divers both describe the site as suited to intermediate-to-advanced divers due to its exposed nature and depth. No confirmation of schooling scalloped hammerheads at this specific site was found in available sources.
+Egeria Point lies next to Pig Rock. The fringing reef slopes and extends well out from the shore, with a richly overgrown pinnacle rising from deep water just off a small ledge. One operator brochure puts the start of the dive at around 20 metres, and Extra Divers lists a range of 10-22 metres.
+
+The site is very exposed. Extra Divers rates it Intermediate to Advanced, and SSI describes it as a deeper dive for advanced-certified divers. Visibility is reported to be excellent.
+
+## Marine Life
+
+Reported at this site: grey reef sharks, resting whitetip reef sharks, barracuda, wahoo and large schools of reef fish.
 
 ## Site Information
 
 - **Location**: Christmas Island, Oceania
 - **Entry Type**: Boat dive
-- **Site Type**: Wall dive
+- **Site Type**: Pinnacle/seamount
 - **Difficulty Level**: Intermediate
 - **Maximum Depth**: 22 meters
 
 ---
-*Sources: [SSI – Diving Christmas Island](https://www.divessi.com/en/blog/diving-christmas-island-galapagos-indian-ocean-10239.html), [Extra Divers Christmas Island – Dive Sites](https://www.extradivers.com.au/dive-sites), [Just Gotta Dive – Christmas Island: From Pig Rock To The Morgue](https://www.justgottadive.com/dive_resources/travel_articles/diving-christmas-island-pig-rock-morgue). Last updated 2026-07-23.*
+*Sources: [Extra Divers Christmas Island](https://www.extradivers.com.au/dive-sites), [Dive Adventures brochure (hosted by Mudgee Dive and Travel)](http://www.mudgeediveandtravel.com/resources/DIVE_AUSTRALIA/Cocos_(Keeling)_&_Christmas/Christm9.pdf), [SSI](https://www.divessi.com/en/blog/diving-christmas-island-galapagos-indian-ocean-10239.html), [Just Gotta Dive](https://www.justgottadive.com/dive_resources/travel_articles/diving-christmas-island-pig-rock-morgue). Last updated 2027-01-01.*
